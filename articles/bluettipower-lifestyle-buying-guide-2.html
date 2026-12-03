@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BLUETTI for a Home Outage: Load Order Before Capacity | TopPick Reviews</title>
+    <meta name="description" content="A power station is bought for the hours after the lights go out. How to rank loads, size the fridge, and choose between capacity, panels and a battery.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#262A2E;
+            --ink-soft:#4A5058;
+            --cream:#FAF7F2;
+            --cream-deep:#F1EBE1;
+            --terracotta:#C4552D;
+            --amber:#E8A33D;
+            --sage:#6F8F6C;
+            --white:#FFFFFF;
+            --muted:#8A8F96;
+            --line:#E6DED0;
+            --shadow:0 8px 24px rgba(38,42,46,0.10);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'Inter',sans-serif; background:var(--cream); color:var(--ink-soft); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Manrope',sans-serif; color:var(--ink); font-weight:700; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+        header {
+            position:sticky;
+            top:0;
+            z-index:999;
+            background:rgba(255,255,255,0.92);
+            backdrop-filter:blur(10px);
+            border-bottom:1px solid var(--line);
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:72px; }
+        .logo { font-family:'Manrope',sans-serif; font-size:23px; font-weight:700; color:var(--ink); text-decoration:none; letter-spacing:-0.5px; }
+        .logo span { color:var(--terracotta); }
+        .nav-links a { color:var(--ink-soft); text-decoration:none; margin-left:32px; font-size:15px; transition:var(--transition); }
+        .nav-links a:hover { color:var(--terracotta); }
+        .article-wrap { max-width:800px; margin:60px auto; }
+        .post-meta { color:var(--terracotta); font-size:14px; font-weight:600; margin-bottom:20px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:30px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:25px; margin:44px 0 16px; }
+        .article-body h3 { font-size:19px; margin:30px 0 12px; color:var(--ink-soft); }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--ink); }
+        .article-body a:not(.btn-dark) { color:var(--terracotta); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-dark):hover { color:var(--amber); text-decoration:underline; }
+        .tip-box {
+            background:rgba(111,143,108,0.08);
+            border-left:3px solid var(--sage);
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .tip-box strong { color:var(--sage); }
+        .warn-box {
+            background:rgba(208,90,90,0.06);
+            border-left:3px solid #D05A5A;
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .warn-box strong { color:#D05A5A; }
+        .price-table {
+            width:100%;
+            border-collapse:collapse;
+            margin:26px 0 30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:12px;
+            overflow:hidden;
+            font-size:15px;
+        }
+        .price-table th { background:var(--ink); color:#fff; text-align:left; padding:13px 16px; font-family:'Manrope',sans-serif; font-size:14px; letter-spacing:0.3px; }
+        .price-table td { padding:12px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        .price-table tr:last-child td { border-bottom:none; }
+        .price-table td:first-child { color:var(--ink); font-weight:600; }
+        .price-table td:nth-child(2) { color:var(--terracotta); font-weight:600; }
+        .pick-grid {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:30px 0 40px;
+        }
+        .pick-card {
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+            padding:24px 24px 22px;
+            transition:var(--transition);
+        }
+        .pick-card:hover { border-color:var(--terracotta); box-shadow:var(--shadow); }
+        .pick-card .pick-tag {
+            display:inline-block;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:0.6px;
+            text-transform:uppercase;
+            color:var(--sage);
+            background:rgba(111,143,108,0.10);
+            padding:4px 10px;
+            border-radius:20px;
+            margin-bottom:12px;
+        }
+        .pick-card h3 { margin:0 0 8px; font-size:18px; }
+        .pick-card .pick-price { color:var(--terracotta); font-weight:700; font-family:'Manrope',sans-serif; margin-bottom:10px; }
+        .pick-card p { font-size:15px; margin-bottom:0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:30px;
+            margin:40px 0;
+            padding:30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+        }
+        .pros h3 { color:var(--sage); margin-bottom:15px; }
+        .cons h3 { color:#D05A5A; margin-bottom:15px; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; }
+        .buy-block {
+            text-align:center;
+            padding:40px;
+            background:linear-gradient(135deg, var(--ink), #3A4048);
+            border-radius:14px;
+            margin:50px 0;
+            box-shadow:var(--shadow);
+        }
+        .buy-block h3 { color:#fff; margin-bottom:14px; font-size:24px; }
+        .buy-block p { color:#C9C5BE; margin-bottom:24px; }
+        .btn-dark {
+            display:inline-block;
+            padding:15px 40px;
+            background:var(--terracotta);
+            color:#fff;
+            text-decoration:none;
+            font-weight:600;
+            border-radius:30px;
+            transition:var(--transition);
+        }
+        .btn-dark:hover { background:var(--amber); transform:translateY(-3px); box-shadow:var(--shadow); }
+        .related-posts { margin-top:70px; }
+        .related-posts h2 { text-align:center; margin-bottom:30px; }
+        .related-posts a { color:var(--terracotta); text-decoration:none; }
+        .related-posts a:hover { color:var(--ink); }
+        footer {
+            background:var(--ink);
+            padding:60px 0 30px;
+            margin-top:80px;
+        }
+        .footer-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:40px;
+            margin-bottom:50px;
+        }
+        .footer-col h4 { color:#fff; margin-bottom:20px; font-size:18px; }
+        .footer-col p { color:#B6B3AC; font-size:14px; }
+        .footer-col a {
+            display:block;
+            color:#B6B3AC;
+            text-decoration:none;
+            margin-bottom:10px;
+            font-size:14px;
+            transition:var(--transition);
+        }
+        .footer-col a:hover { color:var(--amber); }
+        .copyright {
+            text-align:center;
+            color:#8E8B85;
+            font-size:13px;
+            padding-top:20px;
+            border-top:1px solid rgba(255,255,255,0.12);
+        }
+        @media(max-width:768px) {
+            .pros-cons, .pick-grid { grid-template-columns:1fr; }
+            .footer-grid { grid-template-columns:1fr 1fr; }
+            .article-wrap h1 { font-size:28px; }
+        }
+        @media(max-width:600px) {
+            .footer-grid { grid-template-columns:1fr; }
+            .nav-links { display:none; }
+            .price-table { font-size:14px; }
+            .price-table th, .price-table td { padding:10px 10px; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Top<span>Pick</span> Reviews</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">Buying Guides</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published: October 22, 2026 | Category: Lifestyle</div>
+    <h1>BLUETTI for a Home Outage: Load Order Before Capacity</h1>
+
+    <div class="article-body">
+        <p>The store page asks the question most buyers are too polite to ask: can a portable power station run your coffee maker? It is a good question because it is the wrong first question. Coffee is a four-minute load. A fridge is a fourteen-hour load, and it is the one that decides what an outage actually costs you. Buy for the fourteen hours and the coffee takes care of itself.</p>
+        <h2>Rank the Loads Before You Rank the Models</h2>
+        <p>Write down what you would plug in, in the order you would miss it. Almost everyone lands on the same list: the refrigerator first, then lights and the router, then a phone charger, then something for heat or hot water. The first item is a compressor, which means a startup surge well above its running draw. The middle items are small and continuous. The last item is usually the largest continuous draw in the house and the one that makes a portable station impractical. Deciding which of those four tiers you insist on is the whole purchase; the model list is downstream of it.</p>
+        <h2>Four Tiers, Four Decisions</h2>
+        <table class="price-table">
+            <thead><tr><th>Tier</th><th>What it covers</th><th>What it needs</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>1. Fridge only</td><td>The one load that spoils</td><td>Surge headroom, then hours</td></tr>
+            <tr>
+            <td>2. Fridge plus essentials</td><td>Lights, router, phones</td><td>A little more capacity, not more watts</td></tr>
+            <tr>
+            <td>3. Plus one hot appliance</td><td>Kettle, coffee maker, microwave</td><td>A high continuous rating for a short time</td></tr>
+            <tr>
+            <td>4. Whole-home circuits</td><td>Furnace, well pump, panels</td><td>An installed system, not a portable one</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=f6bevQJLAdRAxz6uO3dxg41ty1PiAuGyt_a0ZutppwhuQG8HdKktPppzwoGhAkZ0W5GYwD8miViAfsJ73mImKK1mUaqGq2RdkFNQNlw_c_c&new=https%3A%2F%2Fwww.bluettipower.com" target="_blank" rel="sponsored nofollow noopener">Shop Bluettipower</a>.</p>
+        <p>Tiers one and two are where portable stations live, and the difference between them is capacity rather than output. Tier three is where people buy too little: a kettle and a coffee maker are resistive loads that sit at their rated wattage for minutes, so they need a station whose continuous rating clears them, not one with a large battery. Tier four is not a station at all, and the <strong>10kWh RV Kit</strong> at <strong>$5,499</strong> on the same page is a reminder that the store sells installed capacity too.</p>
+        <h2>Size the Fridge Honestly</h2>
+        <p>A modern fridge cycles rather than runs, which is why the daily figure is far lower than the label suggests, but the startup surge is where cheap stations fail. Look for the running wattage on the appliance plate, assume the surge is several times that, and buy a station that clears the surge with something in reserve. That is the argument for the <strong>BLUETTI Elite 300</strong> at <strong>$1,199</strong>: 2,400W and 3,014Wh is enough for a fridge with room to start it, plus the router and lights, without paying for output you will not use. The <strong>Elite 400</strong> at <strong>$1,499</strong> buys 3,840Wh for the same money and less output, which is the right trade if your concern is a long outage and not a big motor.</p>
+        <h2>The FridgePower Section Is the Real Answer</h2>
+        <p>The page gives refrigeration its own block, <strong>FridgePower Battery Backup for Refrigerator</strong>, and if your reason for shopping is a power cut that threatens food, that is the section to read first. Backup for a fridge is a different design problem from camping: it runs unattended, it sits in a warm room, and it needs to recharge without you watching it. Those three constraints matter more than peak output, and they are the reason a station paired with panels beats a larger station with no panels for this specific job.</p>
+        <h2>Add Panels or Add a Battery</h2>
+        <p>These are not the same purchase, and the page prices both. Adding a battery raises the ceiling on one outage; adding panels lowers how long the outage can last before you run out. The <strong>Apex 200</strong> at <strong>$1,099</strong> extended to <strong>$2,199</strong> with one <strong>B300K</strong> and <strong>$3,199</strong> with two is the clearest example of the first route: one station, more hours, same output. Panels are the second route. For a fridge backup the panels are usually the better buy, because a fridge load is small and steady and the sun comes back every morning even when the grid does not.</p>
+        <h2>Where to Put It, and What to Skip</h2>
+        <p>Skip anything that needs an electrician unless you have already booked one. Skip a second station: two units do not share a load, so a single station with an expansion battery covers more than two small ones. Skip the largest capacity if your only load is a fridge and a router. And skip the assumption that a bigger number on the box means a safer house — placement, ventilation and a charged battery matter more than the headline specification, and a station left in a cold garage on the day of the outage is a very expensive box. The page's own framing — power goes off, life goes on — is a promise about behaviour, not about numbers, and behaviour is what you are actually arranging when you decide where the unit sits and whether it is charged.</p>
+        <h2>A Short Checklist Before You Order</h2>
+        <ul>
+            <li>Find the running wattage on the fridge plate and add headroom for the surge.</li>
+            <li>Decide whether you are buying hours or output — they are priced separately here.</li>
+            <li>Choose the room the station will live in, and check it is dry and ventilated.</li>
+            <li>Decide whether panels are realistic; if you have no direct sun, buy capacity instead.</li>
+            <li>Check the current bundle contents, because the accessories change between promotions.</li>
+        </ul>
+        <blockquote><p>An outage is not a watts problem, it is a duration problem. Buy the hours first and the appliances will follow.</p></blockquote>
+        <h2>The Short Version</h2>
+        <p>Rank your loads, size the fridge with surge headroom, pick capacity over output if your outage is long rather than heavy, and put the money into panels before a second station. Confirm current pricing and bundle contents on the product page, since the store rotates its promotions and its accessories.</p>
+        <div class="buy-block">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=f6bevQJLAdRAxz6uO3dxg41ty1PiAuGyt_a0ZutppwhuQG8HdKktPppzwoGhAkZ0W5GYwD8miViAfsJ73mImKK1mUaqGq2RdkFNQNlw_c_c&new=https%3A%2F%2Fwww.bluettipower.com" target="_blank" rel="sponsored nofollow noopener">Shop BLUETTI</a></p>
+        </div>
+        <p>The model names, specifications and prices here were read from the US storefront, including its FridgePower, Most Popular and Black Friday Early Access sections and the page's own note about running a coffee maker. Appliance load figures depend on your own equipment, so check the plate on the appliance before choosing a unit.</p>
+        <p style="font-size:13px;color:#888;">Bluettipower 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=f6bevQJLAdRAxz6uO3dxg41ty1PiAuGyt_a0ZutppwhuQG8HdKktPppzwoGhAkZ0W5GYwD8miViAfsJ73mImKK1mUaqGq2RdkFNQNlw_c_c&new=https%3A%2F%2Fwww.bluettipower.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>TopPick Reviews</h4>
+                <p>Independent review &amp; buying guide site covering fashion, home, pets, travel and everything in between. Honest verdicts, real experience.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Fashion &amp; Apparel</a>
+                <a href="#">Home &amp; Living</a>
+                <a href="#">Pets &amp; Pet Care</a>
+                <a href="#">Travel &amp; Flights</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 TopPick Reviews. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+</body>
+</html>

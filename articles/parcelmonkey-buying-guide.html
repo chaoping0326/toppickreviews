@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parcel Monkey: Four Fields That Decide What You Pay to Send | TopPick Reviews</title>
+    <meta name="description" content="Compare UK parcel quotes the way a courier reads them: measured size, packed weight against volumetric weight, cover, and collection or drop-off.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#262A2E;
+            --ink-soft:#4A5058;
+            --cream:#FAF7F2;
+            --cream-deep:#F1EBE1;
+            --terracotta:#C4552D;
+            --amber:#E8A33D;
+            --sage:#6F8F6C;
+            --white:#FFFFFF;
+            --muted:#8A8F96;
+            --line:#E6DED0;
+            --shadow:0 8px 24px rgba(38,42,46,0.10);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'Inter',sans-serif; background:var(--cream); color:var(--ink-soft); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Manrope',sans-serif; color:var(--ink); font-weight:700; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+        header {
+            position:sticky;
+            top:0;
+            z-index:999;
+            background:rgba(255,255,255,0.92);
+            backdrop-filter:blur(10px);
+            border-bottom:1px solid var(--line);
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:72px; }
+        .logo { font-family:'Manrope',sans-serif; font-size:23px; font-weight:700; color:var(--ink); text-decoration:none; letter-spacing:-0.5px; }
+        .logo span { color:var(--terracotta); }
+        .nav-links a { color:var(--ink-soft); text-decoration:none; margin-left:32px; font-size:15px; transition:var(--transition); }
+        .nav-links a:hover { color:var(--terracotta); }
+        .article-wrap { max-width:800px; margin:60px auto; }
+        .post-meta { color:var(--terracotta); font-size:14px; font-weight:600; margin-bottom:20px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:30px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:25px; margin:44px 0 16px; }
+        .article-body h3 { font-size:19px; margin:30px 0 12px; color:var(--ink-soft); }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--ink); }
+        .article-body a:not(.btn-dark) { color:var(--terracotta); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-dark):hover { color:var(--amber); text-decoration:underline; }
+        .tip-box {
+            background:rgba(111,143,108,0.08);
+            border-left:3px solid var(--sage);
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .tip-box strong { color:var(--sage); }
+        .warn-box {
+            background:rgba(208,90,90,0.06);
+            border-left:3px solid #D05A5A;
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .warn-box strong { color:#D05A5A; }
+        .price-table {
+            width:100%;
+            border-collapse:collapse;
+            margin:26px 0 30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:12px;
+            overflow:hidden;
+            font-size:15px;
+        }
+        .price-table th { background:var(--ink); color:#fff; text-align:left; padding:13px 16px; font-family:'Manrope',sans-serif; font-size:14px; letter-spacing:0.3px; }
+        .price-table td { padding:12px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        .price-table tr:last-child td { border-bottom:none; }
+        .price-table td:first-child { color:var(--ink); font-weight:600; }
+        .price-table td:nth-child(2) { color:var(--terracotta); font-weight:600; }
+        .pick-grid {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:30px 0 40px;
+        }
+        .pick-card {
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+            padding:24px 24px 22px;
+            transition:var(--transition);
+        }
+        .pick-card:hover { border-color:var(--terracotta); box-shadow:var(--shadow); }
+        .pick-card .pick-tag {
+            display:inline-block;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:0.6px;
+            text-transform:uppercase;
+            color:var(--sage);
+            background:rgba(111,143,108,0.10);
+            padding:4px 10px;
+            border-radius:20px;
+            margin-bottom:12px;
+        }
+        .pick-card h3 { margin:0 0 8px; font-size:18px; }
+        .pick-card .pick-price { color:var(--terracotta); font-weight:700; font-family:'Manrope',sans-serif; margin-bottom:10px; }
+        .pick-card p { font-size:15px; margin-bottom:0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:30px;
+            margin:40px 0;
+            padding:30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+        }
+        .pros h3 { color:var(--sage); margin-bottom:15px; }
+        .cons h3 { color:#D05A5A; margin-bottom:15px; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; }
+        .buy-block {
+            text-align:center;
+            padding:40px;
+            background:linear-gradient(135deg, var(--ink), #3A4048);
+            border-radius:14px;
+            margin:50px 0;
+            box-shadow:var(--shadow);
+        }
+        .buy-block h3 { color:#fff; margin-bottom:14px; font-size:24px; }
+        .buy-block p { color:#C9C5BE; margin-bottom:24px; }
+        .btn-dark {
+            display:inline-block;
+            padding:15px 40px;
+            background:var(--terracotta);
+            color:#fff;
+            text-decoration:none;
+            font-weight:600;
+            border-radius:30px;
+            transition:var(--transition);
+        }
+        .btn-dark:hover { background:var(--amber); transform:translateY(-3px); box-shadow:var(--shadow); }
+        .related-posts { margin-top:70px; }
+        .related-posts h2 { text-align:center; margin-bottom:30px; }
+        .related-posts a { color:var(--terracotta); text-decoration:none; }
+        .related-posts a:hover { color:var(--ink); }
+        footer {
+            background:var(--ink);
+            padding:60px 0 30px;
+            margin-top:80px;
+        }
+        .footer-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:40px;
+            margin-bottom:50px;
+        }
+        .footer-col h4 { color:#fff; margin-bottom:20px; font-size:18px; }
+        .footer-col p { color:#B6B3AC; font-size:14px; }
+        .footer-col a {
+            display:block;
+            color:#B6B3AC;
+            text-decoration:none;
+            margin-bottom:10px;
+            font-size:14px;
+            transition:var(--transition);
+        }
+        .footer-col a:hover { color:var(--amber); }
+        .copyright {
+            text-align:center;
+            color:#8E8B85;
+            font-size:13px;
+            padding-top:20px;
+            border-top:1px solid rgba(255,255,255,0.12);
+        }
+        @media(max-width:768px) {
+            .pros-cons, .pick-grid { grid-template-columns:1fr; }
+            .footer-grid { grid-template-columns:1fr 1fr; }
+            .article-wrap h1 { font-size:28px; }
+        }
+        @media(max-width:600px) {
+            .footer-grid { grid-template-columns:1fr; }
+            .nav-links { display:none; }
+            .price-table { font-size:14px; }
+            .price-table th, .price-table td { padding:10px 10px; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Top<span>Pick</span> Reviews</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">Buying Guides</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published: November 8, 2026 | Category: Parcel Delivery</div>
+    <h1>Parcel Monkey: Four Fields That Decide What You Pay to Send</h1>
+
+    <div class="article-body">
+        <p>A parcel quote is not a price for your parcel. It is a price for four answers: the size you typed in, the weight you claimed, the level of cover left switched on, and whether the parcel is collected or handed over at a counter. Get one of those wrong and the cheapest result on the page can cost more than the one three rows down. Parcel Monkey lines up delivery companies side by side; the inputs are yours, and they take five minutes with a tape measure and scales.</p>
+        <h2>The Four Fields Worth Comparing, in This Order</h2>
+        <p>Most people compare the headline total and stop. Compare the four fields behind it instead, because the total is only as reliable as they are: measured size, packed weight, the cover line, and the collection type. Two quotes for the same parcel can differ simply because one assumes you will drop it at a shop and the other sends a driver to your door. Before the price means anything, check that both quotes describe the same parcel and the same handover. The site browses delivery companies rather than selling one carrier's service, which is exactly why the inputs have to be yours.</p>
+        <h2>Measure the Box, Not the Thing Inside</h2>
+        <p>Measure the parcel as it will travel: taped shut, labelled, with the padding already inside. Then round every dimension up to the next whole centimetre. A box that measures 41 cm is not a 40 cm box, and the difference can move a parcel into another band. Depth is the dimension people forget — a padded envelope that bulges to five centimetres is not a two-centimetre envelope, and a box that will not close flat is deeper than its flat measurement. If you are reusing a box, measure it rather than reading the old label, because the label describes what someone else sent. The only numbers that matter are the ones you can reproduce on the counter.</p>
+        <h2>Actual Weight and Volumetric Weight</h2>
+        <p>Weigh the packed parcel, not the item, and round up. Then expect a second number: volumetric weight, worked out from the size of the box. Delivery companies charge on whichever is higher, so a light, bulky parcel — bedding, a lampshade, a box of empty containers — is priced on the space it takes rather than the kilograms on the scale. This is the most common reason a checkout total beats the browsing total. If the parcel is bulky and light, try a smaller box before you try a cheaper delivery company: the saving there is free, and it happens before any comparison begins.</p>
+        <table class="price-table">
+            <thead><tr><th>Field</th><th>What the quote needs</th><th>What usually goes wrong</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Dimensions</td><td>Length, width and depth of the packed parcel, rounded up</td><td>Measuring the item, or forgetting a bulge</td></tr>
+            <tr>
+            <td>Weight</td><td>Packed weight, rounded up to the next whole kilogram</td><td>Weighing the item and ignoring the box</td></tr>
+            <tr>
+            <td>Volumetric weight</td><td>Size-derived weight, used when it exceeds the scale weight</td><td>Assuming the scale number always applies</td></tr>
+            <tr>
+            <td>Cover</td><td>Declared value, and whether cover is switched on</td><td>Assuming the base service covers the full value</td></tr>
+            <tr>
+            <td>Handover</td><td>Door collection, or drop-off at a shop or locker</td><td>Comparing a collection price with a drop-off price</td></tr>
+            </tbody>
+        </table>
+        <p>Routes and live prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=7ffcwcab2oOZYFCltdvEczYVwa51hpAh4tCmzH3UXcX5bNvIasmboWBK_bLmfod_b0tMzHxohX_b_bfSK3JOfYplflHN2lpL4Uv4bz3VIw_c_c&new=https%3A%2F%2Fwww.parcelmonkey.co.uk%2F" target="_blank" rel="sponsored nofollow noopener">Compare on Parcel Monkey</a>.</p>
+        <h2>Collection or Counter</h2>
+        <p>The same parcel can be two different purchases. Collection means a driver comes to the door, which is what makes large and heavy items practical — the site points to discounted rates for large and heavy parcels, with collection services right from your door. Drop-off means you carry it, and you pay less for the carrying you did yourself. Neither is better in the abstract. A twenty-kilo flat-pack is a collection; a padded envelope you pass on the way to work is a drop-off. Decide the handover first, then compare prices within it, or you will be comparing two different services and calling the difference a saving.</p>
+        <h2>Match the Service to the Deadline</h2>
+        <p>The useful question is not which service is cheapest but what day the parcel has to arrive. If it must land tomorrow, next-day delivery is quoted for most locations in the UK, and timed and weekend deliveries can be booked when the deadline is an hour or a Saturday rather than a date. If the contents are urgent in themselves — documents, a replacement part, something someone is sitting at home waiting for — same-day delivery is the option that solves the problem. Large and heavy parcels are their own category, priced differently from a shoebox.</p>
+        <ul>
+            <li>Next day — for most UK locations, when tomorrow is the deadline.</li>
+            <li>Timed and weekend — when the deadline is a specific hour, or a Saturday.</li>
+            <li>Same day — when waiting is the problem rather than the price.</li>
+            <li>Large and heavy — anything that needs a driver and a door, not a counter.</li>
+            <li>Multiple parcels — when one order is really five boxes in a hallway.</li>
+        </ul>
+        <h2>Where Cover Sits in the Comparison</h2>
+        <p>Cover is the line that decides what happens when the parcel does not arrive, and it is the line people read last. Treat it as a field: note the declared value, note whether cover is switched on, and note what the total becomes with it. A quote without cover is not the same product as a quote with it, so comparing the two is comparing the price of two different promises. If the contents are replaceable and cheap, the lower total may be the right answer. If they are not, cover is part of the cost of sending rather than an optional extra.</p>
+        <h2>One Parcel or Six</h2>
+        <p>Sending several parcels at once changes the maths, and the site treats it as its own case. Measure and weigh each one separately — a quote built on an average will be wrong for every box that is not average. Book them together so the collection is one visit rather than six. And check whether combining them into one larger box would cost less than sending them apart; sometimes it does, and sometimes the volumetric weight makes it worse. That calculation takes two minutes once the numbers are on paper.</p>
+        <h2>Before You Pay</h2>
+        <ul>
+            <li>Measure the packed box, round up, and write the three numbers down.</li>
+            <li>Weigh it packed, and round up to the next whole kilogram.</li>
+            <li>Compare like with like: collection against collection, drop-off against drop-off.</li>
+            <li>Check whether cover is already inside the total you are reading.</li>
+            <li>Enter the deadline first, then sort by price within that deadline.</li>
+        </ul>
+        <blockquote><p>The cheapest quote on the page is only the cheapest parcel if every field behind it is identical.</p></blockquote>
+        <h2>The Short Version</h2>
+        <p>Measure the box, weigh it packed, and settle collection or drop-off before you compare anything. Then check the cover line and the delivery deadline, and take the lowest total that matches all four. Do that and the quote is close to what you pay; skip it and the difference surfaces later, at the counter or on the tracking page.</p>
+        <div class="buy-block">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=7ffcwcab2oOZYFCltdvEczYVwa51hpAh4tCmzH3UXcX5bNvIasmboWBK_bLmfod_b0tMzHxohX_b_bfSK3JOfYplflHN2lpL4Uv4bz3VIw_c_c&new=https%3A%2F%2Fwww.parcelmonkey.co.uk%2F" target="_blank" rel="sponsored nofollow noopener">Compare quotes at Parcel Monkey</a></p>
+        </div>
+        <p>Service availability, cover terms and totals vary by destination, size and delivery company, so confirm each line on the quote — including the handover type — before booking. Prices are shown at the point of quote.</p>
+        <p style="font-size:13px;color:#888;">Parcel Monkey 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=7ffcwcab2oOZYFCltdvEczYVwa51hpAh4tCmzH3UXcX5bNvIasmboWBK_bLmfod_b0tMzHxohX_b_bfSK3JOfYplflHN2lpL4Uv4bz3VIw_c_c&new=https%3A%2F%2Fwww.parcelmonkey.co.uk%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>TopPick Reviews</h4>
+                <p>Independent review &amp; buying guide site covering fashion, home, pets, travel and everything in between. Honest verdicts, real experience.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Fashion &amp; Apparel</a>
+                <a href="#">Home &amp; Living</a>
+                <a href="#">Pets &amp; Pet Care</a>
+                <a href="#">Travel &amp; Flights</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 TopPick Reviews. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+</body>
+</html>

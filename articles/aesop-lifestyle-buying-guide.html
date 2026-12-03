@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aesop Gift Kits: Choose by Host, Not by Price Tag | TopPick Reviews</title>
+    <meta name="description" content="A route through Aesop's festive kits and Fragrant Fables trios, from the $61 Touching Gestures to the $190 trio, plus how the Eau de Parfum sample works.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#262A2E;
+            --ink-soft:#4A5058;
+            --cream:#FAF7F2;
+            --cream-deep:#F1EBE1;
+            --terracotta:#C4552D;
+            --amber:#E8A33D;
+            --sage:#6F8F6C;
+            --white:#FFFFFF;
+            --muted:#8A8F96;
+            --line:#E6DED0;
+            --shadow:0 8px 24px rgba(38,42,46,0.10);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'Inter',sans-serif; background:var(--cream); color:var(--ink-soft); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Manrope',sans-serif; color:var(--ink); font-weight:700; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+        header {
+            position:sticky;
+            top:0;
+            z-index:999;
+            background:rgba(255,255,255,0.92);
+            backdrop-filter:blur(10px);
+            border-bottom:1px solid var(--line);
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:72px; }
+        .logo { font-family:'Manrope',sans-serif; font-size:23px; font-weight:700; color:var(--ink); text-decoration:none; letter-spacing:-0.5px; }
+        .logo span { color:var(--terracotta); }
+        .nav-links a { color:var(--ink-soft); text-decoration:none; margin-left:32px; font-size:15px; transition:var(--transition); }
+        .nav-links a:hover { color:var(--terracotta); }
+        .article-wrap { max-width:800px; margin:60px auto; }
+        .post-meta { color:var(--terracotta); font-size:14px; font-weight:600; margin-bottom:20px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:30px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:25px; margin:44px 0 16px; }
+        .article-body h3 { font-size:19px; margin:30px 0 12px; color:var(--ink-soft); }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--ink); }
+        .article-body a:not(.btn-dark) { color:var(--terracotta); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-dark):hover { color:var(--amber); text-decoration:underline; }
+        .tip-box {
+            background:rgba(111,143,108,0.08);
+            border-left:3px solid var(--sage);
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .tip-box strong { color:var(--sage); }
+        .warn-box {
+            background:rgba(208,90,90,0.06);
+            border-left:3px solid #D05A5A;
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .warn-box strong { color:#D05A5A; }
+        .price-table {
+            width:100%;
+            border-collapse:collapse;
+            margin:26px 0 30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:12px;
+            overflow:hidden;
+            font-size:15px;
+        }
+        .price-table th { background:var(--ink); color:#fff; text-align:left; padding:13px 16px; font-family:'Manrope',sans-serif; font-size:14px; letter-spacing:0.3px; }
+        .price-table td { padding:12px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        .price-table tr:last-child td { border-bottom:none; }
+        .price-table td:first-child { color:var(--ink); font-weight:600; }
+        .price-table td:nth-child(2) { color:var(--terracotta); font-weight:600; }
+        .pick-grid {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:30px 0 40px;
+        }
+        .pick-card {
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+            padding:24px 24px 22px;
+            transition:var(--transition);
+        }
+        .pick-card:hover { border-color:var(--terracotta); box-shadow:var(--shadow); }
+        .pick-card .pick-tag {
+            display:inline-block;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:0.6px;
+            text-transform:uppercase;
+            color:var(--sage);
+            background:rgba(111,143,108,0.10);
+            padding:4px 10px;
+            border-radius:20px;
+            margin-bottom:12px;
+        }
+        .pick-card h3 { margin:0 0 8px; font-size:18px; }
+        .pick-card .pick-price { color:var(--terracotta); font-weight:700; font-family:'Manrope',sans-serif; margin-bottom:10px; }
+        .pick-card p { font-size:15px; margin-bottom:0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:30px;
+            margin:40px 0;
+            padding:30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+        }
+        .pros h3 { color:var(--sage); margin-bottom:15px; }
+        .cons h3 { color:#D05A5A; margin-bottom:15px; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; }
+        .buy-block {
+            text-align:center;
+            padding:40px;
+            background:linear-gradient(135deg, var(--ink), #3A4048);
+            border-radius:14px;
+            margin:50px 0;
+            box-shadow:var(--shadow);
+        }
+        .buy-block h3 { color:#fff; margin-bottom:14px; font-size:24px; }
+        .buy-block p { color:#C9C5BE; margin-bottom:24px; }
+        .btn-dark {
+            display:inline-block;
+            padding:15px 40px;
+            background:var(--terracotta);
+            color:#fff;
+            text-decoration:none;
+            font-weight:600;
+            border-radius:30px;
+            transition:var(--transition);
+        }
+        .btn-dark:hover { background:var(--amber); transform:translateY(-3px); box-shadow:var(--shadow); }
+        .related-posts { margin-top:70px; }
+        .related-posts h2 { text-align:center; margin-bottom:30px; }
+        .related-posts a { color:var(--terracotta); text-decoration:none; }
+        .related-posts a:hover { color:var(--ink); }
+        footer {
+            background:var(--ink);
+            padding:60px 0 30px;
+            margin-top:80px;
+        }
+        .footer-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:40px;
+            margin-bottom:50px;
+        }
+        .footer-col h4 { color:#fff; margin-bottom:20px; font-size:18px; }
+        .footer-col p { color:#B6B3AC; font-size:14px; }
+        .footer-col a {
+            display:block;
+            color:#B6B3AC;
+            text-decoration:none;
+            margin-bottom:10px;
+            font-size:14px;
+            transition:var(--transition);
+        }
+        .footer-col a:hover { color:var(--amber); }
+        .copyright {
+            text-align:center;
+            color:#8E8B85;
+            font-size:13px;
+            padding-top:20px;
+            border-top:1px solid rgba(255,255,255,0.12);
+        }
+        @media(max-width:768px) {
+            .pros-cons, .pick-grid { grid-template-columns:1fr; }
+            .footer-grid { grid-template-columns:1fr 1fr; }
+            .article-wrap h1 { font-size:28px; }
+        }
+        @media(max-width:600px) {
+            .footer-grid { grid-template-columns:1fr; }
+            .nav-links { display:none; }
+            .price-table { font-size:14px; }
+            .price-table th, .price-table td { padding:10px 10px; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Top<span>Pick</span> Reviews</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">Buying Guides</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published: May 17, 2026 | Category: Lifestyle</div>
+    <h1>Aesop Gift Kits: Choose by Host, Not by Price Tag</h1>
+
+    <div class="article-body">
+        <p>A gift from Aesop has an unusual property: it is almost impossible to buy wrong, and quite easy to buy lazily. The bottles are handsome, the names are evocative, and that combination means people reach for the most expensive kit and assume the thinking is done. It is not. A $125 kit given to a colleague is awkward; a $61 one given to a host is perfect. The useful way to shop the festive range is to name the person and the occasion first, then let the price land where it lands — which, in this assortment, is anywhere from $56 to $190.</p>
+        <h2>The kit names, and what they are telling you</h2>
+        <p>The festive kits carry names rather than product descriptions, which is either charming or unhelpful depending on how you shop. Gentle Embraces, Trusted Companions, Arms Outstretched, Touching Gestures, Basin-side Serenity and Rekindled Connections are not a hierarchy; they are a set of tones. Touching Gestures at $61 is the smallest gesture in the range and reads as a thank-you rather than a statement. Rekindled Connections at $121 and Arms Outstretched at $125 sit at the top of the kit range and suit the person you are making an effort for. Basin-side Serenity at $95 suggests where it belongs in the house, which makes it the easiest kit to give to someone whose taste you do not know well.</p>
+        <h2>Price bands and who they suit</h2>
+        <table class="price-table">
+            <thead><tr><th>Kit</th><th>Price</th><th>Gift it to</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Touching Gestures</td><td>$61</td><td>A host, a teacher, a colleague you like but do not know well</td></tr>
+            <tr>
+            <td>Gentle Embraces</td><td>$71</td><td>A friend, as a birthday or a thank-you that needs to feel considered</td></tr>
+            <tr>
+            <td>Trusted Companions</td><td>$83</td><td>Someone who already uses Aesop and will recognise the products</td></tr>
+            <tr>
+            <td>Basin-side Serenity</td><td>$95</td><td>A new home, a guest bathroom, a housewarming</td></tr>
+            <tr>
+            <td>Rekindled Connections</td><td>$121</td><td>A close friend or a partner, where the price is allowed to show</td></tr>
+            <tr>
+            <td>Arms Outstretched</td><td>$125</td><td>A parent or a sibling; the gift that says you chose rather than ordered</td></tr>
+            <tr>
+            <td>Fragrant Fables Trio Volume II</td><td>$153</td><td>A fragrance person who wants to explore rather than commit</td></tr>
+            <tr>
+            <td>Fragrant Fables Trio Volume I</td><td>$190</td><td>The same person, when you want the first volume of the set</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/82f4sXw1_bx2cOJipiniyiJ2Fh5w_aEqCaBUn1QV7qJdf4d835GSbzmJxg6oWjhpvD8lZ_a_a3xUkPqDrytAwKd00KkkH1klx9JtUW5YGqUtlQ_c_c?url=https%3A%2F%2Faesop.com%2Fca%2Fen%2F" target="_blank" rel="sponsored nofollow noopener">Shop Aesop</a>.</p>
+        <p>Two other price points appear in the range at $56 and $65, which is useful to know: the entry into the festive assortment is lower than the kit names suggest, so a small, well-chosen gift is genuinely available here. If you are buying for several people, that band is where to build a set of gifts that all feel like they came from the same place without any single one looking extravagant.</p>
+        <h2>The Fragrant Fables, and the two-volume problem</h2>
+        <p>The Fragrant Fables Trio comes in two volumes, and buying one creates a small obligation to buy the other. Volume I is the more expensive of the two at $190, against $153 for Volume II, so the decision is not symmetrical: if you start with Volume II you may never buy Volume I, and if you start with Volume I you will probably want Volume II. Buy the set for someone who treats fragrance as a subject rather than a product — the person who reads the notes on the box. Do not buy a trio for someone who has one scent they love, because three small bottles are a puzzle rather than a present to them.</p>
+        <h2>The sample rule worth knowing</h2>
+        <p>With every order of an Eau de Parfum, Aesop includes a 2mL sample of that fragrance, and the stated policy is that if the sample does not agree with your olfactory sensibilities you may return the unopened fragrance. That is an unusually sensible arrangement and it changes how to buy a scent as a gift: order the full bottle, keep the sample for the recipient to test before the seal is broken, and the gift becomes returnable in the only way that matters. It also means you should not open the bottle yourself to smell it, however tempting the packaging is, because unopened is the condition the policy depends on.</p>
+        <h2>Where else to look in the range</h2>
+        <ul>
+            <li>Festive Gift Kits: the seasonal sets, and the fastest route to a gift that looks chosen.</li>
+            <li>The Fragrant Fables: the trios, for the person who wants to explore fragrance properly.</li>
+            <li>Hand & Body: the category to shop when you want to choose the products yourself rather than accept a kit's selection.</li>
+            <li>Post-Poo Drops: the house curiosity, and a genuinely good small gift for someone who has everything except a sense of humour about the bathroom.</li>
+            <li>Single products: the fallback for the recipient whose taste you know exactly, and the only way to avoid duplicating what they already own.</li>
+        </ul>
+        <p>The Post-Poo Drops deserve their own line because the site presents them with a story rather than a benefit — a common act, an uncommon courtesy — and that framing is exactly why they work as a gift. They are small, they are funny, they are useful, and they cost a fraction of a kit. If you need something for a person who is hard to buy for and would be embarrassed by an expensive present, this is the answer in the range rather than a smaller version of a big gift.</p>
+        <h2>Host gifts, and the maths of not overdoing it</h2>
+        <p>The trap with a host gift is spending enough to create an obligation. A $150 kit at a dinner party makes the host feel they should have bought you something; a $61 gesture does not. The same logic runs the other way for family: a small gift at Christmas reads as an afterthought if everyone else is opening something substantial, which is why the $121 and $125 kits exist. Decide the occasion's register before you look at the range, and the price bracket picks itself. If you are unsure, buy two smaller gifts rather than one large one — one for the host, one for the household — and the total stays reasonable.</p>
+        <blockquote><p>The right Aesop gift is the one where the price is the least interesting thing about it.</p></blockquote>
+        <h2>Ordering and the practical details</h2>
+        <p>The festive kits are limited-release, which means the popular names sell through before the season ends and restocking is not guaranteed. Order earlier than you think you need to if a specific kit is the plan, and keep a second choice ready in the same price band. Shipping terms, delivery estimates and the return window are set out on the site rather than in the gift guide, so check them for the destination you are sending to — especially if the gift is travelling further than you are. And if you are sending directly, have the recipient's address confirmed before you order, because a returned kit in January is a gift that never happened.</p>
+        <div class="buy-block">
+            <p><a href="https://app.partnermatic.com/track/82f4sXw1_bx2cOJipiniyiJ2Fh5w_aEqCaBUn1QV7qJdf4d835GSbzmJxg6oWjhpvD8lZ_a_a3xUkPqDrytAwKd00KkkH1klx9JtUW5YGqUtlQ_c_c?url=https%3A%2F%2Faesop.com%2Fca%2Fen%2F" target="_blank" rel="sponsored nofollow noopener">Shop Aesop Canada</a></p>
+        </div>
+        <p>Start with the festive kits for a gift that reads as chosen, use the Fragrant Fables for the fragrance-minded, and add the 2mL sample rule to your order if a scent is the point.</p>
+        <p style="font-size:13px;color:#888;">Aesop 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/82f4sXw1_bx2cOJipiniyiJ2Fh5w_aEqCaBUn1QV7qJdf4d835GSbzmJxg6oWjhpvD8lZ_a_a3xUkPqDrytAwKd00KkkH1klx9JtUW5YGqUtlQ_c_c?url=https%3A%2F%2Faesop.com%2Fca%2Fen%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>TopPick Reviews</h4>
+                <p>Independent review &amp; buying guide site covering fashion, home, pets, travel and everything in between. Honest verdicts, real experience.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Fashion &amp; Apparel</a>
+                <a href="#">Home &amp; Living</a>
+                <a href="#">Pets &amp; Pet Care</a>
+                <a href="#">Travel &amp; Flights</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 TopPick Reviews. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+</body>
+</html>

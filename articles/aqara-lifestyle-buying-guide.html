@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aqara: Buy the Hub Before the Lock, Then Add One Camera | TopPick Reviews</title>
+    <meta name="description" content="Hub M3 at $159.99, Smart Lock U400 at $269.99, a wired doorbell at $99.99. The build order that keeps a smart home working, and what to leave for later.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#262A2E;
+            --ink-soft:#4A5058;
+            --cream:#FAF7F2;
+            --cream-deep:#F1EBE1;
+            --terracotta:#C4552D;
+            --amber:#E8A33D;
+            --sage:#6F8F6C;
+            --white:#FFFFFF;
+            --muted:#8A8F96;
+            --line:#E6DED0;
+            --shadow:0 8px 24px rgba(38,42,46,0.10);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'Inter',sans-serif; background:var(--cream); color:var(--ink-soft); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Manrope',sans-serif; color:var(--ink); font-weight:700; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+        header {
+            position:sticky;
+            top:0;
+            z-index:999;
+            background:rgba(255,255,255,0.92);
+            backdrop-filter:blur(10px);
+            border-bottom:1px solid var(--line);
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:72px; }
+        .logo { font-family:'Manrope',sans-serif; font-size:23px; font-weight:700; color:var(--ink); text-decoration:none; letter-spacing:-0.5px; }
+        .logo span { color:var(--terracotta); }
+        .nav-links a { color:var(--ink-soft); text-decoration:none; margin-left:32px; font-size:15px; transition:var(--transition); }
+        .nav-links a:hover { color:var(--terracotta); }
+        .article-wrap { max-width:800px; margin:60px auto; }
+        .post-meta { color:var(--terracotta); font-size:14px; font-weight:600; margin-bottom:20px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:30px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:25px; margin:44px 0 16px; }
+        .article-body h3 { font-size:19px; margin:30px 0 12px; color:var(--ink-soft); }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--ink); }
+        .article-body a:not(.btn-dark) { color:var(--terracotta); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-dark):hover { color:var(--amber); text-decoration:underline; }
+        .tip-box {
+            background:rgba(111,143,108,0.08);
+            border-left:3px solid var(--sage);
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .tip-box strong { color:var(--sage); }
+        .warn-box {
+            background:rgba(208,90,90,0.06);
+            border-left:3px solid #D05A5A;
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .warn-box strong { color:#D05A5A; }
+        .price-table {
+            width:100%;
+            border-collapse:collapse;
+            margin:26px 0 30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:12px;
+            overflow:hidden;
+            font-size:15px;
+        }
+        .price-table th { background:var(--ink); color:#fff; text-align:left; padding:13px 16px; font-family:'Manrope',sans-serif; font-size:14px; letter-spacing:0.3px; }
+        .price-table td { padding:12px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        .price-table tr:last-child td { border-bottom:none; }
+        .price-table td:first-child { color:var(--ink); font-weight:600; }
+        .price-table td:nth-child(2) { color:var(--terracotta); font-weight:600; }
+        .pick-grid {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:30px 0 40px;
+        }
+        .pick-card {
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+            padding:24px 24px 22px;
+            transition:var(--transition);
+        }
+        .pick-card:hover { border-color:var(--terracotta); box-shadow:var(--shadow); }
+        .pick-card .pick-tag {
+            display:inline-block;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:0.6px;
+            text-transform:uppercase;
+            color:var(--sage);
+            background:rgba(111,143,108,0.10);
+            padding:4px 10px;
+            border-radius:20px;
+            margin-bottom:12px;
+        }
+        .pick-card h3 { margin:0 0 8px; font-size:18px; }
+        .pick-card .pick-price { color:var(--terracotta); font-weight:700; font-family:'Manrope',sans-serif; margin-bottom:10px; }
+        .pick-card p { font-size:15px; margin-bottom:0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:30px;
+            margin:40px 0;
+            padding:30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+        }
+        .pros h3 { color:var(--sage); margin-bottom:15px; }
+        .cons h3 { color:#D05A5A; margin-bottom:15px; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; }
+        .buy-block {
+            text-align:center;
+            padding:40px;
+            background:linear-gradient(135deg, var(--ink), #3A4048);
+            border-radius:14px;
+            margin:50px 0;
+            box-shadow:var(--shadow);
+        }
+        .buy-block h3 { color:#fff; margin-bottom:14px; font-size:24px; }
+        .buy-block p { color:#C9C5BE; margin-bottom:24px; }
+        .btn-dark {
+            display:inline-block;
+            padding:15px 40px;
+            background:var(--terracotta);
+            color:#fff;
+            text-decoration:none;
+            font-weight:600;
+            border-radius:30px;
+            transition:var(--transition);
+        }
+        .btn-dark:hover { background:var(--amber); transform:translateY(-3px); box-shadow:var(--shadow); }
+        .related-posts { margin-top:70px; }
+        .related-posts h2 { text-align:center; margin-bottom:30px; }
+        .related-posts a { color:var(--terracotta); text-decoration:none; }
+        .related-posts a:hover { color:var(--ink); }
+        footer {
+            background:var(--ink);
+            padding:60px 0 30px;
+            margin-top:80px;
+        }
+        .footer-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:40px;
+            margin-bottom:50px;
+        }
+        .footer-col h4 { color:#fff; margin-bottom:20px; font-size:18px; }
+        .footer-col p { color:#B6B3AC; font-size:14px; }
+        .footer-col a {
+            display:block;
+            color:#B6B3AC;
+            text-decoration:none;
+            margin-bottom:10px;
+            font-size:14px;
+            transition:var(--transition);
+        }
+        .footer-col a:hover { color:var(--amber); }
+        .copyright {
+            text-align:center;
+            color:#8E8B85;
+            font-size:13px;
+            padding-top:20px;
+            border-top:1px solid rgba(255,255,255,0.12);
+        }
+        @media(max-width:768px) {
+            .pros-cons, .pick-grid { grid-template-columns:1fr; }
+            .footer-grid { grid-template-columns:1fr 1fr; }
+            .article-wrap h1 { font-size:28px; }
+        }
+        @media(max-width:600px) {
+            .footer-grid { grid-template-columns:1fr; }
+            .nav-links { display:none; }
+            .price-table { font-size:14px; }
+            .price-table th, .price-table td { padding:10px 10px; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Top<span>Pick</span> Reviews</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">Buying Guides</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published: October 30, 2026 | Category: Lifestyle</div>
+    <h1>Aqara: Buy the Hub Before the Lock, Then Add One Camera</h1>
+
+    <div class="article-body">
+        <p>Buy the hub before the lock. That one ordering decision prevents most of the regret in a smart-home build, because every device on this page is worth more once something is holding the automations together. The shop is arranged around locks, cameras, sensors and heating, and those categories are not alternatives to each other. They are stages, and the first stage is the one most people skip.</p>
+        <h2>The Hub Is the First Purchase, Not the Last</h2>
+        <p>Hub M3 at $159.99 is what turns a shelf of gadgets into a system: it gives every device one place to report and one place for the automations to live. A lock that reports to a hub can turn on a light; a lock without one is a lock with a phone app. The thermostat is the second consideration here, because its own name puts hub duty in the product - if heating is already on your list, compare the Thermostat Hub W200 at $159.99 against a separate hub instead of buying both on assumption.</p>
+        <h2>Locks: U400 and U600</h2>
+        <p>Smart Lock U400 at $269.99 is the flagship on this page, and the U600 is the other lock listed - its price and stock sit on its own product page rather than the front one, so check there before assuming the two are interchangeable. The practical difference between any two locks is rarely the app: it is whether the lock replaces the deadbolt you have or needs a new bore, and whether the door frame lines up with the strike without a carpenter. The store also publishes guidance on resetting a lock and changing a code, which matters more than it sounds - a code you have forgotten should never become a service call.</p>
+        <h2>Cameras and Doorbells: Wired or Not</h2>
+        <p>Doorbell Camera G400 is listed as wired at $99.99, and that word decides the installation: wired means it draws power from existing doorbell wiring, which is cheaper to live with and impossible if there is no wiring to draw from. Camera Hub G5 Pro at $199.99 carries hub duty in its name, so it can anchor a small setup on its own; Camera G100 and Camera Hub G2H Pro fill the cheaper and indoor ends of the same shelf. Buy one camera for the door and one for the room you worry about, not four for a coverage map you will never look at.</p>
+        <h2>The First Four Devices</h2>
+        <table class="price-table">
+            <thead><tr><th>Device</th><th>Price</th><th>What it solves</th><th>Add it after</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Hub M3</td><td>$159.99</td><td>Holds the automations together</td><td>Nothing - start here</td></tr>
+            <tr>
+            <td>Smart Lock U400</td><td>$269.99</td><td>Keyless entry, codes you control</td><td>The hub</td></tr>
+            <tr>
+            <td>Doorbell Camera G400 (Wired)</td><td>$99.99</td><td>Seeing who is at the door</td><td>Checking your wiring</td></tr>
+            <tr>
+            <td>Camera Hub G5 Pro</td><td>$199.99</td><td>Watching a room or a path</td><td>The hub, or instead of one</td></tr>
+            <tr>
+            <td>Thermostat Hub W200</td><td>$159.99</td><td>Heating schedule plus hub duty</td><td>Deciding on a hub</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=e95eF_ayJbkoI_bS2Z_aCams1omP1uwt29Bkf3fZPfvC6IbbHJ4muL3q7nsN1QvF5ZCjEkIl6x0jqbwHE3_akQVYQGsBI64XebyhM0KiSg_c_c&new=https%3A%2F%2Fus.aqara.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Aqara</a>.</p>
+        <p>Read that table as a queue rather than a menu. Each row assumes the row above it exists, which is why the total on the first order should stay small: a hub and one lock teach you more about the system in a fortnight than four devices installed in one weekend.</p>
+        <h2>Sensors Do the Work the App Cannot</h2>
+        <p>A Door and Window Sensor and a Presence Sensor FP2 are the cheapest way to make a smart home feel automatic rather than remote-controlled, because they give the system something to react to. The store's own guidance on Zigbee presence sensors is worth reading before you choose one, since presence detection is the difference between a light that turns on when you walk in and a light that turns on when you wave at a switch. Sensors also fail quietly: a battery that dies at month eight looks exactly like a broken automation, so put the battery date in the calendar the day you install them.</p>
+        <h2>Heating, Including the Renter's Version</h2>
+        <p>The heating shelf is where the store is most useful to people who do not own the building. A Radiator Thermostat W600 fits an existing radiator valve, which means it can be removed when the tenancy ends, while a thermostat wired into a boiler is a permanent change. If you rent, buy the radiator version and leave the boiler alone. If you own, decide whether the thermostat's hub duty is part of the plan before buying a separate hub.</p>
+        <h2>What to Check Before the First Order</h2>
+        <ul>
+            <li>Measure the door and the existing deadbolt before choosing a lock.</li>
+            <li>Confirm whether the doorbell position has wiring, or plan for a battery model.</li>
+            <li>Check the hub you choose covers the devices you actually plan to add.</li>
+            <li>Set a battery reminder for every sensor on the day it is installed.</li>
+            <li>Add devices one at a time, naming each one in the app as you go.</li>
+            <li>Keep the old keys and the old doorbell for the first month.</li>
+        </ul>
+        <h2>What to Skip in the First Order</h2>
+        <p>Skip the extra cameras, skip the sensor for the room you never use, and skip any device whose job can be done by one you already bought. A camera that watches a corridor nobody walks through is a subscription to nothing. The homepage offers free shipping on eligible orders, easy returns and a one-year limited warranty, so the cost of correcting one wrong device is low - but the cost of correcting five is a weekend.</p>
+        <blockquote><p>Hub first, lock second, camera third, sensors fourth - and only then the devices that make the system look clever.</p></blockquote>
+        <h2>The Short Version</h2>
+        <p>Anchor the system with Hub M3, add one lock you have measured for, then one camera, then the sensors that give it something to react to. Heating comes last, and the radiator version is the one to choose if you rent. Everything on this page depends on the hub, so the hub is the purchase that should never be postponed.</p>
+        <div class="buy-block">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=e95eF_ayJbkoI_bS2Z_aCams1omP1uwt29Bkf3fZPfvC6IbbHJ4muL3q7nsN1QvF5ZCjEkIl6x0jqbwHE3_akQVYQGsBI64XebyhM0KiSg_c_c&new=https%3A%2F%2Fus.aqara.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Aqara</a></p>
+        </div>
+        <p>Prices and stock vary by product page, and compatibility with Apple Home and with the rest of the range is stated per device - confirm both for the model you are buying rather than for the family.</p>
+        <p style="font-size:13px;color:#888;">Aqara 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=e95eF_ayJbkoI_bS2Z_aCams1omP1uwt29Bkf3fZPfvC6IbbHJ4muL3q7nsN1QvF5ZCjEkIl6x0jqbwHE3_akQVYQGsBI64XebyhM0KiSg_c_c&new=https%3A%2F%2Fus.aqara.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>TopPick Reviews</h4>
+                <p>Independent review &amp; buying guide site covering fashion, home, pets, travel and everything in between. Honest verdicts, real experience.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Fashion &amp; Apparel</a>
+                <a href="#">Home &amp; Living</a>
+                <a href="#">Pets &amp; Pet Care</a>
+                <a href="#">Travel &amp; Flights</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 TopPick Reviews. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+</body>
+</html>

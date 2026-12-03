@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ATM Anthony Thomas Melillo: Fabric First, Fit Second, Colour Last | TopPick Reviews</title>
+    <meta name="description" content="How to build a basics order at ATM Anthony Thomas Melillo in the right sequence — fabric, then fit, then colour — and when the 20% bundle is real money.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#262A2E;
+            --ink-soft:#4A5058;
+            --cream:#FAF7F2;
+            --cream-deep:#F1EBE1;
+            --terracotta:#C4552D;
+            --amber:#E8A33D;
+            --sage:#6F8F6C;
+            --white:#FFFFFF;
+            --muted:#8A8F96;
+            --line:#E6DED0;
+            --shadow:0 8px 24px rgba(38,42,46,0.10);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'Inter',sans-serif; background:var(--cream); color:var(--ink-soft); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Manrope',sans-serif; color:var(--ink); font-weight:700; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+        header {
+            position:sticky;
+            top:0;
+            z-index:999;
+            background:rgba(255,255,255,0.92);
+            backdrop-filter:blur(10px);
+            border-bottom:1px solid var(--line);
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:72px; }
+        .logo { font-family:'Manrope',sans-serif; font-size:23px; font-weight:700; color:var(--ink); text-decoration:none; letter-spacing:-0.5px; }
+        .logo span { color:var(--terracotta); }
+        .nav-links a { color:var(--ink-soft); text-decoration:none; margin-left:32px; font-size:15px; transition:var(--transition); }
+        .nav-links a:hover { color:var(--terracotta); }
+        .article-wrap { max-width:800px; margin:60px auto; }
+        .post-meta { color:var(--terracotta); font-size:14px; font-weight:600; margin-bottom:20px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:30px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:25px; margin:44px 0 16px; }
+        .article-body h3 { font-size:19px; margin:30px 0 12px; color:var(--ink-soft); }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--ink); }
+        .article-body a:not(.btn-dark) { color:var(--terracotta); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-dark):hover { color:var(--amber); text-decoration:underline; }
+        .tip-box {
+            background:rgba(111,143,108,0.08);
+            border-left:3px solid var(--sage);
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .tip-box strong { color:var(--sage); }
+        .warn-box {
+            background:rgba(208,90,90,0.06);
+            border-left:3px solid #D05A5A;
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .warn-box strong { color:#D05A5A; }
+        .price-table {
+            width:100%;
+            border-collapse:collapse;
+            margin:26px 0 30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:12px;
+            overflow:hidden;
+            font-size:15px;
+        }
+        .price-table th { background:var(--ink); color:#fff; text-align:left; padding:13px 16px; font-family:'Manrope',sans-serif; font-size:14px; letter-spacing:0.3px; }
+        .price-table td { padding:12px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        .price-table tr:last-child td { border-bottom:none; }
+        .price-table td:first-child { color:var(--ink); font-weight:600; }
+        .price-table td:nth-child(2) { color:var(--terracotta); font-weight:600; }
+        .pick-grid {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:30px 0 40px;
+        }
+        .pick-card {
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+            padding:24px 24px 22px;
+            transition:var(--transition);
+        }
+        .pick-card:hover { border-color:var(--terracotta); box-shadow:var(--shadow); }
+        .pick-card .pick-tag {
+            display:inline-block;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:0.6px;
+            text-transform:uppercase;
+            color:var(--sage);
+            background:rgba(111,143,108,0.10);
+            padding:4px 10px;
+            border-radius:20px;
+            margin-bottom:12px;
+        }
+        .pick-card h3 { margin:0 0 8px; font-size:18px; }
+        .pick-card .pick-price { color:var(--terracotta); font-weight:700; font-family:'Manrope',sans-serif; margin-bottom:10px; }
+        .pick-card p { font-size:15px; margin-bottom:0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:30px;
+            margin:40px 0;
+            padding:30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+        }
+        .pros h3 { color:var(--sage); margin-bottom:15px; }
+        .cons h3 { color:#D05A5A; margin-bottom:15px; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; }
+        .buy-block {
+            text-align:center;
+            padding:40px;
+            background:linear-gradient(135deg, var(--ink), #3A4048);
+            border-radius:14px;
+            margin:50px 0;
+            box-shadow:var(--shadow);
+        }
+        .buy-block h3 { color:#fff; margin-bottom:14px; font-size:24px; }
+        .buy-block p { color:#C9C5BE; margin-bottom:24px; }
+        .btn-dark {
+            display:inline-block;
+            padding:15px 40px;
+            background:var(--terracotta);
+            color:#fff;
+            text-decoration:none;
+            font-weight:600;
+            border-radius:30px;
+            transition:var(--transition);
+        }
+        .btn-dark:hover { background:var(--amber); transform:translateY(-3px); box-shadow:var(--shadow); }
+        .related-posts { margin-top:70px; }
+        .related-posts h2 { text-align:center; margin-bottom:30px; }
+        .related-posts a { color:var(--terracotta); text-decoration:none; }
+        .related-posts a:hover { color:var(--ink); }
+        footer {
+            background:var(--ink);
+            padding:60px 0 30px;
+            margin-top:80px;
+        }
+        .footer-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:40px;
+            margin-bottom:50px;
+        }
+        .footer-col h4 { color:#fff; margin-bottom:20px; font-size:18px; }
+        .footer-col p { color:#B6B3AC; font-size:14px; }
+        .footer-col a {
+            display:block;
+            color:#B6B3AC;
+            text-decoration:none;
+            margin-bottom:10px;
+            font-size:14px;
+            transition:var(--transition);
+        }
+        .footer-col a:hover { color:var(--amber); }
+        .copyright {
+            text-align:center;
+            color:#8E8B85;
+            font-size:13px;
+            padding-top:20px;
+            border-top:1px solid rgba(255,255,255,0.12);
+        }
+        @media(max-width:768px) {
+            .pros-cons, .pick-grid { grid-template-columns:1fr; }
+            .footer-grid { grid-template-columns:1fr 1fr; }
+            .article-wrap h1 { font-size:28px; }
+        }
+        @media(max-width:600px) {
+            .footer-grid { grid-template-columns:1fr; }
+            .nav-links { display:none; }
+            .price-table { font-size:14px; }
+            .price-table th, .price-table td { padding:10px 10px; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Top<span>Pick</span> Reviews</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">Buying Guides</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published: November 5, 2026 | Category: Fashion</div>
+    <h1>ATM Anthony Thomas Melillo: Fabric First, Fit Second, Colour Last</h1>
+
+    <div class="article-body">
+        <p>Colour is the first thing anyone picks and the last thing that should be decided. In a basics shop the order runs the other way — fabric, then fit, then colour — and at ATM Anthony Thomas Melillo the order matters more than usual, because the range is deliberately narrow. There are no collections to hide behind and few silhouettes to choose between. Get the sequence right and a basics order becomes four decisions instead of forty; get it wrong and you end up with the same t-shirt in six colours that all fit badly.</p>
+        <h2>Why Fabric Comes First</h2>
+        <p>Fabric decides how long a garment looks new, and it is the one thing you cannot correct later. Read the composition line before the styling photograph: what the fibre is, whether the knit or weave has enough body to hold a shoulder, and whether the surface will pill where a bag strap sits. A cotton jersey that is too light goes thin at the shoulder within a month; one that is too heavy stops draping and starts standing away from the body. The right weight hangs straight off the hanger without help. A fabric you cannot describe in one word is usually a blend you will not be able to wash carelessly, which matters more in a garment you plan to wear twice a week.</p>
+        <h2>Then Fit, and Fit Means Three Measurements</h2>
+        <p>Ignore the size label and check three numbers: shoulder seam to shoulder seam, body length from the high point, and where the hem or sleeve lands. A tee is a shoulder-and-length decision; a trouser is a rise-and-hem decision. If the page only offers a chest measurement, measure a garment you already like and compare that instead, because a chest measurement tells you nothing about whether the shoulder will drop. This is the step people skip, and it is the reason basics sit in drawers.</p>
+        <h2>The Sequence in One Table</h2>
+        <table class="price-table">
+            <thead><tr><th>Step</th><th>What you are deciding</th><th>What to look at</th><th>Cost of skipping it</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>1. Fabric</td><td>Whether the piece survives a year of washing</td><td>Composition, hand-feel, surface finish</td><td>It looks worn by month three</td></tr>
+            <tr>
+            <td>2. Fit</td><td>Whether you will actually reach for it</td><td>Shoulder seam, body length, rise or hem</td><td>It stays folded in the drawer</td></tr>
+            <tr>
+            <td>3. Colour</td><td>Whether it works with what you own</td><td>Your three most-worn bottoms, in daylight</td><td>It becomes a separate wardrobe</td></tr>
+            <tr>
+            <td>4. Quantity</td><td>Whether a second one is worth it</td><td>The 20% off three-or-more t-shirts offer</td><td>You buy colours instead of a uniform</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=a892wRdH9X8jWdBnRuvgkDCI2F1n12Yt61Bf6eo42yyrpoad_a_btuqQIyhG4YpncjdDLOSyDqGZu1oYByWRdIJZv3Ee6GUDa6JekRiw_c_c&new=https%3A%2F%2Fatmcollection.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop ATM</a>.</p>
+        <h2>Colour Is a Filter, Not a Choice</h2>
+        <p>By the time colour comes up the list should already be short. Hold each candidate against the three bottoms you wear most, and do it in daylight rather than in the cart, where the photograph has been corrected. A neutral that matches nothing you own is not neutral, it is a second wardrobe. The useful test is whether the colour survives twenty washes beside the rest of your laundry, because that is where a basic actually lives — not on a page, and not in the first week.</p>
+        <h2>The Kelly Tee Is the Calibration Point</h2>
+        <p><strong>THE KELLY TEE</strong> is the piece the store puts in front of you, which makes it the natural place to test the fit rather than to test your taste. Buy one, wear it through a wash cycle, and you will know whether the shoulder and the body length suit you before you commit to a range of colours. That is the argument for a narrow range: the second purchase becomes a decision about quantity, not about whether the shape works. Everything else on the page is a variation on how you wear it.</p>
+        <h2>Order of Purchase</h2>
+        <p>Start with the piece you wear most often and buy exactly one. Then buy the second in the same shape, not the same colour. Then step up to the layer above it — a shirt, a knit — once the base is settled. <strong>NEW ARRIVALS</strong> belongs at the end of that list, never the start: a new arrival is a new option, and a basics order fails when the newest thing arrives first and the one thing you needed keeps getting postponed to the next order. Write the order down before you open the shop, because the page is arranged by novelty and your list is arranged by use; the two agree only by accident.</p>
+        <h2>The 20% Bundle and the $175 Threshold</h2>
+        <p>The two offers on the site pull in opposite directions. Bundle and save takes <strong>20% off three or more t-shirts</strong>, which rewards the person who has already decided the fit works. Free shipping applies over <strong>$175</strong>, which rewards a larger basket whether or not the pieces are right. If you were buying three tees anyway, the discount is real money. If you are buying three to reach free shipping, you have bought a fourth decision you did not need — and the same applies to anything added only to fill the gap.</p>
+        <h2>What Not to Buy</h2>
+        <p>Skip the colour you have to talk yourself into, and skip the second shape before the first has been washed twice. New items added to sale is a reason to check the page, not a reason to browse it: put the sale link behind your list rather than in front of it. If the size you want is out, use the notify me option instead of substituting a size you will not wear — a restock is worth waiting for, an ill-fitting basic is not.</p>
+        <h2>The Sequence in Five Lines</h2>
+        <ul>
+            <li>Fabric: read the composition and judge the hand-feel before the photograph.</li>
+            <li>Fit: measure a garment you already wear, not your own body.</li>
+            <li>Colour: test it against the three bottoms you actually reach for.</li>
+            <li>Quantity: one first, then the same shape again — never the same colour.</li>
+            <li>Offers last: the 20% bundle only counts once the fit is proven.</li>
+        </ul>
+        <blockquote><p>A basics order is not a style decision. It is a decision about which three things you will wear until they wear out.</p></blockquote>
+        <h2>The Short Version</h2>
+        <p>Fabric, fit, colour, quantity. Four questions, asked in that order, and a narrow range stops looking limited and starts looking efficient — the store is not asking you to buy more, it is asking you to buy the one shape that works and then to buy it again.</p>
+        <div class="buy-block">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=a892wRdH9X8jWdBnRuvgkDCI2F1n12Yt61Bf6eo42yyrpoad_a_btuqQIyhG4YpncjdDLOSyDqGZu1oYByWRdIJZv3Ee6GUDa6JekRiw_c_c&new=https%3A%2F%2Fatmcollection.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop ATM Anthony Thomas Melillo</a></p>
+        </div>
+        <p>Prices are set on the product pages and move with the season, so no product figures are quoted here; check the current listing before ordering. The free-shipping threshold and the bundle offer are the ones shown on the site at the time of writing.</p>
+        <p style="font-size:13px;color:#888;">ATM Anthony Thomas Melillo 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=a892wRdH9X8jWdBnRuvgkDCI2F1n12Yt61Bf6eo42yyrpoad_a_btuqQIyhG4YpncjdDLOSyDqGZu1oYByWRdIJZv3Ee6GUDa6JekRiw_c_c&new=https%3A%2F%2Fatmcollection.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>TopPick Reviews</h4>
+                <p>Independent review &amp; buying guide site covering fashion, home, pets, travel and everything in between. Honest verdicts, real experience.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Fashion &amp; Apparel</a>
+                <a href="#">Home &amp; Living</a>
+                <a href="#">Pets &amp; Pet Care</a>
+                <a href="#">Travel &amp; Flights</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 TopPick Reviews. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ciarra France : trois budgets pour équiper la cuisine | TopPick Reviews</title>
+    <meta name="description" content="Hotte 90 cm à 130,19 €, induction 7200 W à 299,99 €, ensemble à 659 € : trois niveaux de budget et ce qu'on laisse de côté dans chaque cas.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#262A2E;
+            --ink-soft:#4A5058;
+            --cream:#FAF7F2;
+            --cream-deep:#F1EBE1;
+            --terracotta:#C4552D;
+            --amber:#E8A33D;
+            --sage:#6F8F6C;
+            --white:#FFFFFF;
+            --muted:#8A8F96;
+            --line:#E6DED0;
+            --shadow:0 8px 24px rgba(38,42,46,0.10);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'Inter',sans-serif; background:var(--cream); color:var(--ink-soft); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Manrope',sans-serif; color:var(--ink); font-weight:700; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+        header {
+            position:sticky;
+            top:0;
+            z-index:999;
+            background:rgba(255,255,255,0.92);
+            backdrop-filter:blur(10px);
+            border-bottom:1px solid var(--line);
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:72px; }
+        .logo { font-family:'Manrope',sans-serif; font-size:23px; font-weight:700; color:var(--ink); text-decoration:none; letter-spacing:-0.5px; }
+        .logo span { color:var(--terracotta); }
+        .nav-links a { color:var(--ink-soft); text-decoration:none; margin-left:32px; font-size:15px; transition:var(--transition); }
+        .nav-links a:hover { color:var(--terracotta); }
+        .article-wrap { max-width:800px; margin:60px auto; }
+        .post-meta { color:var(--terracotta); font-size:14px; font-weight:600; margin-bottom:20px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:30px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:25px; margin:44px 0 16px; }
+        .article-body h3 { font-size:19px; margin:30px 0 12px; color:var(--ink-soft); }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--ink); }
+        .article-body a:not(.btn-dark) { color:var(--terracotta); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-dark):hover { color:var(--amber); text-decoration:underline; }
+        .tip-box {
+            background:rgba(111,143,108,0.08);
+            border-left:3px solid var(--sage);
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .tip-box strong { color:var(--sage); }
+        .warn-box {
+            background:rgba(208,90,90,0.06);
+            border-left:3px solid #D05A5A;
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .warn-box strong { color:#D05A5A; }
+        .price-table {
+            width:100%;
+            border-collapse:collapse;
+            margin:26px 0 30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:12px;
+            overflow:hidden;
+            font-size:15px;
+        }
+        .price-table th { background:var(--ink); color:#fff; text-align:left; padding:13px 16px; font-family:'Manrope',sans-serif; font-size:14px; letter-spacing:0.3px; }
+        .price-table td { padding:12px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        .price-table tr:last-child td { border-bottom:none; }
+        .price-table td:first-child { color:var(--ink); font-weight:600; }
+        .price-table td:nth-child(2) { color:var(--terracotta); font-weight:600; }
+        .pick-grid {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:30px 0 40px;
+        }
+        .pick-card {
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+            padding:24px 24px 22px;
+            transition:var(--transition);
+        }
+        .pick-card:hover { border-color:var(--terracotta); box-shadow:var(--shadow); }
+        .pick-card .pick-tag {
+            display:inline-block;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:0.6px;
+            text-transform:uppercase;
+            color:var(--sage);
+            background:rgba(111,143,108,0.10);
+            padding:4px 10px;
+            border-radius:20px;
+            margin-bottom:12px;
+        }
+        .pick-card h3 { margin:0 0 8px; font-size:18px; }
+        .pick-card .pick-price { color:var(--terracotta); font-weight:700; font-family:'Manrope',sans-serif; margin-bottom:10px; }
+        .pick-card p { font-size:15px; margin-bottom:0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:30px;
+            margin:40px 0;
+            padding:30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+        }
+        .pros h3 { color:var(--sage); margin-bottom:15px; }
+        .cons h3 { color:#D05A5A; margin-bottom:15px; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; }
+        .buy-block {
+            text-align:center;
+            padding:40px;
+            background:linear-gradient(135deg, var(--ink), #3A4048);
+            border-radius:14px;
+            margin:50px 0;
+            box-shadow:var(--shadow);
+        }
+        .buy-block h3 { color:#fff; margin-bottom:14px; font-size:24px; }
+        .buy-block p { color:#C9C5BE; margin-bottom:24px; }
+        .btn-dark {
+            display:inline-block;
+            padding:15px 40px;
+            background:var(--terracotta);
+            color:#fff;
+            text-decoration:none;
+            font-weight:600;
+            border-radius:30px;
+            transition:var(--transition);
+        }
+        .btn-dark:hover { background:var(--amber); transform:translateY(-3px); box-shadow:var(--shadow); }
+        .related-posts { margin-top:70px; }
+        .related-posts h2 { text-align:center; margin-bottom:30px; }
+        .related-posts a { color:var(--terracotta); text-decoration:none; }
+        .related-posts a:hover { color:var(--ink); }
+        footer {
+            background:var(--ink);
+            padding:60px 0 30px;
+            margin-top:80px;
+        }
+        .footer-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:40px;
+            margin-bottom:50px;
+        }
+        .footer-col h4 { color:#fff; margin-bottom:20px; font-size:18px; }
+        .footer-col p { color:#B6B3AC; font-size:14px; }
+        .footer-col a {
+            display:block;
+            color:#B6B3AC;
+            text-decoration:none;
+            margin-bottom:10px;
+            font-size:14px;
+            transition:var(--transition);
+        }
+        .footer-col a:hover { color:var(--amber); }
+        .copyright {
+            text-align:center;
+            color:#8E8B85;
+            font-size:13px;
+            padding-top:20px;
+            border-top:1px solid rgba(255,255,255,0.12);
+        }
+        @media(max-width:768px) {
+            .pros-cons, .pick-grid { grid-template-columns:1fr; }
+            .footer-grid { grid-template-columns:1fr 1fr; }
+            .article-wrap h1 { font-size:28px; }
+        }
+        @media(max-width:600px) {
+            .footer-grid { grid-template-columns:1fr; }
+            .nav-links { display:none; }
+            .price-table { font-size:14px; }
+            .price-table th, .price-table td { padding:10px 10px; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Top<span>Pick</span> Reviews</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">Buying Guides</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published: September 16, 2026 | Category: Lifestyle</div>
+    <h1>Ciarra France : trois budgets pour équiper la cuisine</h1>
+
+    <div class="article-body">
+        <p>Une cuisine ne se dessine pas d'un coup, elle se dessine par tranches de budget. Chez Ciarra, la boutique française permet justement de voir où se situent les paliers : une hotte de 90 cm à <strong>130,19 €</strong>, une plaque à induction à <strong>299,99 €</strong>, un ensemble des deux à partir de <strong>659,00 €</strong>, puis des modèles qui montent jusqu'à <strong>2.299,99 €</strong>. Entre ces chiffres, il n'y a pas seulement du prix : il y a trois manières différentes d'équiper la même pièce, et chacune laisse de côté quelque chose qu'il faut nommer.</p>
+        <h2>Le palier d'entrée : une hotte, une plaque, rien d'autre</h2>
+        <p>Avec la <strong>hotte aspirante 90 cm CBCB9201</strong> à <strong>130,19 €</strong> — <strong>370 m³/h</strong>, trois vitesses, classe <strong>A++</strong> — et la <strong>plaque à induction 7200 W CBBIH4BF</strong> à <strong>299,99 €</strong>, on obtient une cuisine qui extrait et qui cuit pour environ <strong>430 €</strong>. C'est le palier le plus rationnel pour un logement loué, une cuisine fermée ou une rénovation menée par étapes. Ce qu'on laisse de côté : le silence, l'intégration et le pilotage. On garde l'essentiel, et on accepte que la hotte se voie.</p>
+        <h2>Le palier du milieu : l'ensemble plutôt que le modèle</h2>
+        <p>L'<strong>offre en ensemble</strong> commence à <strong>659,00 €</strong> et regroupe hotte et plaque dans une seule commande. Financièrement, elle n'a de sens que si les deux achats sont déjà décidés : sinon, elle sert surtout à faire entrer dans le panier un produit qu'on n'avait pas prévu. Le vrai avantage est ailleurs, dans la logistique : une seule livraison, un seul interlocuteur, et la <strong>livraison gratuite</strong> annoncée sur le site ainsi que la mention <strong>expédié de France</strong>, qui raccourcit l'attente quand la cuisine est déjà démontée.</p>
+        <table class="price-table">
+            <thead><tr><th>Palier</th><th>Ce qu'on prend</th><th>Prix affiché</th><th>Ce qu'on laisse de côté</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Entrée</td><td>Hotte aspirante 90 cm CBCB9201 + induction CBBIH4BF</td><td>130,19 € + 299,99 €</td><td>Le silence, le pilotage, l'intégration</td></tr>
+            <tr>
+            <td>Milieu</td><td>Offre en ensemble hotte + plaque</td><td>à partir de 659,00 €</td><td>Le choix du modèle silencieux</td></tr>
+            <tr>
+            <td>Silence</td><td>Hotte silencieuse 90 cm CBCS9201, 3 filtres inox</td><td>130,19 € à 167,99 €</td><td>L'évacuation vers l'extérieur</td></tr>
+            <tr>
+            <td>Îlot</td><td>Hotte îlot WIFI et application, classe A+, noire CBCB4838</td><td>sur la fiche produit</td><td>Le mur, qui n'existe pas dans ce cas</td></tr>
+            <tr>
+            <td>Confort</td><td>Cafetière Bloombox, collection Ciarra One</td><td>sur la page dédiée</td><td>Le budget hotte, si l'ordre est inversé</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=d9b2mrdK4_aiO0SO1ug2O980V_bDiKHXAH2IGp5db9AitaoPi3FNJd9LDa_bplBe4E2Bv0T4AnkAjV9dbRwDlPz2pUP7zNSp8V6_aEvXuw_c_c&new=https%3A%2F%2Ffr.ciarraappliances.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Ciarraappliances</a>.</p>
+        <h2>Le palier du silence : 130,19 € contre 167,99 €</h2>
+        <p>Deux hottes de 90 cm se ressemblent dans le catalogue et ne font pas la même chose. L'<strong>aspirante</strong> annonce un débit et une classe énergétique : elle évacue, et elle le dit en chiffres. La <strong>silencieuse CBCS9201</strong> met en avant le bruit et livre <strong>trois filtres à graisse inox</strong> ; elle apparaît à <strong>130,19 €</strong> et à <strong>167,99 €</strong> selon le bloc de la page. La différence de prix entre les deux modèles est faible au regard de ce qu'elle achète : une cuisine ouverte où l'on parle pendant que la hotte tourne ne se rattrape pas avec un débit plus élevé.</p>
+        <h2>Le palier haut : l'îlot change la donne</h2>
+        <p>La <strong>hotte îlot avec contrôle WIFI et application, classe A+, noire</strong> n'est pas une hotte murale plus chère : c'est un autre chantier. Elle suppose un plafond, un point de fixation et un passage d'air par le haut, donc des travaux qui n'apparaissent pas sur la fiche produit. C'est aussi la seule de la sélection qui se pilote depuis un téléphone, ce qui a un intérêt réel — lancer l'extraction avant d'ouvrir la poêle — et aucun intérêt si l'on cuisine sans téléphone à portée de main. Sur ce modèle, le prix affiché sur la fiche est la seule référence.</p>
+        <h2>Le plafond du catalogue n'est pas le plafond utile</h2>
+        <p>La page montre des modèles à <strong>399 €</strong>, <strong>599 €</strong>, <strong>769 €</strong>, <strong>889 €</strong>, <strong>1.099 €</strong>, <strong>1.369 €</strong>, <strong>1.389,99 €</strong>, <strong>1.529,99 €</strong>, <strong>1.799,99 €</strong> et <strong>2.299,99 €</strong>. Cette amplitude est normale : au-delà d'une certaine taille, une hotte devient un élément de mobilier, et son prix suit la finition autant que l'aspiration. Le repère utile est plus bas. Sous <strong>700 €</strong>, on achète une fonction ; au-dessus, on achète une intégration. Si la cuisine n'a pas été dessinée autour de la hotte, l'entrée de gamme fait le travail.</p>
+        <h2>Les remises ne changent pas l'ordre des achats</h2>
+        <p>Le site affiche <strong>30 % de réduction</strong>, <strong>35 % de réduction</strong> et jusqu'à <strong>-45 %</strong> selon les blocs, en plus de la <strong>livraison gratuite</strong>. Deux conséquences pratiques. Un pourcentage élevé ne dit rien du prix final : la remise porte sur un modèle précis, et c'est le prix affiché qui compte. Et une remise sur un modèle d'îlot ne rend pas l'îlot nécessaire : elle réduit le coût d'un chantier qu'il faut d'abord décider. La bonne question reste « de quoi a besoin la pièce », posée avant de regarder le pourcentage.</p>
+        <h2>La cafetière n'est pas un achat de cuisine équipée</h2>
+        <p>La <strong>cafetière Bloombox</strong> de la collection Ciarra One est mise en avant sur la page d'accueil, avec sa propre offre et son propre bouton. C'est un ajout, pas une étape : elle n'a aucun rapport technique avec l'extraction ni avec la cuisson, et l'acheter dans la même commande ne fait que grossir un panier dont le sujet était l'air et la chaleur. Si le budget est limité, l'ordre ne change pas : hotte, plaque, puis les objets qui se posent sur le plan de travail.</p>
+        <ul>
+            <li>Mesurer la largeur de hotte par rapport à la plaque, pas par rapport au mur.</li>
+            <li>Vérifier s'il existe une évacuation extérieure avant de choisir entre aspirante et silencieuse.</li>
+            <li>Comparer le débit et la classe énergétique, pas seulement le prix barré.</li>
+            <li>Regarder la FlexZone et la répartition des boosters plutôt que les 7200 W annoncés.</li>
+            <li>Réserver la hotte d'îlot au plan de travail central, avec un point de fixation au plafond.</li>
+            <li>Ne prendre l'offre en ensemble que si la hotte et la plaque sont déjà décidées.</li>
+        </ul>
+        <blockquote><p>Sous 700 €, une hotte est une fonction ; au-dessus, c'est une intégration. Choisir le palier, c'est décider ce que la cuisine doit montrer.</p></blockquote>
+        <h2>Le choix en une phrase</h2>
+        <p>Entrée de gamme pour équiper sans se ruiner, ensemble pour une seule livraison, silencieuse pour une cuisine ouverte, îlot pour un plan de travail central. Dans les quatre cas, la hotte se décide avant la plaque, et la cafetière après tout le reste.</p>
+        <div class="buy-block">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=d9b2mrdK4_aiO0SO1ug2O980V_bDiKHXAH2IGp5db9AitaoPi3FNJd9LDa_bplBe4E2Bv0T4AnkAjV9dbRwDlPz2pUP7zNSp8V6_aEvXuw_c_c&new=https%3A%2F%2Ffr.ciarraappliances.com%2F" target="_blank" rel="sponsored nofollow noopener">Voir la boutique Ciarra</a></p>
+        </div>
+        <p>Les prix, les remises et la disponibilité cités sont ceux affichés sur la boutique française au moment de la rédaction ; ils changent avec les offres. Le total du panier reste la seule référence pour arbitrer.</p>
+        <p style="font-size:13px;color:#888;">Ciarraappliances 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=d9b2mrdK4_aiO0SO1ug2O980V_bDiKHXAH2IGp5db9AitaoPi3FNJd9LDa_bplBe4E2Bv0T4AnkAjV9dbRwDlPz2pUP7zNSp8V6_aEvXuw_c_c&new=https%3A%2F%2Ffr.ciarraappliances.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>TopPick Reviews</h4>
+                <p>Independent review &amp; buying guide site covering fashion, home, pets, travel and everything in between. Honest verdicts, real experience.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Fashion &amp; Apparel</a>
+                <a href="#">Home &amp; Living</a>
+                <a href="#">Pets &amp; Pet Care</a>
+                <a href="#">Travel &amp; Flights</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 TopPick Reviews. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+</body>
+</html>

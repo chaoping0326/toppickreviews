@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alexander Wang は「丈」で選ぶ：価格表を読み替える買い方と着回しの順番 | TopPick Reviews</title>
+    <meta name="description" content="アレクサンダー・ワンの一覧を丈で三つに分けると、買う順番が見えてきます。クロップ丈の仕立て、ドレープ、一着完結の価格帯と、日本から注文する前に確認したい地域設定まで整理します。クロップ丈が最も高く、デニムが最も働く理由も含めて、最初の一着から順に説明します。">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#262A2E;
+            --ink-soft:#4A5058;
+            --cream:#FAF7F2;
+            --cream-deep:#F1EBE1;
+            --terracotta:#C4552D;
+            --amber:#E8A33D;
+            --sage:#6F8F6C;
+            --white:#FFFFFF;
+            --muted:#8A8F96;
+            --line:#E6DED0;
+            --shadow:0 8px 24px rgba(38,42,46,0.10);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'Inter',sans-serif; background:var(--cream); color:var(--ink-soft); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Manrope',sans-serif; color:var(--ink); font-weight:700; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+        header {
+            position:sticky;
+            top:0;
+            z-index:999;
+            background:rgba(255,255,255,0.92);
+            backdrop-filter:blur(10px);
+            border-bottom:1px solid var(--line);
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:72px; }
+        .logo { font-family:'Manrope',sans-serif; font-size:23px; font-weight:700; color:var(--ink); text-decoration:none; letter-spacing:-0.5px; }
+        .logo span { color:var(--terracotta); }
+        .nav-links a { color:var(--ink-soft); text-decoration:none; margin-left:32px; font-size:15px; transition:var(--transition); }
+        .nav-links a:hover { color:var(--terracotta); }
+        .article-wrap { max-width:800px; margin:60px auto; }
+        .post-meta { color:var(--terracotta); font-size:14px; font-weight:600; margin-bottom:20px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:30px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:25px; margin:44px 0 16px; }
+        .article-body h3 { font-size:19px; margin:30px 0 12px; color:var(--ink-soft); }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--ink); }
+        .article-body a:not(.btn-dark) { color:var(--terracotta); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-dark):hover { color:var(--amber); text-decoration:underline; }
+        .tip-box {
+            background:rgba(111,143,108,0.08);
+            border-left:3px solid var(--sage);
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .tip-box strong { color:var(--sage); }
+        .warn-box {
+            background:rgba(208,90,90,0.06);
+            border-left:3px solid #D05A5A;
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .warn-box strong { color:#D05A5A; }
+        .price-table {
+            width:100%;
+            border-collapse:collapse;
+            margin:26px 0 30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:12px;
+            overflow:hidden;
+            font-size:15px;
+        }
+        .price-table th { background:var(--ink); color:#fff; text-align:left; padding:13px 16px; font-family:'Manrope',sans-serif; font-size:14px; letter-spacing:0.3px; }
+        .price-table td { padding:12px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        .price-table tr:last-child td { border-bottom:none; }
+        .price-table td:first-child { color:var(--ink); font-weight:600; }
+        .price-table td:nth-child(2) { color:var(--terracotta); font-weight:600; }
+        .pick-grid {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:30px 0 40px;
+        }
+        .pick-card {
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+            padding:24px 24px 22px;
+            transition:var(--transition);
+        }
+        .pick-card:hover { border-color:var(--terracotta); box-shadow:var(--shadow); }
+        .pick-card .pick-tag {
+            display:inline-block;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:0.6px;
+            text-transform:uppercase;
+            color:var(--sage);
+            background:rgba(111,143,108,0.10);
+            padding:4px 10px;
+            border-radius:20px;
+            margin-bottom:12px;
+        }
+        .pick-card h3 { margin:0 0 8px; font-size:18px; }
+        .pick-card .pick-price { color:var(--terracotta); font-weight:700; font-family:'Manrope',sans-serif; margin-bottom:10px; }
+        .pick-card p { font-size:15px; margin-bottom:0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:30px;
+            margin:40px 0;
+            padding:30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+        }
+        .pros h3 { color:var(--sage); margin-bottom:15px; }
+        .cons h3 { color:#D05A5A; margin-bottom:15px; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; }
+        .buy-block {
+            text-align:center;
+            padding:40px;
+            background:linear-gradient(135deg, var(--ink), #3A4048);
+            border-radius:14px;
+            margin:50px 0;
+            box-shadow:var(--shadow);
+        }
+        .buy-block h3 { color:#fff; margin-bottom:14px; font-size:24px; }
+        .buy-block p { color:#C9C5BE; margin-bottom:24px; }
+        .btn-dark {
+            display:inline-block;
+            padding:15px 40px;
+            background:var(--terracotta);
+            color:#fff;
+            text-decoration:none;
+            font-weight:600;
+            border-radius:30px;
+            transition:var(--transition);
+        }
+        .btn-dark:hover { background:var(--amber); transform:translateY(-3px); box-shadow:var(--shadow); }
+        .related-posts { margin-top:70px; }
+        .related-posts h2 { text-align:center; margin-bottom:30px; }
+        .related-posts a { color:var(--terracotta); text-decoration:none; }
+        .related-posts a:hover { color:var(--ink); }
+        footer {
+            background:var(--ink);
+            padding:60px 0 30px;
+            margin-top:80px;
+        }
+        .footer-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:40px;
+            margin-bottom:50px;
+        }
+        .footer-col h4 { color:#fff; margin-bottom:20px; font-size:18px; }
+        .footer-col p { color:#B6B3AC; font-size:14px; }
+        .footer-col a {
+            display:block;
+            color:#B6B3AC;
+            text-decoration:none;
+            margin-bottom:10px;
+            font-size:14px;
+            transition:var(--transition);
+        }
+        .footer-col a:hover { color:var(--amber); }
+        .copyright {
+            text-align:center;
+            color:#8E8B85;
+            font-size:13px;
+            padding-top:20px;
+            border-top:1px solid rgba(255,255,255,0.12);
+        }
+        @media(max-width:768px) {
+            .pros-cons, .pick-grid { grid-template-columns:1fr; }
+            .footer-grid { grid-template-columns:1fr 1fr; }
+            .article-wrap h1 { font-size:28px; }
+        }
+        @media(max-width:600px) {
+            .footer-grid { grid-template-columns:1fr; }
+            .nav-links { display:none; }
+            .price-table { font-size:14px; }
+            .price-table th, .price-table td { padding:10px 10px; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Top<span>Pick</span> Reviews</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">Buying Guides</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published: November 5, 2026 | Category: Lifestyle</div>
+    <h1>Alexander Wang は「丈」で選ぶ：価格表を読み替える買い方と着回しの順番</h1>
+
+    <div class="article-body">
+        <p>この店の値札は、布の量と手間を測っている。一覧の価格は $175 から $1,295 まで開いているが、その差は素材の格ではなく、一着が体のどこまでを覆い、どれだけの仕立てを要するかで決まる。最初に決めるべきは「何を買うか」ではなく「どの丈が自分の一週間に合うか」だ。</p>
+        <h2>まず丈で三つに分ける</h2>
+        <p>腰の上で終わる仕立てが一つ目で、<strong>クロップドブレザー</strong> $1,295、<strong>テーラードパンツ</strong> $1,195、<strong>ミニスコート</strong> $795、<strong>ピンストライプのスコート</strong> $525 が入る。二つ目は布が落ちるもので、<strong>アシンメトリードレープミディドレス</strong> $695、<strong>ケープレットシャツ</strong> $595、<strong>ポロドレス</strong> $795。三つ目は一着で完結する服で、<strong>ツイードブレザードレス</strong> $1,195 と<strong>プリスタイルドスカーフビスチェミニドレス</strong> $850 になる。</p>
+        <p>三つは好みの違いではなく、着替えの考え方の違いだ。クロップ丈はウエストで服を終わらせ、ドレープは布の動きで終わらせ、一着完結は朝の判断そのものを消す。値段は、それぞれが必要とする手間の量に対応している。</p>
+        <h2>クロップ丈が一番高い理由</h2>
+        <p>最も高い二点はどちらもクロップ丈の仕立てだ。腰の上で終わるジャケットには視覚的なウエストを上げる効果があり、太めのパンツを合わせても意図的に見える。<strong>$1,295</strong> のブレザーは単体でも、<strong>$1,195</strong> のパンツと組でも成立し、スリップドレスに羽織れば夜の服になる。この切り替えの多さが値段の根拠だ。</p>
+        <h2>丈と価格の対応</h2>
+        <table class="price-table">
+            <thead><tr><th>丈</th><th>主なアイテム</th><th>価格帯</th><th>着る場面</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>クロップ丈</td><td>クロップドブレザー、テーラードパンツ、ミニスコート</td><td>$525〜$1,295</td><td>仕事、会食、人に会う日</td></tr>
+            <tr>
+            <td>ドレープ</td><td>アシンメトリーミディ、ケープレットシャツ、ポロドレス</td><td>$595〜$795</td><td>夜、旅行、寒暖差のある日</td></tr>
+            <tr>
+            <td>一着完結</td><td>ツイードブレザードレス、プリスタイルドミニ</td><td>$850〜$1,195</td><td>一着で決めたい日</td></tr>
+            <tr>
+            <td>デニム</td><td>フロートジーン、オーバーサイズフーディ</td><td>$595〜$695</td><td>週末、移動日</td></tr>
+            <tr>
+            <td>トップス</td><td>シルクカミシャツトップ、クリスタルツイストトップ</td><td>$495〜$695</td><td>仕立ての下に重ねる</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=45d79mn3GVcsVefpuMz8OCIdSi7FjZsb8AgeUg9SwupRlSdWKSBKkoPoh95OV9fius6NrtXDDsvpUn0bWC93gNxzyAC2_a7O8N9PJgg_c_c&new=https%3A%2F%2Fwww.alexanderwang.com%2Fjp-ja%2F" target="_blank" rel="sponsored nofollow noopener">Shop Alexanderwang</a>.</p>
+        <h2>夜はドレープか、整った一着か</h2>
+        <p>夜の答えは二つある。<strong>アシンメトリードレープミディドレス</strong> $695 は柔らかい方で、構造を保つ手間がいらない。<strong>ツイードブレザードレス</strong> $1,195 は仕立ての方で、上を選ぶ必要がない。<strong>プリスタイルドミニ</strong> $850 はスタイリングが済んでいるので、残る判断は靴だけになる。</p>
+        <h2>デニムは値段の割によく働く</h2>
+        <p><strong>フロートジーン</strong> $595 と<strong>起毛デニムのオーバーサイズフーディ</strong> $695 は、クリスタルを平日に下ろすための二点だ。ジーンはクロップドブレザーの下に収まる幅で作られ、フーディは意図的に大きいので、シルエットが選んだ結果に見える。二点でツイードブレザードレスとほぼ同じ金額になる。</p>
+        <h2>買う順番</h2>
+        <ul>
+            <li>フロートジーン $595。合わせられる回数が最も多い。</li>
+            <li>クロップドブレザー $1,295。仕事着で着る日が多い人向け。夜中心ならドレープミディ $695 を先に。</li>
+            <li>テーラードパンツ $1,195。ブレザーを上着からスーツに変える一点。</li>
+            <li>夜のトップス。シルクカミシャツトップ $495 か、クリスタルツイストトップ $695。</li>
+            <li>ミニスコート $795 とスコート $525 は、暖かい季節の追加。</li>
+        </ul>
+        <h2>注文前に確認すること</h2>
+        <p>見るべきは二点だ。一つはページ隅の国と言語のセレクターで、通貨、配送条件、在庫は選んだ地域に従って変わる。日本から注文するなら、地域を設定してから価格を見たい。もう一つは価格の幅で、$175 から $1,295 まで開いているということは、入口の価格帯がスタイリングの中心ではないということでもある。</p>
+        <blockquote><p>丈を決めれば、あとは価格が候補を絞る。値札は好みの話ではない。</p></blockquote>
+        <h2>まとめ</h2>
+        <p>最初に丈、次に買う順番、最後に色だ。クロップ丈は人に会う日、ドレープは夜、一着完結は判断をなくしたい朝に向く。クリスタルがこの三層をつなぐので、層をまたいで足しても互いに響き合う。ページには米国向けの通常配送無料の記載があるため、日本からの注文では適用条件を別に確認したい。</p>
+        <div class="buy-block">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=45d79mn3GVcsVefpuMz8OCIdSi7FjZsb8AgeUg9SwupRlSdWKSBKkoPoh95OV9fius6NrtXDDsvpUn0bWC93gNxzyAC2_a7O8N9PJgg_c_c&new=https%3A%2F%2Fwww.alexanderwang.com%2Fjp-ja%2F" target="_blank" rel="sponsored nofollow noopener">Alexander Wang のショップへ</a></p>
+        </div>
+        <p>商品名と価格は alexanderwang.com の掲載内容にもとづく。在庫と地域価格は変わるため、注文前に最新の商品ページを確認してほしい。</p>
+        <p style="font-size:13px;color:#888;">Alexanderwang 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=45d79mn3GVcsVefpuMz8OCIdSi7FjZsb8AgeUg9SwupRlSdWKSBKkoPoh95OV9fius6NrtXDDsvpUn0bWC93gNxzyAC2_a7O8N9PJgg_c_c&new=https%3A%2F%2Fwww.alexanderwang.com%2Fjp-ja%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>TopPick Reviews</h4>
+                <p>Independent review &amp; buying guide site covering fashion, home, pets, travel and everything in between. Honest verdicts, real experience.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Fashion &amp; Apparel</a>
+                <a href="#">Home &amp; Living</a>
+                <a href="#">Pets &amp; Pet Care</a>
+                <a href="#">Travel &amp; Flights</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 TopPick Reviews. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+</body>
+</html>

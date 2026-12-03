@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DYU USA: a BMX, a wagon and three folders | TopPick Reviews</title>
+    <meta name="description" content="The DYU US range includes an electric wagon with a 772 lb load rating. What each shape is for, what the specs say, and how 24-month 0% APR changes it.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#262A2E;
+            --ink-soft:#4A5058;
+            --cream:#FAF7F2;
+            --cream-deep:#F1EBE1;
+            --terracotta:#C4552D;
+            --amber:#E8A33D;
+            --sage:#6F8F6C;
+            --white:#FFFFFF;
+            --muted:#8A8F96;
+            --line:#E6DED0;
+            --shadow:0 8px 24px rgba(38,42,46,0.10);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'Inter',sans-serif; background:var(--cream); color:var(--ink-soft); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Manrope',sans-serif; color:var(--ink); font-weight:700; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+        header {
+            position:sticky;
+            top:0;
+            z-index:999;
+            background:rgba(255,255,255,0.92);
+            backdrop-filter:blur(10px);
+            border-bottom:1px solid var(--line);
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:72px; }
+        .logo { font-family:'Manrope',sans-serif; font-size:23px; font-weight:700; color:var(--ink); text-decoration:none; letter-spacing:-0.5px; }
+        .logo span { color:var(--terracotta); }
+        .nav-links a { color:var(--ink-soft); text-decoration:none; margin-left:32px; font-size:15px; transition:var(--transition); }
+        .nav-links a:hover { color:var(--terracotta); }
+        .article-wrap { max-width:800px; margin:60px auto; }
+        .post-meta { color:var(--terracotta); font-size:14px; font-weight:600; margin-bottom:20px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:30px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:25px; margin:44px 0 16px; }
+        .article-body h3 { font-size:19px; margin:30px 0 12px; color:var(--ink-soft); }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--ink); }
+        .article-body a:not(.btn-dark) { color:var(--terracotta); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-dark):hover { color:var(--amber); text-decoration:underline; }
+        .tip-box {
+            background:rgba(111,143,108,0.08);
+            border-left:3px solid var(--sage);
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .tip-box strong { color:var(--sage); }
+        .warn-box {
+            background:rgba(208,90,90,0.06);
+            border-left:3px solid #D05A5A;
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .warn-box strong { color:#D05A5A; }
+        .price-table {
+            width:100%;
+            border-collapse:collapse;
+            margin:26px 0 30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:12px;
+            overflow:hidden;
+            font-size:15px;
+        }
+        .price-table th { background:var(--ink); color:#fff; text-align:left; padding:13px 16px; font-family:'Manrope',sans-serif; font-size:14px; letter-spacing:0.3px; }
+        .price-table td { padding:12px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        .price-table tr:last-child td { border-bottom:none; }
+        .price-table td:first-child { color:var(--ink); font-weight:600; }
+        .price-table td:nth-child(2) { color:var(--terracotta); font-weight:600; }
+        .pick-grid {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:30px 0 40px;
+        }
+        .pick-card {
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+            padding:24px 24px 22px;
+            transition:var(--transition);
+        }
+        .pick-card:hover { border-color:var(--terracotta); box-shadow:var(--shadow); }
+        .pick-card .pick-tag {
+            display:inline-block;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:0.6px;
+            text-transform:uppercase;
+            color:var(--sage);
+            background:rgba(111,143,108,0.10);
+            padding:4px 10px;
+            border-radius:20px;
+            margin-bottom:12px;
+        }
+        .pick-card h3 { margin:0 0 8px; font-size:18px; }
+        .pick-card .pick-price { color:var(--terracotta); font-weight:700; font-family:'Manrope',sans-serif; margin-bottom:10px; }
+        .pick-card p { font-size:15px; margin-bottom:0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:30px;
+            margin:40px 0;
+            padding:30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+        }
+        .pros h3 { color:var(--sage); margin-bottom:15px; }
+        .cons h3 { color:#D05A5A; margin-bottom:15px; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; }
+        .buy-block {
+            text-align:center;
+            padding:40px;
+            background:linear-gradient(135deg, var(--ink), #3A4048);
+            border-radius:14px;
+            margin:50px 0;
+            box-shadow:var(--shadow);
+        }
+        .buy-block h3 { color:#fff; margin-bottom:14px; font-size:24px; }
+        .buy-block p { color:#C9C5BE; margin-bottom:24px; }
+        .btn-dark {
+            display:inline-block;
+            padding:15px 40px;
+            background:var(--terracotta);
+            color:#fff;
+            text-decoration:none;
+            font-weight:600;
+            border-radius:30px;
+            transition:var(--transition);
+        }
+        .btn-dark:hover { background:var(--amber); transform:translateY(-3px); box-shadow:var(--shadow); }
+        .related-posts { margin-top:70px; }
+        .related-posts h2 { text-align:center; margin-bottom:30px; }
+        .related-posts a { color:var(--terracotta); text-decoration:none; }
+        .related-posts a:hover { color:var(--ink); }
+        footer {
+            background:var(--ink);
+            padding:60px 0 30px;
+            margin-top:80px;
+        }
+        .footer-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:40px;
+            margin-bottom:50px;
+        }
+        .footer-col h4 { color:#fff; margin-bottom:20px; font-size:18px; }
+        .footer-col p { color:#B6B3AC; font-size:14px; }
+        .footer-col a {
+            display:block;
+            color:#B6B3AC;
+            text-decoration:none;
+            margin-bottom:10px;
+            font-size:14px;
+            transition:var(--transition);
+        }
+        .footer-col a:hover { color:var(--amber); }
+        .copyright {
+            text-align:center;
+            color:#8E8B85;
+            font-size:13px;
+            padding-top:20px;
+            border-top:1px solid rgba(255,255,255,0.12);
+        }
+        @media(max-width:768px) {
+            .pros-cons, .pick-grid { grid-template-columns:1fr; }
+            .footer-grid { grid-template-columns:1fr 1fr; }
+            .article-wrap h1 { font-size:28px; }
+        }
+        @media(max-width:600px) {
+            .footer-grid { grid-template-columns:1fr; }
+            .nav-links { display:none; }
+            .price-table { font-size:14px; }
+            .price-table th, .price-table td { padding:10px 10px; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Top<span>Pick</span> Reviews</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">Buying Guides</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published: October 2, 2026 | Category: Cycling</div>
+    <h1>DYU USA: a BMX, a wagon and three folders</h1>
+
+    <div class="article-body">
+        <p>One product on the DYU US homepage is not a bicycle at all. The <strong>CampX</strong> is a folding electric wagon with a <strong>1,200 W</strong> rear dual drive, a <strong>772 lb</strong> load capacity, a LiFePO4 battery and Ackermann steering, and it is sitting in the same grid as the e-bikes. That single oddity is the best way into this catalogue: the range is organised by what you have to move rather than by wheel size, and once you accept that, the folders, the BMX and the wagon stop looking like variations on one product.</p>
+        <h2>Four shapes, four jobs</h2>
+        <p>The line-up falls into shapes rather than tiers. A <strong>20-inch fat-tyre BMX</strong>, the UX, which the page describes with a 750 W peak motor, a 48 V 13 Ah battery, a 57 lb build and 20 by 3.0 inch tyres. A <strong>14-inch mini folder</strong> family: the X1 mini, the C3 and the C4, all built to fold and be carried. A <strong>full-size all-terrain</strong> pair, the M20 and the M26, for distance rather than for stairs. And the <strong>wagon</strong>, which is for cargo and children rather than for riding to work.</p>
+        <table class="price-table">
+            <thead><tr><th>Model</th><th>Shape</th><th>What the page specifies</th><th>Figures shown</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>UX BMX 20"</td><td>Fat-tyre BMX</td><td>750 W peak, 48 V 13 Ah, 57 lb, 20 x 3.0 tyres</td><td>$400 shown, black at $699</td></tr>
+            <tr>
+            <td>X1 mini 14"</td><td>Mini folder</td><td>14-inch folder for adults</td><td>$299 shown</td></tr>
+            <tr>
+            <td>C3 mini 14"</td><td>Mini folder</td><td>350 W, 36 V 7.8 Ah, 25 mi assisted / 16 mi electric</td><td>Product page</td></tr>
+            <tr>
+            <td>C4 mini 14"</td><td>Mini folder</td><td>20.7 kg, 250 W (500 W peak), folds in two steps, rear rack</td><td>Product page</td></tr>
+            <tr>
+            <td>M20</td><td>All-terrain long range</td><td>1,500 W peak, 18.3 Ah, up to 100 mi, 28 mph, 35 degrees</td><td>Product page</td></tr>
+            <tr>
+            <td>CampX</td><td>Electric wagon</td><td>1,200 W dual drive, 772 lb load, LiFePO4, Ackermann steering</td><td>Product page</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=f19fo5j2O6W1h7ks_aSbasY3D2frH2fmHj8cX7H6BAHTMaE6CPBqEH6PReP4YniMJeCsFJMAn2cD6QUfyzNHUHyhPZhDpjMwniyMEuw_c_c&new=https%3A%2F%2Fus.dyucycle.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Dyucycle</a>.</p>
+        <h2>The specs that actually separate the models</h2>
+        <p>Three numbers do most of the sorting. <strong>Weight</strong> decides whether a folder gets carried or left behind: the UX is stated at 57 lb, the C4 at 20.7 kg, and that is the difference between lifting a bike onto a train and not. <strong>Battery capacity</strong> decides distance: 7.8 Ah on the C3 and C4, 13 Ah on the UX, 18.3 Ah on the M20. <strong>Peak motor power</strong> decides hills rather than speed, and the range from a 250 W motor to a 1,500 W peak is not a range of quality but of terrain.</p>
+        <h2>Where the M20 stops being a commuter</h2>
+        <p>The M20 is described with a <strong>1,500 W peak</strong> motor, an <strong>18.3 Ah</strong> battery, a range of up to <strong>100 miles</strong>, a top speed of <strong>28 mph</strong> and a claimed <strong>35-degree</strong> climb, with dual mechanical disc brakes. That is a light motorcycle in everything but the name, and it should be bought as one: it wants storage at ground level, a route where 28 mph is legal and sensible, and a rider who will actually use the range. Buy it for a car-replacing errand and it earns its price. Buy it for a two-mile commute and most of what you paid for never leaves the garage.</p>
+        <h2>The folders are a fit problem, not a spec problem</h2>
+        <p>The 14-inch models differ less in performance than in how they fold and what they carry. The C4 is stated at <strong>20.7 kg</strong> with a two-step fold and a heavy-duty rear cargo rack; the C3 is quoted at 25 miles assisted and 16 miles on throttle alone, with front and rear disc brakes and lights, and a two-year frame warranty. Neither figure tells you whether the folded package fits your hallway, your lift or the boot of your car. Measure that space before you choose between them, because the difference between a folder you carry and a folder you wheel is the difference between using it and not.</p>
+        <h2>The wagon is a different purchase entirely</h2>
+        <p>The CampX is specified for <strong>772 lb</strong> of load with a four-way converging fold, triple brakes with regenerative braking and a stated shipping window at the end of November. If the job is moving children, kit or stock a short distance on foot, nothing else in the range competes. If the job is a commute, the wagon is the wrong answer to a question you have not asked. It is also the one product here whose delivery timing is stated on the page, which matters if you are buying for a specific trip.</p>
+        <h2>The 24-month 0% APR is the real decision lever</h2>
+        <p>The financing line on the homepage offers <strong>Klarna</strong> with <strong>24 months at 0% APR</strong>, and a 24-month term is long enough to change which bike is affordable rather than which bike is best. At 0%, a <strong>$1,000</strong> bike is roughly <strong>$42</strong> a month and a <strong>$400</strong> bike roughly <strong>$17</strong>. The trap is buying up because the monthly figure looks small, then paying for 24 months on a bike whose battery you use twice a week. Decide the model on the terrain, then decide whether to spread the same total.</p>
+        <h2>What the social proof does not tell you</h2>
+        <p>The page leans on <strong>Thousands shipped</strong>, <strong>Recommended by celebrities</strong> and a section titled <strong>Great Bikes, Even Better Service</strong>. None of those answers the three questions that decide whether an e-bike gets used: the real range on your route, whether a replacement battery will be available in two years, and what the local rules where you ride say about a machine of that power. The warranty line on the site mentions <strong>12 to 24 months</strong> on core components, which is the number worth reading in full, along with the after-sales and returns policy that sits behind it.</p>
+        <ul>
+            <li>Measure the folded footprint and the lift you will actually do before choosing a 14-inch model.</li>
+            <li>Decide whether the route allows 28 mph before paying for the M20's motor.</li>
+            <li>Compare battery capacity in Ah, not motor watts, for the distance you need.</li>
+            <li>Check the stated shipping window on the wagon if you are buying for a date.</li>
+            <li>Read the 12-24 month component warranty and the returns terms before checkout.</li>
+            <li>Treat the 24-month 0% APR as a way to spread the total, not as a budget increase.</li>
+        </ul>
+        <blockquote><p>A folder you carry beats a long-range bike you leave in the garage, and a 24-month term does not make a bigger bike the right size.</p></blockquote>
+        <h2>The buying order</h2>
+        <p>Start with what you are moving: a person, a person plus cargo, or cargo alone. Then set the distance and the terrain, which chooses between the 7.8 Ah folders, the 13 Ah BMX and the 18.3 Ah M20. Then check the folded size and the weight against your hallway, and only then look at the price and the financing.</p>
+        <div class="buy-block">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=f19fo5j2O6W1h7ks_aSbasY3D2frH2fmHj8cX7H6BAHTMaE6CPBqEH6PReP4YniMJeCsFJMAn2cD6QUfyzNHUHyhPZhDpjMwniyMEuw_c_c&new=https%3A%2F%2Fus.dyucycle.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop DYU USA</a></p>
+        </div>
+        <p>Prices, bundles and financing terms move with the sale, so the figure on the product page and the total at checkout are the ones that count. The specifications above are the ones the US site states for each model, not rounded or restated.</p>
+        <p style="font-size:13px;color:#888;">Dyucycle 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=f19fo5j2O6W1h7ks_aSbasY3D2frH2fmHj8cX7H6BAHTMaE6CPBqEH6PReP4YniMJeCsFJMAn2cD6QUfyzNHUHyhPZhDpjMwniyMEuw_c_c&new=https%3A%2F%2Fus.dyucycle.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>TopPick Reviews</h4>
+                <p>Independent review &amp; buying guide site covering fashion, home, pets, travel and everything in between. Honest verdicts, real experience.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Fashion &amp; Apparel</a>
+                <a href="#">Home &amp; Living</a>
+                <a href="#">Pets &amp; Pet Care</a>
+                <a href="#">Travel &amp; Flights</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 TopPick Reviews. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+</body>
+</html>

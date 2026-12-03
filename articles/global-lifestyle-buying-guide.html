@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Olive Young グローバル版の買い方：通貨・配送先・セット・クーポンの順番 | TopPick Reviews</title>
+    <meta name="description" content="global.oliveyoung.comで失敗しないための実践ガイド。配送先と通貨の設定を先に決め、セットと単品を選び分け、4日間フラッシュセールとアプリ配布の15ドルOFFクーポンをどう使い分けるかを、実際の商品と価格を例に整理します。">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#262A2E;
+            --ink-soft:#4A5058;
+            --cream:#FAF7F2;
+            --cream-deep:#F1EBE1;
+            --terracotta:#C4552D;
+            --amber:#E8A33D;
+            --sage:#6F8F6C;
+            --white:#FFFFFF;
+            --muted:#8A8F96;
+            --line:#E6DED0;
+            --shadow:0 8px 24px rgba(38,42,46,0.10);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'Inter',sans-serif; background:var(--cream); color:var(--ink-soft); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Manrope',sans-serif; color:var(--ink); font-weight:700; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+        header {
+            position:sticky;
+            top:0;
+            z-index:999;
+            background:rgba(255,255,255,0.92);
+            backdrop-filter:blur(10px);
+            border-bottom:1px solid var(--line);
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:72px; }
+        .logo { font-family:'Manrope',sans-serif; font-size:23px; font-weight:700; color:var(--ink); text-decoration:none; letter-spacing:-0.5px; }
+        .logo span { color:var(--terracotta); }
+        .nav-links a { color:var(--ink-soft); text-decoration:none; margin-left:32px; font-size:15px; transition:var(--transition); }
+        .nav-links a:hover { color:var(--terracotta); }
+        .article-wrap { max-width:800px; margin:60px auto; }
+        .post-meta { color:var(--terracotta); font-size:14px; font-weight:600; margin-bottom:20px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:30px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:25px; margin:44px 0 16px; }
+        .article-body h3 { font-size:19px; margin:30px 0 12px; color:var(--ink-soft); }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--ink); }
+        .article-body a:not(.btn-dark) { color:var(--terracotta); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-dark):hover { color:var(--amber); text-decoration:underline; }
+        .tip-box {
+            background:rgba(111,143,108,0.08);
+            border-left:3px solid var(--sage);
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .tip-box strong { color:var(--sage); }
+        .warn-box {
+            background:rgba(208,90,90,0.06);
+            border-left:3px solid #D05A5A;
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .warn-box strong { color:#D05A5A; }
+        .price-table {
+            width:100%;
+            border-collapse:collapse;
+            margin:26px 0 30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:12px;
+            overflow:hidden;
+            font-size:15px;
+        }
+        .price-table th { background:var(--ink); color:#fff; text-align:left; padding:13px 16px; font-family:'Manrope',sans-serif; font-size:14px; letter-spacing:0.3px; }
+        .price-table td { padding:12px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        .price-table tr:last-child td { border-bottom:none; }
+        .price-table td:first-child { color:var(--ink); font-weight:600; }
+        .price-table td:nth-child(2) { color:var(--terracotta); font-weight:600; }
+        .pick-grid {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:30px 0 40px;
+        }
+        .pick-card {
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+            padding:24px 24px 22px;
+            transition:var(--transition);
+        }
+        .pick-card:hover { border-color:var(--terracotta); box-shadow:var(--shadow); }
+        .pick-card .pick-tag {
+            display:inline-block;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:0.6px;
+            text-transform:uppercase;
+            color:var(--sage);
+            background:rgba(111,143,108,0.10);
+            padding:4px 10px;
+            border-radius:20px;
+            margin-bottom:12px;
+        }
+        .pick-card h3 { margin:0 0 8px; font-size:18px; }
+        .pick-card .pick-price { color:var(--terracotta); font-weight:700; font-family:'Manrope',sans-serif; margin-bottom:10px; }
+        .pick-card p { font-size:15px; margin-bottom:0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:30px;
+            margin:40px 0;
+            padding:30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+        }
+        .pros h3 { color:var(--sage); margin-bottom:15px; }
+        .cons h3 { color:#D05A5A; margin-bottom:15px; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; }
+        .buy-block {
+            text-align:center;
+            padding:40px;
+            background:linear-gradient(135deg, var(--ink), #3A4048);
+            border-radius:14px;
+            margin:50px 0;
+            box-shadow:var(--shadow);
+        }
+        .buy-block h3 { color:#fff; margin-bottom:14px; font-size:24px; }
+        .buy-block p { color:#C9C5BE; margin-bottom:24px; }
+        .btn-dark {
+            display:inline-block;
+            padding:15px 40px;
+            background:var(--terracotta);
+            color:#fff;
+            text-decoration:none;
+            font-weight:600;
+            border-radius:30px;
+            transition:var(--transition);
+        }
+        .btn-dark:hover { background:var(--amber); transform:translateY(-3px); box-shadow:var(--shadow); }
+        .related-posts { margin-top:70px; }
+        .related-posts h2 { text-align:center; margin-bottom:30px; }
+        .related-posts a { color:var(--terracotta); text-decoration:none; }
+        .related-posts a:hover { color:var(--ink); }
+        footer {
+            background:var(--ink);
+            padding:60px 0 30px;
+            margin-top:80px;
+        }
+        .footer-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:40px;
+            margin-bottom:50px;
+        }
+        .footer-col h4 { color:#fff; margin-bottom:20px; font-size:18px; }
+        .footer-col p { color:#B6B3AC; font-size:14px; }
+        .footer-col a {
+            display:block;
+            color:#B6B3AC;
+            text-decoration:none;
+            margin-bottom:10px;
+            font-size:14px;
+            transition:var(--transition);
+        }
+        .footer-col a:hover { color:var(--amber); }
+        .copyright {
+            text-align:center;
+            color:#8E8B85;
+            font-size:13px;
+            padding-top:20px;
+            border-top:1px solid rgba(255,255,255,0.12);
+        }
+        @media(max-width:768px) {
+            .pros-cons, .pick-grid { grid-template-columns:1fr; }
+            .footer-grid { grid-template-columns:1fr 1fr; }
+            .article-wrap h1 { font-size:28px; }
+        }
+        @media(max-width:600px) {
+            .footer-grid { grid-template-columns:1fr; }
+            .nav-links { display:none; }
+            .price-table { font-size:14px; }
+            .price-table th, .price-table td { padding:10px 10px; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Top<span>Pick</span> Reviews</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">Buying Guides</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published: July 6, 2026 | Category: Lifestyle</div>
+    <h1>Olive Young グローバル版の買い方：通貨・配送先・セット・クーポンの順番</h1>
+
+    <div class="article-body">
+        <p>Olive Youngのグローバルストアを開いて、まず商品を探し始める人が多いのですが、そこで一度止まったほうがいいと思います。このサイトには<strong>配送先（Shipping Location）・通貨（Currency）・言語（Language）</strong>という三つの設定があり、この三つが決まっていない状態で見た価格は、あなたが支払う価格ではありません。商品より先に設定を決める、というのが最初の手順です。</p>
+        <h2>設定を先に、商品を後に</h2>
+        <p>通貨を変えると表示される金額が変わり、配送先を変えると買える商品と送料の条件が変わります。つまり同じ商品ページでも、設定次第で「買える／買えない」「安い／高い」が入れ替わるわけです。ですから、まず配送先を通貨と一緒に確定させ、そのうえでBest SellersやOur Picksを眺める。この順番を守るだけで、あとから「カートに入れたら金額が違った」という混乱はほとんど起きません。日本からの利用なら、日本向けの配送条件が表示されているかを最初に確認しておくと安心です。</p>
+        <h2>セットと単品、どちらで買うか</h2>
+        <p>このストアのセットは「一回分の買い物でスキンケアの工程をまとめる」設計になっています。たとえばAESTURAのAtobarrier 365 Creamは80mlのダブルにCera-HAアンプル15mlが付いて49ドル、DewytreeのHi Amino All Cleansing Milkは200mlに詰め替え200mlと20mlが付いて21ドル。どちらも本体より詰め替えや付属品のほうが分量として大きい、長く使う前提の組み方です。一方で、はじめて使うラインを試すときは、このセットが正解になります。逆に二回目以降は、セットの中で最初に無くなるものだけを単品で買い足すほうが無駄が出ません。</p>
+        <h2>4日間セールとクーポンの順番</h2>
+        <p>いまサイトでは<em>4-Days Flash Sale</em>が案内されていて、あわせてExclusive Offers、More Coupons、Extra Coupons、そして<strong>15ドルOFF</strong>のクーポンが並びます。ここで注意したいのは、クーポンが「アプリで5日後に送られる」と書かれている点です。つまりクーポンは今すぐ使えるものではなく、後日配布されるもの。セールの期間とクーポンの到着がずれる設計なので、急いで買うのか、クーポンを待ってまとめ買いするのかを先に決めておかないと、両方を取り逃がします。セール価格で欲しい商品があるなら、クーポンは次の機会のために取っておく。これが現実的な使い分けです。</p>
+        <h2>価格帯の目安</h2>
+        <table class="price-table">
+            <thead><tr><th>商品</th><th>内容・容量</th><th>表示価格</th><th>向いている人</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>AESTURA Atobarrier 365 Cream</td><td>80mlダブル＋Cera-HAアンプル15ml</td><td>49ドル</td><td>保湿を長く使う人</td></tr>
+            <tr>
+            <td>BIOHEAL BOH Probioderm 3D Lifting Cream</td><td>50mL（5オプション）</td><td>24ドル</td><td>エイジングケアを試す人</td></tr>
+            <tr>
+            <td>BIODANCE Real Deep Mask</td><td>16枚入り（3オプション）</td><td>26ドル</td><td>週末に集中ケアする人</td></tr>
+            <tr>
+            <td>Purito Seoul Daily Soft Touch Sunscreen Stick</td><td>スティックタイプ</td><td>10ドル</td><td>日焼け止めを塗り直す人</td></tr>
+            <tr>
+            <td>rom&nd 10th Anniversary Hall Of Fame Kit</td><td>Warm／Cool／Muteの3種</td><td>44ドル</td><td>メイクをまとめて揃える人</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=b214cTC2ixfa6Xk2u0BbjUCNk2cLCd5mE2m1Gb4Z4_bqRO3chCWDB4CxxC0PVKd_b5cnquuqwhhg1EpZ_aw3fm_b2nu4JbzTok_bYdZVvMQ_c_c&new=https%3A%2F%2Fglobal.oliveyoung.com" target="_blank" rel="sponsored nofollow noopener">Shop Global</a>.</p>
+        <p>並べてみると、10ドル台の日焼け止めスティックから49ドルのクリームダブルまで、同じ「スキンケア」でも価格の幅は5倍近くあります。この幅は品質の差というより、<strong>分量と使用期間の差</strong>です。50mLのクリームを毎日朝晩使えば2か月ほど、日焼け止めスティックは塗り直しの回数で減り方が変わります。1回あたりのコストに直してから比べると、セールで大きいものに飛びつく判断が正しいかどうかが見えてきます。</p>
+        <h2>PDRN系が重なる買い物に注意</h2>
+        <p>いまの品揃えで目立つのがPDRN配合のラインです。Losy Kim PDRN Tinted Lip Ampoule（14色・27ドル）、VT PDRN Reedle Shot Brush Hair Serum 100ml（43ドル）、VT PDRN Reedle Shot Booster Shot 100 15ml。リップとヘアセラムは用途が違うので重複しませんが、同じ「PDRN」という言葉につられて顔用とヘア用を同時に買うと、開封したまま片方が残ります。成分名ではなく<strong>使う場所と使う順番</strong>で選ぶ。リップならメイクの最後、ヘアセラムなら洗髪後のタオルドライ後、顔用なら化粧水の後。この順番が想像できない商品は、買わないほうがいいと思います。</p>
+        <h2>色数で選ぶべき商品、容量で選ぶべき商品</h2>
+        <p>色展开がある商品は、色数が多いほど「合う色が見つかる」わけではありません。Losy Kimのリップアンプルは14色、AMUSE Dew Serum Liquid Blushは7色、Glint by VIDIVOV Glaze Lip Oilは6色、JUNGSAEMMOOL Essential Skin Nuder Recovery BBは3色。化粧品の場合、色数が多いのは選択肢ではなく<strong>選ぶ手間</strong>でもあります。肌色に近いBBクリームのように色数が絞られている商品は、逆に失敗が少ない。逆にリップやチークは色そのものが主役なので、手持ちの色と重ならないかを先に確認したほうがいいでしょう。</p>
+        <h2>買う順番</h2>
+        <ul>
+            <li>配送先・通貨・言語の三つを先に確定させ、その状態で価格を比較する。</li>
+            <li>はじめてのラインはセットで一度だけ買い、無くなる順番を記録してから単品に切り替える。</li>
+            <li>4日間セールとアプリクーポンは時期がずれるので、どちらを優先するか先に決めておく。</li>
+            <li>PDRNやレチノールなど成分名で重複させず、使う場所と順番で選ぶ。</li>
+        </ul>
+        <h2>見送っていいもの</h2>
+        <p>BIODANCE Eye Patchの60枚ダブルパック（71ドル）のように、明確に「使い切る前提」の大容量は、週に何回使うかを決めている人向けです。週1回のケアのために60枚を買うと、消費期限のほうが先に来ます。同じことは16枚入りのReal Deep Mask（26ドル）にも言えて、こちらは3種類のオプションから選べるぶん、季節や肌の状態に合わせやすい。大容量は安いのではなく、<strong>使い切る約束</strong>を同時に買っているのだと考えておくと判断がぶれません。</p>
+        <h2>Featured BrandsとOur Picksの使い分け</h2>
+        <p>トップページにはBest Sellers、Featured Brands、Our Picks、Recommendations、そしてK-POPやINNERLABのような企画棚が並びます。Featured Brandsはブランド単位の入口、Our PicksとRecommendationsは編集側の提案、K-POPやINNERLABは話題性の棚です。目的が「いつもの定番を買い足す」ならBest Sellers、「新しいブランドを知る」ならFeatured Brands。企画棚は情報として面白いのですが、価格の判断材料にはなりません。棚ごとに役割が違うという前提で見ると、迷う時間が減ります。</p>
+        <blockquote><p>表示価格は、通貨と配送先を決めたあとに初めて意味を持ちます。セールは、買う理由ではなく買う時期を決めるものです。</p></blockquote>
+        <p>最後に一点だけ。アカウントを作るとクーポンがアプリ経由で届く仕組みなので、アプリを入れないままサイトだけを見ていると、配布の対象から外れているように見えます。クーポンを使う予定があるなら、買い物の前にアプリの通知設定まで済ませておく。地味ですが、これがいちばん差が出るところです。</p>
+        <div class="buy-block">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=b214cTC2ixfa6Xk2u0BbjUCNk2cLCd5mE2m1Gb4Z4_bqRO3chCWDB4CxxC0PVKd_b5cnquuqwhhg1EpZ_aw3fm_b2nu4JbzTok_bYdZVvMQ_c_c&new=https%3A%2F%2Fglobal.oliveyoung.com" target="_blank" rel="sponsored nofollow noopener">Olive Young グローバルストアで見る</a></p>
+        </div>
+        <p>結局のところ、このストアで失敗しないコツは三つに集約されます。設定を先に決める、セットは一度だけ、大きい容量は使い切る約束とセットで考える。この三つを守れば、セールのたびにカートを開き直す必要はなくなります。</p>
+        <p style="font-size:13px;color:#888;">Global 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=b214cTC2ixfa6Xk2u0BbjUCNk2cLCd5mE2m1Gb4Z4_bqRO3chCWDB4CxxC0PVKd_b5cnquuqwhhg1EpZ_aw3fm_b2nu4JbzTok_bYdZVvMQ_c_c&new=https%3A%2F%2Fglobal.oliveyoung.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>TopPick Reviews</h4>
+                <p>Independent review &amp; buying guide site covering fashion, home, pets, travel and everything in between. Honest verdicts, real experience.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Fashion &amp; Apparel</a>
+                <a href="#">Home &amp; Living</a>
+                <a href="#">Pets &amp; Pet Care</a>
+                <a href="#">Travel &amp; Flights</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 TopPick Reviews. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+</body>
+</html>

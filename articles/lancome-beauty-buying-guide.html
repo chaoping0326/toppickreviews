@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lancôme Polska: Black Friday -40% bez zbędnego koszyka | TopPick Reviews</title>
+    <meta name="description" content="Rabat do -40% na wszystko kusi, ale najlepiej działa na to, co już znasz. Refille, zestawy i progi 399/499 zł — jak poukładać jedno zamówienie w Black Friday.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#262A2E;
+            --ink-soft:#4A5058;
+            --cream:#FAF7F2;
+            --cream-deep:#F1EBE1;
+            --terracotta:#C4552D;
+            --amber:#E8A33D;
+            --sage:#6F8F6C;
+            --white:#FFFFFF;
+            --muted:#8A8F96;
+            --line:#E6DED0;
+            --shadow:0 8px 24px rgba(38,42,46,0.10);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'Inter',sans-serif; background:var(--cream); color:var(--ink-soft); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Manrope',sans-serif; color:var(--ink); font-weight:700; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+        header {
+            position:sticky;
+            top:0;
+            z-index:999;
+            background:rgba(255,255,255,0.92);
+            backdrop-filter:blur(10px);
+            border-bottom:1px solid var(--line);
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:72px; }
+        .logo { font-family:'Manrope',sans-serif; font-size:23px; font-weight:700; color:var(--ink); text-decoration:none; letter-spacing:-0.5px; }
+        .logo span { color:var(--terracotta); }
+        .nav-links a { color:var(--ink-soft); text-decoration:none; margin-left:32px; font-size:15px; transition:var(--transition); }
+        .nav-links a:hover { color:var(--terracotta); }
+        .article-wrap { max-width:800px; margin:60px auto; }
+        .post-meta { color:var(--terracotta); font-size:14px; font-weight:600; margin-bottom:20px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:30px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:25px; margin:44px 0 16px; }
+        .article-body h3 { font-size:19px; margin:30px 0 12px; color:var(--ink-soft); }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--ink); }
+        .article-body a:not(.btn-dark) { color:var(--terracotta); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-dark):hover { color:var(--amber); text-decoration:underline; }
+        .tip-box {
+            background:rgba(111,143,108,0.08);
+            border-left:3px solid var(--sage);
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .tip-box strong { color:var(--sage); }
+        .warn-box {
+            background:rgba(208,90,90,0.06);
+            border-left:3px solid #D05A5A;
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .warn-box strong { color:#D05A5A; }
+        .price-table {
+            width:100%;
+            border-collapse:collapse;
+            margin:26px 0 30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:12px;
+            overflow:hidden;
+            font-size:15px;
+        }
+        .price-table th { background:var(--ink); color:#fff; text-align:left; padding:13px 16px; font-family:'Manrope',sans-serif; font-size:14px; letter-spacing:0.3px; }
+        .price-table td { padding:12px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        .price-table tr:last-child td { border-bottom:none; }
+        .price-table td:first-child { color:var(--ink); font-weight:600; }
+        .price-table td:nth-child(2) { color:var(--terracotta); font-weight:600; }
+        .pick-grid {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:30px 0 40px;
+        }
+        .pick-card {
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+            padding:24px 24px 22px;
+            transition:var(--transition);
+        }
+        .pick-card:hover { border-color:var(--terracotta); box-shadow:var(--shadow); }
+        .pick-card .pick-tag {
+            display:inline-block;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:0.6px;
+            text-transform:uppercase;
+            color:var(--sage);
+            background:rgba(111,143,108,0.10);
+            padding:4px 10px;
+            border-radius:20px;
+            margin-bottom:12px;
+        }
+        .pick-card h3 { margin:0 0 8px; font-size:18px; }
+        .pick-card .pick-price { color:var(--terracotta); font-weight:700; font-family:'Manrope',sans-serif; margin-bottom:10px; }
+        .pick-card p { font-size:15px; margin-bottom:0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:30px;
+            margin:40px 0;
+            padding:30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+        }
+        .pros h3 { color:var(--sage); margin-bottom:15px; }
+        .cons h3 { color:#D05A5A; margin-bottom:15px; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; }
+        .buy-block {
+            text-align:center;
+            padding:40px;
+            background:linear-gradient(135deg, var(--ink), #3A4048);
+            border-radius:14px;
+            margin:50px 0;
+            box-shadow:var(--shadow);
+        }
+        .buy-block h3 { color:#fff; margin-bottom:14px; font-size:24px; }
+        .buy-block p { color:#C9C5BE; margin-bottom:24px; }
+        .btn-dark {
+            display:inline-block;
+            padding:15px 40px;
+            background:var(--terracotta);
+            color:#fff;
+            text-decoration:none;
+            font-weight:600;
+            border-radius:30px;
+            transition:var(--transition);
+        }
+        .btn-dark:hover { background:var(--amber); transform:translateY(-3px); box-shadow:var(--shadow); }
+        .related-posts { margin-top:70px; }
+        .related-posts h2 { text-align:center; margin-bottom:30px; }
+        .related-posts a { color:var(--terracotta); text-decoration:none; }
+        .related-posts a:hover { color:var(--ink); }
+        footer {
+            background:var(--ink);
+            padding:60px 0 30px;
+            margin-top:80px;
+        }
+        .footer-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:40px;
+            margin-bottom:50px;
+        }
+        .footer-col h4 { color:#fff; margin-bottom:20px; font-size:18px; }
+        .footer-col p { color:#B6B3AC; font-size:14px; }
+        .footer-col a {
+            display:block;
+            color:#B6B3AC;
+            text-decoration:none;
+            margin-bottom:10px;
+            font-size:14px;
+            transition:var(--transition);
+        }
+        .footer-col a:hover { color:var(--amber); }
+        .copyright {
+            text-align:center;
+            color:#8E8B85;
+            font-size:13px;
+            padding-top:20px;
+            border-top:1px solid rgba(255,255,255,0.12);
+        }
+        @media(max-width:768px) {
+            .pros-cons, .pick-grid { grid-template-columns:1fr; }
+            .footer-grid { grid-template-columns:1fr 1fr; }
+            .article-wrap h1 { font-size:28px; }
+        }
+        @media(max-width:600px) {
+            .footer-grid { grid-template-columns:1fr; }
+            .nav-links { display:none; }
+            .price-table { font-size:14px; }
+            .price-table th, .price-table td { padding:10px 10px; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Top<span>Pick</span> Reviews</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">Buying Guides</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published: May 5, 2026 | Category: Beauty</div>
+    <h1>Lancôme Polska: Black Friday -40% bez zbędnego koszyka</h1>
+
+    <div class="article-body">
+        <p>Czterdzieści procent na wszystko brzmi jak zaproszenie do dużego koszyka, a w praktyce jest testem na to, co już znasz. Lancôme Polska opiera Black Friday na dwóch mechanikach naraz: rabacie do -40% na cały asortyment oraz dodatkowych zestawach kosmetyków w prezencie przy koszyku od 399 zł, a od 499 zł — dwóch zestawach. Zanim cokolwiek trafi do koszyka, warto rozdzielić dwie decyzje: co naprawdę zużywasz i chcesz kupić taniej, a co chcesz dopiero przetestować. Rabat procentowy nie poprawia produktu, którego nie potrzebujesz.</p>
+        <h2>Rabat procentowy nagradza znajomość produktu</h2>
+        <p>Obniżka liczona od ceny katalogowej jest największa tam, gdzie cena wyjściowa jest wysoka, czyli na produktach do pielęgnacji i na dużych pojemnościach zapachów. To dokładnie te rzeczy, których nie kupuje się w ciemno. Jeżeli znasz już swój podkład, swój krem albo swój zapach, Black Friday jest najlepszym momentem na powtórkę w większym opakowaniu. Jeżeli szukasz nowej kategorii, rabat tylko obniża koszt błędu — nie zwiększa szansy, że produkt ci odpowiada. Dlatego pierwszą listę układaj z tego, co masz w łazience, a nie z tego, co jest na stronie głównej.</p>
+        <h2>Trzy kategorie strony, trzy różne decyzje</h2>
+        <table class="price-table">
+            <thead><tr><th>Kategoria</th><th>Co tam jest</th><th>Kiedy to ma sens</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Bestsellery</td><td>Podkład Teint Idôle Ultra Wear, Lash Idôle, Lip Idôle, Génifique Ultimate Serum</td><td>Gdy szukasz jednego produktu, który ma wiele opinii i znany profil</td></tr>
+            <tr>
+            <td>Do ponownego uzupełniania</td><td>Refille, m.in. 50 ml podkładu i 100 ml La Vie Est Belle</td><td>Gdy produkt już masz i wiesz, że go zużyjesz</td></tr>
+            <tr>
+            <td>Zestawy</td><td>Kolekcje i zestawy prezentowe</td><td>Gdy potrzebujesz kompletnego prezentu, a nie pojedynczego kosmetyku</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=e062PPk1u1eo7WLB6I05p8A6EMC_brGs_bRl79TDlACvLXLz7Mh2cqdmRO1tzlGtDoXRyF2rfQi9c_bPgfnoYCZou1ITYnrdyZAB6axIg_c_c&new=https%3A%2F%2Flancome.pl" target="_blank" rel="sponsored nofollow noopener">Shop Lancome</a>.</p>
+        <h2>Refill jest tańszą powtórką, nie tańszą próbą</h2>
+        <p>Kategoria refilli jest w tym sklepie osobną ścieżką i akurat w Black Friday działa najlepiej, bo dotyczy rzeczy, które zużywasz regularnie. Podkład Teint Idôle Ultra Wear ma warianty 15 ml, 50 ml, 50 ml w wersji refill i 75 ml, a La Vie Est Belle występuje w 30, 50, 75, 100 i 150 ml oraz w refillu 100 ml. Refill to najtańszy sposób, żeby utrzymać rutynę, ale najgorszy sposób, żeby zacząć — kupujesz formułę bez pierwszej butelki, więc decyzja musi być już podjęta. Przy rabacie procentowym ta różnica jest jeszcze wyraźniejsza: refill obniża koszt czegoś znanego, a nie ryzyko czegoś nowego.</p>
+        <h2>Podkład: 50 odcieni to nie wybór, to dopasowanie</h2>
+        <p>Teint Idôle Ultra Wear Foundation to najbardziej „komentowany” produkt na stronie — 4,6 oceny przy 13 091 opinii — i ma 50 odcieni, co jest informacją o logistyce, nie o jakości. Przy takiej siatce kolorów najważniejsze jest ograniczenie wyboru: najpierw podton, potem jasność, a na końcu wykończenie. Podkład w płynie o pełnym kryciu nie jest produktem, który wybacza zły odcień, więc jeżeli nie znasz swojej numeracji, kupuj mniejszą pojemność 15 ml na start i dopiero potem wersję 50 ml albo refill. Teint Idole Ultrawear Shape Sticks to inna kategoria — sztyft do kształtowania, nie zamiennik podkładu, i tak należy go traktować.</p>
+        <h2>Progi 399 zł i 499 zł licz spokojnie</h2>
+        <p>Prezenty progowe to najbardziej „koszykowe” narzędzie tej promocji: od 399 zł zestaw kosmetyków, od 499 zł dwa zestawy. Kluczowe słowo to „od” — próg liczy się od wartości koszyka, więc dopłacanie do niego produktem, którego nie chcesz, jest wymianą realnych pieniędzy na zestaw o nieznanej zawartości. Darmowa dostawa zaczyna się natomiast powyżej 250 zł, czyli znacznie niżej niż próg prezentowy; jeżeli koszyk oscyluje wokół 399 zł, warto sprawdzić, czy nie taniej jest zejść do 250 zł z darmową dostawą i kupić prezent osobno. Wyprzedaż zapachów jest dodatkowo opisana jako do -30% na wszystkie zapachy, z zastrzeżeniem warunków — to inna promocja niż -40% na wszystko i nie należy zakładać, że rabaty się sumują.</p>
+        <h2>Czego nie robić w tym tygodniu</h2>
+        <ul>
+            <li>Nie kupuj dwóch podkładów naraz, dopóki nie sprawdzisz odcienia na twarzy — 50 odcieni nie rozwiązuje problemu złego podtonu.</li>
+            <li>Nie traktuj refillu jako sposobu na testowanie nowej formuły; to opakowanie uzupełniające.</li>
+            <li>Nie dopłacaj do 499 zł, jeśli różnica to kosmetyk, którego nie planowałeś — dwa zestawy nie są warte trzeciego niechcianego produktu.</li>
+            <li>Nie zakładaj, że rabat na zapachy (-30%) łączy się z rabatem na wszystko (-40%); strona opisuje je jako osobne oferty.</li>
+            <li>Nie kupuj maskary w dwóch wersjach jednocześnie: Lash Idôle i Lash Idôle Curl Goddess to różne efekty, nie duet.</li>
+        </ul>
+        <h2>Trzy miejsca, od których warto zacząć</h2>
+        <p>Zanim koszyk zostanie ułożony, na stronie są trzy bloki, które porządkują ofertę lepiej niż strona główna. „Wyjątkowe oferty czekają na Ciebie” zbiera aktualne propozycje w jednym miejscu, „Bestsellery” pokazuje produkty z największą liczbą opinii, a „Odkryj świat Lancôme” i „Więcej niż społeczność” opisują linie i kategorie, których nie da się ocenić po jednym zdjęciu. Zapis do newslettera (przycisk ZAPISZ SIĘ) jest osobną decyzją: daje informacje o nowościach i ofertach, ale nie zastępuje sprawdzenia regulaminu promocji, który i tak zmienia się w trakcie tygodnia.</p>
+        <h2>Pielęgnacja: serum wybierz po pytaniu, nie po nazwie</h2>
+        <p>Génifique Ultimate Serum ma 3964 opinie i własne FAQ, w którym pojawia się pytanie o skórę wrażliwą — to dobre miejsce, żeby zacząć, jeśli nie wiesz, czy formuła jest dla ciebie. Rénergie Collagen+ Lift-Xtend cream i linia Absolue odpowiadają na inne potrzeby: jedna nazywa ujędrnianie i kolagen, druga długowieczność skóry. Podział jest prosty: serum to codzienna baza, krem to wybór tekstury, a przy skórze mieszanej i tłustej zwykle wygrywa lżejsza formuła. Jeżeli twoje jedyne pytanie brzmi „czy to się opłaca”, odpowiedź brzmi: nie, dopóki nie wiesz, czy formuła ci służy.</p>
+        <blockquote><p>Rabat nie jest diagnozą. Kupuj to, co już znasz, a nowe rzeczy testuj w małym opakowaniu.</p></blockquote>
+        <h2>Plan na jedno zamówienie</h2>
+        <p>Najprostszy układ: jeden produkt, który znasz i zużywasz — najlepiej w refillu albo w większej pojemności. Drugi produkt tylko wtedy, gdy realnie kończy ci się w tym miesiącu. Trzeci tylko jeśli jest prezentem i mieści się w progu 399 zł bez dopłacania. Podkład kupuj w mniejszym opakowaniu, jeśli nie masz sprawdzonego numeru, a zapach wybierz w znanej pojemności, bo refill 100 ml wymaga zaufania do nuty, której nie da się ocenić z opisu.</p>
+        <div class="buy-block">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=e062PPk1u1eo7WLB6I05p8A6EMC_brGs_bRl79TDlACvLXLz7Mh2cqdmRO1tzlGtDoXRyF2rfQi9c_bPgfnoYCZou1ITYnrdyZAB6axIg_c_c&new=https%3A%2F%2Flancome.pl" target="_blank" rel="sponsored nofollow noopener">Przejdź do sklepu Lancôme</a></p>
+        </div>
+        <p>Rabaty, progi prezentowe i warunki darmowej dostawy to informacje ze strony lancome.pl z dnia pisania; promocje Black Friday zmieniają się codziennie, więc przed płatnością potwierdź aktualny regulamin i zawartość zestawów.</p>
+        <p style="font-size:13px;color:#888;">Lancome 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=e062PPk1u1eo7WLB6I05p8A6EMC_brGs_bRl79TDlACvLXLz7Mh2cqdmRO1tzlGtDoXRyF2rfQi9c_bPgfnoYCZou1ITYnrdyZAB6axIg_c_c&new=https%3A%2F%2Flancome.pl" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>TopPick Reviews</h4>
+                <p>Independent review &amp; buying guide site covering fashion, home, pets, travel and everything in between. Honest verdicts, real experience.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Fashion &amp; Apparel</a>
+                <a href="#">Home &amp; Living</a>
+                <a href="#">Pets &amp; Pet Care</a>
+                <a href="#">Travel &amp; Flights</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 TopPick Reviews. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+</body>
+</html>

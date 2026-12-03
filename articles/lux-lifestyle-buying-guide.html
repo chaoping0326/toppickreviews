@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lux MX: cómo comprar lentes de sol y oftálmicos sin errar | TopPick Reviews</title>
+    <meta name="description" content="Lente graduado o de sol, herramienta virtual o visita a la tienda: cómo decidir en Lux MX, qué dicen los precios de la página y qué revisar antes de pagar.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#262A2E;
+            --ink-soft:#4A5058;
+            --cream:#FAF7F2;
+            --cream-deep:#F1EBE1;
+            --terracotta:#C4552D;
+            --amber:#E8A33D;
+            --sage:#6F8F6C;
+            --white:#FFFFFF;
+            --muted:#8A8F96;
+            --line:#E6DED0;
+            --shadow:0 8px 24px rgba(38,42,46,0.10);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'Inter',sans-serif; background:var(--cream); color:var(--ink-soft); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Manrope',sans-serif; color:var(--ink); font-weight:700; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+        header {
+            position:sticky;
+            top:0;
+            z-index:999;
+            background:rgba(255,255,255,0.92);
+            backdrop-filter:blur(10px);
+            border-bottom:1px solid var(--line);
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:72px; }
+        .logo { font-family:'Manrope',sans-serif; font-size:23px; font-weight:700; color:var(--ink); text-decoration:none; letter-spacing:-0.5px; }
+        .logo span { color:var(--terracotta); }
+        .nav-links a { color:var(--ink-soft); text-decoration:none; margin-left:32px; font-size:15px; transition:var(--transition); }
+        .nav-links a:hover { color:var(--terracotta); }
+        .article-wrap { max-width:800px; margin:60px auto; }
+        .post-meta { color:var(--terracotta); font-size:14px; font-weight:600; margin-bottom:20px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:30px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:25px; margin:44px 0 16px; }
+        .article-body h3 { font-size:19px; margin:30px 0 12px; color:var(--ink-soft); }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--ink); }
+        .article-body a:not(.btn-dark) { color:var(--terracotta); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-dark):hover { color:var(--amber); text-decoration:underline; }
+        .tip-box {
+            background:rgba(111,143,108,0.08);
+            border-left:3px solid var(--sage);
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .tip-box strong { color:var(--sage); }
+        .warn-box {
+            background:rgba(208,90,90,0.06);
+            border-left:3px solid #D05A5A;
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .warn-box strong { color:#D05A5A; }
+        .price-table {
+            width:100%;
+            border-collapse:collapse;
+            margin:26px 0 30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:12px;
+            overflow:hidden;
+            font-size:15px;
+        }
+        .price-table th { background:var(--ink); color:#fff; text-align:left; padding:13px 16px; font-family:'Manrope',sans-serif; font-size:14px; letter-spacing:0.3px; }
+        .price-table td { padding:12px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        .price-table tr:last-child td { border-bottom:none; }
+        .price-table td:first-child { color:var(--ink); font-weight:600; }
+        .price-table td:nth-child(2) { color:var(--terracotta); font-weight:600; }
+        .pick-grid {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:30px 0 40px;
+        }
+        .pick-card {
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+            padding:24px 24px 22px;
+            transition:var(--transition);
+        }
+        .pick-card:hover { border-color:var(--terracotta); box-shadow:var(--shadow); }
+        .pick-card .pick-tag {
+            display:inline-block;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:0.6px;
+            text-transform:uppercase;
+            color:var(--sage);
+            background:rgba(111,143,108,0.10);
+            padding:4px 10px;
+            border-radius:20px;
+            margin-bottom:12px;
+        }
+        .pick-card h3 { margin:0 0 8px; font-size:18px; }
+        .pick-card .pick-price { color:var(--terracotta); font-weight:700; font-family:'Manrope',sans-serif; margin-bottom:10px; }
+        .pick-card p { font-size:15px; margin-bottom:0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:30px;
+            margin:40px 0;
+            padding:30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+        }
+        .pros h3 { color:var(--sage); margin-bottom:15px; }
+        .cons h3 { color:#D05A5A; margin-bottom:15px; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; }
+        .buy-block {
+            text-align:center;
+            padding:40px;
+            background:linear-gradient(135deg, var(--ink), #3A4048);
+            border-radius:14px;
+            margin:50px 0;
+            box-shadow:var(--shadow);
+        }
+        .buy-block h3 { color:#fff; margin-bottom:14px; font-size:24px; }
+        .buy-block p { color:#C9C5BE; margin-bottom:24px; }
+        .btn-dark {
+            display:inline-block;
+            padding:15px 40px;
+            background:var(--terracotta);
+            color:#fff;
+            text-decoration:none;
+            font-weight:600;
+            border-radius:30px;
+            transition:var(--transition);
+        }
+        .btn-dark:hover { background:var(--amber); transform:translateY(-3px); box-shadow:var(--shadow); }
+        .related-posts { margin-top:70px; }
+        .related-posts h2 { text-align:center; margin-bottom:30px; }
+        .related-posts a { color:var(--terracotta); text-decoration:none; }
+        .related-posts a:hover { color:var(--ink); }
+        footer {
+            background:var(--ink);
+            padding:60px 0 30px;
+            margin-top:80px;
+        }
+        .footer-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:40px;
+            margin-bottom:50px;
+        }
+        .footer-col h4 { color:#fff; margin-bottom:20px; font-size:18px; }
+        .footer-col p { color:#B6B3AC; font-size:14px; }
+        .footer-col a {
+            display:block;
+            color:#B6B3AC;
+            text-decoration:none;
+            margin-bottom:10px;
+            font-size:14px;
+            transition:var(--transition);
+        }
+        .footer-col a:hover { color:var(--amber); }
+        .copyright {
+            text-align:center;
+            color:#8E8B85;
+            font-size:13px;
+            padding-top:20px;
+            border-top:1px solid rgba(255,255,255,0.12);
+        }
+        @media(max-width:768px) {
+            .pros-cons, .pick-grid { grid-template-columns:1fr; }
+            .footer-grid { grid-template-columns:1fr 1fr; }
+            .article-wrap h1 { font-size:28px; }
+        }
+        @media(max-width:600px) {
+            .footer-grid { grid-template-columns:1fr; }
+            .nav-links { display:none; }
+            .price-table { font-size:14px; }
+            .price-table th, .price-table td { padding:10px 10px; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Top<span>Pick</span> Reviews</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">Buying Guides</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published: April 19, 2026 | Category: Lifestyle</div>
+    <h1>Lux MX: cómo comprar lentes de sol y oftálmicos sin errar</h1>
+
+    <div class="article-body">
+        <p>Comprar lentes en línea tiene un problema de orden: la mayoría empieza por la marca y termina eligiendo la montura por la foto. En Lux MX la portada mezcla lentes oftálmicos y lentes de sol, y esa mezcla es justo la primera decisión que hay que tomar, porque un armazón para lente graduado y un par de sol no se compran con los mismos criterios ni se comparan por el mismo número. Si separas esas dos compras antes de abrir cualquier producto, el resto del catálogo se vuelve mucho más fácil de leer.</p>
+        <h2>Primero el uso, después la marca</h2>
+        <p>La pregunta inicial no es qué modelo te gusta, sino si el lente lleva graduación. Un lente oftálmico se compra pensando en la montura y en el armado: el armazón tiene que soportar el uso diario y quedar bien con la forma de tu cara, porque lo vas a traer puesto muchas horas. Un lente de sol se compra pensando en la cobertura y en la situación: manejar, playa, ciudad, y cuánto tiempo lo vas a llevar al día.</p>
+        <p>La tienda ordena el catálogo exactamente así: <strong>Lentes para mujer</strong>, <strong>Lentes para hombre</strong> y una sección de <strong>Lentes de sol</strong> con sus propias divisiones para mujer y hombre. Entrar por la división correcta evita el error más común de la compra en línea, que es enamorarte de un armazón que después resulta ser de la categoría equivocada para lo que necesitas.</p>
+        <h2>Los precios que sí aparecen en la página</h2>
+        <p>Cuatro productos muestran precio junto al nombre, y sirven para ubicar el rango real de la tienda. El <strong>Lente Oftálmico Ray Ban RB7047O Negro</strong> aparece en $2,877; el <strong>Lente Oftálmico Michael Kors MK3012 Negro</strong> en $2,639; los <strong>Lentes de Sol Versace VE4361 Biggie Negro</strong> en $5,439. Son tres puntos de referencia, no una lista completa: el resto de los precios visibles en la portada se mueve entre $800 y $7,770.</p>
+        <table class="price-table">
+            <thead><tr><th>Producto en la página</th><th>Tipo</th><th>Precio visible</th><th>Para quién es</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Lente Oftálmico Ray Ban RB7047O Negro</td><td>Oftálmico</td><td>$2,877</td><td>Uso diario con graduación</td></tr>
+            <tr>
+            <td>Lente Oftálmico Michael Kors MK3012 Negro</td><td>Oftálmico</td><td>$2,639</td><td>Uso diario con graduación, opción más económica</td></tr>
+            <tr>
+            <td>Lentes de Sol Versace VE4361 Biggie Negro</td><td>Sol</td><td>$5,439</td><td>Quien busca una pieza de marca visible</td></tr>
+            <tr>
+            <td>Lentes de Sol Versace VR2140G Negro</td><td>Sol</td><td>Se muestra en su página</td><td>Sol con armazón distinto al Biggie</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=42620hFM1C7QgaJOfonklzUWry58ipU_bLLYvwtpOuLNMQXQn4O2oWTHlZr3Dop9bJjiqctxQlVuBX7852lUZdomHkXl_a2J2DfxfyWw_c_c&new=https%3A%2F%2Flux.mx" target="_blank" rel="sponsored nofollow noopener">Shop Lux</a>.</p>
+        <p>Ese cuadro se lee al revés de como uno espera: los dos oftálmicos son la entrada de precio y los de sol son la parte alta. Si tu presupuesto es el límite, la decisión ya está casi tomada por categoría, y la marca es el segundo filtro, no el primero.</p>
+        <h2>Las herramientas virtuales y lo que no resuelven</h2>
+        <p>La portada anuncia <em>Descubre nuestras herramientas virtuales</em>. Ese tipo de herramienta sirve para dos cosas concretas: comparar la forma del armazón con tu rostro y descartar modelos antes de ir a la tienda. No sustituye la prueba física, porque el peso, el ajuste de las varillas y la sensación en la nariz solo se conocen puestos.</p>
+        <p>Úsalas como filtro, no como confirmación. Si la herramienta te ayuda a bajar de veinte modelos a cuatro, cumplió su función: llegas a la tienda con una lista corta y pruebas solo lo que tiene posibilidades reales de quedarse.</p>
+        <h2>Los más vendidos son un atajo, no una recomendación</h2>
+        <p>La sección <strong>Los más vendidos</strong> resuelve un problema de tiempo: te dice qué modelo compra mucha gente, y eso reduce el riesgo de elegir una montura que nadie ha probado. Pero lo más vendido es una estadística de la tienda, no un juicio sobre tu cara. Un modelo popular puede ser justo el que no te queda si tu rostro es ancho, estrecho, o si necesitas un armazón que aguante lentes de aumento.</p>
+        <p>El uso correcto es este: abre los más vendidos para ver qué estilos tienen rotación, elige dos o tres, y compáralos contra la medida y la forma que ya sabes que te funcionan. Sirve como punto de partida cuando no tienes referencias; estorba cuando ya sabes exactamente qué buscas.</p>
+        <h2>Hombre y mujer: la división sirve, pero no decide</h2>
+        <p>La tienda separa el catálogo por género, y eso ahorra tiempo de navegación, sobre todo cuando buscas un regalo. No es una regla de ajuste: un armazón de la sección de hombre puede quedar bien en una cara que la división de mujer no contempla, y al revés. Si dudas, revisa las dos secciones antes de cerrar la búsqueda, sobre todo en los modelos de sol, donde el tamaño de la lente cambia más entre estilos que entre géneros.</p>
+        <h2>Qué compra realmente la diferencia entre $800 y $7,770</h2>
+        <p>La distancia entre los extremos visibles en la portada es de casi diez veces, y esa distancia no se explica por la calidad de la visión: se explica por la marca, el material del armazón y el tipo de lente. Pagar la parte alta tiene sentido cuando buscas una pieza reconocible y un armazón que dure; pagar la parte baja tiene sentido cuando lo que importa es la graduación y el armazón es secundario. Saber en cuál de los dos casos estás vale más que cualquier descuento.</p>
+        <h2>Antes de pagar, revisa esto</h2>
+        <ul>
+            <li>Confirma si el modelo que elegiste es oftálmico o de sol; la categoría cambia el uso completo.</li>
+            <li>Abre la página del producto para ver el precio vigente; la portada solo muestra algunos.</li>
+            <li>Usa la herramienta virtual para descartar, y prueba en tienda los dos o tres finalistas.</li>
+            <li>Revisa la medida del armazón contra unos lentes que ya te queden bien.</li>
+            <li>Si es un regalo, mira las dos secciones de género antes de decidir.</li>
+            <li>No confundas un modelo con otro del mismo nombre: Biggie y VR2140G son armazones distintos.</li>
+        </ul>
+        <h2>Una compra en dos pasos</h2>
+        <p>El primer paso es decidir la categoría: graduado o de sol. El segundo es elegir el armazón dentro de esa categoría, con la herramienta virtual como filtro y la tienda como prueba final. Quien invierte el orden —armazón primero, categoría después— termina comprando el lente equivocado con la montura correcta, que es la forma más cara de equivocarse en este catálogo.</p>
+        <blockquote><p>En lentes, la categoría se decide antes que la marca: un oftálmico y un par de sol no se comparan por el número de la etiqueta.</p></blockquote>
+        <div class="buy-block">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=42620hFM1C7QgaJOfonklzUWry58ipU_bLLYvwtpOuLNMQXQn4O2oWTHlZr3Dop9bJjiqctxQlVuBX7852lUZdomHkXl_a2J2DfxfyWw_c_c&new=https%3A%2F%2Flux.mx" target="_blank" rel="sponsored nofollow noopener">Ver la tienda Lux</a></p>
+        </div>
+        <p>Los precios de la portada cambian y no todos los modelos muestran uno, así que confirma el importe en la página del producto antes de pagar, sobre todo en los armazones de la parte alta del rango.</p>
+        <p style="font-size:13px;color:#888;">Lux 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=42620hFM1C7QgaJOfonklzUWry58ipU_bLLYvwtpOuLNMQXQn4O2oWTHlZr3Dop9bJjiqctxQlVuBX7852lUZdomHkXl_a2J2DfxfyWw_c_c&new=https%3A%2F%2Flux.mx" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>TopPick Reviews</h4>
+                <p>Independent review &amp; buying guide site covering fashion, home, pets, travel and everything in between. Honest verdicts, real experience.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Fashion &amp; Apparel</a>
+                <a href="#">Home &amp; Living</a>
+                <a href="#">Pets &amp; Pet Care</a>
+                <a href="#">Travel &amp; Flights</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 TopPick Reviews. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+</body>
+</html>

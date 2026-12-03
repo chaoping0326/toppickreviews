@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FragranceNet: Read the Per-Bottle Discount, Not the Banner | TopPick Reviews</title>
+    <meta name="description" content="FragranceNet lists the same designer scents at wildly different discounts. How to read per-SKU percentages, buy travel sprays and gift sets, and skip bad math.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#262A2E;
+            --ink-soft:#4A5058;
+            --cream:#FAF7F2;
+            --cream-deep:#F1EBE1;
+            --terracotta:#C4552D;
+            --amber:#E8A33D;
+            --sage:#6F8F6C;
+            --white:#FFFFFF;
+            --muted:#8A8F96;
+            --line:#E6DED0;
+            --shadow:0 8px 24px rgba(38,42,46,0.10);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'Inter',sans-serif; background:var(--cream); color:var(--ink-soft); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Manrope',sans-serif; color:var(--ink); font-weight:700; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+        header {
+            position:sticky;
+            top:0;
+            z-index:999;
+            background:rgba(255,255,255,0.92);
+            backdrop-filter:blur(10px);
+            border-bottom:1px solid var(--line);
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:72px; }
+        .logo { font-family:'Manrope',sans-serif; font-size:23px; font-weight:700; color:var(--ink); text-decoration:none; letter-spacing:-0.5px; }
+        .logo span { color:var(--terracotta); }
+        .nav-links a { color:var(--ink-soft); text-decoration:none; margin-left:32px; font-size:15px; transition:var(--transition); }
+        .nav-links a:hover { color:var(--terracotta); }
+        .article-wrap { max-width:800px; margin:60px auto; }
+        .post-meta { color:var(--terracotta); font-size:14px; font-weight:600; margin-bottom:20px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:30px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:25px; margin:44px 0 16px; }
+        .article-body h3 { font-size:19px; margin:30px 0 12px; color:var(--ink-soft); }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--ink); }
+        .article-body a:not(.btn-dark) { color:var(--terracotta); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-dark):hover { color:var(--amber); text-decoration:underline; }
+        .tip-box {
+            background:rgba(111,143,108,0.08);
+            border-left:3px solid var(--sage);
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .tip-box strong { color:var(--sage); }
+        .warn-box {
+            background:rgba(208,90,90,0.06);
+            border-left:3px solid #D05A5A;
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .warn-box strong { color:#D05A5A; }
+        .price-table {
+            width:100%;
+            border-collapse:collapse;
+            margin:26px 0 30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:12px;
+            overflow:hidden;
+            font-size:15px;
+        }
+        .price-table th { background:var(--ink); color:#fff; text-align:left; padding:13px 16px; font-family:'Manrope',sans-serif; font-size:14px; letter-spacing:0.3px; }
+        .price-table td { padding:12px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        .price-table tr:last-child td { border-bottom:none; }
+        .price-table td:first-child { color:var(--ink); font-weight:600; }
+        .price-table td:nth-child(2) { color:var(--terracotta); font-weight:600; }
+        .pick-grid {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:30px 0 40px;
+        }
+        .pick-card {
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+            padding:24px 24px 22px;
+            transition:var(--transition);
+        }
+        .pick-card:hover { border-color:var(--terracotta); box-shadow:var(--shadow); }
+        .pick-card .pick-tag {
+            display:inline-block;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:0.6px;
+            text-transform:uppercase;
+            color:var(--sage);
+            background:rgba(111,143,108,0.10);
+            padding:4px 10px;
+            border-radius:20px;
+            margin-bottom:12px;
+        }
+        .pick-card h3 { margin:0 0 8px; font-size:18px; }
+        .pick-card .pick-price { color:var(--terracotta); font-weight:700; font-family:'Manrope',sans-serif; margin-bottom:10px; }
+        .pick-card p { font-size:15px; margin-bottom:0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:30px;
+            margin:40px 0;
+            padding:30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+        }
+        .pros h3 { color:var(--sage); margin-bottom:15px; }
+        .cons h3 { color:#D05A5A; margin-bottom:15px; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; }
+        .buy-block {
+            text-align:center;
+            padding:40px;
+            background:linear-gradient(135deg, var(--ink), #3A4048);
+            border-radius:14px;
+            margin:50px 0;
+            box-shadow:var(--shadow);
+        }
+        .buy-block h3 { color:#fff; margin-bottom:14px; font-size:24px; }
+        .buy-block p { color:#C9C5BE; margin-bottom:24px; }
+        .btn-dark {
+            display:inline-block;
+            padding:15px 40px;
+            background:var(--terracotta);
+            color:#fff;
+            text-decoration:none;
+            font-weight:600;
+            border-radius:30px;
+            transition:var(--transition);
+        }
+        .btn-dark:hover { background:var(--amber); transform:translateY(-3px); box-shadow:var(--shadow); }
+        .related-posts { margin-top:70px; }
+        .related-posts h2 { text-align:center; margin-bottom:30px; }
+        .related-posts a { color:var(--terracotta); text-decoration:none; }
+        .related-posts a:hover { color:var(--ink); }
+        footer {
+            background:var(--ink);
+            padding:60px 0 30px;
+            margin-top:80px;
+        }
+        .footer-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:40px;
+            margin-bottom:50px;
+        }
+        .footer-col h4 { color:#fff; margin-bottom:20px; font-size:18px; }
+        .footer-col p { color:#B6B3AC; font-size:14px; }
+        .footer-col a {
+            display:block;
+            color:#B6B3AC;
+            text-decoration:none;
+            margin-bottom:10px;
+            font-size:14px;
+            transition:var(--transition);
+        }
+        .footer-col a:hover { color:var(--amber); }
+        .copyright {
+            text-align:center;
+            color:#8E8B85;
+            font-size:13px;
+            padding-top:20px;
+            border-top:1px solid rgba(255,255,255,0.12);
+        }
+        @media(max-width:768px) {
+            .pros-cons, .pick-grid { grid-template-columns:1fr; }
+            .footer-grid { grid-template-columns:1fr 1fr; }
+            .article-wrap h1 { font-size:28px; }
+        }
+        @media(max-width:600px) {
+            .footer-grid { grid-template-columns:1fr; }
+            .nav-links { display:none; }
+            .price-table { font-size:14px; }
+            .price-table th, .price-table td { padding:10px 10px; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Top<span>Pick</span> Reviews</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">Buying Guides</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published: August 11, 2026 | Category: Lifestyle</div>
+    <h1>FragranceNet: Read the Per-Bottle Discount, Not the Banner</h1>
+
+    <div class="article-body">
+        <p>Every fragrance discounter runs the same headline: up to 80% off. The number that decides whether you got a good deal is two lines lower, next to the bottle you actually want. On FragranceNet that line is a per-SKU percentage, and it is all over the place: on the day I looked, the best sellers page showed discounts of 38%, 40%, 42%, 53% and one bottle at 5%. Same shop, same season, wildly different value.</p>
+        <p>That is not a scandal, it is how grey-market fragrance pricing works. Stock arrives in waves, sizes and packaging change, and the discount resets per listing. The practical consequence is simple and slightly inconvenient: you cannot decide to buy from FragranceNet. You have to decide per bottle.</p>
+        <h2>The percentage column is the whole story</h2>
+        <p>Look at the spread on one page. A 4.2 oz eau de toilette listed at $103 comes down to $39.99, which is 61% off retail. A 3.3 oz eau de parfum at $114 comes down to $52.99, 53% off. Then a 3.4 oz eau de toilette at $130 sits at $129.99 with no meaningful discount at all. If you had gone looking for a specific designer and only that designer, you would have had a one-in-three chance of landing on the bad row.</p>
+        <table class="price-table">
+            <thead><tr><th>Listing</th><th>Retail</th><th>FragranceNet</th><th>Discount</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Eau de toilette 4.2 oz</td><td>$103.00</td><td>$39.99</td><td>61%</td></tr>
+            <tr>
+            <td>Eau de parfum 3.3 oz</td><td>$100.00</td><td>$40.99</td><td>59%</td></tr>
+            <tr>
+            <td>Eau de parfum 3.3 oz</td><td>$114.00</td><td>$52.99</td><td>53%</td></tr>
+            <tr>
+            <td>Eau de parfum 3.4 oz</td><td>$108.00</td><td>$57.99</td><td>46%</td></tr>
+            <tr>
+            <td>Eau de toilette 6.7 oz</td><td>$89.00</td><td>$50.99</td><td>42%</td></tr>
+            <tr>
+            <td>D&G Light Blue EDT 3.3 oz</td><td>$150.00</td><td>$91.99</td><td>38%</td></tr>
+            <tr>
+            <td>Eau de toilette 3.4 oz</td><td>$130.00</td><td>$129.99</td><td>No real saving</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=985d0NSFU1x_apX0jpi_axMoE434FBGIXkwy6T1nvkQhALDBj4X8TgZ9p1MxTqc4o4_alQTCB_bfSOR2bGHebdanhTQJ8GzrDSMYmDaIig_c_c&new=https%3A%2F%2Fwww.fragrancenet.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Fragrancenet</a>.</p>
+        <p>Two of those rows are the same fragrance family in different concentrations and sizes, which is the second thing to understand. Eau de parfum costs more per bottle and lasts longer per spray; eau de toilette is cheaper and brighter and needs reapplying. Comparing the sticker price of an EDT against an EDP tells you nothing. Compare price per millilitre within the same concentration, and then decide whether the concentration is what you actually want.</p>
+        <h2>Buy the format, not the brand</h2>
+        <p>The size ladder is where the real arbitrage sits. A 6.7 oz eau de toilette at $50.99 is one of the cheapest per-millilitre listings on the page, while a 0.27 oz travel spray at $55.99 is one of the most expensive per millilitre, even though its sticker looks small. If you already know the scent, the big bottle wins on maths. If you are testing, the travel spray is still the right purchase, because a full bottle of something you dislike is not a saving at any discount.</p>
+        <ul>
+            <li>Skip a bottle with no discount badge, however good the brand looks in the grid.</li>
+            <li>Skip gift sets when you only want one item inside them; the set price hides the filler.</li>
+            <li>Skip a refillable if the refill is not listed in the same size.</li>
+            <li>Skip the banner categories on the first visit and go straight to the designer list.</li>
+            <li>Skip buying two concentrations of the same scent before you have worn one for a week.</li>
+        </ul>
+        <p>The sections above the grid are more useful than they look. <strong>Gifts Under $75</strong> is a price filter, not a curation, and it is the fastest way to find the rows where the discount is doing real work. <strong>Travel Sprays</strong> is where you should start if you are buying blind. <strong>Gift Sets</strong> make sense only when the recipient is a known quantity, because a set commits them to a scent plus a body product they may never open.</p>
+        <h2>Reviews do more work here than anywhere else</h2>
+        <p>The page advertises over <strong>75,000 five-star reviews</strong>, and the individual listings carry counts worth reading: D&G Light Blue at 1,087 reviews, Burberry Touch at 405. On a discounter, review volume is doing a job it does not do on a brand site. It tells you whether the bottle people received matched what they expected. That is the risk you are actually taking, so read the recent ones for packaging complaints before you read anything about the scent.</p>
+        <blockquote><p>A 60% discount on a bottle you will not wear is a 100% loss with extra steps.</p></blockquote>
+        <h2>Rewards, subscriptions and coupons</h2>
+        <p>FragranceNet runs <strong>Purpl Rewards</strong> points and a <strong>Scent Club</strong> subscription alongside the one-off discounts. Both are worth joining only after you know your scent, because points and subscription pricing reward repetition of the same purchase. If you are still in the testing phase, a coupon code on a single travel spray is worth more than a reward balance you will collect over a year.</p>
+        <p>One last note on the coupon. The homepage asks you to activate a coupon, and that code is usually separate from the per-bottle discount already applied to the listing. Apply it, then re-read the price line: if the total drops below the figure you had already decided was fair, buy; if it does not move, you have lost nothing but a click. Never let a coupon convince you that a full-price bottle became a bargain.</p>
+        <h2>A four-step routine for the site</h2>
+        <p>First, pick the designer from the brand carousel rather than the bestseller grid, because the carousel includes the houses that never make the top twenty. Second, sort by size and note the price per millilitre of the two you are considering. Third, check the discount percentage on both and discard the one without a badge. Fourth, read the newest reviews for packaging, not for compliments. Four steps, two minutes, and you stop paying retail for the privilege of a familiar logo.</p>
+        <div class="buy-block">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=985d0NSFU1x_apX0jpi_axMoE434FBGIXkwy6T1nvkQhALDBj4X8TgZ9p1MxTqc4o4_alQTCB_bfSOR2bGHebdanhTQJ8GzrDSMYmDaIig_c_c&new=https%3A%2F%2Fwww.fragrancenet.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop FragranceNet</a></p>
+        </div>
+        <p>The rule to take away is blunt: treat every bottle as its own decision. FragranceNet is a shop where the same brand can be a 61% saving and a rounding error in the same afternoon, and the percentage next to the price is the only label that is always telling the truth.</p>
+        <p style="font-size:13px;color:#888;">Fragrancenet 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=985d0NSFU1x_apX0jpi_axMoE434FBGIXkwy6T1nvkQhALDBj4X8TgZ9p1MxTqc4o4_alQTCB_bfSOR2bGHebdanhTQJ8GzrDSMYmDaIig_c_c&new=https%3A%2F%2Fwww.fragrancenet.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>TopPick Reviews</h4>
+                <p>Independent review &amp; buying guide site covering fashion, home, pets, travel and everything in between. Honest verdicts, real experience.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Fashion &amp; Apparel</a>
+                <a href="#">Home &amp; Living</a>
+                <a href="#">Pets &amp; Pet Care</a>
+                <a href="#">Travel &amp; Flights</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 TopPick Reviews. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+</body>
+</html>

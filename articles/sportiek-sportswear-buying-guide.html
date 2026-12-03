@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sportiek: de volgorde van je filters bepaalt wat je betaalt | TopPick Reviews</title>
+    <meta name="description" content="518 skivakanties in Frankrijk met skipas inbegrepen. Welke filters je eerst zet, wat de gebiedskeuze kost en wanneer je de AI-reisadviseur beter overslaat.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#262A2E;
+            --ink-soft:#4A5058;
+            --cream:#FAF7F2;
+            --cream-deep:#F1EBE1;
+            --terracotta:#C4552D;
+            --amber:#E8A33D;
+            --sage:#6F8F6C;
+            --white:#FFFFFF;
+            --muted:#8A8F96;
+            --line:#E6DED0;
+            --shadow:0 8px 24px rgba(38,42,46,0.10);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'Inter',sans-serif; background:var(--cream); color:var(--ink-soft); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Manrope',sans-serif; color:var(--ink); font-weight:700; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+        header {
+            position:sticky;
+            top:0;
+            z-index:999;
+            background:rgba(255,255,255,0.92);
+            backdrop-filter:blur(10px);
+            border-bottom:1px solid var(--line);
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:72px; }
+        .logo { font-family:'Manrope',sans-serif; font-size:23px; font-weight:700; color:var(--ink); text-decoration:none; letter-spacing:-0.5px; }
+        .logo span { color:var(--terracotta); }
+        .nav-links a { color:var(--ink-soft); text-decoration:none; margin-left:32px; font-size:15px; transition:var(--transition); }
+        .nav-links a:hover { color:var(--terracotta); }
+        .article-wrap { max-width:800px; margin:60px auto; }
+        .post-meta { color:var(--terracotta); font-size:14px; font-weight:600; margin-bottom:20px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:30px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:25px; margin:44px 0 16px; }
+        .article-body h3 { font-size:19px; margin:30px 0 12px; color:var(--ink-soft); }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--ink); }
+        .article-body a:not(.btn-dark) { color:var(--terracotta); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-dark):hover { color:var(--amber); text-decoration:underline; }
+        .tip-box {
+            background:rgba(111,143,108,0.08);
+            border-left:3px solid var(--sage);
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .tip-box strong { color:var(--sage); }
+        .warn-box {
+            background:rgba(208,90,90,0.06);
+            border-left:3px solid #D05A5A;
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .warn-box strong { color:#D05A5A; }
+        .price-table {
+            width:100%;
+            border-collapse:collapse;
+            margin:26px 0 30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:12px;
+            overflow:hidden;
+            font-size:15px;
+        }
+        .price-table th { background:var(--ink); color:#fff; text-align:left; padding:13px 16px; font-family:'Manrope',sans-serif; font-size:14px; letter-spacing:0.3px; }
+        .price-table td { padding:12px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        .price-table tr:last-child td { border-bottom:none; }
+        .price-table td:first-child { color:var(--ink); font-weight:600; }
+        .price-table td:nth-child(2) { color:var(--terracotta); font-weight:600; }
+        .pick-grid {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:30px 0 40px;
+        }
+        .pick-card {
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+            padding:24px 24px 22px;
+            transition:var(--transition);
+        }
+        .pick-card:hover { border-color:var(--terracotta); box-shadow:var(--shadow); }
+        .pick-card .pick-tag {
+            display:inline-block;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:0.6px;
+            text-transform:uppercase;
+            color:var(--sage);
+            background:rgba(111,143,108,0.10);
+            padding:4px 10px;
+            border-radius:20px;
+            margin-bottom:12px;
+        }
+        .pick-card h3 { margin:0 0 8px; font-size:18px; }
+        .pick-card .pick-price { color:var(--terracotta); font-weight:700; font-family:'Manrope',sans-serif; margin-bottom:10px; }
+        .pick-card p { font-size:15px; margin-bottom:0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:30px;
+            margin:40px 0;
+            padding:30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+        }
+        .pros h3 { color:var(--sage); margin-bottom:15px; }
+        .cons h3 { color:#D05A5A; margin-bottom:15px; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; }
+        .buy-block {
+            text-align:center;
+            padding:40px;
+            background:linear-gradient(135deg, var(--ink), #3A4048);
+            border-radius:14px;
+            margin:50px 0;
+            box-shadow:var(--shadow);
+        }
+        .buy-block h3 { color:#fff; margin-bottom:14px; font-size:24px; }
+        .buy-block p { color:#C9C5BE; margin-bottom:24px; }
+        .btn-dark {
+            display:inline-block;
+            padding:15px 40px;
+            background:var(--terracotta);
+            color:#fff;
+            text-decoration:none;
+            font-weight:600;
+            border-radius:30px;
+            transition:var(--transition);
+        }
+        .btn-dark:hover { background:var(--amber); transform:translateY(-3px); box-shadow:var(--shadow); }
+        .related-posts { margin-top:70px; }
+        .related-posts h2 { text-align:center; margin-bottom:30px; }
+        .related-posts a { color:var(--terracotta); text-decoration:none; }
+        .related-posts a:hover { color:var(--ink); }
+        footer {
+            background:var(--ink);
+            padding:60px 0 30px;
+            margin-top:80px;
+        }
+        .footer-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:40px;
+            margin-bottom:50px;
+        }
+        .footer-col h4 { color:#fff; margin-bottom:20px; font-size:18px; }
+        .footer-col p { color:#B6B3AC; font-size:14px; }
+        .footer-col a {
+            display:block;
+            color:#B6B3AC;
+            text-decoration:none;
+            margin-bottom:10px;
+            font-size:14px;
+            transition:var(--transition);
+        }
+        .footer-col a:hover { color:var(--amber); }
+        .copyright {
+            text-align:center;
+            color:#8E8B85;
+            font-size:13px;
+            padding-top:20px;
+            border-top:1px solid rgba(255,255,255,0.12);
+        }
+        @media(max-width:768px) {
+            .pros-cons, .pick-grid { grid-template-columns:1fr; }
+            .footer-grid { grid-template-columns:1fr 1fr; }
+            .article-wrap h1 { font-size:28px; }
+        }
+        @media(max-width:600px) {
+            .footer-grid { grid-template-columns:1fr; }
+            .nav-links { display:none; }
+            .price-table { font-size:14px; }
+            .price-table th, .price-table td { padding:10px 10px; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Top<span>Pick</span> Reviews</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">Buying Guides</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published: September 27, 2025 | Category: Winter Sports</div>
+    <h1>Sportiek: de volgorde van je filters bepaalt wat je betaalt</h1>
+
+    <div class="article-body">
+        <p>Wie bij Sportiek aankomt, ziet meteen een getal: 518 vakanties in Frankrijk, standaard gefilterd op 6 tot 8 nachten. Dat getal is geen aanbod, het is een uitnodiging om te filteren — en de volgorde waarin je dat doet, bepaalt meer over de prijs dan welk skigebied je kiest. Dezelfde week in Les Sybelles kan duurder uitvallen dan een week in Les 3-Vallées, puur omdat je in de ene week in de krokusvakantie zit en in de andere niet. Daarom begint een goede boeking hier niet met het gebied, maar met de kalender.</p>
+        <h2>Eerst de week, dan het gebied</h2>
+        <p>De kalender op de site loopt van november 2026 tot en met april 2027, en hij is niet neutraal: onder “Kies populair” staan de schoolvakanties als aparte knoppen — Kerst (19-12-2026), Oud & Nieuw (26-12-2026), Krokusvakantie BE (06-02-2027), Voorjaarsvakantie NL-Zuid (06-02-2027), NL-Midden en NL-Noord (20-02-2027) en Paasverlof BE (03-04-2027). Dat is precies de lijst met weken waarin heel Nederland en België tegelijk weg wil. Zet je die weken eerst vast, dan zie je meteen wat er overblijft; zet je ze later, dan heb je al een gebied gekozen dat je in die week niet kunt betalen.</p>
+        <h2>Wat de 518 resultaten betekenen</h2>
+        <table class="price-table">
+            <thead><tr><th>Skigebied</th><th>Vakanties</th><th>Schaal</th><th>Past bij</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Paradiski</td><td>152</td><td>La Plagne en Les Arcs samen</td><td>wie veel kilometers wil zonder twee boekingen</td></tr>
+            <tr>
+            <td>Les 3-Vallées</td><td>118</td><td>incl. Val Thorens en Les Menuires</td><td>hoogte, zekerheid, après-ski in het dorp</td></tr>
+            <tr>
+            <td>La Plagne</td><td>80</td><td>onderdeel van Paradiski</td><td>gezinnen die één groot dal genoeg vinden</td></tr>
+            <tr>
+            <td>Les Sybelles</td><td>78</td><td>circa 310 km aaneengesloten piste</td><td>wie een compact maar groot gebied wil</td></tr>
+            <tr>
+            <td>Les Menuires</td><td>48</td><td>onderdeel van Les 3-Vallées</td><td>prijsbewust binnen een groot gebied</td></tr>
+            <tr>
+            <td>Ski Amadé</td><td>21</td><td>Oostenrijk, meerdere dalen</td><td>wie ook eens buiten Frankrijk wil kijken</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/b35a8RfNmIWqUWScgVLtt_aFAQjM98S4eZYDOCPd5PLDHB0o7xBkw0nqmfpm4ZRbwn_bzro8Bs3mBbaKNfyJRPNvj_bOLlcL7AGmX_akBJZlVA_c_c?url=https%3A%2F%2Fwww.sportiek.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Sportiek</a>.</p>
+        <p>De tabel laat zien waar de site zijn gewicht heeft liggen: twee derde van de Franse resultaten hangt aan Paradiski, Les 3-Vallées en Les Sybelles — de gebieden waar de meeste accommodaties staan, en dus waar de keuze in prijs en ligging het grootst is. Oostenrijk is met 21 vakanties in Ski Amadé een kleine nevenafdeling; als je die optie wilt, filter je hem bewust. Voor een eerste winter met kinderen is een kleiner gebied als La Norma of Le Corbier praktischer dan de grote namen, ook al staan die bovenaan.</p>
+        <h2>De skipas zit erin — dat verandert de vergelijking</h2>
+        <p>Op de site staat “Altijd inclusief skipas”, met de uitleg dat de skipas bij de prijs inbegrepen is en door groot inkopen goedkoper uitvalt dan wat je ter plaatse betaalt. Dat is het belangrijkste kenmerk van dit aanbod en tegelijk het lastigste om te vergelijken: een losse accommodatie plus een skipas aan de kassa lijkt goedkoper zolang je de skipas niet meetelt. Reken dus altijd dezelfde eenheid: week, skipas, aantal personen. Let wel op de keerzijde — als je maar drie dagen wilt skiën, betaal je vier dagen die je niet gebruikt.</p>
+        <h2>Aan de piste is een prijsargument, geen luxe</h2>
+        <p>De meeste accommodaties liggen volgens de site aan of dicht bij de piste, en dat is bij een skivakantie geen detail maar een kostenpost: hoe verder van de lift, hoe vaker je een skibus, een parkeerplaats of een auto nodig hebt. Hetzelfde geldt voor de sneeuwzekerheid — de site noemt de hoge ligging van de gebieden als reden dat het seizoen van november tot in het voorjaar loopt, met vaak meer dan een meter sneeuw. Een hoog gebied is niet automatisch duurder, maar het is wel het argument waarmee je een goedkopere week in een laag dal kunt afstrepen.</p>
+        <h2>Vijf filters die je kunt overslaan</h2>
+        <ul>
+            <li>Het reizigersfilter: het gaat van 1 tot 20 personen, maar de prijs per persoon verandert pas echt bij de bezetting van de accommodatie.</li>
+            <li>Het huisdierenfilter: alleen relevant als je hond echt meegaat — het beperkt het aanbod sterker dan het de prijs verlaagt.</li>
+            <li>De duurfilter: 2 tot 5 nachten naast 6 tot 8 nachten is een keuze voor een kort weekend of een echte week, niet voor een prijsverschil.</li>
+            <li>De populariteitsknoppen zonder jaartal: kies de datum, niet de naam van de vakantie — de datums achter de knoppen zijn wat telt.</li>
+            <li>Het gebiedsfilter als eerste stap: zet eerst de week vast en kijk daarna welke gebieden er nog zijn.</li>
+        </ul>
+        <h2>De AI-reisadviseur: wanneer wel, wanneer niet</h2>
+        <p>De site biedt een AI-reisadviseur aan wie liever niet zelf filtert: je beschrijft je ideale wintersportvakantie en de adviseur helpt je verder. Gebruik hem aan het begin, als je nog geen idee hebt welk gebied bij je past — dat is precies het probleem dat hij oplost. Gebruik hem niet als vervanging van de filters wanneer je de week en de plaats al weet. En controleer de uitkomst altijd in het gewone zoekscherm, met dezelfde week en hetzelfde aantal personen.</p>
+        <h2>Les Sybelles als testcase</h2>
+        <p>Les Sybelles is een goed voorbeeld van hoe je de site moet lezen: ongeveer 310 kilometer aaneengesloten piste, 78 vakanties, en zes dorpen die allemaal onder hetzelfde gebied vallen — La Toussuire met 17 vakanties, Le Corbier met 34, Saint Sorlin d'Arves met 21, Saint Jean d'Arves met 6. Wie hier boekt, kiest dus niet één gebied maar één dorp binnen een gebied, en dat is waar de prijs en de sfeer verschillen. Dezelfde piste, een andere uitvalsbasis.</p>
+        <p>Datzelfde patroon zie je bij de andere grote namen: Les Menuires met 48 vakanties is een dorp binnen Les 3-Vallées, La Plagne met 80 is een dorp binnen Paradiski. De gebiedsnaam op de kaart is dus zelden de naam van je accommodatie. Wie dat verwart, boekt een week in een groot gebied en ontdekt bij aankomst dat de lift naar de rest van het gebied een busrit verderop begint.</p>
+        <blockquote><p>Bij een all-in skivakantie is de week belangrijker dan het gebied: dezelfde piste kost in de krokusvakantie meer dan in januari.</p></blockquote>
+        <h2>Wat je niet moet boeken</h2>
+        <p>Boek geen losse accommodatie elders en vergelijk die met een pakket zonder de skipas mee te rekenen — dat is de meest gemaakte vergelijkingsfout bij dit soort aanbieders. Boek geen grote naam als je eerste eis een korte afstand tot de lift is; in een groot gebied zegt de gebiedsnaam niets over de ligging van je kamer. En boek niet op de Black Friday-actie zonder dezelfde week daarna nog eens te bekijken: korting op een pakket is pas korting als de vertrekdatum klopt.</p>
+        <div class="buy-block">
+            <p><a href="https://app.partnermatic.com/track/b35a8RfNmIWqUWScgVLtt_aFAQjM98S4eZYDOCPd5PLDHB0o7xBkw0nqmfpm4ZRbwn_bzro8Bs3mBbaKNfyJRPNvj_bOLlcL7AGmX_akBJZlVA_c_c?url=https%3A%2F%2Fwww.sportiek.com%2F" target="_blank" rel="sponsored nofollow noopener">Bekijk de skivakanties van Sportiek</a></p>
+        </div>
+        <p>De aantallen, gebiedsnamen, weekindeling en de belofte “altijd inclusief skipas” komen uit het huidige aanbod op de site; prijzen per week en beschikbaarheid wisselen per vertrekdatum. Wat je op de dag van boeken ziet, is wat geldt.</p>
+        <p style="font-size:13px;color:#888;">Sportiek 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/b35a8RfNmIWqUWScgVLtt_aFAQjM98S4eZYDOCPd5PLDHB0o7xBkw0nqmfpm4ZRbwn_bzro8Bs3mBbaKNfyJRPNvj_bOLlcL7AGmX_akBJZlVA_c_c?url=https%3A%2F%2Fwww.sportiek.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>TopPick Reviews</h4>
+                <p>Independent review &amp; buying guide site covering fashion, home, pets, travel and everything in between. Honest verdicts, real experience.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Fashion &amp; Apparel</a>
+                <a href="#">Home &amp; Living</a>
+                <a href="#">Pets &amp; Pet Care</a>
+                <a href="#">Travel &amp; Flights</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 TopPick Reviews. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+</body>
+</html>

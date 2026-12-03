@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BLUETTI Australia: Read the Local Price Ladder First | TopPick Reviews</title>
+    <meta name="description" content="The Australian store runs from $279 to $2,999 in one ladder. Where a caravan, a 4WD or a blackout sits on it, and why grey imports cost more.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#262A2E;
+            --ink-soft:#4A5058;
+            --cream:#FAF7F2;
+            --cream-deep:#F1EBE1;
+            --terracotta:#C4552D;
+            --amber:#E8A33D;
+            --sage:#6F8F6C;
+            --white:#FFFFFF;
+            --muted:#8A8F96;
+            --line:#E6DED0;
+            --shadow:0 8px 24px rgba(38,42,46,0.10);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'Inter',sans-serif; background:var(--cream); color:var(--ink-soft); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Manrope',sans-serif; color:var(--ink); font-weight:700; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+        header {
+            position:sticky;
+            top:0;
+            z-index:999;
+            background:rgba(255,255,255,0.92);
+            backdrop-filter:blur(10px);
+            border-bottom:1px solid var(--line);
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:72px; }
+        .logo { font-family:'Manrope',sans-serif; font-size:23px; font-weight:700; color:var(--ink); text-decoration:none; letter-spacing:-0.5px; }
+        .logo span { color:var(--terracotta); }
+        .nav-links a { color:var(--ink-soft); text-decoration:none; margin-left:32px; font-size:15px; transition:var(--transition); }
+        .nav-links a:hover { color:var(--terracotta); }
+        .article-wrap { max-width:800px; margin:60px auto; }
+        .post-meta { color:var(--terracotta); font-size:14px; font-weight:600; margin-bottom:20px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:30px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:25px; margin:44px 0 16px; }
+        .article-body h3 { font-size:19px; margin:30px 0 12px; color:var(--ink-soft); }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--ink); }
+        .article-body a:not(.btn-dark) { color:var(--terracotta); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-dark):hover { color:var(--amber); text-decoration:underline; }
+        .tip-box {
+            background:rgba(111,143,108,0.08);
+            border-left:3px solid var(--sage);
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .tip-box strong { color:var(--sage); }
+        .warn-box {
+            background:rgba(208,90,90,0.06);
+            border-left:3px solid #D05A5A;
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .warn-box strong { color:#D05A5A; }
+        .price-table {
+            width:100%;
+            border-collapse:collapse;
+            margin:26px 0 30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:12px;
+            overflow:hidden;
+            font-size:15px;
+        }
+        .price-table th { background:var(--ink); color:#fff; text-align:left; padding:13px 16px; font-family:'Manrope',sans-serif; font-size:14px; letter-spacing:0.3px; }
+        .price-table td { padding:12px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        .price-table tr:last-child td { border-bottom:none; }
+        .price-table td:first-child { color:var(--ink); font-weight:600; }
+        .price-table td:nth-child(2) { color:var(--terracotta); font-weight:600; }
+        .pick-grid {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:30px 0 40px;
+        }
+        .pick-card {
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+            padding:24px 24px 22px;
+            transition:var(--transition);
+        }
+        .pick-card:hover { border-color:var(--terracotta); box-shadow:var(--shadow); }
+        .pick-card .pick-tag {
+            display:inline-block;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:0.6px;
+            text-transform:uppercase;
+            color:var(--sage);
+            background:rgba(111,143,108,0.10);
+            padding:4px 10px;
+            border-radius:20px;
+            margin-bottom:12px;
+        }
+        .pick-card h3 { margin:0 0 8px; font-size:18px; }
+        .pick-card .pick-price { color:var(--terracotta); font-weight:700; font-family:'Manrope',sans-serif; margin-bottom:10px; }
+        .pick-card p { font-size:15px; margin-bottom:0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:30px;
+            margin:40px 0;
+            padding:30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+        }
+        .pros h3 { color:var(--sage); margin-bottom:15px; }
+        .cons h3 { color:#D05A5A; margin-bottom:15px; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; }
+        .buy-block {
+            text-align:center;
+            padding:40px;
+            background:linear-gradient(135deg, var(--ink), #3A4048);
+            border-radius:14px;
+            margin:50px 0;
+            box-shadow:var(--shadow);
+        }
+        .buy-block h3 { color:#fff; margin-bottom:14px; font-size:24px; }
+        .buy-block p { color:#C9C5BE; margin-bottom:24px; }
+        .btn-dark {
+            display:inline-block;
+            padding:15px 40px;
+            background:var(--terracotta);
+            color:#fff;
+            text-decoration:none;
+            font-weight:600;
+            border-radius:30px;
+            transition:var(--transition);
+        }
+        .btn-dark:hover { background:var(--amber); transform:translateY(-3px); box-shadow:var(--shadow); }
+        .related-posts { margin-top:70px; }
+        .related-posts h2 { text-align:center; margin-bottom:30px; }
+        .related-posts a { color:var(--terracotta); text-decoration:none; }
+        .related-posts a:hover { color:var(--ink); }
+        footer {
+            background:var(--ink);
+            padding:60px 0 30px;
+            margin-top:80px;
+        }
+        .footer-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:40px;
+            margin-bottom:50px;
+        }
+        .footer-col h4 { color:#fff; margin-bottom:20px; font-size:18px; }
+        .footer-col p { color:#B6B3AC; font-size:14px; }
+        .footer-col a {
+            display:block;
+            color:#B6B3AC;
+            text-decoration:none;
+            margin-bottom:10px;
+            font-size:14px;
+            transition:var(--transition);
+        }
+        .footer-col a:hover { color:var(--amber); }
+        .copyright {
+            text-align:center;
+            color:#8E8B85;
+            font-size:13px;
+            padding-top:20px;
+            border-top:1px solid rgba(255,255,255,0.12);
+        }
+        @media(max-width:768px) {
+            .pros-cons, .pick-grid { grid-template-columns:1fr; }
+            .footer-grid { grid-template-columns:1fr 1fr; }
+            .article-wrap h1 { font-size:28px; }
+        }
+        @media(max-width:600px) {
+            .footer-grid { grid-template-columns:1fr; }
+            .nav-links { display:none; }
+            .price-table { font-size:14px; }
+            .price-table th, .price-table td { padding:10px 10px; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Top<span>Pick</span> Reviews</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">Buying Guides</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published: May 1, 2026 | Category: Lifestyle</div>
+    <h1>BLUETTI Australia: Read the Local Price Ladder First</h1>
+
+    <div class="article-body">
+        <p>The Australian catalogue is a price ladder, and it is worth seeing the whole ladder before you pick a rung. On the local store the range runs from the <strong>Elite10 Mini</strong> at <strong>$279</strong> and the <strong>AC2A</strong> at <strong>$299</strong> up through the <strong>Elite 300</strong> at <strong>$2,499</strong> to the <strong>Elite 400</strong> at <strong>$2,999</strong>. Nine or so models, one continuous line, and every one of them is priced in Australian dollars with the local plug on the box. That single fact — local voltage, local socket, local price — is the most important thing about shopping this store from Australia.</p>
+        <h2>The Ladder, Rung by Rung</h2>
+        <table class="price-table">
+            <thead><tr><th>Rung</th><th>Model</th><th>Listed spec</th><th>Price</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Phone and lights</td><td>Elite10 Mini</td><td>200W / 128Wh</td><td>$279</td></tr>
+            <tr>
+            <td>Small camp</td><td>AC2A</td><td>300W / 204Wh</td><td>$299</td></tr>
+            <tr>
+            <td>Two-person weekend</td><td>Elite 30 V2</td><td>600W / 288Wh</td><td>$499</td></tr>
+            <tr>
+            <td>Longer camp</td><td>Elite 100 mini</td><td>700W / 1,004Wh</td><td>$699</td></tr>
+            <tr>
+            <td>Camp plus fridge</td><td>AC70</td><td>1,000W / 768Wh</td><td>$899</td></tr>
+            <tr>
+            <td>Faster charging</td><td>Elite 100 V2</td><td>1,800W / 1,024Wh</td><td>$999</td></tr>
+            <tr>
+            <td>Caravan and off-grid</td><td>Elite 200 V2</td><td>2,600W / 2,073.6Wh</td><td>$1,799</td></tr>
+            <tr>
+            <td>Compact 3kWh</td><td>Elite 300</td><td>2,400W / 3,014Wh</td><td>$2,499</td></tr>
+            <tr>
+            <td>Largest portable</td><td>Elite 400</td><td>2,600W / 3,840Wh</td><td>$2,999</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/d58cDkmS_bUQbMW_acgOfoho52m6A_abbvr50F_bchEqKc_biUi_b5rjCA6CSRSLrPOqCbkqMn6XhL9utrSwGIfA4FfRsBJeOlNfBU2uNsQnN3_bw_c_c?url=https%3A%2F%2Fwww.bluettipower.com.au%2F" target="_blank" rel="sponsored nofollow noopener">Shop Bluettipower</a>.</p>
+        <p>Two observations survive the table. First, the gaps are not even: the jump from <strong>$999</strong> to <strong>$1,799</strong> is the largest step in the ladder, and it is exactly the step between a camp station and a caravan station. Second, output and capacity do not rise together — the <strong>Elite 300</strong> has more stored energy but less output than the <strong>Elite 400</strong> above it, and the <strong>Elite 200 V2</strong> has more output than the Elite 300 with two-thirds of the capacity. Pick the rung by the load, not by the number of the model.</p>
+        <h2>Colour Variants Are the Same Rung</h2>
+        <p>Two colour variants sit on the ladder without changing the specification: the <strong>Elite 30 V2</strong> in Meadow Green at <strong>$504</strong> against the standard finish at <strong>$499</strong>, and the <strong>Elite 10 Mini</strong> in Meadow Green at the same <strong>$279</strong>. A five-dollar difference is a colour decision, not a value decision, and it is worth knowing that before a promotion makes one variant look like a discount. Check that the variant you add to the cart is the one whose price you read, because the two listings sit side by side and share almost the same name.</p>
+        <h2>Voltage, Sockets and Why You Buy Locally</h2>
+        <p>Australia runs 230 volts at 50 hertz on the AS/NZS 3112 plug, and the local storefront ships units with that socket and the matching charge cable. That is the whole argument against importing: the specification printed on a US unit assumes a different outlet and a different charging cable, and an adapter does not change what the electronics are built for. The other half of the argument is service. A warranty claim on a grey import becomes a shipping problem to another country, while a local purchase keeps the claim in the same market. Whatever you save at the checkout, you are lending it to the retailer until the first fault.</p>
+        <h2>Caravan, 4WD, or Blackout</h2>
+        <p>The store frames the range in exactly those three ways, and it is a useful framing. Its own line describes a compact 3kWh unit for RV and off-grid use, which is the <strong>Elite 300</strong> territory at <strong>$2,499</strong> — that is the rung for a caravan with a fridge and a few 240-volt appliances in the annexe. The faster-power line is the 4WD one, which is the <strong>Elite 100 V2</strong> at <strong>$999</strong> or the <strong>Elite 200 V2</strong> at <strong>$1,799</strong> depending on whether you are running a fridge or a kettle. And the blackout case is the home one, where the same station has to sit still, stay charged and recharge itself without supervision. One unit can do two of those jobs; no unit does all three well.</p>
+        <h2>Solar Is the Australian Advantage</h2>
+        <p>The bundle that matters most on this storefront is the <strong>Elite 200 V2 + 220W solar</strong> at <strong>$1,299</strong>, because it prices the thing that distinguishes a fortnight of off-grid camping from two days of it. A station without a panel is a battery you drain; a station with a panel is a system that refills while you are out. If you are choosing between one rung up the ladder and a panel for the rung you can already afford, take the panel. The exception is a pure blackout backup in a city flat, where there is nowhere to put the panel and capacity is the only variable that matters.</p>
+        <h2>What to Skip</h2>
+        <p>Skip the smallest rungs if you intend to run a fridge: <strong>$279</strong> and <strong>$299</strong> buy a phone, a lamp and a laptop, not a compressor. Skip the <strong>$2,499</strong> and <strong>$2,999</strong> units if your use is a tent and a torches-and-phones weekend — the money is in capacity you will never discharge. Skip the top of the ladder on a first purchase if a promotion is running, because the store is advertising a Black Friday sneak peek at up to 33 percent off and an early-access offer on the Apex 200, and the discount usually appears on the rung above the one you were considering. Buy the size, not the saving.</p>
+        <h2>A Checklist for the Local Buyer</h2>
+        <ul>
+            <li>Write down the two appliances you will actually run, and their running wattage.</li>
+            <li>Choose the rung that clears their startup surge, not the rung that clears your budget.</li>
+            <li>Check that the unit ships with the Australian plug and the local charge cable.</li>
+            <li>Add the 220W panel bundle if you will be off-grid for more than a weekend.</li>
+            <li>Confirm the promotion applies to the model you chose, not to the one next to it.</li>
+        </ul>
+        <blockquote><p>Nine rungs, one ladder: the cheapest mistake on this store is buying the wrong step, not the wrong brand.</p></blockquote>
+        <h2>The Short Version</h2>
+        <p>Start at the load and walk up the ladder until it clears, buy the local unit with the Australian socket, and put the leftover budget into solar before you move up a rung. Prices and promotions on the Australian store change, so confirm the model, the bundle and the current figure on the product page before you order.</p>
+        <div class="buy-block">
+            <p><a href="https://app.partnermatic.com/track/d58cDkmS_bUQbMW_acgOfoho52m6A_abbvr50F_bchEqKc_biUi_b5rjCA6CSRSLrPOqCbkqMn6XhL9utrSwGIfA4FfRsBJeOlNfBU2uNsQnN3_bw_c_c?url=https%3A%2F%2Fwww.bluettipower.com.au%2F" target="_blank" rel="sponsored nofollow noopener">Shop BLUETTI Australia</a></p>
+        </div>
+        <p>Model names, listed specifications and Australian prices were read from the local storefront, along with its Black Friday sneak peek, home-battery, RV and off-grid sections. Stock, bundles and promotional pricing change, so check the product page for the current configuration.</p>
+        <p style="font-size:13px;color:#888;">Bluettipower 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/d58cDkmS_bUQbMW_acgOfoho52m6A_abbvr50F_bchEqKc_biUi_b5rjCA6CSRSLrPOqCbkqMn6XhL9utrSwGIfA4FfRsBJeOlNfBU2uNsQnN3_bw_c_c?url=https%3A%2F%2Fwww.bluettipower.com.au%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>TopPick Reviews</h4>
+                <p>Independent review &amp; buying guide site covering fashion, home, pets, travel and everything in between. Honest verdicts, real experience.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Fashion &amp; Apparel</a>
+                <a href="#">Home &amp; Living</a>
+                <a href="#">Pets &amp; Pet Care</a>
+                <a href="#">Travel &amp; Flights</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 TopPick Reviews. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+</body>
+</html>

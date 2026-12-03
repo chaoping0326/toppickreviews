@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KEVIN.MURPHY Australia: Build a Routine That Fits Your Hair | TopPick Reviews</title>
+    <meta name="description" content="How to shop KEVIN.MURPHY by benefit, where FLAWLESS fits, what the holiday sets actually save, and the two products worth starting with.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#262A2E;
+            --ink-soft:#4A5058;
+            --cream:#FAF7F2;
+            --cream-deep:#F1EBE1;
+            --terracotta:#C4552D;
+            --amber:#E8A33D;
+            --sage:#6F8F6C;
+            --white:#FFFFFF;
+            --muted:#8A8F96;
+            --line:#E6DED0;
+            --shadow:0 8px 24px rgba(38,42,46,0.10);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'Inter',sans-serif; background:var(--cream); color:var(--ink-soft); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Manrope',sans-serif; color:var(--ink); font-weight:700; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+        header {
+            position:sticky;
+            top:0;
+            z-index:999;
+            background:rgba(255,255,255,0.92);
+            backdrop-filter:blur(10px);
+            border-bottom:1px solid var(--line);
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:72px; }
+        .logo { font-family:'Manrope',sans-serif; font-size:23px; font-weight:700; color:var(--ink); text-decoration:none; letter-spacing:-0.5px; }
+        .logo span { color:var(--terracotta); }
+        .nav-links a { color:var(--ink-soft); text-decoration:none; margin-left:32px; font-size:15px; transition:var(--transition); }
+        .nav-links a:hover { color:var(--terracotta); }
+        .article-wrap { max-width:800px; margin:60px auto; }
+        .post-meta { color:var(--terracotta); font-size:14px; font-weight:600; margin-bottom:20px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:30px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:25px; margin:44px 0 16px; }
+        .article-body h3 { font-size:19px; margin:30px 0 12px; color:var(--ink-soft); }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--ink); }
+        .article-body a:not(.btn-dark) { color:var(--terracotta); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-dark):hover { color:var(--amber); text-decoration:underline; }
+        .tip-box {
+            background:rgba(111,143,108,0.08);
+            border-left:3px solid var(--sage);
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .tip-box strong { color:var(--sage); }
+        .warn-box {
+            background:rgba(208,90,90,0.06);
+            border-left:3px solid #D05A5A;
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .warn-box strong { color:#D05A5A; }
+        .price-table {
+            width:100%;
+            border-collapse:collapse;
+            margin:26px 0 30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:12px;
+            overflow:hidden;
+            font-size:15px;
+        }
+        .price-table th { background:var(--ink); color:#fff; text-align:left; padding:13px 16px; font-family:'Manrope',sans-serif; font-size:14px; letter-spacing:0.3px; }
+        .price-table td { padding:12px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        .price-table tr:last-child td { border-bottom:none; }
+        .price-table td:first-child { color:var(--ink); font-weight:600; }
+        .price-table td:nth-child(2) { color:var(--terracotta); font-weight:600; }
+        .pick-grid {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:30px 0 40px;
+        }
+        .pick-card {
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+            padding:24px 24px 22px;
+            transition:var(--transition);
+        }
+        .pick-card:hover { border-color:var(--terracotta); box-shadow:var(--shadow); }
+        .pick-card .pick-tag {
+            display:inline-block;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:0.6px;
+            text-transform:uppercase;
+            color:var(--sage);
+            background:rgba(111,143,108,0.10);
+            padding:4px 10px;
+            border-radius:20px;
+            margin-bottom:12px;
+        }
+        .pick-card h3 { margin:0 0 8px; font-size:18px; }
+        .pick-card .pick-price { color:var(--terracotta); font-weight:700; font-family:'Manrope',sans-serif; margin-bottom:10px; }
+        .pick-card p { font-size:15px; margin-bottom:0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:30px;
+            margin:40px 0;
+            padding:30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+        }
+        .pros h3 { color:var(--sage); margin-bottom:15px; }
+        .cons h3 { color:#D05A5A; margin-bottom:15px; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; }
+        .buy-block {
+            text-align:center;
+            padding:40px;
+            background:linear-gradient(135deg, var(--ink), #3A4048);
+            border-radius:14px;
+            margin:50px 0;
+            box-shadow:var(--shadow);
+        }
+        .buy-block h3 { color:#fff; margin-bottom:14px; font-size:24px; }
+        .buy-block p { color:#C9C5BE; margin-bottom:24px; }
+        .btn-dark {
+            display:inline-block;
+            padding:15px 40px;
+            background:var(--terracotta);
+            color:#fff;
+            text-decoration:none;
+            font-weight:600;
+            border-radius:30px;
+            transition:var(--transition);
+        }
+        .btn-dark:hover { background:var(--amber); transform:translateY(-3px); box-shadow:var(--shadow); }
+        .related-posts { margin-top:70px; }
+        .related-posts h2 { text-align:center; margin-bottom:30px; }
+        .related-posts a { color:var(--terracotta); text-decoration:none; }
+        .related-posts a:hover { color:var(--ink); }
+        footer {
+            background:var(--ink);
+            padding:60px 0 30px;
+            margin-top:80px;
+        }
+        .footer-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:40px;
+            margin-bottom:50px;
+        }
+        .footer-col h4 { color:#fff; margin-bottom:20px; font-size:18px; }
+        .footer-col p { color:#B6B3AC; font-size:14px; }
+        .footer-col a {
+            display:block;
+            color:#B6B3AC;
+            text-decoration:none;
+            margin-bottom:10px;
+            font-size:14px;
+            transition:var(--transition);
+        }
+        .footer-col a:hover { color:var(--amber); }
+        .copyright {
+            text-align:center;
+            color:#8E8B85;
+            font-size:13px;
+            padding-top:20px;
+            border-top:1px solid rgba(255,255,255,0.12);
+        }
+        @media(max-width:768px) {
+            .pros-cons, .pick-grid { grid-template-columns:1fr; }
+            .footer-grid { grid-template-columns:1fr 1fr; }
+            .article-wrap h1 { font-size:28px; }
+        }
+        @media(max-width:600px) {
+            .footer-grid { grid-template-columns:1fr; }
+            .nav-links { display:none; }
+            .price-table { font-size:14px; }
+            .price-table th, .price-table td { padding:10px 10px; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Top<span>Pick</span> Reviews</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">Buying Guides</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published: May 29, 2026 | Category: Beauty</div>
+    <h1>KEVIN.MURPHY Australia: Build a Routine That Fits Your Hair</h1>
+
+    <div class="article-body">
+        <p>Most haircare ranges are organised by product type — shampoo here, conditioner there — and that is why so many people buy the wrong one. KEVIN.MURPHY organises its range by benefit instead: <strong>HYDRATE, VOLUME, SMOOTH, THICKENING, DETOX, REPAIR, STYLE/CONTROL</strong> and <strong>EVERLASTING.COLOUR</strong>. Shop the benefit, not the bottle, and the routine assembles itself.</p>
+        <h2>Read the naming before you read the price</h2>
+        <p>The names are literal once you know the pattern. A wash cleanses, a rinse conditions, and the benefit prefix does the describing: <strong>HYDRATE-ME.WASH</strong> for dry hair, <strong>SMOOTH.AGAIN</strong> for frizz, <strong>MAXI.WASH</strong> for detox, <strong>UN.TANGLED</strong> for knot-prone lengths, <strong>YOUNG.AGAIN</strong> for ageing or thinning hair, <strong>GIMME.GLOSS</strong> for shine. Products from the same benefit family are designed to sit together, which is why mixing three families at once is the most common way to end up with hair that feels either stripped or weighed down.</p>
+        <p>On the Australian site, single products sit roughly between <strong>$35 and $53</strong>. That range is narrow enough that the decision is never really about money — it is about which benefit you actually have. A $37 wash for the wrong hair type is worse value than a $53 one that solves the problem.</p>
+        <h2>Start with one wash, one rinse, one treatment</h2>
+        <p>Three products are enough to run a full routine: a wash, a rinse from the same benefit family, and one leave-in or treatment. Do not buy four washes at once. Use the trio for a fortnight and you will know whether the family is right, because the difference between HYDRATE and VOLUME shows up in how the hair dries, not in how the bottle looks.</p>
+        <table class="price-table">
+            <thead><tr><th>Benefit</th><th>Hair it suits</th><th>Where to start</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>HYDRATE</td><td>Dry or coarse hair</td><td>HYDRATE-ME.WASH</td></tr>
+            <tr>
+            <td>VOLUME</td><td>Fine, flat hair</td><td>The volume wash and rinse</td></tr>
+            <tr>
+            <td>SMOOTH</td><td>Frizz and humidity</td><td>SMOOTH.AGAIN wash and rinse</td></tr>
+            <tr>
+            <td>THICKENING</td><td>Thin-feeling lengths</td><td>The thickening range</td></tr>
+            <tr>
+            <td>DETOX</td><td>Build-up and heavy roots</td><td>MAXI.WASH</td></tr>
+            <tr>
+            <td>REPAIR</td><td>Heat, colour or bleach damage</td><td>FLAWLESS, then a repair wash</td></tr>
+            <tr>
+            <td>EVERLASTING.COLOUR</td><td>Coloured hair</td><td>Colour-safe wash and rinse</td></tr>
+            <tr>
+            <td>STYLE/CONTROL</td><td>Hold and finishing</td><td>The styling range</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=78b50CyIYRMbFE2xY0Yc9_aOjSXlEJlrREKoxhz9HyQQU3Kttnt0AcRlyEiscz9tGugV8BpplYW9Q_ajJlDvF55ToOjueV_azbFgIIYLw_c_c&new=https%3A%2F%2Fkevinmurphy.com.au%2F" target="_blank" rel="sponsored nofollow noopener">Shop Kevinmurphy</a>.</p>
+        <h2>FLAWLESS is the one product to look at this season</h2>
+        <p><strong>FLAWLESS, 200 ml at $51</strong>, is the new arrival that carries the most weight: a six-in-one bond-building styling lotion, tagged repairing and restoring, and pitched as the shortcut for hair that has to survive a bad day. Six benefits in one bottle is the kind of claim that usually means three, so treat it as a leave-in that also builds bonds rather than as a replacement for your wash and rinse. If your hair is fine, start with a small amount on the mid-lengths and ends only.</p>
+        <p>It helps to know what the brand is actually claiming. KEVIN.MURPHY describes its products as built on the same philosophy as skincare: weightlessly designed, made to deliver performance, strength and longevity, and intended to let you recreate salon and runway looks at home. Read that as a warning about quantity rather than a promise about results — these are formulas that reward using less than you think, which is also why a 200 ml styling product lasts longer than the price suggests.</p>
+        <h2>Holiday sets, and what the tote is worth</h2>
+        <p>The seasonal message here is <em>holiday sets, good hair, good value</em>, and the offer is concrete: buy any holiday set and you get a free KEVIN.MURPHY tote. That makes the sets the rational way to try a benefit family for the first time, because you are getting two or three products at a set price rather than paying for bottles individually. Buy a set for yourself before you buy one as a gift — a set you have used is a far better present recommendation than one you have only read about.</p>
+        <p>That tote is also the reason to buy your sets in one order rather than spreading them across the month. The threshold is per qualifying set, so bundling your gifting into a single checkout is simpler than three separate ones.</p>
+        <h2>Travel sizes, bundles and the quiz</h2>
+        <p>If you are unsure between two families, the <strong>travel sizes</strong> are the cheapest way to test both before committing. <strong>Build Your Own Bundle</strong> is the better route once you know your wash and rinse, because you can pair the full sizes you will use with the travel sizes you want to try. And the <strong>product matchmaker quiz</strong> is genuinely worth two minutes if you are torn: it asks about your hair rather than your preferences, which is the right question.</p>
+        <ul>
+            <li><strong>One family at a time:</strong> a wash and rinse from the same benefit beat a mixed shelf.</li>
+            <li><strong>Test with travel sizes</strong> before buying full size in an unfamiliar family.</li>
+            <li><strong>FLAWLESS is a leave-in</strong>, not a replacement for wash and rinse.</li>
+            <li><strong>Holiday sets</strong> are the best value entry point, and they include the tote.</li>
+            <li><strong>Bundle what you repeat</strong> — buy your known wash and rinse together, not as an experiment.</li>
+            <li><strong>Check the benefit list twice</strong> if your hair is both dry and fine; pick the dominant problem.</li>
+        </ul>
+        <blockquote><p>Buy for the hair you have on a normal Tuesday, not the hair you had in a photograph from three years ago.</p></blockquote>
+        <h2>The parts of the brand that are not products</h2>
+        <p>Two sections deserve a look before you spend. <strong>Explore by Benefit</strong> is the fastest way to find your family without reading forty product pages, and <strong>The Choices We Make</strong> sets out the brand's sustainability position — useful if packaging or formulation ethics are part of why you are buying. The blog is also unusually practical: pieces on layering products, air-drying without frizz, heat protection and overnight care answer questions the product pages do not.</p>
+        <h2>What to skip</h2>
+        <p>Skip the second wash in a family you have not tested. Skip buying a holiday set purely for the tote, because the tote is not the product. Skip styling products until your wash and rinse are right — hold applied to hair that is already dry or already weighed down only makes the problem more visible.</p>
+        <div class="buy-block">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=78b50CyIYRMbFE2xY0Yc9_aOjSXlEJlrREKoxhz9HyQQU3Kttnt0AcRlyEiscz9tGugV8BpplYW9Q_ajJlDvF55ToOjueV_azbFgIIYLw_c_c&new=https%3A%2F%2Fkevinmurphy.com.au%2F" target="_blank" rel="sponsored nofollow noopener">Shop KEVIN.MURPHY</a></p>
+        </div>
+        <p>Pick one benefit, buy the wash and rinse, add FLAWLESS if your ends need help, and let a holiday set or a travel size handle the experimenting. That is a routine rather than a collection, and it is the difference between good hair on a good day and good hair most days.</p>
+        <p style="font-size:13px;color:#888;">Kevinmurphy 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=78b50CyIYRMbFE2xY0Yc9_aOjSXlEJlrREKoxhz9HyQQU3Kttnt0AcRlyEiscz9tGugV8BpplYW9Q_ajJlDvF55ToOjueV_azbFgIIYLw_c_c&new=https%3A%2F%2Fkevinmurphy.com.au%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>TopPick Reviews</h4>
+                <p>Independent review &amp; buying guide site covering fashion, home, pets, travel and everything in between. Honest verdicts, real experience.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Fashion &amp; Apparel</a>
+                <a href="#">Home &amp; Living</a>
+                <a href="#">Pets &amp; Pet Care</a>
+                <a href="#">Travel &amp; Flights</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 TopPick Reviews. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kobo 五款電子書閱讀器怎麼挑：價格階梯、彩色螢幕溢價與每日特價的實際算法與順序 | TopPick Reviews</title>
+    <meta name="description" content="Kobo 五款閱讀器從 $159.99 到 $269.99，最便宜的那台並不是最小的一台。這篇先把價格讀成功能階梯，算清楚彩色螢幕多付的 100 美元值不值得，再用每日特價、每月書單與預購榜的實際數字排出設備與書的購買順序，最後列出三件可以跳過的事。">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#262A2E;
+            --ink-soft:#4A5058;
+            --cream:#FAF7F2;
+            --cream-deep:#F1EBE1;
+            --terracotta:#C4552D;
+            --amber:#E8A33D;
+            --sage:#6F8F6C;
+            --white:#FFFFFF;
+            --muted:#8A8F96;
+            --line:#E6DED0;
+            --shadow:0 8px 24px rgba(38,42,46,0.10);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'Inter',sans-serif; background:var(--cream); color:var(--ink-soft); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Manrope',sans-serif; color:var(--ink); font-weight:700; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+        header {
+            position:sticky;
+            top:0;
+            z-index:999;
+            background:rgba(255,255,255,0.92);
+            backdrop-filter:blur(10px);
+            border-bottom:1px solid var(--line);
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:72px; }
+        .logo { font-family:'Manrope',sans-serif; font-size:23px; font-weight:700; color:var(--ink); text-decoration:none; letter-spacing:-0.5px; }
+        .logo span { color:var(--terracotta); }
+        .nav-links a { color:var(--ink-soft); text-decoration:none; margin-left:32px; font-size:15px; transition:var(--transition); }
+        .nav-links a:hover { color:var(--terracotta); }
+        .article-wrap { max-width:800px; margin:60px auto; }
+        .post-meta { color:var(--terracotta); font-size:14px; font-weight:600; margin-bottom:20px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:30px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:25px; margin:44px 0 16px; }
+        .article-body h3 { font-size:19px; margin:30px 0 12px; color:var(--ink-soft); }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--ink); }
+        .article-body a:not(.btn-dark) { color:var(--terracotta); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-dark):hover { color:var(--amber); text-decoration:underline; }
+        .tip-box {
+            background:rgba(111,143,108,0.08);
+            border-left:3px solid var(--sage);
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .tip-box strong { color:var(--sage); }
+        .warn-box {
+            background:rgba(208,90,90,0.06);
+            border-left:3px solid #D05A5A;
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .warn-box strong { color:#D05A5A; }
+        .price-table {
+            width:100%;
+            border-collapse:collapse;
+            margin:26px 0 30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:12px;
+            overflow:hidden;
+            font-size:15px;
+        }
+        .price-table th { background:var(--ink); color:#fff; text-align:left; padding:13px 16px; font-family:'Manrope',sans-serif; font-size:14px; letter-spacing:0.3px; }
+        .price-table td { padding:12px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        .price-table tr:last-child td { border-bottom:none; }
+        .price-table td:first-child { color:var(--ink); font-weight:600; }
+        .price-table td:nth-child(2) { color:var(--terracotta); font-weight:600; }
+        .pick-grid {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:30px 0 40px;
+        }
+        .pick-card {
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+            padding:24px 24px 22px;
+            transition:var(--transition);
+        }
+        .pick-card:hover { border-color:var(--terracotta); box-shadow:var(--shadow); }
+        .pick-card .pick-tag {
+            display:inline-block;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:0.6px;
+            text-transform:uppercase;
+            color:var(--sage);
+            background:rgba(111,143,108,0.10);
+            padding:4px 10px;
+            border-radius:20px;
+            margin-bottom:12px;
+        }
+        .pick-card h3 { margin:0 0 8px; font-size:18px; }
+        .pick-card .pick-price { color:var(--terracotta); font-weight:700; font-family:'Manrope',sans-serif; margin-bottom:10px; }
+        .pick-card p { font-size:15px; margin-bottom:0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:30px;
+            margin:40px 0;
+            padding:30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+        }
+        .pros h3 { color:var(--sage); margin-bottom:15px; }
+        .cons h3 { color:#D05A5A; margin-bottom:15px; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; }
+        .buy-block {
+            text-align:center;
+            padding:40px;
+            background:linear-gradient(135deg, var(--ink), #3A4048);
+            border-radius:14px;
+            margin:50px 0;
+            box-shadow:var(--shadow);
+        }
+        .buy-block h3 { color:#fff; margin-bottom:14px; font-size:24px; }
+        .buy-block p { color:#C9C5BE; margin-bottom:24px; }
+        .btn-dark {
+            display:inline-block;
+            padding:15px 40px;
+            background:var(--terracotta);
+            color:#fff;
+            text-decoration:none;
+            font-weight:600;
+            border-radius:30px;
+            transition:var(--transition);
+        }
+        .btn-dark:hover { background:var(--amber); transform:translateY(-3px); box-shadow:var(--shadow); }
+        .related-posts { margin-top:70px; }
+        .related-posts h2 { text-align:center; margin-bottom:30px; }
+        .related-posts a { color:var(--terracotta); text-decoration:none; }
+        .related-posts a:hover { color:var(--ink); }
+        footer {
+            background:var(--ink);
+            padding:60px 0 30px;
+            margin-top:80px;
+        }
+        .footer-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:40px;
+            margin-bottom:50px;
+        }
+        .footer-col h4 { color:#fff; margin-bottom:20px; font-size:18px; }
+        .footer-col p { color:#B6B3AC; font-size:14px; }
+        .footer-col a {
+            display:block;
+            color:#B6B3AC;
+            text-decoration:none;
+            margin-bottom:10px;
+            font-size:14px;
+            transition:var(--transition);
+        }
+        .footer-col a:hover { color:var(--amber); }
+        .copyright {
+            text-align:center;
+            color:#8E8B85;
+            font-size:13px;
+            padding-top:20px;
+            border-top:1px solid rgba(255,255,255,0.12);
+        }
+        @media(max-width:768px) {
+            .pros-cons, .pick-grid { grid-template-columns:1fr; }
+            .footer-grid { grid-template-columns:1fr 1fr; }
+            .article-wrap h1 { font-size:28px; }
+        }
+        @media(max-width:600px) {
+            .footer-grid { grid-template-columns:1fr; }
+            .nav-links { display:none; }
+            .price-table { font-size:14px; }
+            .price-table th, .price-table td { padding:10px 10px; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Top<span>Pick</span> Reviews</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">Buying Guides</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published: November 1, 2026 | Category: Books</div>
+    <h1>Kobo 五款電子書閱讀器怎麼挑：價格階梯、彩色螢幕溢價與每日特價的實際算法與順序</h1>
+
+    <div class="article-body">
+        <p>Kobo 把五款電子書閱讀器擺在 $159.99 到 $269.99 之間，但這條價格線不是按螢幕尺寸排下來的。最便宜的 Kobo Sage 是 $159.99，比它貴 20 美元的 Kobo Clara BW 是 $179.99；兩款彩色機 Kobo Libra Colour 與 Kobo Clara Colour 同為 $259.99；Kobo Elipsa 2E 以 $269.99 收在最高處。先把這五個數字讀成<strong>功能階梯</strong>而不是尺寸階梯，選購就會簡單得多。</p>
+        <h2>五款機器，按價格排成一列</h2>
+        <table class="price-table">
+            <thead><tr><th>機型</th><th>價格</th><th>在階梯上的位置</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Kobo Sage</td><td>$159.99</td><td>最便宜的入口，卻不是最小的一台</td></tr>
+            <tr>
+            <td>Kobo Clara BW</td><td>$179.99</td><td>黑白螢幕，價格反而壓在 Sage 之上</td></tr>
+            <tr>
+            <td>Kobo Libra Colour</td><td>$259.99</td><td>彩色溢價的第一種機身</td></tr>
+            <tr>
+            <td>Kobo Clara Colour</td><td>$259.99</td><td>同一個彩色溢價，另一種機身</td></tr>
+            <tr>
+            <td>Kobo Elipsa 2E</td><td>$269.99</td><td>階梯頂端，也是最大的一步</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=3c0cZH37w7iZueUmOu9WSXk5qLMFp2YKDD_a6eOr8AkhLNPvveM5lfxkAjcvlS6wT_b_b_bcuqcvJzW3ZKq5_azMp_b8cvFHPicLRxjCScTQ_c_c&new=https%3A%2F%2Fkobo.com" target="_blank" rel="sponsored nofollow noopener">Shop Kobo</a>.</p>
+        <h2>折角才是整條價格線的重點</h2>
+        <p>貴的排在便宜的上面很正常；便宜的排在「名字聽起來更小、更基本」的機型下面，才是需要解釋的地方。Clara BW 的價格高於 Sage，所以拉開這兩台的並不是年份、尺寸，也不是黑白螢幕本身。下單前把兩個產品頁並排開著，找出那 20 美元究竟買到什麼，它一定寫在規格表裡，只是價格標籤不會主動告訴你。憑印象選機的人，最後通常買到不對的那一台。</p>
+        <h2>兩台同為 $259.99，比的是機身不是規格</h2>
+        <p>Libra Colour 與 Clara Colour 完全同價，這代表這個比較不是預算問題，而是手持方式的問題。同價的兩件商品，唯一誠實的參考是規格表；彩色螢幕在這裡沒有鑑別力，因為兩台都有。先問自己是要單手托著讀，還是要能立在桌上讀，再去對照頁面上的尺寸與按鍵配置。同價位的差異通常發生在物理層面，而不是技術層面。</p>
+        <h2>彩色多付的 100 美元買到什麼</h2>
+        <p>兩款彩色機比最便宜的 Sage 貴 100 美元，而這 100 美元只在特定內容上回本：漫畫、圖文書、食譜，以及會用螢光筆標註的筆記。讀純文字小說時，彩色螢幕不會讓字更好讀。如果你的閱讀有九成是文字，真正值得比較的其實是 $159.99 的 Sage 與 $179.99 的 Clara BW，彩色那一階的錢會一直躺在那裡，直到你買下第一本圖文書為止。</p>
+        <h2>每日特價怎麼算才不算白花</h2>
+        <p>書櫃的折扣比機器本身更值得研究。Daily eBook Deal 把舊價與新價並排顯示，目前的降幅大致落在 $2.99 與 $1.99 這兩個價位：$5.99、$21.99、$16.99、$13.99、$12.99 與 $10.99 的書都出現 $2.99 的價格，另有兩本降到 $1.99（一本原價 $12.99，一本原價 $10.99）。Best eBooks of the Month 約 $11.99，New &amp; Hot Audiobooks 約 $12.39，另有一區把有聲書壓在 $12.99 以下。連續三年，用特價買書與用定價買書的差額，會比最貴與最便宜閱讀器之間的差額更大。</p>
+        <h2>榜單、預購與得獎專區才是編輯判斷</h2>
+        <p>每日特價是促銷版位，不是推薦：書會輪替，舊價印在新價旁邊，折扣本身就是那個版位存在的理由。它適合用來買你本來就想買的書，不適合用來發現新書。真正放進編輯判斷的是那幾個書櫃——Best of the Month、Popular eBook pre-orders、The 2026 Booker Prize Winner，以及 Native American Heritage Month 這類主題選書。預購清單是採購團隊對未來半年的下注，得獎專區則是已經兌現的下注，兩者都比倒數計時值得花時間。</p>
+        <h2>先決定書從哪裡買，再決定買哪一台</h2>
+        <p>有一條順序能省下最多錢：先確認你的書要從哪個書庫買，再挑硬體。閱讀器好不好用，取決於它背後的書庫，而鎖定發生在帳號，不在機器。如果你已經在手機上用 Kobo 的 App 讀書，換硬體只是把同一個書庫搬到更大的螢幕；如果是全新開始，先買讀起來最舒服的那台入門機，把差額留給前十本書，那筆錢的報酬率高得多。</p>
+        <h2>該跳過的四件事</h2>
+        <ul>
+            <li>躺在床上單手讀的人可以跳過 Elipsa 2E，它是最貴的答案，但回答的不一定是你問的問題。</li>
+            <li>只讀文字的人可以跳過兩台彩色機，彩色溢價 100 美元，而文字不需要它。</li>
+            <li>第一張訂單不要加配件，保護套與翻頁鍵留到你確定自己怎麼拿機器之後再說。</li>
+            <li>預購書櫃留到第二個月再打開，那時你已經知道自己一個月讀幾本。</li>
+        </ul>
+        <blockquote><p>閱讀器是便宜的那一半，書庫才是你沒注意到已經訂閱下去的那一半。</p></blockquote>
+        <h2>一台合理的入門組合</h2>
+        <p>實際做法是這樣：先鎖定 $159.99 的 Sage 或 $179.99 的 Clara BW，除非你明確知道自己需要彩色或筆記功能；把彩色那一階省下的 100 美元換成十本特價書；配件留到第二張訂單，等你確定自己需不需要保護套與實體按鍵。Exclusively from Kobo 與主題選書可以當成第二個月的探索區，那時你抓得準自己的閱讀速度，也才知道哪些折扣是真的為你而設。</p>
+        <div class="buy-block">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=3c0cZH37w7iZueUmOu9WSXk5qLMFp2YKDD_a6eOr8AkhLNPvveM5lfxkAjcvlS6wT_b_b_bcuqcvJzW3ZKq5_azMp_b8cvFHPicLRxjCScTQ_c_c&new=https%3A%2F%2Fkobo.com" target="_blank" rel="sponsored nofollow noopener">前往選購</a></p>
+        </div>
+        <p>以上機型價格與書價皆為撰寫當下頁面所示；閱讀器定價與每日特價變動頻繁，下單前請以商品頁的最新標示為準。</p>
+        <p style="font-size:13px;color:#888;">Kobo 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=3c0cZH37w7iZueUmOu9WSXk5qLMFp2YKDD_a6eOr8AkhLNPvveM5lfxkAjcvlS6wT_b_b_bcuqcvJzW3ZKq5_azMp_b8cvFHPicLRxjCScTQ_c_c&new=https%3A%2F%2Fkobo.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>TopPick Reviews</h4>
+                <p>Independent review &amp; buying guide site covering fashion, home, pets, travel and everything in between. Honest verdicts, real experience.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Fashion &amp; Apparel</a>
+                <a href="#">Home &amp; Living</a>
+                <a href="#">Pets &amp; Pet Care</a>
+                <a href="#">Travel &amp; Flights</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 TopPick Reviews. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+</body>
+</html>

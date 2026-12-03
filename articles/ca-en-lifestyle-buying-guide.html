@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caudalie Canada: Choose the Shelf, Then the $140 Code | TopPick Reviews</title>
+    <meta name="description" content="Two holiday codes, ten dollars apart, decide how a Caudalie order is built. Route by concern first, then land on the right threshold without padding.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#262A2E;
+            --ink-soft:#4A5058;
+            --cream:#FAF7F2;
+            --cream-deep:#F1EBE1;
+            --terracotta:#C4552D;
+            --amber:#E8A33D;
+            --sage:#6F8F6C;
+            --white:#FFFFFF;
+            --muted:#8A8F96;
+            --line:#E6DED0;
+            --shadow:0 8px 24px rgba(38,42,46,0.10);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'Inter',sans-serif; background:var(--cream); color:var(--ink-soft); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Manrope',sans-serif; color:var(--ink); font-weight:700; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+        header {
+            position:sticky;
+            top:0;
+            z-index:999;
+            background:rgba(255,255,255,0.92);
+            backdrop-filter:blur(10px);
+            border-bottom:1px solid var(--line);
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:72px; }
+        .logo { font-family:'Manrope',sans-serif; font-size:23px; font-weight:700; color:var(--ink); text-decoration:none; letter-spacing:-0.5px; }
+        .logo span { color:var(--terracotta); }
+        .nav-links a { color:var(--ink-soft); text-decoration:none; margin-left:32px; font-size:15px; transition:var(--transition); }
+        .nav-links a:hover { color:var(--terracotta); }
+        .article-wrap { max-width:800px; margin:60px auto; }
+        .post-meta { color:var(--terracotta); font-size:14px; font-weight:600; margin-bottom:20px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:30px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:25px; margin:44px 0 16px; }
+        .article-body h3 { font-size:19px; margin:30px 0 12px; color:var(--ink-soft); }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--ink); }
+        .article-body a:not(.btn-dark) { color:var(--terracotta); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-dark):hover { color:var(--amber); text-decoration:underline; }
+        .tip-box {
+            background:rgba(111,143,108,0.08);
+            border-left:3px solid var(--sage);
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .tip-box strong { color:var(--sage); }
+        .warn-box {
+            background:rgba(208,90,90,0.06);
+            border-left:3px solid #D05A5A;
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .warn-box strong { color:#D05A5A; }
+        .price-table {
+            width:100%;
+            border-collapse:collapse;
+            margin:26px 0 30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:12px;
+            overflow:hidden;
+            font-size:15px;
+        }
+        .price-table th { background:var(--ink); color:#fff; text-align:left; padding:13px 16px; font-family:'Manrope',sans-serif; font-size:14px; letter-spacing:0.3px; }
+        .price-table td { padding:12px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        .price-table tr:last-child td { border-bottom:none; }
+        .price-table td:first-child { color:var(--ink); font-weight:600; }
+        .price-table td:nth-child(2) { color:var(--terracotta); font-weight:600; }
+        .pick-grid {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:30px 0 40px;
+        }
+        .pick-card {
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+            padding:24px 24px 22px;
+            transition:var(--transition);
+        }
+        .pick-card:hover { border-color:var(--terracotta); box-shadow:var(--shadow); }
+        .pick-card .pick-tag {
+            display:inline-block;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:0.6px;
+            text-transform:uppercase;
+            color:var(--sage);
+            background:rgba(111,143,108,0.10);
+            padding:4px 10px;
+            border-radius:20px;
+            margin-bottom:12px;
+        }
+        .pick-card h3 { margin:0 0 8px; font-size:18px; }
+        .pick-card .pick-price { color:var(--terracotta); font-weight:700; font-family:'Manrope',sans-serif; margin-bottom:10px; }
+        .pick-card p { font-size:15px; margin-bottom:0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:30px;
+            margin:40px 0;
+            padding:30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+        }
+        .pros h3 { color:var(--sage); margin-bottom:15px; }
+        .cons h3 { color:#D05A5A; margin-bottom:15px; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; }
+        .buy-block {
+            text-align:center;
+            padding:40px;
+            background:linear-gradient(135deg, var(--ink), #3A4048);
+            border-radius:14px;
+            margin:50px 0;
+            box-shadow:var(--shadow);
+        }
+        .buy-block h3 { color:#fff; margin-bottom:14px; font-size:24px; }
+        .buy-block p { color:#C9C5BE; margin-bottom:24px; }
+        .btn-dark {
+            display:inline-block;
+            padding:15px 40px;
+            background:var(--terracotta);
+            color:#fff;
+            text-decoration:none;
+            font-weight:600;
+            border-radius:30px;
+            transition:var(--transition);
+        }
+        .btn-dark:hover { background:var(--amber); transform:translateY(-3px); box-shadow:var(--shadow); }
+        .related-posts { margin-top:70px; }
+        .related-posts h2 { text-align:center; margin-bottom:30px; }
+        .related-posts a { color:var(--terracotta); text-decoration:none; }
+        .related-posts a:hover { color:var(--ink); }
+        footer {
+            background:var(--ink);
+            padding:60px 0 30px;
+            margin-top:80px;
+        }
+        .footer-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:40px;
+            margin-bottom:50px;
+        }
+        .footer-col h4 { color:#fff; margin-bottom:20px; font-size:18px; }
+        .footer-col p { color:#B6B3AC; font-size:14px; }
+        .footer-col a {
+            display:block;
+            color:#B6B3AC;
+            text-decoration:none;
+            margin-bottom:10px;
+            font-size:14px;
+            transition:var(--transition);
+        }
+        .footer-col a:hover { color:var(--amber); }
+        .copyright {
+            text-align:center;
+            color:#8E8B85;
+            font-size:13px;
+            padding-top:20px;
+            border-top:1px solid rgba(255,255,255,0.12);
+        }
+        @media(max-width:768px) {
+            .pros-cons, .pick-grid { grid-template-columns:1fr; }
+            .footer-grid { grid-template-columns:1fr 1fr; }
+            .article-wrap h1 { font-size:28px; }
+        }
+        @media(max-width:600px) {
+            .footer-grid { grid-template-columns:1fr; }
+            .nav-links { display:none; }
+            .price-table { font-size:14px; }
+            .price-table th, .price-table td { padding:10px 10px; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Top<span>Pick</span> Reviews</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">Buying Guides</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published: September 20, 2026 | Category: Lifestyle</div>
+    <h1>Caudalie Canada: Choose the Shelf, Then the $140 Code</h1>
+
+    <div class="article-body">
+        <p>Two codes decide most Caudalie orders this season, and they are ten dollars apart. Spend <strong>$140</strong> with <strong>LIFT</strong> and something extra arrives; spend <strong>$150</strong> with <strong>GIFT</strong> and a different something arrives. That tiny gap is where most carts get built badly, because people pick products first and then hunt for a filler to reach the offer. The better sequence is the reverse: decide which shelf you are shopping — blemish control or firming — and let the shelf decide which code you will clear.</p>
+        <h2>Two Thresholds, Ten Dollars Apart</h2>
+        <p>The <strong>LIFT</strong> code is attached to the <strong>Firming and Lifting Trio</strong> and applies from <strong>$140</strong>, with a mini Resveratrol trio mentioned alongside it at the same threshold. The <strong>GIFT</strong> code opens at <strong>$150</strong> and brings a <strong>four-piece gift</strong>. Both are holiday offers rather than permanent terms, and the honest reading is that they cover two different sizes of order: LIFT is the two-product basket, GIFT is the three-product basket. Choose which of those your routine actually is before you choose a code.</p>
+        <h2>The Blemish Shelf Is Two Products, Not Five</h2>
+        <p>The acne side of the store is unusually compact. There is an <strong>Acne-Prone Skin Essentials</strong> set at <strong>$84</strong> and an <strong>Acne Serum to Treat and Prevent Blemishes</strong> at <strong>$66.00</strong>, and those two together are the whole routine. That is a deliberate advantage: sets exist to remove the guesswork about which cleanser, which treatment and which moisturiser belong together, and buying the set plus the serum is cheaper than assembling the same thing from singles. If blemish control is the concern, you already know your basket, and it lands under the first threshold.</p>
+        <h2>The Firming Shelf Is Where the Offers Live</h2>
+        <p>The firming side is where the holiday push sits: a <strong>New Resveratrol-Lift Serum</strong>, the <strong>Firming and Lifting Trio</strong>, and the mini trio that comes with the LIFT code. This is the shelf that reaches <strong>$140</strong> without effort and <strong>$150</strong> with a small addition, which is exactly why the codes are priced where they are. If your concern is firmness rather than breakouts, you are the customer these two offers were written for — and the question becomes whether the fourth piece in the GIFT set is worth the extra ten dollars.</p>
+        <table class="price-table">
+            <thead><tr><th>Concern</th><th>What to buy</th><th>Price</th><th>Which threshold</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Blemishes</td><td>Acne-Prone Skin Essentials set</td><td>$84</td><td>Under $140 — no code</td></tr>
+            <tr>
+            <td>Blemishes</td><td>Acne Serum to Treat and Prevent Blemishes</td><td>$66.00</td><td>Pairs with the set</td></tr>
+            <tr>
+            <td>Blemishes</td><td>Set plus serum</td><td>$150</td><td>Clears GIFT exactly</td></tr>
+            <tr>
+            <td>Firmness</td><td>New Resveratrol-Lift Serum</td><td>listed on site</td><td>Needs one more item for $140</td></tr>
+            <tr>
+            <td>Firmness</td><td>Firming and Lifting Trio</td><td>listed on site</td><td>LIFT at $140</td></tr>
+            <tr>
+            <td>Either</td><td>A second full-size product</td><td>$140 tier</td><td>LIFT unlocks</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=35f2vwu_b33RaQoefk604ElIDh5j1sQq9c2J9JChxYf1jAwjXQeINwKVhsTKRVYMI3fBVPKzTlrAOzCwguBWZAOrO_a7rgmR8pz7mAyQ_c_c&new=https%3A%2F%2Fca-en.caudalie.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Ca En</a>.</p>
+        <h2>Use Skin Analysis Before the Basket</h2>
+        <p>The store runs a <strong>Skin Analysis</strong> entry point, and it is the one piece of the site worth using before you shop rather than after. The reason is that both shelves are small and both are aimed at a specific concern, so the only real mistake available is buying the wrong shelf — a firming routine for someone whose actual problem is breakouts, or the reverse. Answer the analysis honestly, note which shelf it points at, and then disregard the rest of the navigation. The catalogue is not large enough to need browsing.</p>
+        <h2>How to Land on $150 Without Padding</h2>
+        <p>If you want the four-piece gift and your basket sits at <strong>$140</strong>, the wrong move is a cheap extra you will never open. The right move is to upgrade a product you were already buying to its larger size, or to add the second product your routine is missing. The acne shelf makes this easy: the set at <strong>$84</strong> plus the serum at <strong>$66.00</strong> is <strong>$150</strong> on the nose, which clears GIFT without a single filler item. That is the cleanest route to the better offer in the whole store.</p>
+        <h2>Read Brand Values as a Filter</h2>
+        <p>The <strong>Brand Values</strong> block is a filter, not a sales pitch. Read it to decide what you will not buy — the ingredient positions, the formulation claims, the things the brand says it leaves out — and then hold the products on your shelf against it. If the values match what you already wanted, they confirm the purchase; if they do not, they have saved you a routine. What they should not do is add a product to the basket, because a value statement is not a skincare concern.</p>
+        <h2>The Order for a Holiday Routine</h2>
+        <ul>
+            <li>Start with Skin Analysis and write down the shelf it points at before looking at offers.</li>
+            <li>On the blemish shelf, take the $84 set and add the $66.00 serum to reach $150 exactly.</li>
+            <li>On the firming shelf, build to $140 for LIFT and only stretch to $150 if the fourth GIFT piece is genuinely useful.</li>
+            <li>Upgrade a size rather than adding a filler when you are short of a threshold.</li>
+            <li>Treat both codes — LIFT at $140 and GIFT at $150 — as holiday terms, and check they still apply at checkout.</li>
+            <li>Skip the Instagram feed as a shopping tool and use the product pages for what is actually in each formula.</li>
+        </ul>
+        <h2>What to Skip in the Holiday Edit</h2>
+        <p>The seasonal block pushes sets and minis, and two of those are easy to over-buy. Minis are a good way to test a firming serum and a bad way to build a routine, because the cost per millilitre is the worst in the store. And a gift set bought for the packaging is a set whose contents you have not chosen. If the gift is for someone else, buy on their concern — blemish or firming — and let the offer be a bonus rather than the reason.</p>
+        <blockquote><p>Pick the shelf, not the code. A basket built to reach a threshold is a basket you did not need.</p></blockquote>
+        <h2>The Short Version</h2>
+        <p>Route by concern with Skin Analysis, then shop one small shelf. Blemish control is the set at <strong>$84</strong> plus the serum at <strong>$66.00</strong>, which lands on <strong>$150</strong> and the four-piece GIFT offer. Firming is the Resveratrol-Lift serum and the trio, which reaches <strong>$140</strong> and LIFT. Both are holiday terms: confirm them in the cart before you pay.</p>
+        <div class="buy-block">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=35f2vwu_b33RaQoefk604ElIDh5j1sQq9c2J9JChxYf1jAwjXQeINwKVhsTKRVYMI3fBVPKzTlrAOzCwguBWZAOrO_a7rgmR8pz7mAyQ_c_c&new=https%3A%2F%2Fca-en.caudalie.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Caudalie</a></p>
+        </div>
+        <p>Prices, set contents and the LIFT and GIFT threshold terms were read from the Canadian Caudalie store at the time of writing. Holiday offers and product availability change, so check the code and the cart total before ordering.</p>
+        <p style="font-size:13px;color:#888;">Ca En 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=35f2vwu_b33RaQoefk604ElIDh5j1sQq9c2J9JChxYf1jAwjXQeINwKVhsTKRVYMI3fBVPKzTlrAOzCwguBWZAOrO_a7rgmR8pz7mAyQ_c_c&new=https%3A%2F%2Fca-en.caudalie.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>TopPick Reviews</h4>
+                <p>Independent review &amp; buying guide site covering fashion, home, pets, travel and everything in between. Honest verdicts, real experience.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Fashion &amp; Apparel</a>
+                <a href="#">Home &amp; Living</a>
+                <a href="#">Pets &amp; Pet Care</a>
+                <a href="#">Travel &amp; Flights</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 TopPick Reviews. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+</body>
+</html>

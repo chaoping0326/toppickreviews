@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jack Rogers: Which Pair Clears the $149 Line | TopPick Reviews</title>
+    <meta name="description" content="Jack Rogers sandals start at $58 and the free-shipping line sits at $149. Here is how to build a first order around the shoe you will actually wear.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#262A2E;
+            --ink-soft:#4A5058;
+            --cream:#FAF7F2;
+            --cream-deep:#F1EBE1;
+            --terracotta:#C4552D;
+            --amber:#E8A33D;
+            --sage:#6F8F6C;
+            --white:#FFFFFF;
+            --muted:#8A8F96;
+            --line:#E6DED0;
+            --shadow:0 8px 24px rgba(38,42,46,0.10);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'Inter',sans-serif; background:var(--cream); color:var(--ink-soft); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Manrope',sans-serif; color:var(--ink); font-weight:700; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+        header {
+            position:sticky;
+            top:0;
+            z-index:999;
+            background:rgba(255,255,255,0.92);
+            backdrop-filter:blur(10px);
+            border-bottom:1px solid var(--line);
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:72px; }
+        .logo { font-family:'Manrope',sans-serif; font-size:23px; font-weight:700; color:var(--ink); text-decoration:none; letter-spacing:-0.5px; }
+        .logo span { color:var(--terracotta); }
+        .nav-links a { color:var(--ink-soft); text-decoration:none; margin-left:32px; font-size:15px; transition:var(--transition); }
+        .nav-links a:hover { color:var(--terracotta); }
+        .article-wrap { max-width:800px; margin:60px auto; }
+        .post-meta { color:var(--terracotta); font-size:14px; font-weight:600; margin-bottom:20px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:30px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:25px; margin:44px 0 16px; }
+        .article-body h3 { font-size:19px; margin:30px 0 12px; color:var(--ink-soft); }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--ink); }
+        .article-body a:not(.btn-dark) { color:var(--terracotta); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-dark):hover { color:var(--amber); text-decoration:underline; }
+        .tip-box {
+            background:rgba(111,143,108,0.08);
+            border-left:3px solid var(--sage);
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .tip-box strong { color:var(--sage); }
+        .warn-box {
+            background:rgba(208,90,90,0.06);
+            border-left:3px solid #D05A5A;
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .warn-box strong { color:#D05A5A; }
+        .price-table {
+            width:100%;
+            border-collapse:collapse;
+            margin:26px 0 30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:12px;
+            overflow:hidden;
+            font-size:15px;
+        }
+        .price-table th { background:var(--ink); color:#fff; text-align:left; padding:13px 16px; font-family:'Manrope',sans-serif; font-size:14px; letter-spacing:0.3px; }
+        .price-table td { padding:12px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        .price-table tr:last-child td { border-bottom:none; }
+        .price-table td:first-child { color:var(--ink); font-weight:600; }
+        .price-table td:nth-child(2) { color:var(--terracotta); font-weight:600; }
+        .pick-grid {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:30px 0 40px;
+        }
+        .pick-card {
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+            padding:24px 24px 22px;
+            transition:var(--transition);
+        }
+        .pick-card:hover { border-color:var(--terracotta); box-shadow:var(--shadow); }
+        .pick-card .pick-tag {
+            display:inline-block;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:0.6px;
+            text-transform:uppercase;
+            color:var(--sage);
+            background:rgba(111,143,108,0.10);
+            padding:4px 10px;
+            border-radius:20px;
+            margin-bottom:12px;
+        }
+        .pick-card h3 { margin:0 0 8px; font-size:18px; }
+        .pick-card .pick-price { color:var(--terracotta); font-weight:700; font-family:'Manrope',sans-serif; margin-bottom:10px; }
+        .pick-card p { font-size:15px; margin-bottom:0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:30px;
+            margin:40px 0;
+            padding:30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+        }
+        .pros h3 { color:var(--sage); margin-bottom:15px; }
+        .cons h3 { color:#D05A5A; margin-bottom:15px; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; }
+        .buy-block {
+            text-align:center;
+            padding:40px;
+            background:linear-gradient(135deg, var(--ink), #3A4048);
+            border-radius:14px;
+            margin:50px 0;
+            box-shadow:var(--shadow);
+        }
+        .buy-block h3 { color:#fff; margin-bottom:14px; font-size:24px; }
+        .buy-block p { color:#C9C5BE; margin-bottom:24px; }
+        .btn-dark {
+            display:inline-block;
+            padding:15px 40px;
+            background:var(--terracotta);
+            color:#fff;
+            text-decoration:none;
+            font-weight:600;
+            border-radius:30px;
+            transition:var(--transition);
+        }
+        .btn-dark:hover { background:var(--amber); transform:translateY(-3px); box-shadow:var(--shadow); }
+        .related-posts { margin-top:70px; }
+        .related-posts h2 { text-align:center; margin-bottom:30px; }
+        .related-posts a { color:var(--terracotta); text-decoration:none; }
+        .related-posts a:hover { color:var(--ink); }
+        footer {
+            background:var(--ink);
+            padding:60px 0 30px;
+            margin-top:80px;
+        }
+        .footer-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:40px;
+            margin-bottom:50px;
+        }
+        .footer-col h4 { color:#fff; margin-bottom:20px; font-size:18px; }
+        .footer-col p { color:#B6B3AC; font-size:14px; }
+        .footer-col a {
+            display:block;
+            color:#B6B3AC;
+            text-decoration:none;
+            margin-bottom:10px;
+            font-size:14px;
+            transition:var(--transition);
+        }
+        .footer-col a:hover { color:var(--amber); }
+        .copyright {
+            text-align:center;
+            color:#8E8B85;
+            font-size:13px;
+            padding-top:20px;
+            border-top:1px solid rgba(255,255,255,0.12);
+        }
+        @media(max-width:768px) {
+            .pros-cons, .pick-grid { grid-template-columns:1fr; }
+            .footer-grid { grid-template-columns:1fr 1fr; }
+            .article-wrap h1 { font-size:28px; }
+        }
+        @media(max-width:600px) {
+            .footer-grid { grid-template-columns:1fr; }
+            .nav-links { display:none; }
+            .price-table { font-size:14px; }
+            .price-table th, .price-table td { padding:10px 10px; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Top<span>Pick</span> Reviews</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">Buying Guides</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published: June 24, 2026 | Category: Lifestyle</div>
+    <h1>Jack Rogers: Which Pair Clears the $149 Line</h1>
+
+    <div class="article-body">
+        <p>Two numbers run the Jack Rogers homepage: $58, the price of a waterproof sandal, and $149, the free-shipping threshold. Everything else on the page — the new Capri demi wedge at $168, the boating shoe at $148, the limited-edition Jacks, the gift guide — has to be read against those two numbers, because they decide whether a sensible order is one pair or two. Start with the arithmetic and the styling takes care of itself.</p>
+        <h2>The Four Shoes Worth Knowing</h2>
+        <table class="price-table">
+            <thead><tr><th>Shoe</th><th>Price</th><th>Colourways on the page</th><th>What it is for</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Vintage Capri Demi Wedge</td><td>$168</td><td>Platinum, black, green</td><td>The new shape: a wedge built for a dress, not a beach</td></tr>
+            <tr>
+            <td>Jacks Boating Shoe</td><td>$148</td><td>Pistachio, midnight, biscuit</td><td>The classic: a closed shoe that survives water</td></tr>
+            <tr>
+            <td>Laurin Waterproof Sandal</td><td>$58</td><td>Rose quartz, all white, pale pink</td><td>The everyday sandal, and the cheapest way in</td></tr>
+            <tr>
+            <td>Collins Waterproof Sandal</td><td>$58</td><td>Baby blue</td><td>The same price with a narrower colour choice</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=cf282imAiYhtpo0Eor5_a3Jeyymuv_aWkUtG3gfdZO90QpQ0vl95A9z6_bhmdF0YPbOFyX3GhPzixohN4_bv5wfJnKW3Gh13W2NnUpZbsQ_c_c&new=http%3A%2F%2Fwww.jackrogersusa.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Jackrogersusa</a>.</p>
+        <h2>The $58 Sandal Is the Test Purchase</h2>
+        <p>The Laurin comes in rose quartz, all white and pale pink at $58, which is roughly a third of the Capri wedge and less than half the boating shoe. That makes it the correct first pair for anyone who has not worn the brand: the footbed, the width and the way the sole sits under the arch are all decided at this price point, and they do not change when you move up the range. Buy the Laurin, wear it for a fortnight, and let the fit answer the question the product page cannot.</p>
+        <h2>Then Do the Shipping Maths</h2>
+        <p>Free shipping starts at $149. One pair of Laurin or Collins at $58 leaves you $91 short; two pairs land at $116 and are still short; three pairs cross the line at $174. The boating shoe at $148 misses by a dollar, which is the single most useful fact on the site — one dollar decides whether you pay postage on a $148 order. If the boating shoe is what you want, add a second small item rather than accepting the charge, and treat the Capri at $168 as a pair that clears the line on its own.</p>
+        <h2>The Capri Is a Different Purchase</h2>
+        <p>The Vintage Capri Demi Wedge is the newest shape on the page and the only one over the shipping threshold by itself. It is also the only one that is not described as waterproof, which tells you where it belongs: a dress, a long lunch, a wedding, not the boat. Buying it as a beach shoe because it looks like the rest of the range is the most common expensive mistake here. Buy it as the one pair you keep for occasions, in platinum if you want it to work with more than one outfit.</p>
+        <h2>Colourways Decide the Second Pair</h2>
+        <p>The colour lists are short and deliberate: platinum, black and green on the Capri; pistachio, midnight and biscuit on the boating shoe; rose quartz, all white and pale pink on the Laurin; baby blue alone on the Collins. Black and midnight are the two that will not date, green and pistachio are the two that will look like a decision, and all white is the one that will show every scuff on a boat deck. If you are buying one pair to wear out, pick from the dark end of each list.</p>
+        <h2>What the Sale and the Banner Are Doing</h2>
+        <p>The page carries a sale section, a limited-edition Jacks shelf and an email sign-up that advertises 20 per cent off plus early access to upcoming promotions. Those three things pull in different directions, so choose one. If you want a classic, wait for the sale and buy the colour nobody else wanted. If you want the limited-edition Jacks, buy on sight, because the shelf exists to sell out. And if you are still deciding on fit, the sign-up discount is worth more on a first full-price pair than on a clearance item you cannot return.</p>
+        <h2>Sizing and the Return Question</h2>
+        <p>A leather sandal that gets wet will stretch, and the two waterproof models are priced as everyday shoes precisely because they are expected to. Order the size you wear in a flat, not the size you wear in a trainer, and expect the first week to be the tightest. Sale and clearance items are the ones to be careful with, since a discounted sandal is often a final-sale sandal. Full-price pairs are the low-risk way to learn your size, which is another argument for starting at $58 rather than at $168.</p>
+        <h2>Care, and Whether All White Is Worth It</h2>
+        <p>Waterproof leather still marks, and the all-white Laurin is the pair that will show salt, sunscreen and dock dust by the second week. Rose quartz and pale pink hide a season of the same treatment; all white does not. Rinse after salt water, dry away from direct sun, and expect the leather to soften into your foot rather than the other way round. That care routine is the reason a $58 sandal lasts three summers while a cheaper one lasts one.</p>
+        <h2>A First Order, Three Ways</h2>
+        <ul>
+            <li>One pair only, testing the fit: the Laurin at $58, in the darkest colour available.</li>
+            <li>Two everyday pairs: $116, under the line — add a third or accept the shipping.</li>
+            <li>One pair that clears the line alone: the Capri at $168, or the boating shoe at $148 plus a small item.</li>
+        </ul>
+        <blockquote><p>A dollar under the free-shipping line is still a dollar under it, and the postage is the same either way.</p></blockquote>
+        <h2>The Short Version</h2>
+        <p>Buy the $58 sandal first to settle the fit, build the basket to cross $149 rather than stopping at $148, and keep the Capri for the occasions it was designed for. That is three decisions, and they are all made with numbers that are already printed on the page.</p>
+        <div class="buy-block">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=cf282imAiYhtpo0Eor5_a3Jeyymuv_aWkUtG3gfdZO90QpQ0vl95A9z6_bhmdF0YPbOFyX3GhPzixohN4_bv5wfJnKW3Gh13W2NnUpZbsQ_c_c&new=http%3A%2F%2Fwww.jackrogersusa.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Jack Rogers</a></p>
+        </div>
+        <p>Prices and colourways above were the ones shown at the time of writing; seasonal colours and sale participation change, so confirm the current listing and the shipping threshold before ordering.</p>
+        <p style="font-size:13px;color:#888;">Jackrogersusa 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=cf282imAiYhtpo0Eor5_a3Jeyymuv_aWkUtG3gfdZO90QpQ0vl95A9z6_bhmdF0YPbOFyX3GhPzixohN4_bv5wfJnKW3Gh13W2NnUpZbsQ_c_c&new=http%3A%2F%2Fwww.jackrogersusa.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>TopPick Reviews</h4>
+                <p>Independent review &amp; buying guide site covering fashion, home, pets, travel and everything in between. Honest verdicts, real experience.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Fashion &amp; Apparel</a>
+                <a href="#">Home &amp; Living</a>
+                <a href="#">Pets &amp; Pet Care</a>
+                <a href="#">Travel &amp; Flights</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 TopPick Reviews. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+</body>
+</html>

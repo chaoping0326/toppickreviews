@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A pub gift card: pick coverage before you pick the design | TopPick Reviews</title>
+    <meta name="description" content="Great British Pub Card works at more than 1,700 locations. How to choose between a card and an eGift, eight personalisation options, and what to check first.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#262A2E;
+            --ink-soft:#4A5058;
+            --cream:#FAF7F2;
+            --cream-deep:#F1EBE1;
+            --terracotta:#C4552D;
+            --amber:#E8A33D;
+            --sage:#6F8F6C;
+            --white:#FFFFFF;
+            --muted:#8A8F96;
+            --line:#E6DED0;
+            --shadow:0 8px 24px rgba(38,42,46,0.10);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'Inter',sans-serif; background:var(--cream); color:var(--ink-soft); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Manrope',sans-serif; color:var(--ink); font-weight:700; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+        header {
+            position:sticky;
+            top:0;
+            z-index:999;
+            background:rgba(255,255,255,0.92);
+            backdrop-filter:blur(10px);
+            border-bottom:1px solid var(--line);
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:72px; }
+        .logo { font-family:'Manrope',sans-serif; font-size:23px; font-weight:700; color:var(--ink); text-decoration:none; letter-spacing:-0.5px; }
+        .logo span { color:var(--terracotta); }
+        .nav-links a { color:var(--ink-soft); text-decoration:none; margin-left:32px; font-size:15px; transition:var(--transition); }
+        .nav-links a:hover { color:var(--terracotta); }
+        .article-wrap { max-width:800px; margin:60px auto; }
+        .post-meta { color:var(--terracotta); font-size:14px; font-weight:600; margin-bottom:20px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:30px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:25px; margin:44px 0 16px; }
+        .article-body h3 { font-size:19px; margin:30px 0 12px; color:var(--ink-soft); }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--ink); }
+        .article-body a:not(.btn-dark) { color:var(--terracotta); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-dark):hover { color:var(--amber); text-decoration:underline; }
+        .tip-box {
+            background:rgba(111,143,108,0.08);
+            border-left:3px solid var(--sage);
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .tip-box strong { color:var(--sage); }
+        .warn-box {
+            background:rgba(208,90,90,0.06);
+            border-left:3px solid #D05A5A;
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .warn-box strong { color:#D05A5A; }
+        .price-table {
+            width:100%;
+            border-collapse:collapse;
+            margin:26px 0 30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:12px;
+            overflow:hidden;
+            font-size:15px;
+        }
+        .price-table th { background:var(--ink); color:#fff; text-align:left; padding:13px 16px; font-family:'Manrope',sans-serif; font-size:14px; letter-spacing:0.3px; }
+        .price-table td { padding:12px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        .price-table tr:last-child td { border-bottom:none; }
+        .price-table td:first-child { color:var(--ink); font-weight:600; }
+        .price-table td:nth-child(2) { color:var(--terracotta); font-weight:600; }
+        .pick-grid {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:30px 0 40px;
+        }
+        .pick-card {
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+            padding:24px 24px 22px;
+            transition:var(--transition);
+        }
+        .pick-card:hover { border-color:var(--terracotta); box-shadow:var(--shadow); }
+        .pick-card .pick-tag {
+            display:inline-block;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:0.6px;
+            text-transform:uppercase;
+            color:var(--sage);
+            background:rgba(111,143,108,0.10);
+            padding:4px 10px;
+            border-radius:20px;
+            margin-bottom:12px;
+        }
+        .pick-card h3 { margin:0 0 8px; font-size:18px; }
+        .pick-card .pick-price { color:var(--terracotta); font-weight:700; font-family:'Manrope',sans-serif; margin-bottom:10px; }
+        .pick-card p { font-size:15px; margin-bottom:0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:30px;
+            margin:40px 0;
+            padding:30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+        }
+        .pros h3 { color:var(--sage); margin-bottom:15px; }
+        .cons h3 { color:#D05A5A; margin-bottom:15px; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; }
+        .buy-block {
+            text-align:center;
+            padding:40px;
+            background:linear-gradient(135deg, var(--ink), #3A4048);
+            border-radius:14px;
+            margin:50px 0;
+            box-shadow:var(--shadow);
+        }
+        .buy-block h3 { color:#fff; margin-bottom:14px; font-size:24px; }
+        .buy-block p { color:#C9C5BE; margin-bottom:24px; }
+        .btn-dark {
+            display:inline-block;
+            padding:15px 40px;
+            background:var(--terracotta);
+            color:#fff;
+            text-decoration:none;
+            font-weight:600;
+            border-radius:30px;
+            transition:var(--transition);
+        }
+        .btn-dark:hover { background:var(--amber); transform:translateY(-3px); box-shadow:var(--shadow); }
+        .related-posts { margin-top:70px; }
+        .related-posts h2 { text-align:center; margin-bottom:30px; }
+        .related-posts a { color:var(--terracotta); text-decoration:none; }
+        .related-posts a:hover { color:var(--ink); }
+        footer {
+            background:var(--ink);
+            padding:60px 0 30px;
+            margin-top:80px;
+        }
+        .footer-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:40px;
+            margin-bottom:50px;
+        }
+        .footer-col h4 { color:#fff; margin-bottom:20px; font-size:18px; }
+        .footer-col p { color:#B6B3AC; font-size:14px; }
+        .footer-col a {
+            display:block;
+            color:#B6B3AC;
+            text-decoration:none;
+            margin-bottom:10px;
+            font-size:14px;
+            transition:var(--transition);
+        }
+        .footer-col a:hover { color:var(--amber); }
+        .copyright {
+            text-align:center;
+            color:#8E8B85;
+            font-size:13px;
+            padding-top:20px;
+            border-top:1px solid rgba(255,255,255,0.12);
+        }
+        @media(max-width:768px) {
+            .pros-cons, .pick-grid { grid-template-columns:1fr; }
+            .footer-grid { grid-template-columns:1fr 1fr; }
+            .article-wrap h1 { font-size:28px; }
+        }
+        @media(max-width:600px) {
+            .footer-grid { grid-template-columns:1fr; }
+            .nav-links { display:none; }
+            .price-table { font-size:14px; }
+            .price-table th, .price-table td { padding:10px 10px; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Top<span>Pick</span> Reviews</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">Buying Guides</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published: July 22, 2026 | Category: Drinks</div>
+    <h1>A pub gift card: pick coverage before you pick the design</h1>
+
+    <div class="article-body">
+        <p>Most gift cards fail for a boring reason: the person holding them cannot find anywhere nearby to spend them. A pub card solves a much narrower problem than a fashion voucher — it buys a meal and a drink, at a table, with other people — and that narrowness is exactly why coverage matters more than the design on the front. The Great British Pub Card is sold as a gift card or an eGift, works as payment for food and drink, and covers more than 1,700 locations. Everything else is a decision about who you are buying for.</p>
+        <h2>Coverage is the first question, not the last</h2>
+        <p>A gift card is a promise that the recipient will find somewhere to use it. Before choosing a design or an amount, use the Find a Pub tool to check that the people you are buying for have options within a reasonable distance. The site lists locations across a set of pub brands rather than one chain, which is the useful part: a recipient who does not like one brand's menu may still find another nearby.</p>
+        <table class="price-table">
+            <thead><tr><th>Who it is for</th><th>What to choose</th><th>Why it works</th><th>What to check</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>A birthday</td><td>eGift with birthday option</td><td>Arrives by email, timing is yours</td><td>Address checked on the day</td></tr>
+            <tr>
+            <td>A teacher</td><td>eGift with teacher option</td><td>A meal out, not stationery</td><td>Term dates</td></tr>
+            <tr>
+            <td>An anniversary</td><td>Card in hand or eGift</td><td>A reason to book a table</td><td>Printed card preference</td></tr>
+            <tr>
+            <td>A team</td><td>Corporate purchase</td><td>An experience, not cash</td><td>Who orders and distributes</td></tr>
+            <tr>
+            <td>A last-minute gift</td><td>eGift</td><td>No postage, no shop visit</td><td>Check email often</td></tr>
+            <tr>
+            <td>An unfamiliar area</td><td>Card plus research</td><td>Check coverage first</td><td>Home-work distance</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=c30cNbiRMU5BAHu4mBvd9Z8QCo8RmyiaCcK0yUTB4CBnHwL_aOp_b1K9gNvEUhy9pFCppALgUVEi4C7ckfokTcexa89leQ_aWzi4RpRfA_c_c&new=https%3A%2F%2Fgreatbritishpubcard.co.uk%2F" target="_blank" rel="sponsored nofollow noopener">Shop Greatbritishpubcard</a>.</p>
+        <p>The fourth column is where most gifts are won or lost. A pub card given to someone who never goes to pubs is not a bad product, it is a mismatch between the gift and the person.</p>
+        <h2>The 1,700 locations figure, read properly</h2>
+        <p>More than 1,700 locations sounds like a lot, and it is — but a number on a homepage is not a map. The card works across named pub brands, including carvery and family-dining formats, so the practical question is not “how many pubs accept it” but “which of them are near the people I am buying for”. Two checks take a minute: search the recipient's town in Find a Pub, and look at the brand list to see whether the style of pub fits them. A card that works at a carvery twenty minutes away is more useful than one that works at a gastropub two hours away.</p>
+        <h2>Personalisation: eight options, one rule</h2>
+        <p>The eGift can be personalised with one of eight options, including birthday, anniversary and thank-you-for-teacher messages, plus a Father's Day treat. The rule is simple: personalisation should make the gift feel chosen, not turn it into a greeting card. A short line that names the occasion and the plan — “for a Sunday lunch, on us” — works better than a long message, because it tells the recipient what to do next. If you are unsure of the occasion, the generic option is safer than guessing wrong.</p>
+        <h2>eGift or card in hand</h2>
+        <p>The eGift wins on speed and on distance: it can be sent today, to someone in another city, with the personalisation already attached. The physical card wins on ceremony: it can be handed over at a table, which is the whole point of a pub gift. For a birthday or a leaving do where the gift will be opened in company, the card is the better object; for a thank-you sent from a distance, the eGift is the better tool. Either way, keep the order confirmation: the card balance can be checked online, and a gift that cannot be checked is a gift that sits unused in a drawer.</p>
+        <h2>What amount, and for how many people</h2>
+        <p>There is no single right amount, but there is a right question: is this gift meant to cover a drink, a pudding, or a whole meal for two? A card that covers a round of drinks is a nice gesture; a card that covers a meal for two is an invitation. Decide which of those you are sending before you look at the values available on the Buy Gift Card page, because the amount is what turns a voucher into a plan. For a family, one card used at one table is simpler than several small cards, and it avoids the awkward arithmetic of splitting a bill.</p>
+        <h2>Corporate orders are a different job</h2>
+        <p>The site sells to businesses as well as to individuals: rewards for long service or high performance, and customer incentives. The pitch is that an experience is remembered better than cash, and for a team spread across the country the coverage argument is the strong one. The practical difference is logistics: someone has to decide the value, collect the recipient list, and distribute the cards or eGifts without duplicates. Order in one batch, keep a simple spreadsheet of who received what, and send them before the event rather than after it.</p>
+        <h2>Before you press buy</h2>
+        <ul>
+            <li>Search the recipient's town in Find a Pub before choosing an amount.</li>
+            <li>Check the brand list against the kind of pub they actually like.</li>
+            <li>Choose the eGift if timing matters; choose the card if the moment matters.</li>
+            <li>Attach one specific line of personalisation, not a paragraph.</li>
+            <li>Keep the order confirmation so the balance can be checked later.</li>
+            <li>For a group, order together and record who received which card.</li>
+        </ul>
+        <h2>The mistakes worth avoiding</h2>
+        <p>Do not buy a pub card for someone who does not drink and does not eat out; the coverage is irrelevant if the habit is missing. Do not personalise with an occasion you are not sure about, because a wrong “happy anniversary” is worse than a neutral message. Do not send an eGift to an address the recipient rarely opens. And do not treat the 1,700 locations as a guarantee of convenience: the number describes the network, not the distance from your recipient's front door.</p>
+        <blockquote><p>A gift card is a promise about somewhere to go. Check the somewhere before you choose the amount.</p></blockquote>
+        <div class="buy-block">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=c30cNbiRMU5BAHu4mBvd9Z8QCo8RmyiaCcK0yUTB4CBnHwL_aOp_b1K9gNvEUhy9pFCppALgUVEi4C7ckfokTcexa89leQ_aWzi4RpRfA_c_c&new=https%3A%2F%2Fgreatbritishpubcard.co.uk%2F" target="_blank" rel="sponsored nofollow noopener">Buy a Great British Pub Card</a></p>
+        </div>
+        <p>The order is short: find the pubs near the person, pick the format, add one line of personalisation, then choose the value on the Buy Gift Card page. Values and participating locations can change, so confirm both at the moment of purchase — and if the gift is for a table you will sit at too, book it at the same time.</p>
+        <p style="font-size:13px;color:#888;">Greatbritishpubcard 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=c30cNbiRMU5BAHu4mBvd9Z8QCo8RmyiaCcK0yUTB4CBnHwL_aOp_b1K9gNvEUhy9pFCppALgUVEi4C7ckfokTcexa89leQ_aWzi4RpRfA_c_c&new=https%3A%2F%2Fgreatbritishpubcard.co.uk%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>TopPick Reviews</h4>
+                <p>Independent review &amp; buying guide site covering fashion, home, pets, travel and everything in between. Honest verdicts, real experience.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Fashion &amp; Apparel</a>
+                <a href="#">Home &amp; Living</a>
+                <a href="#">Pets &amp; Pet Care</a>
+                <a href="#">Travel &amp; Flights</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 TopPick Reviews. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+</body>
+</html>

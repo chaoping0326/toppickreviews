@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Molton Brown 25% Off: How to Read the Terms and What to Buy | TopPick Reviews</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#262A2E;
+            --ink-soft:#4A5058;
+            --cream:#FAF7F2;
+            --cream-deep:#F1EBE1;
+            --terracotta:#C4552D;
+            --amber:#E8A33D;
+            --sage:#6F8F6C;
+            --white:#FFFFFF;
+            --muted:#8A8F96;
+            --line:#E6DED0;
+            --shadow:0 8px 24px rgba(38,42,46,0.10);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'Inter',sans-serif; background:var(--cream); color:var(--ink-soft); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Manrope',sans-serif; color:var(--ink); font-weight:700; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+        header {
+            position:sticky;
+            top:0;
+            z-index:999;
+            background:rgba(255,255,255,0.92);
+            backdrop-filter:blur(10px);
+            border-bottom:1px solid var(--line);
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:72px; }
+        .logo { font-family:'Manrope',sans-serif; font-size:23px; font-weight:700; color:var(--ink); text-decoration:none; letter-spacing:-0.5px; }
+        .logo span { color:var(--terracotta); }
+        .nav-links a { color:var(--ink-soft); text-decoration:none; margin-left:32px; font-size:15px; transition:var(--transition); }
+        .nav-links a:hover { color:var(--terracotta); }
+        .article-wrap { max-width:800px; margin:60px auto; }
+        .post-meta { color:var(--terracotta); font-size:14px; font-weight:600; margin-bottom:20px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:30px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:25px; margin:44px 0 16px; }
+        .article-body h3 { font-size:19px; margin:30px 0 12px; color:var(--ink-soft); }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--ink); }
+        .article-body a:not(.btn-dark) { color:var(--terracotta); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-dark):hover { color:var(--amber); text-decoration:underline; }
+        .tip-box {
+            background:rgba(111,143,108,0.08);
+            border-left:3px solid var(--sage);
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .tip-box strong { color:var(--sage); }
+        .warn-box {
+            background:rgba(208,90,90,0.06);
+            border-left:3px solid #D05A5A;
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .warn-box strong { color:#D05A5A; }
+        .price-table {
+            width:100%;
+            border-collapse:collapse;
+            margin:26px 0 30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:12px;
+            overflow:hidden;
+            font-size:15px;
+        }
+        .price-table th { background:var(--ink); color:#fff; text-align:left; padding:13px 16px; font-family:'Manrope',sans-serif; font-size:14px; letter-spacing:0.3px; }
+        .price-table td { padding:12px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        .price-table tr:last-child td { border-bottom:none; }
+        .price-table td:first-child { color:var(--ink); font-weight:600; }
+        .price-table td:nth-child(2) { color:var(--terracotta); font-weight:600; }
+        .pick-grid {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:30px 0 40px;
+        }
+        .pick-card {
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+            padding:24px 24px 22px;
+            transition:var(--transition);
+        }
+        .pick-card:hover { border-color:var(--terracotta); box-shadow:var(--shadow); }
+        .pick-card .pick-tag {
+            display:inline-block;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:0.6px;
+            text-transform:uppercase;
+            color:var(--sage);
+            background:rgba(111,143,108,0.10);
+            padding:4px 10px;
+            border-radius:20px;
+            margin-bottom:12px;
+        }
+        .pick-card h3 { margin:0 0 8px; font-size:18px; }
+        .pick-card .pick-price { color:var(--terracotta); font-weight:700; font-family:'Manrope',sans-serif; margin-bottom:10px; }
+        .pick-card p { font-size:15px; margin-bottom:0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:30px;
+            margin:40px 0;
+            padding:30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+        }
+        .pros h3 { color:var(--sage); margin-bottom:15px; }
+        .cons h3 { color:#D05A5A; margin-bottom:15px; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; }
+        .buy-block {
+            text-align:center;
+            padding:40px;
+            background:linear-gradient(135deg, var(--ink), #3A4048);
+            border-radius:14px;
+            margin:50px 0;
+            box-shadow:var(--shadow);
+        }
+        .buy-block h3 { color:#fff; margin-bottom:14px; font-size:24px; }
+        .buy-block p { color:#C9C5BE; margin-bottom:24px; }
+        .btn-dark {
+            display:inline-block;
+            padding:15px 40px;
+            background:var(--terracotta);
+            color:#fff;
+            text-decoration:none;
+            font-weight:600;
+            border-radius:30px;
+            transition:var(--transition);
+        }
+        .btn-dark:hover { background:var(--amber); transform:translateY(-3px); box-shadow:var(--shadow); }
+        .related-posts { margin-top:70px; }
+        .related-posts h2 { text-align:center; margin-bottom:30px; }
+        .related-posts a { color:var(--terracotta); text-decoration:none; }
+        .related-posts a:hover { color:var(--ink); }
+        footer {
+            background:var(--ink);
+            padding:60px 0 30px;
+            margin-top:80px;
+        }
+        .footer-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:40px;
+            margin-bottom:50px;
+        }
+        .footer-col h4 { color:#fff; margin-bottom:20px; font-size:18px; }
+        .footer-col p { color:#B6B3AC; font-size:14px; }
+        .footer-col a {
+            display:block;
+            color:#B6B3AC;
+            text-decoration:none;
+            margin-bottom:10px;
+            font-size:14px;
+            transition:var(--transition);
+        }
+        .footer-col a:hover { color:var(--amber); }
+        .copyright {
+            text-align:center;
+            color:#8E8B85;
+            font-size:13px;
+            padding-top:20px;
+            border-top:1px solid rgba(255,255,255,0.12);
+        }
+        @media(max-width:768px) {
+            .pros-cons, .pick-grid { grid-template-columns:1fr; }
+            .footer-grid { grid-template-columns:1fr 1fr; }
+            .article-wrap h1 { font-size:28px; }
+        }
+        @media(max-width:600px) {
+            .footer-grid { grid-template-columns:1fr; }
+            .nav-links { display:none; }
+            .price-table { font-size:14px; }
+            .price-table th, .price-table td { padding:10px 10px; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Top<span>Pick</span> Reviews</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">Buying Guides</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published: October 29, 2026 | Category: Beauty &amp; Gifts</div>
+    <h1>Molton Brown's 25% Off: Read the Terms, Then Choose What to Buy</h1>
+
+    <div class="article-body">
+        <p>Molton Brown's current promotion is unusually clean and unusually easy to misread. The banner says <strong>25% Off Everything</strong>, pairs it with <strong>free UK standard delivery</strong>, then adds three pieces of small print that decide how you should shop: the offer ends <strong>30.11.26</strong>, it is <strong>not valid with other offers</strong>, and it applies <strong>online and in-store</strong>.</p>
+        <p>Clean terms are rare enough to deserve a proper read, because the two clauses people skip — the exclusivity and the deadline — are the ones that decide the order. Get them right and the 25% becomes a decision about what you were going to buy anyway.</p>
+
+        <h2>The Offer in Plain Terms</h2>
+        <p>Here is the whole promotion, translated into what it means when you are deciding what to put in a basket. The full conditions live at the store's own promo terms page, and that page — not this one — is the authority if anything below changes.</p>
+
+        <table class="price-table">
+            <thead>
+                <tr>
+                    <th>Term</th>
+                    <th>What it means</th>
+                    <th>What to do</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>25% Off Everything</td>
+                    <td>A flat discount, not a range and not "up to"</td>
+                    <td>Stop hunting for the deepest-cut category; there isn't one</td>
+                </tr>
+                <tr>
+                    <td>Free UK standard delivery</td>
+                    <td>Part of the same offer, not a second promotion</td>
+                    <td>No reason to pad a basket to reach a shipping threshold</td>
+                </tr>
+                <tr>
+                    <td>Ends 30.11.26</td>
+                    <td>A hard deadline on the whole offer</td>
+                    <td>Decide the gift list before the date, not after</td>
+                </tr>
+                <tr>
+                    <td>Not valid with other offers</td>
+                    <td>One promotion per order, not two</td>
+                    <td>Compare this against the Black Friday page, then pick a side</td>
+                </tr>
+                <tr>
+                    <td>Online &amp; in-store</td>
+                    <td>The same 25% either way</td>
+                    <td>Buy where you can see or smell the product if you are unsure</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <p>Notice what is absent: there is no stated minimum, so a single hand wash qualifies — which changes the strategy from "build a basket" to "buy what you came for". The full conditions sit on <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=67f70ageHRCQ81A5kGV1XLiNnum3TzCCaImJ37_alTYySvwmJDZX37HzYLIt8FHj94zYPEt90IJaX_bCwtJQVpo29cm9eY_a2vvJhH7Lg_c_c&new=https%3A%2F%2Fwww.moltonbrown.co.uk%2Fstore%2Findex" target="_blank" rel="sponsored nofollow">the retailer's promo terms page</a>, not on the banner.</p>
+
+        <h2>Why "Everything" Changes How You Shop</h2>
+        <p>When a discount is flat across the store, the usual bargain-hunting instinct works against you. There is no deepest-cut aisle to find and no reason to buy a scent you do not want because it happens to be included: the discount is identical on a bottle of shower gel and on a gift set, so the only variable left is whether you wanted the thing.</p>
+        <p>What a flat rate does reward is concentration. A 25% saving is worth most on the largest basket you were going to buy anyway — refills, staples, gifts already committed to — and least on a speculative single item. Adding one more thing at 25% off simply buys another thing you did not plan for.</p>
+
+        <div class="tip-box"><strong>The cleanest way to use it:</strong> write the list first, at full price, and only then apply the discount. If the list still looks sensible at 25% off, buy it. If the discount is the reason the list exists, wait.</div>
+
+        <h2>The Clause That Decides Your Order: "Not Valid With Other Offers"</h2>
+        <p>This is the important one. The store runs a separate Black Friday deals page alongside the 25% promotion, which means there are two competing levers on the same site — and the exclusivity clause says you cannot pull both. One promotion per order. Not the 25% plus a Black Friday deal, and not the 25% plus anything else the site happens to be running at the same time.</p>
+        <p>So the decision is a comparison, not a stack: which single lever saves more on the specific things you want? If the Black Friday page discounts the exact set you are after, that may beat a flat 25%. If it discounts categories you do not want, the flat rate wins — and either way, do the comparison before you fill a basket.</p>
+        <p>There is a quieter consequence: the exclusivity is about the promotion, not the channel. Do not plan to buy one item online at 25% and a second in store on another deal and assume those are separate offers. One purchase, one promotion, one basket.</p>
+
+        <div class="warn-box"><strong>Do not split an order to stack promotions.</strong> "Not valid with other offers" is the clause most likely to be tested at checkout, and an order split across two promotions is exactly the case it is written for.</div>
+
+        <h2>The 30.11.26 Deadline: Plan Backwards</h2>
+        <p>The offer ends on 30 November 2026, and that is the only deadline in the promotion. Treat it as fixed: there is no stated extension. The practical move is to plan backwards from the date rather than forwards from payday.</p>
+        <ul>
+            <li><strong>Gift list first.</strong> Anyone you are buying for in December should be decided before 30.11.26, because the discount does not survive the date.</li>
+            <li><strong>One order, not three.</strong> With free UK standard delivery included, there is no shipping reason to split a purchase — and splitting makes the exclusivity clause harder to keep straight.</li>
+            <li><strong>Do not gamble on delivery timing.</strong> The promotion tells you nothing about how fast an order arrives, so if a date matters, buy earlier in the window rather than on the last day.</li>
+        </ul>
+        <p>The deadline also argues against waiting. A flat 25% with free delivery is a strong baseline; the only thing that could beat it is a deeper Black Friday deal on the exact item you want, and that comparison can be made now.</p>
+
+        <h2>What Is Worth Buying at 25% Off</h2>
+        <p>The range divides into gift objects and consumables, and they behave differently under a flat discount. These are the four we would put in a basket, in order.</p>
+
+        <div class="pick-grid">
+            <div class="pick-card">
+                <span class="pick-tag">Best gift</span>
+                <h3>Decadent Delights: The Advent Calendar</h3>
+                <div class="pick-price">MBC26019</div>
+                <p>The one item that is a complete decision rather than a component — a countdown box with a scented luxury behind each door, for a gift or for yourself.</p>
+                <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=67f70ageHRCQ81A5kGV1XLiNnum3TzCCaImJ37_alTYySvwmJDZX37HzYLIt8FHj94zYPEt90IJaX_bCwtJQVpo29cm9eY_a2vvJhH7Lg_c_c&new=https%3A%2F%2Fwww.moltonbrown.co.uk%2Fstore%2Findex" target="_blank" rel="sponsored nofollow">See the Advent Calendar</a></p>
+            </div>
+            <div class="pick-card">
+                <span class="pick-tag">Safe repurchase</span>
+                <h3>Festive Frankincense &amp; Allspice</h3>
+                <div class="pick-price">Returning edition</div>
+                <p>A returning festive limited edition: the least risky way to spend on a seasonal scent, because you can buy it knowing exactly what it is rather than guessing from a description.</p>
+            </div>
+            <div class="pick-card">
+                <span class="pick-tag">New this year</span>
+                <h3>Red Berry Revel</h3>
+                <div class="pick-price">New edition</div>
+                <p>The new festive limited edition. Buy it if you know you like fruit-forward scents; if unsure, smell it in store before committing to a set.</p>
+            </div>
+            <div class="pick-card">
+                <span class="pick-tag">Most useful</span>
+                <h3>Heavenly Hand Care</h3>
+                <div class="pick-price">Collection</div>
+                <p>Hand care is the gift that gets used by almost anyone, which makes it the safest purchase in a flat-discount event — and the one most likely to be repurchased at full price later.</p>
+            </div>
+        </div>
+
+        <p>For someone new to the brand, <strong>The Best of Bath &amp; Body</strong> collection beats a single scent: it spreads across the core ranges instead of betting the gift on one note. And for yourself, buy the things you already finish and repurchase — a flat discount on a product you will definitely use is the only version of this offer that reliably pays.</p>
+
+        <h2>Where the Discount Changes the Maths Least</h2>
+        <p>One small treat at 25% off is a small saving in absolute terms, and it is worth saying plainly: a percentage discount on a low-value basket is not a reason to place an order. The offer gets interesting when it lands on a basket you had already decided to buy — a set for a gift, a restock of the bath and body staples, or the Advent Calendar instead of a generic gift box.</p>
+        <p>It is also the argument for buying a gift in one go rather than piece by piece: a single order on 25% with free UK standard delivery is simpler to reason about and simpler to keep inside the exclusivity clause.</p>
+
+        <h2>The Verdict</h2>
+        <p>This is a good promotion with honest terms, and the terms are the useful part. A flat 25% means you shop your list rather than the discount; free UK standard delivery removes the threshold games; the 30.11.26 deadline makes it a decision you schedule. The one clause needing thought is exclusivity: compare the Black Friday page against the flat 25% and commit to the one that helps the things you actually want.</p>
+        <p>Buy the Advent Calendar or a festive limited edition if you are gifting; the bath and body staples if you are restocking. Skip the speculative single item that exists only because a banner said 25%. And settle it before the last week of November, because the offer stops on 30.11.26.</p>
+
+        <div class="pros-cons">
+            <div class="pros">
+                <h3>Pros</h3>
+                <ul>
+                    <li>Flat 25% across the whole store</li>
+                    <li>Free UK standard delivery included</li>
+                    <li>Same offer online and in-store</li>
+                    <li>No minimum spend published</li>
+                    <li>Advent Calendar and festive editions included</li>
+                </ul>
+            </div>
+            <div class="cons">
+                <h3>Cons</h3>
+                <ul>
+                    <li>Cannot be combined with other offers</li>
+                    <li>Hard deadline of 30.11.26</li>
+                    <li>Competing Black Friday page forces a choice</li>
+                    <li>No delivery timing stated</li>
+                    <li>Small baskets save little in absolute terms</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="buy-block">
+            <h3>Decide Before 30 November</h3>
+            <p>Write the gift list first, compare it against the Black Friday page, then place one order on the 25% with free UK standard delivery.</p>
+            <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=67f70ageHRCQ81A5kGV1XLiNnum3TzCCaImJ37_alTYySvwmJDZX37HzYLIt8FHj94zYPEt90IJaX_bCwtJQVpo29cm9eY_a2vvJhH7Lg_c_c&new=https%3A%2F%2Fwww.moltonbrown.co.uk%2Fstore%2Findex" target="_blank" rel="sponsored nofollow" class="btn-dark">Shop the 25% Off Offer</a>
+        </div>
+
+        <p style="font-size:14px;color:var(--muted);">Offer terms were checked against the retailer's UK site on the publication date above. The promotion ends 30.11.26 and is not valid with other offers; the retailer's own promo terms page is the authority. Some links are affiliate links and we earn a commission at no extra cost to you.</p>
+    </div>
+
+    <div class="related-posts">
+        <h2>Related Reviews</h2>
+        <p>&bull; <a href="daylesford-organic-buying-guide.html">Daylesford Organic: A Practical Buying Guide to Britain's Conscious-Living Brand</a></p>
+        <p>&bull; <a href="moroccanoil-first-order-guide.html">Moroccanoil: The Smartest First Order in 2026 (and What to Skip)</a></p>
+        <p>&bull; <a href="roller-rabbit-pima-pajamas-review.html">Roller Rabbit Pyjamas: Is $158 for Pima Cotton Actually Fair?</a></p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>TopPick Reviews</h4>
+                <p>Independent review &amp; buying guide site covering fashion, home, pets, travel and everything in between. Honest verdicts, real experience.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Fashion &amp; Apparel</a>
+                <a href="#">Home &amp; Living</a>
+                <a href="#">Pets &amp; Pet Care</a>
+                <a href="#">Travel &amp; Flights</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 TopPick Reviews. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+</body>
+</html>

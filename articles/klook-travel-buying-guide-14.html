@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Klook Day Tours: Six Things the Itinerary Does Not Say | TopPick Reviews</title>
+    <meta name="description" content="A day tour is a timetable with a driver. What to check on pickup order, group size, entrance fees and the return hour before you book the day.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#262A2E;
+            --ink-soft:#4A5058;
+            --cream:#FAF7F2;
+            --cream-deep:#F1EBE1;
+            --terracotta:#C4552D;
+            --amber:#E8A33D;
+            --sage:#6F8F6C;
+            --white:#FFFFFF;
+            --muted:#8A8F96;
+            --line:#E6DED0;
+            --shadow:0 8px 24px rgba(38,42,46,0.10);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'Inter',sans-serif; background:var(--cream); color:var(--ink-soft); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Manrope',sans-serif; color:var(--ink); font-weight:700; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+        header {
+            position:sticky;
+            top:0;
+            z-index:999;
+            background:rgba(255,255,255,0.92);
+            backdrop-filter:blur(10px);
+            border-bottom:1px solid var(--line);
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:72px; }
+        .logo { font-family:'Manrope',sans-serif; font-size:23px; font-weight:700; color:var(--ink); text-decoration:none; letter-spacing:-0.5px; }
+        .logo span { color:var(--terracotta); }
+        .nav-links a { color:var(--ink-soft); text-decoration:none; margin-left:32px; font-size:15px; transition:var(--transition); }
+        .nav-links a:hover { color:var(--terracotta); }
+        .article-wrap { max-width:800px; margin:60px auto; }
+        .post-meta { color:var(--terracotta); font-size:14px; font-weight:600; margin-bottom:20px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:30px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:25px; margin:44px 0 16px; }
+        .article-body h3 { font-size:19px; margin:30px 0 12px; color:var(--ink-soft); }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--ink); }
+        .article-body a:not(.btn-dark) { color:var(--terracotta); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-dark):hover { color:var(--amber); text-decoration:underline; }
+        .tip-box {
+            background:rgba(111,143,108,0.08);
+            border-left:3px solid var(--sage);
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .tip-box strong { color:var(--sage); }
+        .warn-box {
+            background:rgba(208,90,90,0.06);
+            border-left:3px solid #D05A5A;
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .warn-box strong { color:#D05A5A; }
+        .price-table {
+            width:100%;
+            border-collapse:collapse;
+            margin:26px 0 30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:12px;
+            overflow:hidden;
+            font-size:15px;
+        }
+        .price-table th { background:var(--ink); color:#fff; text-align:left; padding:13px 16px; font-family:'Manrope',sans-serif; font-size:14px; letter-spacing:0.3px; }
+        .price-table td { padding:12px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        .price-table tr:last-child td { border-bottom:none; }
+        .price-table td:first-child { color:var(--ink); font-weight:600; }
+        .price-table td:nth-child(2) { color:var(--terracotta); font-weight:600; }
+        .pick-grid {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:30px 0 40px;
+        }
+        .pick-card {
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+            padding:24px 24px 22px;
+            transition:var(--transition);
+        }
+        .pick-card:hover { border-color:var(--terracotta); box-shadow:var(--shadow); }
+        .pick-card .pick-tag {
+            display:inline-block;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:0.6px;
+            text-transform:uppercase;
+            color:var(--sage);
+            background:rgba(111,143,108,0.10);
+            padding:4px 10px;
+            border-radius:20px;
+            margin-bottom:12px;
+        }
+        .pick-card h3 { margin:0 0 8px; font-size:18px; }
+        .pick-card .pick-price { color:var(--terracotta); font-weight:700; font-family:'Manrope',sans-serif; margin-bottom:10px; }
+        .pick-card p { font-size:15px; margin-bottom:0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:30px;
+            margin:40px 0;
+            padding:30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+        }
+        .pros h3 { color:var(--sage); margin-bottom:15px; }
+        .cons h3 { color:#D05A5A; margin-bottom:15px; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; }
+        .buy-block {
+            text-align:center;
+            padding:40px;
+            background:linear-gradient(135deg, var(--ink), #3A4048);
+            border-radius:14px;
+            margin:50px 0;
+            box-shadow:var(--shadow);
+        }
+        .buy-block h3 { color:#fff; margin-bottom:14px; font-size:24px; }
+        .buy-block p { color:#C9C5BE; margin-bottom:24px; }
+        .btn-dark {
+            display:inline-block;
+            padding:15px 40px;
+            background:var(--terracotta);
+            color:#fff;
+            text-decoration:none;
+            font-weight:600;
+            border-radius:30px;
+            transition:var(--transition);
+        }
+        .btn-dark:hover { background:var(--amber); transform:translateY(-3px); box-shadow:var(--shadow); }
+        .related-posts { margin-top:70px; }
+        .related-posts h2 { text-align:center; margin-bottom:30px; }
+        .related-posts a { color:var(--terracotta); text-decoration:none; }
+        .related-posts a:hover { color:var(--ink); }
+        footer {
+            background:var(--ink);
+            padding:60px 0 30px;
+            margin-top:80px;
+        }
+        .footer-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:40px;
+            margin-bottom:50px;
+        }
+        .footer-col h4 { color:#fff; margin-bottom:20px; font-size:18px; }
+        .footer-col p { color:#B6B3AC; font-size:14px; }
+        .footer-col a {
+            display:block;
+            color:#B6B3AC;
+            text-decoration:none;
+            margin-bottom:10px;
+            font-size:14px;
+            transition:var(--transition);
+        }
+        .footer-col a:hover { color:var(--amber); }
+        .copyright {
+            text-align:center;
+            color:#8E8B85;
+            font-size:13px;
+            padding-top:20px;
+            border-top:1px solid rgba(255,255,255,0.12);
+        }
+        @media(max-width:768px) {
+            .pros-cons, .pick-grid { grid-template-columns:1fr; }
+            .footer-grid { grid-template-columns:1fr 1fr; }
+            .article-wrap h1 { font-size:28px; }
+        }
+        @media(max-width:600px) {
+            .footer-grid { grid-template-columns:1fr; }
+            .nav-links { display:none; }
+            .price-table { font-size:14px; }
+            .price-table th, .price-table td { padding:10px 10px; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Top<span>Pick</span> Reviews</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">Buying Guides</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published: February 16, 2026 | Category: Travel</div>
+    <h1>Klook Day Tours: Six Things the Itinerary Does Not Say</h1>
+
+    <div class="article-body">
+        <p>A day tour looks like a list of places. It is really a timetable: a pickup hour, a series of stops, a lunch break, a return. The places are the reason you buy it and the timetable is the reason it works or does not. Klook's tour listings sit under "Things to do", with "Nearby Hotels & Places to Stay" for the nights around them and "Explore more on Klook" for anything unusual, and the description will tell you where you are going long before it tells you when you will be back. That second fact is the one to establish first.</p>
+        <h2>The pickup order decides your morning</h2>
+        <p>Most group tours collect from several hotels before the first stop. The listed start time is usually when the circuit begins, not when the bus reaches you, and the difference can be an hour. Find out whether pickup is from your hotel, from a central meeting point, or from a list of approved addresses. A meeting point fifteen minutes away at six in the morning is a different proposition from a lobby pickup, and the transfer to the meeting point is your cost, not theirs.</p>
+        <h2>"Entrance fees not included" changes the price</h2>
+        <p>Tours are priced around the transport and the guide. Tickets to the sites are sometimes included and sometimes collected on the day, and the second version makes a cheap tour expensive. Read the inclusion list for the specific sites named in the itinerary, not for the general category. If two of the four stops charge admission, add those to the price before comparing it with another tour. Check also whether lunch is included, whether it is a set menu, and whether drinks are extra.</p>
+        <h2>What the itinerary leaves out</h2>
+        <table class="price-table">
+            <thead><tr><th>Omitted detail</th><th>Why it matters</th><th>Where to find it</th><th>Ask if unclear</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Pickup order</td><td>Adds an hour before stop one</td><td>Pickup section</td><td>Your exact time</td></tr>
+            <tr>
+            <td>Group size</td><td>Decides pace and queues</td><td>Option details</td><td>Typical headcount</td></tr>
+            <tr>
+            <td>Entrance fees</td><td>Changes the real price</td><td>Inclusions</td><td>Which sites</td></tr>
+            <tr>
+            <td>Lunch</td><td>Half the day's cost</td><td>Inclusions</td><td>Set menu or free time</td></tr>
+            <tr>
+            <td>Return hour</td><td>Decides the evening</td><td>Itinerary end</td><td>Traffic buffer</td></tr>
+            <tr>
+            <td>Guide language</td><td>Decides what you learn</td><td>Option details</td><td>Single or mixed</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/4760pCedYB4nEQxLqMRT5yFs8_axIMEEo19DLitqCd35Mv_bZh2IOqohPK7dwESjQCLatO_b9sAUgoMDOXDDeDPdRT4UsNqzHRYyQv8GhfheQ_c_c?url=https%3A%2F%2Fwww.klook.com" target="_blank" rel="sponsored nofollow noopener">Shop Klook</a>.</p>
+        <h2>Group size and the pace of the day</h2>
+        <p>Twenty people move slower than eight. Every stop collects a straggler, every toilet break costs ten minutes, and a large group queues as a unit. A small-group tour usually costs more and gives back time and access. Look for the stated maximum and read the reviews for the phrase "rushed", which is what a large group feels like at a site that deserved an hour. If a site is the reason for the tour, choose the format that lets you stand in front of it.</p>
+        <p>Time at each stop is the number the description rarely prints. Two hours at a fortress and twenty minutes at a viewpoint are different products, and both are described as a full-day tour. Where the listing gives a schedule with times, check the gaps; where it does not, assume the shortest plausible stop and ask the operator how long guests usually get. A day that visits five places in eight hours is mostly a day in a vehicle.</p>
+        <h2>The guide is the tour</h2>
+        <p>A driver and a guide are not the same role, and some tours have one person doing both poorly. Check whether the listing promises a licensed guide, and in which languages the tour is conducted. A tour that runs in two languages at once spends half its time repeating itself. If the commentary matters to you, book a single-language departure, even at a higher price, because the alternative is a day of overheard translation.</p>
+        <h2>The return hour is a booking too</h2>
+        <p>An itinerary that ends at six in the evening can end at eight with traffic, and a train booked for seven is then a lost ticket. Work out the latest return you can accept and check that the tour's stated end leaves room for it. If you have a flight or a dinner reservation the same night, choose a shorter tour rather than a tight connection. Nothing about a day tour is improved by the last hour being a race.</p>
+        <h2>Prices, banners and the second tour</h2>
+        <p>A "At least 10% off" banner is about the catalogue, and a $5 listing belongs to an add-on rather than to a day out. The relevant figure is the total of the option you chose, plus the admissions and meals it excludes. Compare two tours on that basis rather than on the headline, and check the cancellation cut-off before paying: a day tour cancelled the night before is common, and the terms decide whether that is refunded.</p>
+        <h2>A tour-booking checklist</h2>
+        <ul>
+            <li>The exact pickup point and the time the bus reaches it.</li>
+            <li>Whether entrance fees and lunch are inside the price.</li>
+            <li>The maximum group size and the guide's language.</li>
+            <li>The real return hour, with a buffer for traffic.</li>
+            <li>What is expected at each stop, and how long you get there.</li>
+            <li>The cancellation cut-off, in local time.</li>
+            <li>The total, including admissions paid on the day.</li>
+        </ul>
+        <h2>When a tour beats independent travel</h2>
+        <p>A tour earns its price when the logistics are genuinely hard: several sites in one day, a route without public transport, a place where the explanation is the point. It earns less when the destination is one museum in a city centre, where a ticket and a map do the same job for less. Look at "Things to do" for both versions of the same day and choose the one whose timetable you can live with.</p>
+        <blockquote><p>You are not buying the places. You are buying the hours between them.</p></blockquote>
+        <div class="buy-block">
+            <p><a href="https://app.partnermatic.com/track/4760pCedYB4nEQxLqMRT5yFs8_axIMEEo19DLitqCd35Mv_bZh2IOqohPK7dwESjQCLatO_b9sAUgoMDOXDDeDPdRT4UsNqzHRYyQv8GhfheQ_c_c?url=https%3A%2F%2Fwww.klook.com" target="_blank" rel="sponsored nofollow noopener">Find day tours on Klook</a></p>
+        </div>
+        <p>Departure times, inclusions and availability are set per operator and per date, so the current listing is what applies. <strong>Check the pickup, the admissions and the return hour, and the day runs to the timetable you agreed.</strong></p>
+        <p style="font-size:13px;color:#888;">Klook 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/4760pCedYB4nEQxLqMRT5yFs8_axIMEEo19DLitqCd35Mv_bZh2IOqohPK7dwESjQCLatO_b9sAUgoMDOXDDeDPdRT4UsNqzHRYyQv8GhfheQ_c_c?url=https%3A%2F%2Fwww.klook.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>TopPick Reviews</h4>
+                <p>Independent review &amp; buying guide site covering fashion, home, pets, travel and everything in between. Honest verdicts, real experience.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Fashion &amp; Apparel</a>
+                <a href="#">Home &amp; Living</a>
+                <a href="#">Pets &amp; Pet Care</a>
+                <a href="#">Travel &amp; Flights</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 TopPick Reviews. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+</body>
+</html>

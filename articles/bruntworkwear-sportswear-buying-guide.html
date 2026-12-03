@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brunt Work Boots: Settle the Toe Before the Model | TopPick Reviews</title>
+    <meta name="description" content="Brunt's finder runs on three questions: toe, waterproofing, lining. Answer them in that order and the boot model picks itself out of a short lineup.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#262A2E;
+            --ink-soft:#4A5058;
+            --cream:#FAF7F2;
+            --cream-deep:#F1EBE1;
+            --terracotta:#C4552D;
+            --amber:#E8A33D;
+            --sage:#6F8F6C;
+            --white:#FFFFFF;
+            --muted:#8A8F96;
+            --line:#E6DED0;
+            --shadow:0 8px 24px rgba(38,42,46,0.10);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'Inter',sans-serif; background:var(--cream); color:var(--ink-soft); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Manrope',sans-serif; color:var(--ink); font-weight:700; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+        header {
+            position:sticky;
+            top:0;
+            z-index:999;
+            background:rgba(255,255,255,0.92);
+            backdrop-filter:blur(10px);
+            border-bottom:1px solid var(--line);
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:72px; }
+        .logo { font-family:'Manrope',sans-serif; font-size:23px; font-weight:700; color:var(--ink); text-decoration:none; letter-spacing:-0.5px; }
+        .logo span { color:var(--terracotta); }
+        .nav-links a { color:var(--ink-soft); text-decoration:none; margin-left:32px; font-size:15px; transition:var(--transition); }
+        .nav-links a:hover { color:var(--terracotta); }
+        .article-wrap { max-width:800px; margin:60px auto; }
+        .post-meta { color:var(--terracotta); font-size:14px; font-weight:600; margin-bottom:20px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:30px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:25px; margin:44px 0 16px; }
+        .article-body h3 { font-size:19px; margin:30px 0 12px; color:var(--ink-soft); }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--ink); }
+        .article-body a:not(.btn-dark) { color:var(--terracotta); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-dark):hover { color:var(--amber); text-decoration:underline; }
+        .tip-box {
+            background:rgba(111,143,108,0.08);
+            border-left:3px solid var(--sage);
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .tip-box strong { color:var(--sage); }
+        .warn-box {
+            background:rgba(208,90,90,0.06);
+            border-left:3px solid #D05A5A;
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .warn-box strong { color:#D05A5A; }
+        .price-table {
+            width:100%;
+            border-collapse:collapse;
+            margin:26px 0 30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:12px;
+            overflow:hidden;
+            font-size:15px;
+        }
+        .price-table th { background:var(--ink); color:#fff; text-align:left; padding:13px 16px; font-family:'Manrope',sans-serif; font-size:14px; letter-spacing:0.3px; }
+        .price-table td { padding:12px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        .price-table tr:last-child td { border-bottom:none; }
+        .price-table td:first-child { color:var(--ink); font-weight:600; }
+        .price-table td:nth-child(2) { color:var(--terracotta); font-weight:600; }
+        .pick-grid {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:30px 0 40px;
+        }
+        .pick-card {
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+            padding:24px 24px 22px;
+            transition:var(--transition);
+        }
+        .pick-card:hover { border-color:var(--terracotta); box-shadow:var(--shadow); }
+        .pick-card .pick-tag {
+            display:inline-block;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:0.6px;
+            text-transform:uppercase;
+            color:var(--sage);
+            background:rgba(111,143,108,0.10);
+            padding:4px 10px;
+            border-radius:20px;
+            margin-bottom:12px;
+        }
+        .pick-card h3 { margin:0 0 8px; font-size:18px; }
+        .pick-card .pick-price { color:var(--terracotta); font-weight:700; font-family:'Manrope',sans-serif; margin-bottom:10px; }
+        .pick-card p { font-size:15px; margin-bottom:0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:30px;
+            margin:40px 0;
+            padding:30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+        }
+        .pros h3 { color:var(--sage); margin-bottom:15px; }
+        .cons h3 { color:#D05A5A; margin-bottom:15px; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; }
+        .buy-block {
+            text-align:center;
+            padding:40px;
+            background:linear-gradient(135deg, var(--ink), #3A4048);
+            border-radius:14px;
+            margin:50px 0;
+            box-shadow:var(--shadow);
+        }
+        .buy-block h3 { color:#fff; margin-bottom:14px; font-size:24px; }
+        .buy-block p { color:#C9C5BE; margin-bottom:24px; }
+        .btn-dark {
+            display:inline-block;
+            padding:15px 40px;
+            background:var(--terracotta);
+            color:#fff;
+            text-decoration:none;
+            font-weight:600;
+            border-radius:30px;
+            transition:var(--transition);
+        }
+        .btn-dark:hover { background:var(--amber); transform:translateY(-3px); box-shadow:var(--shadow); }
+        .related-posts { margin-top:70px; }
+        .related-posts h2 { text-align:center; margin-bottom:30px; }
+        .related-posts a { color:var(--terracotta); text-decoration:none; }
+        .related-posts a:hover { color:var(--ink); }
+        footer {
+            background:var(--ink);
+            padding:60px 0 30px;
+            margin-top:80px;
+        }
+        .footer-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:40px;
+            margin-bottom:50px;
+        }
+        .footer-col h4 { color:#fff; margin-bottom:20px; font-size:18px; }
+        .footer-col p { color:#B6B3AC; font-size:14px; }
+        .footer-col a {
+            display:block;
+            color:#B6B3AC;
+            text-decoration:none;
+            margin-bottom:10px;
+            font-size:14px;
+            transition:var(--transition);
+        }
+        .footer-col a:hover { color:var(--amber); }
+        .copyright {
+            text-align:center;
+            color:#8E8B85;
+            font-size:13px;
+            padding-top:20px;
+            border-top:1px solid rgba(255,255,255,0.12);
+        }
+        @media(max-width:768px) {
+            .pros-cons, .pick-grid { grid-template-columns:1fr; }
+            .footer-grid { grid-template-columns:1fr 1fr; }
+            .article-wrap h1 { font-size:28px; }
+        }
+        @media(max-width:600px) {
+            .footer-grid { grid-template-columns:1fr; }
+            .nav-links { display:none; }
+            .price-table { font-size:14px; }
+            .price-table th, .price-table td { padding:10px 10px; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Top<span>Pick</span> Reviews</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">Buying Guides</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published: October 4, 2026 | Category: Sportswear</div>
+    <h1>Brunt Work Boots: Settle the Toe Before the Model</h1>
+
+    <div class="article-body">
+        <p>Start at the toe. Not at the model name, not at the price, and not at the colourway. Brunt's own finder opens with a blunt question — soft toe, comp toe or BRUNT toe — and everything else in the lineup is downstream of that answer. Get the toe wrong and you have bought a boot for somebody else's job: too little protection for a site that requires it, or a heavier boot than a workshop shift ever needed. The rest of the range is short enough that once the toe is settled, the boot almost names itself.</p>
+        <h2>Three Toes, Three Kinds of Shift</h2>
+        <p>The lineup is split three ways and the split is not cosmetic. <strong>Soft toe</strong> is the unarmoured version, for the shifts where nothing heavy is going to land on your foot and you want the lightest thing on the shelf. <strong>Comp toe</strong> is the middle tier the site keeps for jobs that ask for protection without the weight of a traditional safety boot. <strong>BRUNT toe</strong> is the house's own toe box, and it is the one to ask about directly if your site has a written requirement, because the standard your employer cites is the only thing that actually decides that purchase.</p>
+        <h2>Waterproof, Non-Waterproof, Unlined</h2>
+        <p>The second question is where the boot will get wet, and the site answers it with three routes rather than two. <strong>Waterproof</strong> is for ground that is wet all day — mud, slush, hose-down work. <strong>Non-waterproof</strong> is the route for dry floors and heated spaces, where a membrane is a cost you pay in heat rather than in money. <strong>Unlined</strong> is the third option and the one most people forget: it is the lightest construction in the range, and it makes sense when the boot is worn hard in warm conditions rather than in weather.</p>
+        <h2>The Decision, in the Site's Own Order</h2>
+        <table class="price-table">
+            <thead><tr><th>Question</th><th>Your answer</th><th>What it removes</th><th>Where to look</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Which toe?</td><td>Soft toe</td><td>Every protected model, and the weight that comes with them</td><td>The soft toe group</td></tr>
+            <tr>
+            <td>Which toe?</td><td>Comp toe</td><td>Bare soft-toe boots for site work that asks for protection</td><td>The comp toe group</td></tr>
+            <tr>
+            <td>Which toe?</td><td>BRUNT toe</td><td>Everything outside the house toe box</td><td>The BRUNT toe group</td></tr>
+            <tr>
+            <td>How wet?</td><td>Waterproof</td><td>Breathable, lighter constructions</td><td>The waterproof block</td></tr>
+            <tr>
+            <td>How wet?</td><td>Dry floors and heated spaces</td><td>Membranes you would pay for and not need</td><td>The non-waterproof block</td></tr>
+            <tr>
+            <td>How warm?</td><td>Warm conditions, hard wear</td><td>Lined and insulated options</td><td>The unlined block</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=2b73ksJtF7tl60Qx6t5DMMfXPR1tZNLN6tm_buEghDFhNH2zXo6jNaV_a0JNITyUcVGVGofovu_aXxT0_a5DSzzT8mjqp15h3BamojjYDQ_c_c&new=https%3A%2F%2Fbruntworkwear.com" target="_blank" rel="sponsored nofollow noopener">Shop Bruntworkwear</a>.</p>
+        <h2>What the Lineup Costs</h2>
+        <p>The boots sit in a narrow band, roughly <strong>$145</strong> to <strong>$185</strong>, with the lighter and lower-cut pairs nearer <strong>$110</strong> to <strong>$115</strong>. Gear sits well below that — most of it between <strong>$50</strong> and <strong>$70</strong> — and the cheapest thing on the page is a <strong>$13.99</strong> accessory. Read that as a ratio rather than as a price list: two pairs of boot money buys one boot and a full set of the small stuff, and the small stuff is what most people forget on the first order.</p>
+        <h2>The Bestseller Is the Low-Risk First Pair</h2>
+        <p>The site points its all-time bestseller at first-time buyers and invites you to test it on the job, which is the correct order of operations for a work boot: the boot either survives a week of your actual shift or it does not, and no amount of reading settles that. Buying the bestseller first also means you are buying the pair the brand has the most fit feedback on. Save the specialised pairs — the heavily insulated, the tallest, the house-toe flagship — for the second order, once you know your size in this last.</p>
+        <h2>Free Shipping and Exchanges Changes the Sizing Question</h2>
+        <p>Free shipping and exchanges on every order is the single most useful term on the page, because it converts sizing from a risk into a step. The rule that follows is simple: order one pair, in your normal work-boot size, and let the exchange settle the half size rather than guessing between two pairs in the same basket. Ordering two sizes at once ties up the money and usually ends with both pairs going back. One pair, one week on the job, one exchange if it is wrong.</p>
+        <h2>Cold Weather Layers Are a Separate Purchase</h2>
+        <p>The <strong>cold weather layers</strong> block is not boot insulation and should not be bought as if it were. It is the clothing side of the range, and its job is to keep the rest of you warm while the boot does its own job. Buy it after the boot is right, not instead: a warm jacket over the wrong toe box is still the wrong toe box. The same applies to the heavy-duty work boot group, which is the answer for ground that is rough rather than for weather that is cold.</p>
+        <h2>The Order for a First Pair</h2>
+        <ul>
+            <li>Answer the toe question first, and check your employer's written requirement before choosing BRUNT toe over comp toe.</li>
+            <li>Decide waterproof against non-waterproof by the floor you stand on, not by the season.</li>
+            <li>Take the unlined route if the shift is warm and dry; it is the lightest construction in the range.</li>
+            <li>Order the all-time bestseller in your normal size and test it risk-free on the job.</li>
+            <li>Add the small gear in the same order — $50 to $70 — rather than paying a second lot of shipping later.</li>
+            <li>Keep the specialised pairs for the second order, once the last is known to fit.</li>
+        </ul>
+        <h2>What to Leave Alone on a First Order</h2>
+        <p>Three temptations are worth resisting. Buying two sizes to try at home, when the exchange already covers the mistake. Buying the heaviest boot in the range for a job that is indoors half the week, where the weight is paid every shift and the protection never gets used. And buying the outerwear in the same basket as the boot, which turns one sizing question into three and makes the whole order harder to judge. The boot is the decision; everything else is a second visit.</p>
+        <blockquote><p>The toe box is the only question that can make a good boot useless. Answer it before the model, the colour or the price.</p></blockquote>
+        <h2>The Short Version</h2>
+        <p>Toe, then waterproofing, then lining — the site's own finder order, and the order that keeps a first order small. Take the bestseller at roughly <strong>$145</strong> to <strong>$185</strong>, test it on the job under free shipping and exchanges, and let one exchange settle the fit. Add the <strong>$50</strong> to <strong>$70</strong> gear in the same basket, and leave the specialised pairs and the cold weather layers until the first pair has earned a second.</p>
+        <div class="buy-block">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=2b73ksJtF7tl60Qx6t5DMMfXPR1tZNLN6tm_buEghDFhNH2zXo6jNaV_a0JNITyUcVGVGofovu_aXxT0_a5DSzzT8mjqp15h3BamojjYDQ_c_c&new=https%3A%2F%2Fbruntworkwear.com" target="_blank" rel="sponsored nofollow noopener">Shop BRUNT Workwear</a></p>
+        </div>
+        <p>Model names, price bands and the finder categories were read from the Brunt store when this was written. Range, stock and pricing change, and the safety standard that applies to your site is the one your employer cites, so confirm both before ordering.</p>
+        <p style="font-size:13px;color:#888;">Bruntworkwear 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=2b73ksJtF7tl60Qx6t5DMMfXPR1tZNLN6tm_buEghDFhNH2zXo6jNaV_a0JNITyUcVGVGofovu_aXxT0_a5DSzzT8mjqp15h3BamojjYDQ_c_c&new=https%3A%2F%2Fbruntworkwear.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>TopPick Reviews</h4>
+                <p>Independent review &amp; buying guide site covering fashion, home, pets, travel and everything in between. Honest verdicts, real experience.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Fashion &amp; Apparel</a>
+                <a href="#">Home &amp; Living</a>
+                <a href="#">Pets &amp; Pet Care</a>
+                <a href="#">Travel &amp; Flights</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 TopPick Reviews. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+</body>
+</html>

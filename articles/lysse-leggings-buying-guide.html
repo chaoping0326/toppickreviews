@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lyssé: How to Choose by Fabric Weight and Silhouette, Not Price | TopPick Reviews</title>
+    <meta name="description" content="Which Lyssé pieces to buy first, how weight and volume decide season and occasion, and why one embellished piece per outfit is the rule.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#262A2E;
+            --ink-soft:#4A5058;
+            --cream:#FAF7F2;
+            --cream-deep:#F1EBE1;
+            --terracotta:#C4552D;
+            --amber:#E8A33D;
+            --sage:#6F8F6C;
+            --white:#FFFFFF;
+            --muted:#8A8F96;
+            --line:#E6DED0;
+            --shadow:0 8px 24px rgba(38,42,46,0.10);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'Inter',sans-serif; background:var(--cream); color:var(--ink-soft); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Manrope',sans-serif; color:var(--ink); font-weight:700; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+        header {
+            position:sticky;
+            top:0;
+            z-index:999;
+            background:rgba(255,255,255,0.92);
+            backdrop-filter:blur(10px);
+            border-bottom:1px solid var(--line);
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:72px; }
+        .logo { font-family:'Manrope',sans-serif; font-size:23px; font-weight:700; color:var(--ink); text-decoration:none; letter-spacing:-0.5px; }
+        .logo span { color:var(--terracotta); }
+        .nav-links a { color:var(--ink-soft); text-decoration:none; margin-left:32px; font-size:15px; transition:var(--transition); }
+        .nav-links a:hover { color:var(--terracotta); }
+        .article-wrap { max-width:800px; margin:60px auto; }
+        .post-meta { color:var(--terracotta); font-size:14px; font-weight:600; margin-bottom:20px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:30px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:25px; margin:44px 0 16px; }
+        .article-body h3 { font-size:19px; margin:30px 0 12px; color:var(--ink-soft); }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--ink); }
+        .article-body a:not(.btn-dark) { color:var(--terracotta); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-dark):hover { color:var(--amber); text-decoration:underline; }
+        .tip-box {
+            background:rgba(111,143,108,0.08);
+            border-left:3px solid var(--sage);
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .tip-box strong { color:var(--sage); }
+        .warn-box {
+            background:rgba(208,90,90,0.06);
+            border-left:3px solid #D05A5A;
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .warn-box strong { color:#D05A5A; }
+        .price-table {
+            width:100%;
+            border-collapse:collapse;
+            margin:26px 0 30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:12px;
+            overflow:hidden;
+            font-size:15px;
+        }
+        .price-table th { background:var(--ink); color:#fff; text-align:left; padding:13px 16px; font-family:'Manrope',sans-serif; font-size:14px; letter-spacing:0.3px; }
+        .price-table td { padding:12px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        .price-table tr:last-child td { border-bottom:none; }
+        .price-table td:first-child { color:var(--ink); font-weight:600; }
+        .price-table td:nth-child(2) { color:var(--terracotta); font-weight:600; }
+        .pick-grid {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:30px 0 40px;
+        }
+        .pick-card {
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+            padding:24px 24px 22px;
+            transition:var(--transition);
+        }
+        .pick-card:hover { border-color:var(--terracotta); box-shadow:var(--shadow); }
+        .pick-card .pick-tag {
+            display:inline-block;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:0.6px;
+            text-transform:uppercase;
+            color:var(--sage);
+            background:rgba(111,143,108,0.10);
+            padding:4px 10px;
+            border-radius:20px;
+            margin-bottom:12px;
+        }
+        .pick-card h3 { margin:0 0 8px; font-size:18px; }
+        .pick-card .pick-price { color:var(--terracotta); font-weight:700; font-family:'Manrope',sans-serif; margin-bottom:10px; }
+        .pick-card p { font-size:15px; margin-bottom:0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:30px;
+            margin:40px 0;
+            padding:30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+        }
+        .pros h3 { color:var(--sage); margin-bottom:15px; }
+        .cons h3 { color:#D05A5A; margin-bottom:15px; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; }
+        .buy-block {
+            text-align:center;
+            padding:40px;
+            background:linear-gradient(135deg, var(--ink), #3A4048);
+            border-radius:14px;
+            margin:50px 0;
+            box-shadow:var(--shadow);
+        }
+        .buy-block h3 { color:#fff; margin-bottom:14px; font-size:24px; }
+        .buy-block p { color:#C9C5BE; margin-bottom:24px; }
+        .btn-dark {
+            display:inline-block;
+            padding:15px 40px;
+            background:var(--terracotta);
+            color:#fff;
+            text-decoration:none;
+            font-weight:600;
+            border-radius:30px;
+            transition:var(--transition);
+        }
+        .btn-dark:hover { background:var(--amber); transform:translateY(-3px); box-shadow:var(--shadow); }
+        .related-posts { margin-top:70px; }
+        .related-posts h2 { text-align:center; margin-bottom:30px; }
+        .related-posts a { color:var(--terracotta); text-decoration:none; }
+        .related-posts a:hover { color:var(--ink); }
+        footer {
+            background:var(--ink);
+            padding:60px 0 30px;
+            margin-top:80px;
+        }
+        .footer-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:40px;
+            margin-bottom:50px;
+        }
+        .footer-col h4 { color:#fff; margin-bottom:20px; font-size:18px; }
+        .footer-col p { color:#B6B3AC; font-size:14px; }
+        .footer-col a {
+            display:block;
+            color:#B6B3AC;
+            text-decoration:none;
+            margin-bottom:10px;
+            font-size:14px;
+            transition:var(--transition);
+        }
+        .footer-col a:hover { color:var(--amber); }
+        .copyright {
+            text-align:center;
+            color:#8E8B85;
+            font-size:13px;
+            padding-top:20px;
+            border-top:1px solid rgba(255,255,255,0.12);
+        }
+        @media(max-width:768px) {
+            .pros-cons, .pick-grid { grid-template-columns:1fr; }
+            .footer-grid { grid-template-columns:1fr 1fr; }
+            .article-wrap h1 { font-size:28px; }
+        }
+        @media(max-width:600px) {
+            .footer-grid { grid-template-columns:1fr; }
+            .nav-links { display:none; }
+            .price-table { font-size:14px; }
+            .price-table th, .price-table td { padding:10px 10px; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Top<span>Pick</span> Reviews</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">Buying Guides</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published: November 13, 2026 | Category: Leggings</div>
+    <h1>Lyssé: How to Choose by Fabric Weight and Silhouette, Not Price</h1>
+
+    <div class="article-body">
+        <p>Two pieces on the Lyssé page carry the same <strong>$238</strong> tag and belong to opposite evenings. One is a sequin blazer made for a low-lit room; the other is a sequined Prince of Wales piece that reads as check first and shine second. That gap, not the price ladder, is what you should shop by. Almost everything here is cut for a specific room and a specific temperature, and two questions decide whether a garment earns its space: how much volume the silhouette adds, and how much weight the fabric carries. Answer those and the season and the occasion sort themselves.</p>
+        <h2>Weight and Volume, in That Order</h2>
+        <p>Weight is the part you cannot see in a flat-lay. A brushed plaid skirt and a bias-cut skirt can look identical on a hanger and behave nothing alike once you sit down: the first holds a shape away from the body, the second follows it. Read the composition before the colour name, and ask two things — does this fabric have enough body to hold its shape after an hour of sitting, and enough weight to survive the season you are buying it for. A light fabric in a winter silhouette is the commonest expensive mistake in womenswear, and it stays invisible until the second wear.</p>
+        <h2>The Page Is Three Shelves</h2>
+        <p>The navigation is more useful than it looks. <strong>LyssÉntials</strong> is the restock shelf — the shapes you buy again rather than the season you buy for. <strong>Denim</strong> and <strong>Bestselling Denim</strong> are the fit shelf, where you go when you already know your size and want the cut confirmed. <strong>THE HOUSE OF DREAMS</strong> is the seasonal story, and a seasonal story is the worst foundation for a wardrobe: it is styled to be photographed together, not worn together for three years. Shop basics, then fit, then one piece from the story.</p>
+        <h2>The Ladder in One Table</h2>
+        <table class="price-table">
+            <thead><tr><th>Piece</th><th>What you are choosing</th><th>Season and occasion</th><th>Price</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Schiffer 2.0 Button Down Shirt — White</td><td>The plainest layer, and the one that sets the shoulder line</td><td>All year; under the blazer, under the sweater, alone in a warm office</td><td>$128</td></tr>
+            <tr>
+            <td>Zamira Cozy Rib Pullover Sweater — Pearl Grey/Silver</td><td>A rib knit with enough body to stop at the hip rather than cling</td><td>Autumn to early spring; desk, weekend, the school run</td><td>$138</td></tr>
+            <tr>
+            <td>Anniston Asymmetric Fringe Skirt — Winter Brushed Plaid</td><td>Hem movement instead of pattern; the plaid does the talking</td><td>Cold-weather daytime, with a flat boot</td><td>$158</td></tr>
+            <tr>
+            <td>Evan Crystal Embellished Bias Skirt — Dreamscape</td><td>Shine on a cut that follows the body instead of holding a shape</td><td>Evening, and especially seated</td><td>$148</td></tr>
+            <tr>
+            <td>Clio Faux-Fur Cropped Coat — Black</td><td>The outer layer that is also the outfit; try it over the sweater</td><td>Late autumn to winter</td><td>$248</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=426566ULAMe70HQrJFrt4hNS9c9eAaRa2vTIGa9TKGsO_abf5YAJQH_aBpoMjxzzzWCTTJzor7g4Nbcmys7tBdG0gTm4ycBYg5ffKkww_c_c&new=https%3A%2F%2Fwww.lysse.com" target="_blank" rel="sponsored nofollow noopener">Shop Lyssé</a>.</p>
+        <h2>Start With the $128 Shirt and the $138 Sweater</h2>
+        <p>The two least dramatic pieces decide whether the rest works. The <strong>Schiffer 2.0 Button Down Shirt</strong> in White at <strong>$128</strong> is the layer under the blazer, under the sweater and on its own in a warm office; buy it for the shoulder and the length, because those two measurements govern how everything on top falls. The <strong>Zamira Cozy Rib Pullover Sweater</strong> in Pearl Grey/Silver at <strong>$138</strong> is what you will reach for from autumn into spring. Rib is a volume decision as much as a texture one: too fine and it clings, too heavy and it widens the shoulder.</p>
+        <h2>Two $238 Pieces, One Evening Budget</h2>
+        <p>The <strong>Mireille Sequin Blazer</strong> at <strong>$238</strong> is a jacket with surface shine: it wants a plain base and wants to be the only loud thing in the outfit. The <strong>Sequined Prince of Wales</strong>, also <strong>$238</strong>, is a check first, so it carries pattern and shine at once. Buying both in one season is $476 spent on two pieces competing for the same two evenings a month. If you want the Mireille look as a set, the <strong>Mireille Sequin Wide Leg Trouser</strong> is currently listed as <strong>Sold Out</strong> — treat the blazer as a standalone buy and check the page before planning the full look.</p>
+        <h2>One Embellished Piece Per Outfit</h2>
+        <p>The <strong>Evan Crystal Embellished Drape Front Blouse</strong> in Dreamscape is <strong>$148</strong>; the <strong>Evan Crystal Embellished Bias Skirt</strong> is <strong>$148</strong> in the same colour story. Together that is $296 for one outfit with two sources of shine, which is one too many: the embellishment stops reading as an accent and starts reading as a texture. Buy one and match it to something matte. The bias skirt repeats more easily, because a skirt can go out again with a different top, while a drape-front blouse is memorable; the blouse is the better buy if you already own a plain dark bottom and nothing to lift it.</p>
+        <h2>The $248 Coat Comes Last</h2>
+        <p>The <strong>Clio Faux-Fur Cropped Coat</strong> in Black at <strong>$248</strong> is the most expensive single item here and the one most often bought first for the wrong reason — it photographs as a finished outfit. Check two things: a cropped coat has to clear the widest point of what you wear under it, and faux fur adds bulk at the shoulder, so try it over the $138 rib rather than over a t-shirt. If it will not layer over the sweater you actually wear, it sits in the closet from December to February, which is precisely the season you bought it for.</p>
+        <h2>Basket Math: the $150 Threshold and Rewards</h2>
+        <p>Free shipping starts at <strong>$150</strong>, a number worth designing the basket around instead of chasing with a filler. A shirt and a skirt clear it; the $128 shirt alone does not, and adding something you did not want in order to save a few dollars of shipping is the oldest mistake in online shopping. Join <strong>LYSSÉ REWARDS</strong> before a seasonal sale rather than during one: the page says Gold and Platinum members get early access to the Black Friday sale from <strong>11.20</strong>, and early access matters more than the percentage when sizes are thin.</p>
+        <h2>The Order, in Five Lines</h2>
+        <ul>
+            <li>Shirt first, at $128: the layer everything else sits on, bought for shoulder and length.</li>
+            <li>Sweater second, at $138: the piece you wear most, in the colour you will wear most.</li>
+            <li>One daytime skirt at $158, if your cold season is long enough to justify a brushed plaid.</li>
+            <li>One evening piece at $148 — the blouse or the bias skirt, never both in one order.</li>
+            <li>Coat last at $248, tried over the sweater you already own rather than over a t-shirt.</li>
+        </ul>
+        <blockquote><p>A wardrobe is not built by adding pieces. It is built by refusing the second one that does the same job.</p></blockquote>
+        <h2>What Not to Buy</h2>
+        <p>Skip the second embellished piece, skip a third skirt, and skip a set when half of it is sold out. Skip anything that only works for an event you have already bought for. The page runs from roughly <strong>$103</strong> to <strong>$248</strong>, and the distance between those ends is usually occasion rather than quality — read the composition before assuming the coat is made better than the shirt, because the difference tends to be fabric and labour rather than a longer life.</p>
+        <div class="buy-block">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=426566ULAMe70HQrJFrt4hNS9c9eAaRa2vTIGa9TKGsO_abf5YAJQH_aBpoMjxzzzWCTTJzor7g4Nbcmys7tBdG0gTm4ycBYg5ffKkww_c_c&new=https%3A%2F%2Fwww.lysse.com" target="_blank" rel="sponsored nofollow noopener">Shop Lyssé</a></p>
+        </div>
+        <p>Prices are the ones listed on the product pages at the time of writing; stock moves quickly and the Mireille trouser is already showing as sold out, so confirm the current price and availability before you order.</p>
+        <p style="font-size:13px;color:#888;">Lyssé 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=426566ULAMe70HQrJFrt4hNS9c9eAaRa2vTIGa9TKGsO_abf5YAJQH_aBpoMjxzzzWCTTJzor7g4Nbcmys7tBdG0gTm4ycBYg5ffKkww_c_c&new=https%3A%2F%2Fwww.lysse.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>TopPick Reviews</h4>
+                <p>Independent review &amp; buying guide site covering fashion, home, pets, travel and everything in between. Honest verdicts, real experience.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Fashion &amp; Apparel</a>
+                <a href="#">Home &amp; Living</a>
+                <a href="#">Pets &amp; Pet Care</a>
+                <a href="#">Travel &amp; Flights</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 TopPick Reviews. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+</body>
+</html>

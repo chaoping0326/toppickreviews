@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>1-800-GOT-JUNK?: full service or Flex pickup | TopPick Reviews</title>
+    <meta name="description" content="Two ways to clear a house: full service with a free in-person estimate, or Flex for 1-4 items left outside from $39. Volume pricing explained here.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#262A2E;
+            --ink-soft:#4A5058;
+            --cream:#FAF7F2;
+            --cream-deep:#F1EBE1;
+            --terracotta:#C4552D;
+            --amber:#E8A33D;
+            --sage:#6F8F6C;
+            --white:#FFFFFF;
+            --muted:#8A8F96;
+            --line:#E6DED0;
+            --shadow:0 8px 24px rgba(38,42,46,0.10);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'Inter',sans-serif; background:var(--cream); color:var(--ink-soft); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Manrope',sans-serif; color:var(--ink); font-weight:700; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+        header {
+            position:sticky;
+            top:0;
+            z-index:999;
+            background:rgba(255,255,255,0.92);
+            backdrop-filter:blur(10px);
+            border-bottom:1px solid var(--line);
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:72px; }
+        .logo { font-family:'Manrope',sans-serif; font-size:23px; font-weight:700; color:var(--ink); text-decoration:none; letter-spacing:-0.5px; }
+        .logo span { color:var(--terracotta); }
+        .nav-links a { color:var(--ink-soft); text-decoration:none; margin-left:32px; font-size:15px; transition:var(--transition); }
+        .nav-links a:hover { color:var(--terracotta); }
+        .article-wrap { max-width:800px; margin:60px auto; }
+        .post-meta { color:var(--terracotta); font-size:14px; font-weight:600; margin-bottom:20px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:30px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:25px; margin:44px 0 16px; }
+        .article-body h3 { font-size:19px; margin:30px 0 12px; color:var(--ink-soft); }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--ink); }
+        .article-body a:not(.btn-dark) { color:var(--terracotta); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-dark):hover { color:var(--amber); text-decoration:underline; }
+        .tip-box {
+            background:rgba(111,143,108,0.08);
+            border-left:3px solid var(--sage);
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .tip-box strong { color:var(--sage); }
+        .warn-box {
+            background:rgba(208,90,90,0.06);
+            border-left:3px solid #D05A5A;
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .warn-box strong { color:#D05A5A; }
+        .price-table {
+            width:100%;
+            border-collapse:collapse;
+            margin:26px 0 30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:12px;
+            overflow:hidden;
+            font-size:15px;
+        }
+        .price-table th { background:var(--ink); color:#fff; text-align:left; padding:13px 16px; font-family:'Manrope',sans-serif; font-size:14px; letter-spacing:0.3px; }
+        .price-table td { padding:12px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        .price-table tr:last-child td { border-bottom:none; }
+        .price-table td:first-child { color:var(--ink); font-weight:600; }
+        .price-table td:nth-child(2) { color:var(--terracotta); font-weight:600; }
+        .pick-grid {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:30px 0 40px;
+        }
+        .pick-card {
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+            padding:24px 24px 22px;
+            transition:var(--transition);
+        }
+        .pick-card:hover { border-color:var(--terracotta); box-shadow:var(--shadow); }
+        .pick-card .pick-tag {
+            display:inline-block;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:0.6px;
+            text-transform:uppercase;
+            color:var(--sage);
+            background:rgba(111,143,108,0.10);
+            padding:4px 10px;
+            border-radius:20px;
+            margin-bottom:12px;
+        }
+        .pick-card h3 { margin:0 0 8px; font-size:18px; }
+        .pick-card .pick-price { color:var(--terracotta); font-weight:700; font-family:'Manrope',sans-serif; margin-bottom:10px; }
+        .pick-card p { font-size:15px; margin-bottom:0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:30px;
+            margin:40px 0;
+            padding:30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+        }
+        .pros h3 { color:var(--sage); margin-bottom:15px; }
+        .cons h3 { color:#D05A5A; margin-bottom:15px; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; }
+        .buy-block {
+            text-align:center;
+            padding:40px;
+            background:linear-gradient(135deg, var(--ink), #3A4048);
+            border-radius:14px;
+            margin:50px 0;
+            box-shadow:var(--shadow);
+        }
+        .buy-block h3 { color:#fff; margin-bottom:14px; font-size:24px; }
+        .buy-block p { color:#C9C5BE; margin-bottom:24px; }
+        .btn-dark {
+            display:inline-block;
+            padding:15px 40px;
+            background:var(--terracotta);
+            color:#fff;
+            text-decoration:none;
+            font-weight:600;
+            border-radius:30px;
+            transition:var(--transition);
+        }
+        .btn-dark:hover { background:var(--amber); transform:translateY(-3px); box-shadow:var(--shadow); }
+        .related-posts { margin-top:70px; }
+        .related-posts h2 { text-align:center; margin-bottom:30px; }
+        .related-posts a { color:var(--terracotta); text-decoration:none; }
+        .related-posts a:hover { color:var(--ink); }
+        footer {
+            background:var(--ink);
+            padding:60px 0 30px;
+            margin-top:80px;
+        }
+        .footer-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:40px;
+            margin-bottom:50px;
+        }
+        .footer-col h4 { color:#fff; margin-bottom:20px; font-size:18px; }
+        .footer-col p { color:#B6B3AC; font-size:14px; }
+        .footer-col a {
+            display:block;
+            color:#B6B3AC;
+            text-decoration:none;
+            margin-bottom:10px;
+            font-size:14px;
+            transition:var(--transition);
+        }
+        .footer-col a:hover { color:var(--amber); }
+        .copyright {
+            text-align:center;
+            color:#8E8B85;
+            font-size:13px;
+            padding-top:20px;
+            border-top:1px solid rgba(255,255,255,0.12);
+        }
+        @media(max-width:768px) {
+            .pros-cons, .pick-grid { grid-template-columns:1fr; }
+            .footer-grid { grid-template-columns:1fr 1fr; }
+            .article-wrap h1 { font-size:28px; }
+        }
+        @media(max-width:600px) {
+            .footer-grid { grid-template-columns:1fr; }
+            .nav-links { display:none; }
+            .price-table { font-size:14px; }
+            .price-table th, .price-table td { padding:10px 10px; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Top<span>Pick</span> Reviews</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">Buying Guides</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published: November 15, 2026 | Category: Services</div>
+    <h1>1-800-GOT-JUNK?: full service or Flex pickup</h1>
+
+    <div class="article-body">
+        <p>The first thing to settle is not what leaves the house. It is whether anyone will be there when the truck arrives. That single question separates the two services on the 1-800-GOT-JUNK? homepage, and it decides the price you pay, the notice you need and how much lifting you do. Answer it honestly before you look at a single item, and the rest of the booking stops being a negotiation with yourself about that broken treadmill.</p>
+        <h2>Two services, two different prerequisites</h2>
+        <p><strong>Full service</strong> assumes you will be home to point at things. The team takes items from anywhere on the property, does all the lifting and loading, and prices the job on how much truck space your junk uses, after a free in-person estimate. You pay once the space is cleared, same-day pickup is available, and the appointment window is stated as two hours. <strong>Flex</strong> assumes the opposite: you put one to four items outside, they collect while you are out, and the price is fixed online in seconds with payment upfront. Flex starts from <strong>$39</strong> and is offered with next-day pickup rather than same-day.</p>
+        <h2>Why volume pricing changes what you throw out</h2>
+        <p>The page is unusually specific about this: for <strong>two or more items</strong> the price is based on volume, meaning how much room your junk takes up in the truck, not how heavy it is. There is a <strong>minimum charge</strong> for very small loads, and from there the price runs from an eighth of a truck up to a full truckload. A single item is priced as a single item. This is the part people misread: weight and effort are not the meter, space is. A bag of rubble and a hollow wardrobe can occupy very different amounts of truck, and it is the wardrobe that costs more.</p>
+        <table class="price-table">
+            <thead><tr><th>Service</th><th>Who it suits</th><th>How the price is set</th><th>Timing</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Full service</td><td>House cleanouts, furniture inside, anything heavy or awkward</td><td>Free in-person estimate, then truck space used</td><td>Same-day available, two-hour window</td></tr>
+            <tr>
+            <td>Flex</td><td>One to four items you can put outside</td><td>Instant price online, paid upfront</td><td>Next-day pickup available</td></tr>
+            <tr>
+            <td>Single item</td><td>One piece, no cleanout</td><td>Single item pricing rather than volume</td><td>Depends on service chosen</td></tr>
+            <tr>
+            <td>Small load</td><td>A few bags or boxes</td><td>Minimum charge applies before volume bands</td><td>Depends on service chosen</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=911e937VzwRZrSZifFo7wB2ErikgWTzOUs4nrJYu3v5fGuP9qwqMPp0ADVnEfaUcMHDitZBUzET1o1OjzpRpm_ad6s3fi20yCKW6JAg_c_c&new=https%3A%2F%2Fwww.1800gotjunk.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop 1800gotjunk</a>.</p>
+        <h2>What the two-person limit really excludes</h2>
+        <p>The rule on the page is short: they can take almost anything that is <strong>non-hazardous</strong> and can be <strong>lifted by two team members</strong>. The categories listed are furniture, appliances, household clutter, renovation debris and televisions, and the occasions are moving, decluttering, renovation, garage, estate and shed cleanouts. The two-person clause is the one that decides awkward jobs. A piano, a cast-iron bath, a loaded chest freezer or a concrete planter may be perfectly ordinary junk and still fail that test, and no discount makes it fit. Sort those items out at the estimate stage rather than on the day.</p>
+        <h2>The cleanout type decides which service to book</h2>
+        <p>A garage cleanout is usually a full-service job with a walk-through, because the pile is larger than it looks and half of it is behind something. An estate cleanout is full service almost by definition. A single sofa, a fridge and a mattress, left by the side gate, are Flex. The awkward middle case is the renovation leftovers: they are heavy, dusty and often in bags, which pushes you toward full service once the pile passes four items. If the count is already over four before you have started, the honest answer is full service, even if the items are all outside.</p>
+        <h2>What to do before the estimate</h2>
+        <ul>
+            <li>Count the items and decide whether the number is under five; that alone picks the service.</li>
+            <li>Check access: doorways, stairs, lifts and parking matter more than the pile itself.</li>
+            <li>Separate anything hazardous or too heavy for two people, because it changes the plan.</li>
+            <li>Put personal documents, keys and anything you are keeping in one room and close the door.</li>
+            <li>Book online or by phone at any hour, and expect a call or text shortly before arrival.</li>
+        </ul>
+        <h2>Where your stuff goes afterwards</h2>
+        <p>The page describes a <strong>repurposing</strong> step after loading: recyclables are recycled, donatables are donated, and the aim is to divert as much as possible from landfill. That is worth knowing before you book, because it changes what you separate. If a charity shop would take the table, it still reaches a charity shop through this route, but it travels in a truck that charges by space. Where the money matters more than the goodwill, the sensible split is to donate the small high-value items yourself and let the truck take the volume.</p>
+        <h2>Business pickups are a different conversation</h2>
+        <p>The commercial side is organised by sector rather than by item: property management, professional services and offices, retail and hospitality, construction and manufacturing, education and healthcare. Each gets its own page, which is a hint that the pricing conversation is not the household one. For an office or a managed building, the useful preparation is a recurring volume estimate rather than a one-off quote, because a single pickup that goes well is rarely the last one you will need. Ask what the repeat arrangement looks like, not only what this load costs.</p>
+        <h2>What the homepage cannot tell you</h2>
+        <p>Two numbers are deliberately absent: the price of your load and the price per truck band. The page gives the shape of the pricing and the starting figure of <strong>$39</strong> for outdoor Flex, and nothing more, because the estimate depends on seeing the pile. The practical consequence is that any comparison you make before the visit is about the service, not the price. If a competitor quotes you a number over the phone, compare it with a service that has not yet seen the items, and expect the figure to move once somebody stands in front of the pile.</p>
+        <blockquote><p>You are not paying for weight or effort. You are paying for the space your junk takes up in a truck, which is why a wardrobe can cost more than a bag of bricks.</p></blockquote>
+        <h2>A booking order that works</h2>
+        <p>Start with the number of items and the access, then choose the service, then book. If the pile is four items or fewer and everyone will be out, book Flex and accept the online price. If it is a room, a garage, an estate or a renovation, book full service and use the free estimate as a sorting appointment rather than a formality. Keep the hazardous and the un-liftable out of the pile until you have asked about them, and treat the <strong>$39</strong> starting figure as a door into the service, not a budget for the job.</p>
+        <div class="buy-block">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=911e937VzwRZrSZifFo7wB2ErikgWTzOUs4nrJYu3v5fGuP9qwqMPp0ADVnEfaUcMHDitZBUzET1o1OjzpRpm_ad6s3fi20yCKW6JAg_c_c&new=https%3A%2F%2Fwww.1800gotjunk.com%2F" target="_blank" rel="sponsored nofollow noopener">Book a junk pickup</a></p>
+        </div>
+        <p>The short version: Flex for a handful of items left outside, full service for anything that needs pointing at, and volume rather than weight as the meter in both cases. Confirm what the two-person limit means for your heaviest item, ask what happens to the recyclables and donatables, and treat the exact price as something that is settled on site.</p>
+        <p style="font-size:13px;color:#888;">1800gotjunk 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=911e937VzwRZrSZifFo7wB2ErikgWTzOUs4nrJYu3v5fGuP9qwqMPp0ADVnEfaUcMHDitZBUzET1o1OjzpRpm_ad6s3fi20yCKW6JAg_c_c&new=https%3A%2F%2Fwww.1800gotjunk.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>TopPick Reviews</h4>
+                <p>Independent review &amp; buying guide site covering fashion, home, pets, travel and everything in between. Honest verdicts, real experience.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Fashion &amp; Apparel</a>
+                <a href="#">Home &amp; Living</a>
+                <a href="#">Pets &amp; Pet Care</a>
+                <a href="#">Travel &amp; Flights</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 TopPick Reviews. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+</body>
+</html>

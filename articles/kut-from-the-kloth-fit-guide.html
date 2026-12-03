@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kut from the Kloth Fit Guide: Four Denim Shapes and the $79 Doorbuster | TopPick Reviews</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#262A2E;
+            --ink-soft:#4A5058;
+            --cream:#FAF7F2;
+            --cream-deep:#F1EBE1;
+            --terracotta:#C4552D;
+            --amber:#E8A33D;
+            --sage:#6F8F6C;
+            --white:#FFFFFF;
+            --muted:#8A8F96;
+            --line:#E6DED0;
+            --shadow:0 8px 24px rgba(38,42,46,0.10);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'Inter',sans-serif; background:var(--cream); color:var(--ink-soft); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Manrope',sans-serif; color:var(--ink); font-weight:700; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+        header {
+            position:sticky;
+            top:0;
+            z-index:999;
+            background:rgba(255,255,255,0.92);
+            backdrop-filter:blur(10px);
+            border-bottom:1px solid var(--line);
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:72px; }
+        .logo { font-family:'Manrope',sans-serif; font-size:23px; font-weight:700; color:var(--ink); text-decoration:none; letter-spacing:-0.5px; }
+        .logo span { color:var(--terracotta); }
+        .nav-links a { color:var(--ink-soft); text-decoration:none; margin-left:32px; font-size:15px; transition:var(--transition); }
+        .nav-links a:hover { color:var(--terracotta); }
+        .article-wrap { max-width:800px; margin:60px auto; }
+        .post-meta { color:var(--terracotta); font-size:14px; font-weight:600; margin-bottom:20px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:30px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:25px; margin:44px 0 16px; }
+        .article-body h3 { font-size:19px; margin:30px 0 12px; color:var(--ink-soft); }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--ink); }
+        .article-body a:not(.btn-dark) { color:var(--terracotta); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-dark):hover { color:var(--amber); text-decoration:underline; }
+        .tip-box {
+            background:rgba(111,143,108,0.08);
+            border-left:3px solid var(--sage);
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .tip-box strong { color:var(--sage); }
+        .warn-box {
+            background:rgba(208,90,90,0.06);
+            border-left:3px solid #D05A5A;
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .warn-box strong { color:#D05A5A; }
+        .price-table {
+            width:100%;
+            border-collapse:collapse;
+            margin:26px 0 30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:12px;
+            overflow:hidden;
+            font-size:15px;
+        }
+        .price-table th { background:var(--ink); color:#fff; text-align:left; padding:13px 16px; font-family:'Manrope',sans-serif; font-size:14px; letter-spacing:0.3px; }
+        .price-table td { padding:12px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        .price-table tr:last-child td { border-bottom:none; }
+        .price-table td:first-child { color:var(--ink); font-weight:600; }
+        .price-table td:nth-child(2) { color:var(--terracotta); font-weight:600; white-space:nowrap; }
+        .pick-grid {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:30px 0 40px;
+        }
+        .pick-card {
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+            padding:24px 24px 22px;
+            transition:var(--transition);
+        }
+        .pick-card:hover { border-color:var(--terracotta); box-shadow:var(--shadow); }
+        .pick-card .pick-tag {
+            display:inline-block;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:0.6px;
+            text-transform:uppercase;
+            color:var(--sage);
+            background:rgba(111,143,108,0.10);
+            padding:4px 10px;
+            border-radius:20px;
+            margin-bottom:12px;
+        }
+        .pick-card h3 { margin:0 0 8px; font-size:18px; }
+        .pick-card .pick-price { color:var(--terracotta); font-weight:700; font-family:'Manrope',sans-serif; margin-bottom:10px; }
+        .pick-card p { font-size:15px; margin-bottom:0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:30px;
+            margin:40px 0;
+            padding:30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+        }
+        .pros h3 { color:var(--sage); margin-bottom:15px; }
+        .cons h3 { color:#D05A5A; margin-bottom:15px; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; }
+        .buy-block {
+            text-align:center;
+            padding:40px;
+            background:linear-gradient(135deg, var(--ink), #3A4048);
+            border-radius:14px;
+            margin:50px 0;
+            box-shadow:var(--shadow);
+        }
+        .buy-block h3 { color:#fff; margin-bottom:14px; font-size:24px; }
+        .buy-block p { color:#C9C5BE; margin-bottom:24px; }
+        .btn-dark {
+            display:inline-block;
+            padding:15px 40px;
+            background:var(--terracotta);
+            color:#fff;
+            text-decoration:none;
+            font-weight:600;
+            border-radius:30px;
+            transition:var(--transition);
+        }
+        .btn-dark:hover { background:var(--amber); transform:translateY(-3px); box-shadow:var(--shadow); }
+        .related-posts { margin-top:70px; }
+        .related-posts h2 { text-align:center; margin-bottom:30px; }
+        .related-posts a { color:var(--terracotta); text-decoration:none; }
+        .related-posts a:hover { color:var(--ink); }
+        footer {
+            background:var(--ink);
+            padding:60px 0 30px;
+            margin-top:80px;
+        }
+        .footer-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:40px;
+            margin-bottom:50px;
+        }
+        .footer-col h4 { color:#fff; margin-bottom:20px; font-size:18px; }
+        .footer-col p { color:#B6B3AC; font-size:14px; }
+        .footer-col a {
+            display:block;
+            color:#B6B3AC;
+            text-decoration:none;
+            margin-bottom:10px;
+            font-size:14px;
+            transition:var(--transition);
+        }
+        .footer-col a:hover { color:var(--amber); }
+        .copyright {
+            text-align:center;
+            color:#8E8B85;
+            font-size:13px;
+            padding-top:20px;
+            border-top:1px solid rgba(255,255,255,0.12);
+        }
+        @media(max-width:768px) {
+            .pros-cons, .pick-grid { grid-template-columns:1fr; }
+            .footer-grid { grid-template-columns:1fr 1fr; }
+            .article-wrap h1 { font-size:28px; }
+        }
+        @media(max-width:600px) {
+            .footer-grid { grid-template-columns:1fr; }
+            .nav-links { display:none; }
+            .price-table { font-size:14px; }
+            .price-table th, .price-table td { padding:10px 10px; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Top<span>Pick</span> Reviews</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">Buying Guides</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published: October 24, 2026 | Category: Fashion &amp; Apparel</div>
+    <h1>Kut from the Kloth: A Fit-First Guide to Four Denim Shapes</h1>
+
+    <div class="article-body">
+        <p>Kut from the Kloth is a denim-first American label, and most people stall on the homepage for a reason that has nothing to do with taste: the shape list. Four silhouettes get pushed at once — flare, ankle straight, bootcut, wide leg — described in copy that is atmospheric rather than technical. "A little drama from the knee down." "Clean lines, every day." "The bootcut, perfected." Pleasant to read, useless for deciding what suits your hips and shoes.</p>
+        <p>So this guide does the sorting: four families by rise and leg line, each matched to a body shape and a pair of shoes. Then the money — whether the <strong>$79 Holiday Doorbusters</strong> are a real saving, what the <strong>$20 off orders $75+</strong> threshold does to a doorbuster basket, and what petite actually changes.</p>
+
+        <h2>Read the Rise and the Leg Line Separately</h2>
+        <p>The naming looks chaotic until you split it in two. The rise first: nearly everything here is a high rise, which is why the shapes feel consistent across the line. The one mid-rise outlier is the <strong>Catherine Corduroy Mid Rise Boyfriend</strong> in Whiskey at $109 — the piece for anyone who finds a high waistband uncomfortable.</p>
+        <p>Then the leg line, where the four families diverge. An ankle straight stops short and runs clean to the hem. A bootcut stays slim to the knee and breaks just enough to sit over a boot. A flare leaves the knee wide enough that the hem moves when you walk. A wide leg falls straight from the hip. Know which of those four you want and the catalog resolves quickly — corduroy and velveteen reuse the same shapes.</p>
+        <p>Two pieces sit outside the grid: the <strong>Ashton High Rise Wide Leg Barrel</strong> in Olive, which curves through the leg instead of falling straight, and the <strong>Amy Crop Straight Leg</strong> in Acknowledging Wash with a frayed hem. Neither is a starting point.</p>
+
+        <h2>The Four Fits, and Who Each One Suits</h2>
+        <p>Keep this open while you order. The "buy it if" column matters more than the price: the wrong shoe turns a flare into a puddle at the ankle.</p>
+
+        <table class="price-table">
+            <thead>
+                <tr>
+                    <th>Fit</th>
+                    <th>Price</th>
+                    <th>Leg line</th>
+                    <th>Buy it if</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Stella High Rise Flare (Joy Wash)</td>
+                    <td>Doorbuster tier</td>
+                    <td>Narrow to the knee, then a real flare</td>
+                    <td>You want movement and own a heeled boot</td>
+                </tr>
+                <tr>
+                    <td>Reese High Rise Ankle Straight (Courageously Wash)</td>
+                    <td>Doorbuster tier</td>
+                    <td>Straight, cropped above the ankle</td>
+                    <td>You wear flats or low sneakers</td>
+                </tr>
+                <tr>
+                    <td>Natalie High Rise Fab Ab Bootcut (Excel Wash)</td>
+                    <td>Doorbuster tier</td>
+                    <td>Slim to the knee, breaking over the boot</td>
+                    <td>You live in boots</td>
+                </tr>
+                <tr>
+                    <td>Maya High Rise Wide Leg (Raisin)</td>
+                    <td>$109.00</td>
+                    <td>Wide and straight from the hip</td>
+                    <td>You want a trouser line over a chunky sole</td>
+                </tr>
+                <tr>
+                    <td>Meg High Rise Wide Leg, Exclusive (Taupe)</td>
+                    <td>$83.30</td>
+                    <td>Wide and straight from the hip</td>
+                    <td>You want the wide leg at its cheapest</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <p>Read the two wide legs together, the most confusing pair in the store. The Maya and the Meg are the same silhouette at $109 and $83.30; the difference is the wash and the exclusivity, not the cut. Start with the Meg and treat the Maya as the colour upgrade.</p>
+
+        <div class="tip-box"><strong>The one-line rule:</strong> the Stella and the Natalie both need a specific shoe; the Reese and the wide legs do not. Buying blind? Take one of the last two.</div>
+
+        <h2>Is the $79 Holiday Doorbuster Real Value?</h2>
+        <p>Partly, and it depends on which piece is inside the offer. The regular band runs $83.30 to $129, so $79 is a genuine discount — but its size swings widely:</p>
+        <ul>
+            <li><strong>Against a $129 piece</strong> — $50 off, the version worth planning around.</li>
+            <li><strong>Against $119</strong> — $40 off, clearly worth it.</li>
+            <li><strong>Against $109</strong> — $30 off, solid but ordinary.</li>
+            <li><strong>Against the $83.30 Meg</strong> — $4.30 off, and the offer is doing almost nothing.</li>
+        </ul>
+        <div class="warn-box"><strong>$79 Holiday Doorbusters is a price on selected pieces, not a storewide sale.</strong> It is not 21% off everything and not every pair at $79. The saving is real on the pieces that qualify and near zero on the cheapest ones.</div>
+        <p>Whether those pieces are the right <em>shape</em> still outranks the saving: a $50 discount on a flare you will never wear with your shoes is a $79 loss. The selection sits on <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=4b70ni98_aDegEXPMihmD4UcJ0gC_ax88lYUOrFFUDqkzOm_bH_aV58tRqu8pe0HA5kiOrcor4tjcel1hOgX2jacPzM5n8dl_b6muVM8FfQ_c_c&new=https%3A%2F%2Fkutfromthekloth.com%2F" target="_blank" rel="sponsored nofollow">the Holiday Doorbusters page</a> — check sizes before you fall for a price.</p>
+
+        <h2>The $20 Off $75+ Threshold</h2>
+        <p>Kut runs rewards rather than a percentage-off calendar: points accrue on every $1 you spend, and there is a <strong>$20 off orders $75+</strong> redemption. Above it sit <strong>Signature</strong> at $500 of spend and <strong>Legacy</strong> at $1,000 — a scheme built for two or three pairs a year.</p>
+        <p>The interesting arithmetic is what a $79 doorbuster does to a $75 threshold: it clears it by $4. Whether a promotional price can carry a reward redemption is a terms question, not a maths question, so do not assume the two stack. Read the conditions at checkout; if the $20 does not apply, you have lost nothing.</p>
+        <p>The worse mistake is treating the threshold as a reason to add filler. A $79 pair plus a $109 corduroy is a $188 order with two pieces you will wear.</p>
+
+        <h2>Petite: What the Line Actually Changes</h2>
+        <p>Petite exists inside the denim range, and the clearest example is the <strong>Jean Corduroy High Rise Wide Straight Leg, Petite</strong> in Olive at $119 — the same $119 as the regular Jodi corduroy, which is the useful signal. Petite is a proportion adjustment, not a cheaper product. So do not size down to fix length: if the regular wide straight pools at your ankle, the petite in your normal size is the answer.</p>
+
+        <h2>Corduroy or Velveteen</h2>
+        <p><strong>Corduroy</strong> is the daytime option: the Catherine High Rise Boyfriend in Whiskey at $109, the Jodi High Rise Wide Straight in Dark Forest at $119, the Ana High Rise Flare in Olive, the Natalie Bootcut in Camel. Texture rather than shine, which is why it layers under knitwear.</p>
+        <p><strong>Velveteen</strong> is the evening option and the bolder palette: Liliana High Rise Flare in Berry or Black, Maya Wide Leg in Teal, Meg Wide Leg in Plum. Buy one pair for a date on the calendar; two is a costume.</p>
+        <div class="tip-box"><strong>Material order:</strong> corduroy first if you will wear it to work, velveteen only if you can name the occasion. The corduroy boyfriend at $109 is the most versatile piece outside the core denim.</div>
+
+        <h2>What to Buy First</h2>
+        <p>Four entry points, in the order we would spend the money. Three sit under $120.</p>
+
+        <div class="pick-grid">
+            <div class="pick-card">
+                <span class="pick-tag">Buy first</span>
+                <h3>Reese High Rise Ankle Straight</h3>
+                <div class="pick-price">Doorbuster tier</div>
+                <p>Clean lines, every day — and the least dependent on footwear. At the doorbuster price this is the best value in the offer.</p>
+                <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=4b70ni98_aDegEXPMihmD4UcJ0gC_ax88lYUOrFFUDqkzOm_bH_aV58tRqu8pe0HA5kiOrcor4tjcel1hOgX2jacPzM5n8dl_b6muVM8FfQ_c_c&new=https%3A%2F%2Fkutfromthekloth.com%2F" target="_blank" rel="sponsored nofollow">See the doorbuster selection</a></p>
+            </div>
+            <div class="pick-card">
+                <span class="pick-tag">Best shape upgrade</span>
+                <h3>Natalie High Rise Fab Ab Bootcut</h3>
+                <div class="pick-price">Doorbuster tier</div>
+                <p>The bootcut, perfected, in Excel Wash. If you already own boots, this is the pair that makes them look intentional.</p>
+            </div>
+            <div class="pick-card">
+                <span class="pick-tag">Best wide leg</span>
+                <h3>Meg High Rise Wide Leg, Exclusive</h3>
+                <div class="pick-price">$83.30</div>
+                <p>The cheapest way into the wide-leg shape, in Taupe — test the silhouette before spending $109 on the Maya.</p>
+            </div>
+            <div class="pick-card">
+                <span class="pick-tag">Seasonal pick</span>
+                <h3>Catherine Corduroy Mid Rise Boyfriend</h3>
+                <div class="pick-price">$109.00</div>
+                <p>Whiskey corduroy, mid rise, boyfriend cut — works over a jumper and under a coat without looking like a costume.</p>
+            </div>
+        </div>
+
+        <h2>What We Would Skip</h2>
+        <ul>
+            <li><strong>The $129 new-arrival tier</strong> unless it is a jacket: at the top of the band you pay for the newest wash, and washes date faster than cuts.</li>
+            <li><strong>The Ashton barrel</strong> as a first purchase — it needs a wardrobe built around it.</li>
+            <li><strong>Velveteen in two colourways.</strong> Berry or Black, Teal or Plum, not both.</li>
+            <li><strong>A doorbuster in a size you would "make work."</strong></li>
+        </ul>
+
+        <h2>The Verdict</h2>
+        <p>Kut earns its price in the middle of its range and asks you to be honest about your shoes at the edges. The $83.30 to $119 band is where the value lives: the Meg wide leg, the Catherine corduroy, the Jodi wide straight — defined shapes, a real seasonal reason to exist, no dependence on a heel.</p>
+        <p>The $79 doorbuster is worth taking when the piece inside would otherwise cost $109 or more, and worth ignoring when it is an $83.30 style. The rewards threshold is the more reliable lever across a year, provided a second piece does the work. What the store will not give you is a percentage-off event or one best pair; it gives you four shapes and a band narrow enough that fit is the only variable.</p>
+
+        <div class="pros-cons">
+            <div class="pros">
+                <h3>Pros</h3>
+                <ul>
+                    <li>Four clearly different silhouettes</li>
+                    <li>Band holds between $83 and $129</li>
+                    <li>Petite cut at the same price</li>
+                    <li>Corduroy and velveteen reuse the fits</li>
+                </ul>
+            </div>
+            <div class="cons">
+                <h3>Cons</h3>
+                <ul>
+                    <li>Doorbuster saving varies by piece</li>
+                    <li>Flare and bootcut need specific shoes</li>
+                    <li>Rewards threshold invites filler buys</li>
+                    <li>Velveteen is occasion-only</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="buy-block">
+            <h3>Start With the Shape, Then the Price</h3>
+            <p>The Reese ankle straight and the Meg wide leg are the lowest-risk first buys — one needs nothing from your shoe rack, the other is the cheapest way into the silhouette.</p>
+            <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=4b70ni98_aDegEXPMihmD4UcJ0gC_ax88lYUOrFFUDqkzOm_bH_aV58tRqu8pe0HA5kiOrcor4tjcel1hOgX2jacPzM5n8dl_b6muVM8FfQ_c_c&new=https%3A%2F%2Fkutfromthekloth.com%2F" target="_blank" rel="sponsored nofollow" class="btn-dark">Shop Kut from the Kloth</a>
+        </div>
+
+        <p style="font-size:14px;color:var(--muted);">Prices and promotion terms were checked against the brand's U.S. store on the publication date above and can change. Some links are affiliate links; we earn a commission at no extra cost to you.</p>
+    </div>
+
+    <div class="related-posts">
+        <h2>Related Reviews</h2>
+        <p>&bull; <a href="jjill-summer-collection-guide.html">J.Jill Summer Collection 2026 — Comfortable Women's Clothing Worth Trying</a></p>
+        <p>&bull; <a href="johnnie-o-worth-it-buying-guide.html">Johnnie-O, Plainly: Is West Coast Prep Actually Worth It?</a></p>
+        <p>&bull; <a href="denim-jacket-guide.html">The Denim Jacket Buying Guide — Fit, Quality &amp; Price Explained</a></p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>TopPick Reviews</h4>
+                <p>Independent review &amp; buying guide site covering fashion, home, pets, travel and everything in between. Honest verdicts, real experience.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Fashion &amp; Apparel</a>
+                <a href="#">Home &amp; Living</a>
+                <a href="#">Pets &amp; Pet Care</a>
+                <a href="#">Travel &amp; Flights</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 TopPick Reviews. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+</body>
+</html>

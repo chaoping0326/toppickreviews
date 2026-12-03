@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>North Sails: cuándo comprar velas y cuándo ropa | TopPick Reviews</title>
+    <meta name="description" content="Las velas One Design tienen un 10% fijo y envío gratis; la ropa, hasta un 30%. Por qué son dos compras distintas y en qué orden hacerlas.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#262A2E;
+            --ink-soft:#4A5058;
+            --cream:#FAF7F2;
+            --cream-deep:#F1EBE1;
+            --terracotta:#C4552D;
+            --amber:#E8A33D;
+            --sage:#6F8F6C;
+            --white:#FFFFFF;
+            --muted:#8A8F96;
+            --line:#E6DED0;
+            --shadow:0 8px 24px rgba(38,42,46,0.10);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'Inter',sans-serif; background:var(--cream); color:var(--ink-soft); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Manrope',sans-serif; color:var(--ink); font-weight:700; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+        header {
+            position:sticky;
+            top:0;
+            z-index:999;
+            background:rgba(255,255,255,0.92);
+            backdrop-filter:blur(10px);
+            border-bottom:1px solid var(--line);
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:72px; }
+        .logo { font-family:'Manrope',sans-serif; font-size:23px; font-weight:700; color:var(--ink); text-decoration:none; letter-spacing:-0.5px; }
+        .logo span { color:var(--terracotta); }
+        .nav-links a { color:var(--ink-soft); text-decoration:none; margin-left:32px; font-size:15px; transition:var(--transition); }
+        .nav-links a:hover { color:var(--terracotta); }
+        .article-wrap { max-width:800px; margin:60px auto; }
+        .post-meta { color:var(--terracotta); font-size:14px; font-weight:600; margin-bottom:20px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:30px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:25px; margin:44px 0 16px; }
+        .article-body h3 { font-size:19px; margin:30px 0 12px; color:var(--ink-soft); }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--ink); }
+        .article-body a:not(.btn-dark) { color:var(--terracotta); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-dark):hover { color:var(--amber); text-decoration:underline; }
+        .tip-box {
+            background:rgba(111,143,108,0.08);
+            border-left:3px solid var(--sage);
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .tip-box strong { color:var(--sage); }
+        .warn-box {
+            background:rgba(208,90,90,0.06);
+            border-left:3px solid #D05A5A;
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .warn-box strong { color:#D05A5A; }
+        .price-table {
+            width:100%;
+            border-collapse:collapse;
+            margin:26px 0 30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:12px;
+            overflow:hidden;
+            font-size:15px;
+        }
+        .price-table th { background:var(--ink); color:#fff; text-align:left; padding:13px 16px; font-family:'Manrope',sans-serif; font-size:14px; letter-spacing:0.3px; }
+        .price-table td { padding:12px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        .price-table tr:last-child td { border-bottom:none; }
+        .price-table td:first-child { color:var(--ink); font-weight:600; }
+        .price-table td:nth-child(2) { color:var(--terracotta); font-weight:600; }
+        .pick-grid {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:30px 0 40px;
+        }
+        .pick-card {
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+            padding:24px 24px 22px;
+            transition:var(--transition);
+        }
+        .pick-card:hover { border-color:var(--terracotta); box-shadow:var(--shadow); }
+        .pick-card .pick-tag {
+            display:inline-block;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:0.6px;
+            text-transform:uppercase;
+            color:var(--sage);
+            background:rgba(111,143,108,0.10);
+            padding:4px 10px;
+            border-radius:20px;
+            margin-bottom:12px;
+        }
+        .pick-card h3 { margin:0 0 8px; font-size:18px; }
+        .pick-card .pick-price { color:var(--terracotta); font-weight:700; font-family:'Manrope',sans-serif; margin-bottom:10px; }
+        .pick-card p { font-size:15px; margin-bottom:0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:30px;
+            margin:40px 0;
+            padding:30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+        }
+        .pros h3 { color:var(--sage); margin-bottom:15px; }
+        .cons h3 { color:#D05A5A; margin-bottom:15px; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; }
+        .buy-block {
+            text-align:center;
+            padding:40px;
+            background:linear-gradient(135deg, var(--ink), #3A4048);
+            border-radius:14px;
+            margin:50px 0;
+            box-shadow:var(--shadow);
+        }
+        .buy-block h3 { color:#fff; margin-bottom:14px; font-size:24px; }
+        .buy-block p { color:#C9C5BE; margin-bottom:24px; }
+        .btn-dark {
+            display:inline-block;
+            padding:15px 40px;
+            background:var(--terracotta);
+            color:#fff;
+            text-decoration:none;
+            font-weight:600;
+            border-radius:30px;
+            transition:var(--transition);
+        }
+        .btn-dark:hover { background:var(--amber); transform:translateY(-3px); box-shadow:var(--shadow); }
+        .related-posts { margin-top:70px; }
+        .related-posts h2 { text-align:center; margin-bottom:30px; }
+        .related-posts a { color:var(--terracotta); text-decoration:none; }
+        .related-posts a:hover { color:var(--ink); }
+        footer {
+            background:var(--ink);
+            padding:60px 0 30px;
+            margin-top:80px;
+        }
+        .footer-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:40px;
+            margin-bottom:50px;
+        }
+        .footer-col h4 { color:#fff; margin-bottom:20px; font-size:18px; }
+        .footer-col p { color:#B6B3AC; font-size:14px; }
+        .footer-col a {
+            display:block;
+            color:#B6B3AC;
+            text-decoration:none;
+            margin-bottom:10px;
+            font-size:14px;
+            transition:var(--transition);
+        }
+        .footer-col a:hover { color:var(--amber); }
+        .copyright {
+            text-align:center;
+            color:#8E8B85;
+            font-size:13px;
+            padding-top:20px;
+            border-top:1px solid rgba(255,255,255,0.12);
+        }
+        @media(max-width:768px) {
+            .pros-cons, .pick-grid { grid-template-columns:1fr; }
+            .footer-grid { grid-template-columns:1fr 1fr; }
+            .article-wrap h1 { font-size:28px; }
+        }
+        @media(max-width:600px) {
+            .footer-grid { grid-template-columns:1fr; }
+            .nav-links { display:none; }
+            .price-table { font-size:14px; }
+            .price-table th, .price-table td { padding:10px 10px; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Top<span>Pick</span> Reviews</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">Buying Guides</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published: July 14, 2026 | Category: Sportswear</div>
+    <h1>North Sails: cuándo comprar velas y cuándo ropa</h1>
+
+    <div class="article-body">
+        <p>En la portada de North Sails conviven dos ofertas con la misma forma y distinto fondo: hasta un 30% en apparel y sailing gear, y un <strong>10% en velas One Design con envío gratuito</strong>. Un navegante que llega buscando una vela ve primero el 30% y hace la cuenta con el número equivocado. Un comprador de ropa ve el 10% y lo descarta por pequeño. Las dos lecturas fallan por lo mismo: son dos compras de naturaleza distinta, con ciclos distintos, y la única decisión útil es saber en cuál de las dos estás antes de mirar el descuento.</p>
+        <h2>La vela se elige por clase, no por descuento</h2>
+        <p>Una vela One Design pertenece a una clase de barco concreta, y eso significa que la decisión ya está tomada antes de entrar en la tienda: o tu barco es de esa clase o la vela no te sirve. Por eso el 10% no es un argumento de compra, es un ajuste de precio sobre una compra que ya estaba decidida. Aquí el orden correcto es el inverso al de la ropa: primero se confirma la clase y el modelo, después se mira la ficha, y solo al final se comprueba que la categoría entra en la promoción. Si empiezas por el porcentaje, acabarás comparando velas de clases que no son la tuya.</p>
+        <h2>El envío gratuito pesa más en una vela</h2>
+        <p>La promoción de las velas añade envío gratuito, y ese detalle vale más de lo que parece en un producto voluminoso, que viaja en un paquete largo y que rara vez es barato de transportar. En ropa, el envío es una línea menor del total; en una vela, puede ser una parte relevante. Pero atención a la formulación de la página: el envío gratuito acompaña a las One Design Sails, no a todo el sitio. Si tu cesta mezcla una vela y dos prendas, no des por hecho que todo viaja gratis: compruébalo en el carrito antes de cerrar.</p>
+        <h2>La ropa funciona al revés</h2>
+        <p>En apparel y sailing gear la rebaja es un máximo del 30%, no una tarifa. Eso obliga a abrir cada ficha para saber qué prenda está rebajada y cuánto, porque dos chaquetas de la misma colección pueden tener descuentos distintos. Es la diferencia de comportamiento entre los dos mundos: en las velas el porcentaje es fijo y la selección es tuya; en la ropa el porcentaje es variable y la selección la hace la campaña. Si vienes por ropa, la pregunta no es cuánto descuentan, sino qué prenda concreta merece la pena a su precio real.</p>
+        <table class="price-table">
+            <thead><tr><th>Qué compras</th><th>Rebaja en la página</th><th>Qué comprobar antes</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Apparel</td><td>hasta un 30%</td><td>el descuento real de la prenda concreta, no el máximo</td></tr>
+            <tr>
+            <td>Sailing Gear</td><td>hasta un 30%</td><td>misma campaña, otra colección y otro stock</td></tr>
+            <tr>
+            <td>Velas One Design</td><td>10% y envío gratuito</td><td>que la vela buscada esté en esa categoría</td></tr>
+            <tr>
+            <td>Código de bienvenida</td><td>10% en la próxima compra de apparel</td><td>velas y productos North Actionsports Group excluidos</td></tr>
+            <tr>
+            <td>Cuenta de socio</td><td>ofertas y eventos solo para miembros</td><td>se ven después de iniciar sesión</td></tr>
+            <tr>
+            <td>Destino de envío</td><td>país e idioma</td><td>determina precio, moneda y condiciones</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=ce5bu_b9c5bf_bqUCX4FAt0e_bii4SJgNfbaIh2WKmPfFIxM9X77sCH7kOwZ3UZ9UIkpFTmyu5b4w9MNIolxayI3JGgqUGVpXOR9WO27Q_c_c&new=https%3A%2F%2Fwww.northsails.com%2Fen-es%2F" target="_blank" rel="sponsored nofollow noopener">Shop Northsails</a>.</p>
+        <h2>El código de bienvenida no sirve para una vela</h2>
+        <p>La página ofrece un 10% de descuento en la próxima compra de apparel a cambio de suscribirse a la newsletter, y en la misma frase excluye las velas y los productos de North Actionsports Group. Es una frase muy informativa: marca exactamente dónde está el margen protegido. En la práctica, el código es para quien compra una chaqueta o un jersey, y no sirve de nada en una vela. Tampoco dice la página si se puede combinar con la campaña en curso, así que esa comprobación se hace en el carrito, no en el banner.</p>
+        <h2>Iniciar sesión antes de comparar</h2>
+        <p>El sitio indica que los miembros acceden a promociones, ofertas y eventos reservados, lo que implica tener cuenta. Es el tercer resorte y el único invisible: hay condiciones que solo aparecen después de entrar. Merece la pena comparar la misma ficha desconectado y conectado antes de decidir. No esperes milagros: una cuenta no convierte una vela en una ganga, pero sí puede añadir una línea de descuento en ropa y abrir la puerta a las ventas privadas.</p>
+        <h2>Lo que la portada no te dice</h2>
+        <p>La portada no muestra precios: muestra campañas, bloques de productos y dos líneas de descuento. Eso significa que cualquier presupuesto que fijes mirando la home es una suposición. El precio de una vela depende de la clase y del modelo, y el de una prenda de la ficha concreta; ninguno de los dos aparece en el banner. La consecuencia práctica es que la portada sirve para decidir qué comprar y la ficha para decidir cuánto cuesta. Mezclar los dos usos es lo que produce la sensación de que la tienda es cara o barata según el día.</p>
+        <h2>Seis comprobaciones antes de pagar</h2>
+        <ul>
+            <li>Elige país de envío e idioma antes de comparar, o los precios no serán los tuyos.</li>
+            <li>Decide la clase del barco antes de mirar el 10% de las velas.</li>
+            <li>No apliques el máximo del 30% a una prenda concreta: abre la ficha.</li>
+            <li>Usa el código de bienvenida solo en apparel, nunca en velas.</li>
+            <li>Comprueba en el carrito si el envío gratuito cubre toda la cesta o solo las velas.</li>
+            <li>Inicia sesión antes de comparar para ver las condiciones de miembro.</li>
+        </ul>
+        <blockquote><p>Una vela no se compra por el porcentaje, y una prenda no se compra por el máximo: son dos cálculos que se hacen en momentos distintos.</p></blockquote>
+        <h2>El orden que funciona</h2>
+        <p>Si vienes por una vela, confirma clase, modelo y categoría, y trata el 10% y el envío gratuito como el cierre de una decisión ya tomada. Si vienes por ropa, elige primero la prenda y después mira qué descuento tiene realmente, sin dar por hecho el 30%. Y si necesitas las dos cosas, sepáralas: una compra de velas con su envío y otra de ropa con su código. Dos totales claros valen más que una cesta única donde confías en que el porcentaje correcto se aplique a la mitad correcta.</p>
+        <div class="buy-block">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=ce5bu_b9c5bf_bqUCX4FAt0e_bii4SJgNfbaIh2WKmPfFIxM9X77sCH7kOwZ3UZ9UIkpFTmyu5b4w9MNIolxayI3JGgqUGVpXOR9WO27Q_c_c&new=https%3A%2F%2Fwww.northsails.com%2Fen-es%2F" target="_blank" rel="sponsored nofollow noopener">Ver la tienda</a></p>
+        </div>
+        <p>Los descuentos, exclusiones y condiciones de envío son los que muestra la página en el momento de la compra; conviene revisarlos en el carrito después de elegir el país de destino.</p>
+        <p style="font-size:13px;color:#888;">Northsails 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=ce5bu_b9c5bf_bqUCX4FAt0e_bii4SJgNfbaIh2WKmPfFIxM9X77sCH7kOwZ3UZ9UIkpFTmyu5b4w9MNIolxayI3JGgqUGVpXOR9WO27Q_c_c&new=https%3A%2F%2Fwww.northsails.com%2Fen-es%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>TopPick Reviews</h4>
+                <p>Independent review &amp; buying guide site covering fashion, home, pets, travel and everything in between. Honest verdicts, real experience.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Fashion &amp; Apparel</a>
+                <a href="#">Home &amp; Living</a>
+                <a href="#">Pets &amp; Pet Care</a>
+                <a href="#">Travel &amp; Flights</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 TopPick Reviews. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+</body>
+</html>

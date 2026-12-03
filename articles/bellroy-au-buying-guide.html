@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bellroy Wallets: Choose by What You Carry, Not by Name | TopPick Reviews</title>
+    <meta name="description" content="Count the cards, decide the pocket, then pick the smallest shape that holds the pile. A buying guide to Bellroy wallets, slings and packs, with listed prices.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#262A2E;
+            --ink-soft:#4A5058;
+            --cream:#FAF7F2;
+            --cream-deep:#F1EBE1;
+            --terracotta:#C4552D;
+            --amber:#E8A33D;
+            --sage:#6F8F6C;
+            --white:#FFFFFF;
+            --muted:#8A8F96;
+            --line:#E6DED0;
+            --shadow:0 8px 24px rgba(38,42,46,0.10);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'Inter',sans-serif; background:var(--cream); color:var(--ink-soft); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Manrope',sans-serif; color:var(--ink); font-weight:700; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+        header {
+            position:sticky;
+            top:0;
+            z-index:999;
+            background:rgba(255,255,255,0.92);
+            backdrop-filter:blur(10px);
+            border-bottom:1px solid var(--line);
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:72px; }
+        .logo { font-family:'Manrope',sans-serif; font-size:23px; font-weight:700; color:var(--ink); text-decoration:none; letter-spacing:-0.5px; }
+        .logo span { color:var(--terracotta); }
+        .nav-links a { color:var(--ink-soft); text-decoration:none; margin-left:32px; font-size:15px; transition:var(--transition); }
+        .nav-links a:hover { color:var(--terracotta); }
+        .article-wrap { max-width:800px; margin:60px auto; }
+        .post-meta { color:var(--terracotta); font-size:14px; font-weight:600; margin-bottom:20px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:30px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:25px; margin:44px 0 16px; }
+        .article-body h3 { font-size:19px; margin:30px 0 12px; color:var(--ink-soft); }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--ink); }
+        .article-body a:not(.btn-dark) { color:var(--terracotta); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-dark):hover { color:var(--amber); text-decoration:underline; }
+        .tip-box {
+            background:rgba(111,143,108,0.08);
+            border-left:3px solid var(--sage);
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .tip-box strong { color:var(--sage); }
+        .warn-box {
+            background:rgba(208,90,90,0.06);
+            border-left:3px solid #D05A5A;
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .warn-box strong { color:#D05A5A; }
+        .price-table {
+            width:100%;
+            border-collapse:collapse;
+            margin:26px 0 30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:12px;
+            overflow:hidden;
+            font-size:15px;
+        }
+        .price-table th { background:var(--ink); color:#fff; text-align:left; padding:13px 16px; font-family:'Manrope',sans-serif; font-size:14px; letter-spacing:0.3px; }
+        .price-table td { padding:12px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        .price-table tr:last-child td { border-bottom:none; }
+        .price-table td:first-child { color:var(--ink); font-weight:600; }
+        .price-table td:nth-child(2) { color:var(--terracotta); font-weight:600; }
+        .pick-grid {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:30px 0 40px;
+        }
+        .pick-card {
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+            padding:24px 24px 22px;
+            transition:var(--transition);
+        }
+        .pick-card:hover { border-color:var(--terracotta); box-shadow:var(--shadow); }
+        .pick-card .pick-tag {
+            display:inline-block;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:0.6px;
+            text-transform:uppercase;
+            color:var(--sage);
+            background:rgba(111,143,108,0.10);
+            padding:4px 10px;
+            border-radius:20px;
+            margin-bottom:12px;
+        }
+        .pick-card h3 { margin:0 0 8px; font-size:18px; }
+        .pick-card .pick-price { color:var(--terracotta); font-weight:700; font-family:'Manrope',sans-serif; margin-bottom:10px; }
+        .pick-card p { font-size:15px; margin-bottom:0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:30px;
+            margin:40px 0;
+            padding:30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+        }
+        .pros h3 { color:var(--sage); margin-bottom:15px; }
+        .cons h3 { color:#D05A5A; margin-bottom:15px; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; }
+        .buy-block {
+            text-align:center;
+            padding:40px;
+            background:linear-gradient(135deg, var(--ink), #3A4048);
+            border-radius:14px;
+            margin:50px 0;
+            box-shadow:var(--shadow);
+        }
+        .buy-block h3 { color:#fff; margin-bottom:14px; font-size:24px; }
+        .buy-block p { color:#C9C5BE; margin-bottom:24px; }
+        .btn-dark {
+            display:inline-block;
+            padding:15px 40px;
+            background:var(--terracotta);
+            color:#fff;
+            text-decoration:none;
+            font-weight:600;
+            border-radius:30px;
+            transition:var(--transition);
+        }
+        .btn-dark:hover { background:var(--amber); transform:translateY(-3px); box-shadow:var(--shadow); }
+        .related-posts { margin-top:70px; }
+        .related-posts h2 { text-align:center; margin-bottom:30px; }
+        .related-posts a { color:var(--terracotta); text-decoration:none; }
+        .related-posts a:hover { color:var(--ink); }
+        footer {
+            background:var(--ink);
+            padding:60px 0 30px;
+            margin-top:80px;
+        }
+        .footer-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:40px;
+            margin-bottom:50px;
+        }
+        .footer-col h4 { color:#fff; margin-bottom:20px; font-size:18px; }
+        .footer-col p { color:#B6B3AC; font-size:14px; }
+        .footer-col a {
+            display:block;
+            color:#B6B3AC;
+            text-decoration:none;
+            margin-bottom:10px;
+            font-size:14px;
+            transition:var(--transition);
+        }
+        .footer-col a:hover { color:var(--amber); }
+        .copyright {
+            text-align:center;
+            color:#8E8B85;
+            font-size:13px;
+            padding-top:20px;
+            border-top:1px solid rgba(255,255,255,0.12);
+        }
+        @media(max-width:768px) {
+            .pros-cons, .pick-grid { grid-template-columns:1fr; }
+            .footer-grid { grid-template-columns:1fr 1fr; }
+            .article-wrap h1 { font-size:28px; }
+        }
+        @media(max-width:600px) {
+            .footer-grid { grid-template-columns:1fr; }
+            .nav-links { display:none; }
+            .price-table { font-size:14px; }
+            .price-table th, .price-table td { padding:10px 10px; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Top<span>Pick</span> Reviews</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">Buying Guides</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published: October 18, 2026 | Category: Bags</div>
+    <h1>Bellroy Wallets: Choose by What You Carry, Not by Name</h1>
+
+    <div class="article-body">
+        <p>A wallet is the only thing most people carry that gets thicker every year without anyone deciding it should. A receipt, a second card, a loyalty card, a note kept for a parking meter — each is trivial, and together they turn a slim fold into a brick in a front pocket. Bellroy runs a wide range for a category this small, which is why the useful question is not which wallet looks best but what you actually carry and how flat you need it to sit. Start from the pile on your desk.</p>
+        <h2>Empty the Old One First</h2>
+        <p>Before looking at a single product, tip the current wallet out and sort what falls onto the table into three piles: what you used this week, what you used this year, and what you keep because throwing it away feels wrong. The third pile is usually the largest, and it is the one that makes a wallet uncomfortable. A card that lives in a drawer at home does not need to travel. Loyalty cards belong on a phone. Receipts belong in a bag or a bin. Only the first pile has to fit a pocket, and it is usually a handful of cards plus a note or two — a far smaller problem than the bulging object suggests.</p>
+        <h2>Thickness Comes Down to Three Variables</h2>
+        <p>Once the pile is honest, the choice narrows to three variables: how many cards travel, whether notes are folded or flat, and whether the wallet shares a pocket with a phone. Each adds millimetres, and millimetres are the whole game — a wallet two cards too big for your carry is the one that gets left in a drawer. The table maps common carries to shapes in the range, and the prices are the fastest way to tell the tiers apart.</p>
+        <table class="price-table">
+            <thead><tr><th>What you carry</th><th>Shape that suits it</th><th>What it does to a pocket</th><th>What to watch</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Two or three cards, no cash</td><td>Mag Wallet, $45</td><td>The smallest footprint in the range</td><td>Cash has nowhere to go</td></tr>
+            <tr>
+            <td>Cards and phone in one pocket</td><td>Phone Case – 3 Card, $49</td><td>One object instead of two</td><td>The case is chosen by the phone, not the wallet</td></tr>
+            <tr>
+            <td>Cards plus folded notes, front pocket</td><td>Apex Slim Sleeve, $135</td><td>A sleeve profile; notes fold once</td><td>That fold is the bulk you feel</td></tr>
+            <tr>
+            <td>Cards, cash, coins and a few extras</td><td>Hide & Seek, $95</td><td>More depth and a closed body</td><td>Depth is both the comfort and the bulk</td></tr>
+            <tr>
+            <td>Pockets not enough — a sling instead</td><td>Venture Ready Sling 2.5L, $55</td><td>Phone, keys and wallet as one load</td><td>It is not a wallet; it is a different carry</td></tr>
+            <tr>
+            <td>Laptop workday, wallet stays in the bag</td><td>Transit Workpack 20L, $189</td><td>Removes the pocket load entirely</td><td>Only worth it if the bag comes with you</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=55abUb8FPobPQZTiyEj0TF2rqucxo5Kp7_b3k_b46un_aWnSe03kTCADWYGf9JjQQsQyT_bcbx5Bny0Insc2VkdB6zsM44emUcFcTSrfGg_c_c&new=https%3A%2F%2Fbellroy.com" target="_blank" rel="sponsored nofollow noopener">Shop Bellroy</a>.</p>
+        <p>The prices run from the mid-forties to the mid-hundreds across the wallets, and from fifty-five to three hundred and twenty-nine across the bags. What the price does not tell you is which piece you will still be using in five years; that is decided by whether it holds the pile you actually have.</p>
+        <h2>Slim Is a Habit, Not a Purchase</h2>
+        <p>A slim wallet only stays slim if the routine around it does. Three habits do most of the work: clear the receipts weekly rather than annually, keep loyalty cards on the phone, and refuse the second card at the till unless it earns its place. The other habit is positional — a thin wallet in a front pocket is more comfortable and more secure than a thick one in a back pocket, and the difference shows in how a pair of trousers hangs. If you are moving from a bifold, give the new piece a fortnight before deciding it is too small; the pile shrinks to fit what it is kept in.</p>
+        <h2>Leather, Considered Materials and the Sixteen-Year Test</h2>
+        <p>The site's material language — better with age, leather crafted, considered materials — describes a behaviour you can check by hand. Leather finished lightly darkens and softens where it bends, so an old piece looks worn rather than damaged; leather sealed under a heavy coating keeps its colour and cracks along the fold instead. Turn the piece over before you commit and look at the edges. Painted or burnished edges survive a pocket; raw edges fuzz. The framing the brand uses, sixteen years and counting, is really a claim about how long a pattern stays in the range and how it can be repaired.</p>
+        <h2>RFID, and What the Label Actually Promises</h2>
+        <p>Two pieces in the range carry an RFID-safe label: the Hide & Seek at $95 and the Apex Slim Sleeve at $135. That is a statement about a lining that blocks a read attempt at close range, not a guarantee about every reader in every position. If contactless card fraud is the worry, the practical answer is to carry the card you tap in a separate sleeve and leave the rest in the blocking one. Choose the label for a piece you wanted anyway, not as the reason to buy it.</p>
+        <h2>Beyond the Pocket: Slings, Packs and the Case</h2>
+        <p>The same logic extends to bags, and to knowing when a wallet is the wrong purchase. The Venture slings — 2.5 litres at $55 and 6 litres at $139 — are for days when pockets are not enough and a backpack is too much. The Transit Workpack 20L at $189 is the commuter, the Lite Travel Pack 30L at $199 the weekender, the Transit Carry-On at $299 and the large at $329 the cabin cases. The Tech Kit at $59 is the cable bag that stops chargers from living in the card pocket. If most of your week already involves a bag, a sling is the cheaper fix than a thinner wallet, because the wallet is not the part that hurts.</p>
+        <h2>Repair, Returns and the January Deadline</h2>
+        <p>The site treats repair as a feature — the luggage repair page is written as something to look forward to rather than as an apology — and that matters when the choice is between a piece used daily and one used twice a year. Returns run until January 31, a longer window than usual and useful if you are buying a gift or testing a sling's size. Read the condition requirements before you take a bag out in the rain, because a returned piece has to come back in a state someone else would accept.</p>
+        <ul>
+            <li>Weigh the pile: count the cards and notes that actually travel with you.</li>
+            <li>Decide the pocket in advance — front, back or bag changes the answer.</li>
+            <li>Check the capacity figure on the product page against that pile.</li>
+            <li>Open and close it a dozen times before the tags come off; the action is the product.</li>
+            <li>Put the return deadline in a calendar, not in your head.</li>
+        </ul>
+        <blockquote><p>Buy the wallet that fits the pile you have, not the pile you meant to have.</p></blockquote>
+        <h2>The Short Version</h2>
+        <p>Empty the old wallet, count what genuinely travels, then choose the smallest shape that holds it: the Mag Wallet for two or three cards, the Phone Case for a phone-only carry, the Apex Slim Sleeve when notes fold, the Hide & Seek when cash and coins come too. Add a sling only if pockets genuinely fail, and treat slimness as maintenance rather than a feature — a weekly clear-out, a front pocket, and a returns window you actually use.</p>
+        <div class="buy-block">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=55abUb8FPobPQZTiyEj0TF2rqucxo5Kp7_b3k_b46un_aWnSe03kTCADWYGf9JjQQsQyT_bcbx5Bny0Insc2VkdB6zsM44emUcFcTSrfGg_c_c&new=https%3A%2F%2Fbellroy.com" target="_blank" rel="sponsored nofollow noopener">Shop Bellroy</a></p>
+        </div>
+        <p>Prices above are the dollars listed on the site; colours, stock and the exact capacity of each piece are on the product page, so confirm the current listing before ordering.</p>
+        <p style="font-size:13px;color:#888;">Bellroy 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=55abUb8FPobPQZTiyEj0TF2rqucxo5Kp7_b3k_b46un_aWnSe03kTCADWYGf9JjQQsQyT_bcbx5Bny0Insc2VkdB6zsM44emUcFcTSrfGg_c_c&new=https%3A%2F%2Fbellroy.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>TopPick Reviews</h4>
+                <p>Independent review &amp; buying guide site covering fashion, home, pets, travel and everything in between. Honest verdicts, real experience.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Fashion &amp; Apparel</a>
+                <a href="#">Home &amp; Living</a>
+                <a href="#">Pets &amp; Pet Care</a>
+                <a href="#">Travel &amp; Flights</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 TopPick Reviews. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+</body>
+</html>

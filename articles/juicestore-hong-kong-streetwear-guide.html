@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JUICESTORE, Explained: What This Hong Kong Streetwear Shop Actually Sells | TopPick Reviews</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#262A2E; --ink-soft:#4A5058; --cream:#FAF7F2; --cream-deep:#F1EBE1;
+            --terracotta:#C4552D; --amber:#E8A33D; --sage:#6F8F6C; --white:#FFFFFF;
+            --muted:#8A8F96; --line:#E6DED0; --shadow:0 8px 24px rgba(38,42,46,0.10);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'Inter',sans-serif; background:var(--cream); color:var(--ink-soft); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Manrope',sans-serif; color:var(--ink); font-weight:700; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:999; background:rgba(255,255,255,0.92); backdrop-filter:blur(10px); border-bottom:1px solid var(--line); }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:72px; }
+        .logo { font-family:'Manrope',sans-serif; font-size:23px; font-weight:700; color:var(--ink); text-decoration:none; letter-spacing:-0.5px; }
+        .logo span { color:var(--terracotta); }
+        .nav-links a { color:var(--ink-soft); text-decoration:none; margin-left:32px; font-size:15px; transition:var(--transition); }
+        .nav-links a:hover { color:var(--terracotta); }
+        .article-wrap { max-width:800px; margin:60px auto; }
+        .post-meta { color:var(--terracotta); font-size:14px; font-weight:600; margin-bottom:20px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:30px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:25px; margin:44px 0 16px; }
+        .article-body h3 { font-size:19px; margin:30px 0 12px; color:var(--ink-soft); }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--ink); }
+        .article-body a:not(.btn-dark) { color:var(--terracotta); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-dark):hover { color:var(--amber); text-decoration:underline; }
+        .tip-box { background:rgba(111,143,108,0.08); border-left:3px solid var(--sage); padding:18px 22px; border-radius:0 12px 12px 0; margin:26px 0; }
+        .tip-box strong { color:var(--sage); }
+        .warn-box { background:rgba(208,90,90,0.06); border-left:3px solid #D05A5A; padding:18px 22px; border-radius:0 12px 12px 0; margin:26px 0; }
+        .warn-box strong { color:#D05A5A; }
+        .info-box { background:var(--white); border:1px solid var(--line); border-radius:12px; padding:22px 24px; margin:26px 0; }
+        .info-box h4 { color:var(--terracotta); font-size:16px; margin-bottom:10px; }
+        .info-box p { margin-bottom:0; font-size:15px; }
+        .price-table { width:100%; border-collapse:collapse; margin:26px 0 30px; background:var(--white); border:1px solid var(--line); border-radius:12px; overflow:hidden; font-size:15px; }
+        .price-table th { background:var(--ink); color:#fff; text-align:left; padding:13px 16px; font-family:'Manrope',sans-serif; font-size:14px; letter-spacing:0.3px; }
+        .price-table td { padding:12px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        .price-table tr:last-child td { border-bottom:none; }
+        .price-table td:first-child { color:var(--ink); font-weight:600; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:30px; margin:40px 0; padding:30px; background:var(--white); border:1px solid var(--line); border-radius:14px; }
+        .pros h3 { color:var(--sage); margin-bottom:15px; }
+        .cons h3 { color:#D05A5A; margin-bottom:15px; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; }
+        .buy-block { text-align:center; padding:40px; background:linear-gradient(135deg, var(--ink), #3A4048); border-radius:14px; margin:50px 0; box-shadow:var(--shadow); }
+        .buy-block h3 { color:#fff; margin-bottom:14px; font-size:24px; }
+        .buy-block p { color:#C9C5BE; margin-bottom:24px; }
+        .btn-dark { display:inline-block; padding:15px 40px; background:var(--terracotta); color:#fff; text-decoration:none; font-weight:600; border-radius:30px; transition:var(--transition); }
+        .btn-dark:hover { background:var(--amber); transform:translateY(-3px); box-shadow:var(--shadow); }
+        .related-posts { margin-top:70px; }
+        .related-posts h2 { text-align:center; margin-bottom:30px; }
+        .related-posts a { color:var(--terracotta); text-decoration:none; }
+        .related-posts a:hover { color:var(--ink); }
+        footer { background:var(--ink); padding:60px 0 30px; margin-top:80px; }
+        .footer-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; margin-bottom:50px; }
+        .footer-col h4 { color:#fff; margin-bottom:20px; font-size:18px; }
+        .footer-col p { color:#B6B3AC; font-size:14px; }
+        .footer-col a { display:block; color:#B6B3AC; text-decoration:none; margin-bottom:10px; font-size:14px; transition:var(--transition); }
+        .footer-col a:hover { color:var(--amber); }
+        .copyright { text-align:center; color:#8E8B85; font-size:13px; padding-top:20px; border-top:1px solid rgba(255,255,255,0.12); }
+        @media(max-width:768px) { .pros-cons { grid-template-columns:1fr; } .footer-grid { grid-template-columns:1fr 1fr; } .article-wrap h1 { font-size:28px; } }
+        @media(max-width:600px) { .footer-grid { grid-template-columns:1fr; } .nav-links { display:none; } .price-table { font-size:14px; } .price-table th, .price-table td { padding:10px 10px; } }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Top<span>Pick</span> Reviews</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">Buying Guides</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published: November 3, 2026 | Category: Streetwear &amp; Sneakers</div>
+    <h1>JUICESTORE, Explained: What This Hong Kong Streetwear Shop Actually Sells</h1>
+
+    <div class="article-body">
+        <p>JUICESTORE is easier to browse than to understand. The homepage throws an 11/11 banner, a dozen discounted product tiles, a loyalty-programme link and two different free-shipping promises at you at once — and never explains what the shop is or who it's for. This is the plain-English version: what it sells, how the collaborations work, what the shipping and membership lines actually say, and how to order without getting the size or the shipping math wrong. We don't quote prices the store hasn't published.</p>
+
+        <h2>The Short Version</h2>
+        <p>JUICESTORE is a Hong Kong streetwear and sneaker retailer whose catalog orbits <strong>CLOT</strong>, the label associated with Edison Chen, and the adidas Originals line made with him — <em>adidas Originals by EDC</em>. It's multi-brand, so alongside the CLOT core sits a dense web of collaborations.</p>
+        <p>Worth it if you want CLOT-adjacent footwear and apparel from a retailer that stocks the whole Superstar family, with an editorial layer explaining each drop. Not if you want one house brand with consistent sizing, a guaranteed restock, or the lowest possible price — the deepest markdowns land on stock that isn't a collaboration.</p>
+
+        <h2>What JUICESTORE Actually Sells</h2>
+        <p>Ignore the homepage grid and the catalog separates into four shelves. Know which one you're on and the store stops feeling random.</p>
+
+        <table class="price-table">
+            <thead>
+                <tr><th>Shelf</th><th>What's actually on it</th><th>Who it's for</th></tr>
+            </thead>
+            <tbody>
+                <tr><td>adidas Originals by EDC</td><td>CLOT Superstar (Tan, Orange), CLOT x BAPE Superstar (White), CLOT Patchwork Superstar (Multi), CLOT Gazelle (Linen Khaki / Blue), CLOT Track Top (Black), CLOT Qi Flow (Black)</td><td>Footwear-first buyers; the core of the store</td></tr>
+                <tr><td>CLOT apparel</td><td>Quarter Zip Up (Pink), FC Flower T-Shirt, Dragon T-Shirt, FC T-Shirt, Trial Shorts, Balaclava Trial Shorts, Graphic Tee 2026, Small Logo Capsule</td><td>Building the outfit around the shoes</td></tr>
+                <tr><td>Objects &amp; collabs</td><td>Mega Space Molly x CLOT Fortune Collection, Be@rbrick CLOTTEE x atmos x Medicom 100% &amp; 400% set (Red), CHAGEE x CLOT</td><td>Collectors and gifts rather than wardrobe</td></tr>
+                <tr><td>Everyday basics</td><td>2003 CLOT Logo Socks (Black / White)</td><td>Lowest-commitment way to test the store</td></tr>
+                <tr><td colspan="3"><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=d966pVmcY4umg9D0Pq8s0_bMm4_aplBMgeZtJ_b7uqwZ6HNRYGkpewdlhwVErG9UBmiESCiQWHgM_btcgrg2C86M4frSf9jcq4s750tJ8g_c_c&new=https%3A%2F%2Fjuicestore.com%2F" target="_blank" rel="sponsored nofollow">See the full adidas Originals by EDC range</a></td></tr>
+            </tbody>
+        </table>
+
+        <p>The Superstar family is the spine of the shop, and it's four shoes rather than one shoe in four colours: the <strong>CLOT Superstar</strong> in Tan and Orange, the <strong>CLOT x BAPE Superstar</strong> in White, the <strong>CLOT Patchwork Superstar</strong> in Multi, plus the <strong>Gazelle</strong> in Linen Khaki and Blue, the black <strong>Track Top</strong> and the SS26 <strong>Qi Flow</strong>. The Orange Superstar is the FW26 colourway, so it marks the current drop rather than a re-run.</p>
+        <p>Most people arrive for the shoes and skip the clothing, which is a mistake if you want a full look — the Quarter Zip Up and Trial Shorts are cut to wear with the footwear. Browse the current lineup at <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=d966pVmcY4umg9D0Pq8s0_bMm4_aplBMgeZtJ_b7uqwZ6HNRYGkpewdlhwVErG9UBmiESCiQWHgM_btcgrg2C86M4frSf9jcq4s750tJ8g_c_c&new=https%3A%2F%2Fjuicestore.com%2F" target="_blank" rel="sponsored nofollow">juicestore.com</a>.</p>
+
+        <h2>The Collaboration System: How to Read a Drop</h2>
+        <p>The collaborations confuse first-time buyers because they don't follow one pattern. There are at least three kinds, and they behave differently.</p>
+        <ol>
+            <li><strong>The footwear collab.</strong> CLOT reinterpreting an adidas silhouette — Superstar, Gazelle. Highest demand, and the items most likely to carry a <em>LIMITED STOCK</em> flag.</li>
+            <li><strong>The partner collab.</strong> CLOT working with another brand's product: BAPE on a Superstar, Levi's on denim, atmos and Medicom Toy on a Be@rbrick set, Pop Mart on the Mega Space Molly, CHAGEE on drinks and merchandise.</li>
+            <li><strong>The first-of-its-kind.</strong> The <em>TEAM CLOT</em> release with TEAM WANG design, presented as the first TEAM CLOT collaboration — a detail that matters if you follow drops and not at all if you just want shoes.</li>
+        </ol>
+        <p>Here's what the store won't spell out: <strong>the discount badges aren't all the same kind of discount.</strong> Tiles here have shown markdowns from roughly -9% to -65%, and the spread isn't random. Collaboration pieces sit at the shallow end — single digits — while deep cuts land on stock that isn't part of a drop. A -9% badge on a CLOT Superstar is roughly as discounted as that shoe gets, so it isn't worth waiting out; a -65% tile is usually not what you came for.</p>
+
+        <div class="tip-box"><strong>Read the badge before the price.</strong> The useful question isn't "how much is it" but "is this a collab item or regular stock?" Collab shoes discount shallowly and sell out; regular stock discounts deeply and stays — including in the 11/11 Singles' Day section, where a tile is live pricing, not a promise.</div>
+
+        <h2>Shipping: The Two Free-Shipping Lines</h2>
+        <p>JUICESTORE runs two free-shipping thresholds, and which applies depends on destination and checkout currency.</p>
+        <ul>
+            <li><strong>United States:</strong> free shipping on all orders above <strong>$300.00</strong>.</li>
+            <li><strong>Hong Kong:</strong> free shipping on orders over <strong>HK$800</strong> — explicitly <em>excluding sale, collaboration and special items</em>.</li>
+        </ul>
+        <p>That second line is the most important sentence on the site and it's buried in a banner: the pieces this store is known for — collab Superstars, limited drops, sale stock — <strong>don't count toward the HK$800 threshold</strong>. The usual assumption, "spend a little more and ship free," fails for exactly what you're buying. In Hong Kong with one collab sneaker plus a T-shirt in the basket, assume shipping applies and budget for it. Ordering to the U.S., the $300 line is the one to watch and carries no equivalent exclusion — but confirm at checkout, since the terms are the store's to change.</p>
+
+        <div class="warn-box"><strong>Don't build a basket around a threshold you haven't verified.</strong> Currency, destination and item type all affect which line applies. Check the cart total in the right currency first.</div>
+
+        <h2>Membership, Apps and Physical Stores</h2>
+        <p>Three things are easy to miss in the product grid:</p>
+        <ul>
+            <li><strong>A loyalty programme</strong> with its own page in the main navigation. We won't describe tiers or perks: those rules aren't on the pages we checked, so read the programme page before assuming a purchase earns anything specific.</li>
+            <li><strong>Official iOS and Android apps</strong>, both linked from the navigation. For a drop-driven store, the app beats refreshing a tab.</li>
+            <li><strong>Hong Kong locations</strong> on a dedicated page — the only way to try a fit before committing to a limited drop.</li>
+        </ul>
+
+        <h2>Sizing: Why There's No Single Answer</h2>
+        <p>This is where first orders go wrong, and it's structural: one basket can hold an adidas Originals sneaker and a CLOT T-shirt, and those two don't share a size reference. An "M" on a Track Top and an "M" on a graphic tee are separate decisions; neither relates to a UK 8 in a Gazelle.</p>
+        <ul>
+            <li><strong>Footwear:</strong> measure your foot in centimetres and match it to the chart on that product page, not to the size you wear in another brand.</li>
+            <li><strong>Apparel:</strong> measure a garment you already own flat, then compare it to the measurements on the product page. Collab clothing is often cut for layering, so flat numbers beat the letter on the label.</li>
+        </ul>
+        <p>Get it right first time. Limited-stock drops don't reliably restock, so a wrong size isn't the easy swap it is elsewhere. Read the returns terms on the individual product page rather than assuming a policy — we won't guess at one here.</p>
+
+        <h2>How to Place Your First Order</h2>
+        <ol>
+            <li><strong>Pick your shelf first</strong> — footwear, apparel, objects or basics. Browsing all four at once is how people end up with a basket that doesn't ship free.</li>
+            <li><strong>Decide whether you're buying a drop or buying stock.</strong> Collab means shallow discount, limited stock, no reason to wait; regular stock means a deep badge and no urgency.</li>
+            <li><strong>Check the shipping line for your region</strong> — U.S. over $300, Hong Kong over HK$800 with the sale and collab exclusion.</li>
+            <li><strong>Read the size chart on that exact page</strong> — centimetres for shoes, flat measurements for clothing — and check the stock flag. A <em>LIMITED STOCK</em> label means decide now.</li>
+        </ol>
+
+        <h2>The Verdict</h2>
+        <p>JUICESTORE is a good store with a bad shop window. As a catalog it's unusually coherent — one silhouette family, one design language, one editorial voice — and the Hong Kong locations plus the apps make it a real retailer rather than a drop site.</p>
+        <p>The friction is all in the fine print: two free-shipping thresholds, one excluding the store's best stock; badges that mean very different things depending on what they're attached to; a loyalty programme you have to read yourself; a size system that resets with every product type. None of that is dishonest, it's just unexplained — and a first-time buyer who doesn't know the pattern gets the shipping math and the sizing wrong. Know the pattern and it's one of the better places to buy CLOT-adjacent footwear outside a drop queue. Shop the current lineup at <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=d966pVmcY4umg9D0Pq8s0_bMm4_aplBMgeZtJ_b7uqwZ6HNRYGkpewdlhwVErG9UBmiESCiQWHgM_btcgrg2C86M4frSf9jcq4s750tJ8g_c_c&new=https%3A%2F%2Fjuicestore.com%2F" target="_blank" rel="sponsored nofollow">JUICESTORE</a>.</p>
+
+        <div class="pros-cons">
+            <div class="pros">
+                <h3>Pros</h3>
+                <ul>
+                    <li>Full Superstar family in one place</li>
+                    <li>Coherent CLOT apparel to match</li>
+                    <li>Free U.S. shipping over $300</li>
+                    <li>Hong Kong stores for fit checks</li>
+                </ul>
+            </div>
+            <div class="cons">
+                <h3>Cons</h3>
+                <ul>
+                    <li>HK free shipping excludes collab stock</li>
+                    <li>Badges vary wildly in meaning</li>
+                    <li>Limited stock, no reliable restocks</li>
+                    <li>No single size system</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="buy-block">
+            <h3>Start With Something Wearable</h3>
+            <p>Browse the CLOT apparel and Superstar family in one place — and check which free-shipping line applies to your region first.</p>
+            <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=d966pVmcY4umg9D0Pq8s0_bMm4_aplBMgeZtJ_b7uqwZ6HNRYGkpewdlhwVErG9UBmiESCiQWHgM_btcgrg2C86M4frSf9jcq4s750tJ8g_c_c&new=https%3A%2F%2Fjuicestore.com%2F" target="_blank" rel="sponsored nofollow" class="btn-dark">Shop JUICESTORE</a>
+        </div>
+
+        <p style="font-size:14px;color:var(--muted);">Stock, pricing, badges and shipping terms were checked against the store on the publication date above and change with each drop. Some links are affiliate links; we earn a commission at no extra cost to you.</p>
+    </div>
+
+    <div class="related-posts">
+        <h2>Related Reviews</h2>
+        <p>&bull; <a href="johnnie-o-worth-it-buying-guide.html">Johnnie-O, Plainly: Is West Coast Prep Actually Worth It?</a></p>
+        <p>&bull; <a href="johnston-murphy-premium-shoes-review.html">Johnston &amp; Murphy: Should You Buy? A Practical Buying Guide</a></p>
+        <p>&bull; <a href="denim-jacket-guide.html">The Denim Jacket Buying Guide — Fit, Quality &amp; Price Explained</a></p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>TopPick Reviews</h4>
+                <p>Independent review &amp; buying guide site covering fashion, home, pets, travel and everything in between. Honest verdicts, real experience.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Fashion &amp; Apparel</a>
+                <a href="#">Home &amp; Living</a>
+                <a href="#">Pets &amp; Pet Care</a>
+                <a href="#">Travel &amp; Flights</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 TopPick Reviews. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+</body>
+</html>

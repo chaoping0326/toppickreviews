@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sau Lee: The Order to Choose an Occasion Dress | TopPick Reviews</title>
+    <meta name="description" content="Room, then length, then silhouette, then decoration: a five-step order for choosing a Sau Lee gown, dress or corset-and-skirt pairing without buying twice.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#262A2E;
+            --ink-soft:#4A5058;
+            --cream:#FAF7F2;
+            --cream-deep:#F1EBE1;
+            --terracotta:#C4552D;
+            --amber:#E8A33D;
+            --sage:#6F8F6C;
+            --white:#FFFFFF;
+            --muted:#8A8F96;
+            --line:#E6DED0;
+            --shadow:0 8px 24px rgba(38,42,46,0.10);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'Inter',sans-serif; background:var(--cream); color:var(--ink-soft); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Manrope',sans-serif; color:var(--ink); font-weight:700; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+        header {
+            position:sticky;
+            top:0;
+            z-index:999;
+            background:rgba(255,255,255,0.92);
+            backdrop-filter:blur(10px);
+            border-bottom:1px solid var(--line);
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:72px; }
+        .logo { font-family:'Manrope',sans-serif; font-size:23px; font-weight:700; color:var(--ink); text-decoration:none; letter-spacing:-0.5px; }
+        .logo span { color:var(--terracotta); }
+        .nav-links a { color:var(--ink-soft); text-decoration:none; margin-left:32px; font-size:15px; transition:var(--transition); }
+        .nav-links a:hover { color:var(--terracotta); }
+        .article-wrap { max-width:800px; margin:60px auto; }
+        .post-meta { color:var(--terracotta); font-size:14px; font-weight:600; margin-bottom:20px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:30px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:25px; margin:44px 0 16px; }
+        .article-body h3 { font-size:19px; margin:30px 0 12px; color:var(--ink-soft); }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--ink); }
+        .article-body a:not(.btn-dark) { color:var(--terracotta); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-dark):hover { color:var(--amber); text-decoration:underline; }
+        .tip-box {
+            background:rgba(111,143,108,0.08);
+            border-left:3px solid var(--sage);
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .tip-box strong { color:var(--sage); }
+        .warn-box {
+            background:rgba(208,90,90,0.06);
+            border-left:3px solid #D05A5A;
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .warn-box strong { color:#D05A5A; }
+        .price-table {
+            width:100%;
+            border-collapse:collapse;
+            margin:26px 0 30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:12px;
+            overflow:hidden;
+            font-size:15px;
+        }
+        .price-table th { background:var(--ink); color:#fff; text-align:left; padding:13px 16px; font-family:'Manrope',sans-serif; font-size:14px; letter-spacing:0.3px; }
+        .price-table td { padding:12px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        .price-table tr:last-child td { border-bottom:none; }
+        .price-table td:first-child { color:var(--ink); font-weight:600; }
+        .price-table td:nth-child(2) { color:var(--terracotta); font-weight:600; }
+        .pick-grid {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:30px 0 40px;
+        }
+        .pick-card {
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+            padding:24px 24px 22px;
+            transition:var(--transition);
+        }
+        .pick-card:hover { border-color:var(--terracotta); box-shadow:var(--shadow); }
+        .pick-card .pick-tag {
+            display:inline-block;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:0.6px;
+            text-transform:uppercase;
+            color:var(--sage);
+            background:rgba(111,143,108,0.10);
+            padding:4px 10px;
+            border-radius:20px;
+            margin-bottom:12px;
+        }
+        .pick-card h3 { margin:0 0 8px; font-size:18px; }
+        .pick-card .pick-price { color:var(--terracotta); font-weight:700; font-family:'Manrope',sans-serif; margin-bottom:10px; }
+        .pick-card p { font-size:15px; margin-bottom:0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:30px;
+            margin:40px 0;
+            padding:30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+        }
+        .pros h3 { color:var(--sage); margin-bottom:15px; }
+        .cons h3 { color:#D05A5A; margin-bottom:15px; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; }
+        .buy-block {
+            text-align:center;
+            padding:40px;
+            background:linear-gradient(135deg, var(--ink), #3A4048);
+            border-radius:14px;
+            margin:50px 0;
+            box-shadow:var(--shadow);
+        }
+        .buy-block h3 { color:#fff; margin-bottom:14px; font-size:24px; }
+        .buy-block p { color:#C9C5BE; margin-bottom:24px; }
+        .btn-dark {
+            display:inline-block;
+            padding:15px 40px;
+            background:var(--terracotta);
+            color:#fff;
+            text-decoration:none;
+            font-weight:600;
+            border-radius:30px;
+            transition:var(--transition);
+        }
+        .btn-dark:hover { background:var(--amber); transform:translateY(-3px); box-shadow:var(--shadow); }
+        .related-posts { margin-top:70px; }
+        .related-posts h2 { text-align:center; margin-bottom:30px; }
+        .related-posts a { color:var(--terracotta); text-decoration:none; }
+        .related-posts a:hover { color:var(--ink); }
+        footer {
+            background:var(--ink);
+            padding:60px 0 30px;
+            margin-top:80px;
+        }
+        .footer-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:40px;
+            margin-bottom:50px;
+        }
+        .footer-col h4 { color:#fff; margin-bottom:20px; font-size:18px; }
+        .footer-col p { color:#B6B3AC; font-size:14px; }
+        .footer-col a {
+            display:block;
+            color:#B6B3AC;
+            text-decoration:none;
+            margin-bottom:10px;
+            font-size:14px;
+            transition:var(--transition);
+        }
+        .footer-col a:hover { color:var(--amber); }
+        .copyright {
+            text-align:center;
+            color:#8E8B85;
+            font-size:13px;
+            padding-top:20px;
+            border-top:1px solid rgba(255,255,255,0.12);
+        }
+        @media(max-width:768px) {
+            .pros-cons, .pick-grid { grid-template-columns:1fr; }
+            .footer-grid { grid-template-columns:1fr 1fr; }
+            .article-wrap h1 { font-size:28px; }
+        }
+        @media(max-width:600px) {
+            .footer-grid { grid-template-columns:1fr; }
+            .nav-links { display:none; }
+            .price-table { font-size:14px; }
+            .price-table th, .price-table td { padding:10px 10px; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Top<span>Pick</span> Reviews</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">Buying Guides</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published: November 3, 2026 | Category: Fashion</div>
+    <h1>Sau Lee: The Order to Choose an Occasion Dress</h1>
+
+    <div class="article-body">
+        <p>Almost every dress mistake is an ordering mistake. The dress gets chosen for how it photographs, the invitation is read afterwards, and by then the length, the neckline and the shoes are already decided. Sau Lee's page — Resort 2027, with its line about Sau Lee girls around the world — is built for events rather than for a wardrobe, which is exactly why the sequence matters more here than the dress count. Five steps, in this order, will get you to one right dress instead of three wrong ones.</p>
+        <h2>Step one: name the room, not the mood</h2>
+        <p>The room sets the rules before taste gets a vote. Black tie and a formal wedding mean floor length, shoulders either covered or deliberately bare, and shoes you can stand in for four hours. A cocktail reception, a gallery opening or a dressy dinner means the dress does the work and the accessories stay quiet. A holiday party or a resort evening is the one place a short, decorated dress is the correct answer rather than the compromise. Write the room down before you open the page.</p>
+        <h2>Step two: length follows from the room</h2>
+        <p>Length is the least negotiable decision in the whole list. Hemming a gown up is easy; lengthening it is impossible, and an ankle-length dress in a floor-length room never stops looking like a mistake. The page splits cleanly enough: the Luella Embroidered Gown at $880 is the formal option, the Aimee Embroidered Mini Dress at $650 is the party option, and Courtney and Sable sit between them at $795 and $725 as dresses that can read dressy or relaxed depending on the shoe and the styling.</p>
+        <h2>Step three: pick the column, the corset or the skirt</h2>
+        <table class="price-table">
+            <thead><tr><th>The room</th><th>Length</th><th>Silhouette logic</th><th>Piece on the page</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Black tie, formal wedding</td><td>Floor</td><td>One unbroken line, decoration kept to the bodice</td><td>Luella Embroidered Gown, $880</td></tr>
+            <tr>
+            <td>Wedding guest, evening reception</td><td>Mid or long</td><td>A defined waist with a skirt that moves</td><td>Courtney Embellished Dress, $795</td></tr>
+            <tr>
+            <td>Cocktail, a dressy dinner</td><td>Short</td><td>Embellishment carries the whole look, shoes stay plain</td><td>Aimee Embroidered Mini Dress, $650 or Sable Embellished Dress, $725</td></tr>
+            <tr>
+            <td>Two events, one season</td><td>Two pieces</td><td>A structured top over a fluid skirt, reworn separately</td><td>Lucian Embroidered Corset Top, $495, with the Amira Velvet Skirt, $325</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=ae6fP3h9BGRNlv8MuT8Oh2CMHL1uJO7jSusxSUNUBSMWH6qKnrOIaZRSWYvoFPfgcilj03KbdBMSeT6ZRWNNKinEMFFUXALQFnMMdw_c_c&new=https%3A%2F%2Fwww.sau-lee.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Sau Lee</a>.</p>
+        <p>The last row deserves its own paragraph, because it is the only place on the page where two purchases beat one. The corset top and the velvet skirt come to $820 together: sixty dollars less than the Luella gown at $880, and twenty-five dollars more than Courtney at $795. What that extra twenty-five buys is a second outfit — the skirt with a plain knit, the corset with wide trousers — for a season that has more than one invitation in it.</p>
+        <h2>Step four: match the silhouette to the body you have this month</h2>
+        <p>Body shape advice is usually written as if the body were fixed. Work from placement instead. Find where the narrowest point of your torso sits, and check that the dress puts its waist seam there rather than an inch above it. If your shoulders are the widest part, a strapless or off-shoulder neckline balances the hip; if your hips are, a defined bodice with volume below does the same work in the other direction. For anything with an internal corset structure, the fitting question is not the size but the ribs: it should grip at the waist and stay flat at the bust, and if it does neither, no alteration will fix it. For a floor-length gown, decide the shoe height before the hem is cut.</p>
+        <h2>Step five: match the decoration to the light</h2>
+        <p>This is where the page splits into three techniques, and they behave differently in a room. Embroidery — Luella, Aimee, and the Lucian top — reads in daylight and in photography, because it is thread and it has texture. Embellishment — Courtney and Sable — reads in low light, because it is applied and it catches whatever light is left, which is why it belongs at an evening event and can look heavy at a daytime ceremony. Velvet — the Amira skirt — absorbs light instead of throwing it, so it photographs dark and reads rich in person, which makes it the piece that survives both a winter wedding and a December dinner. Choose the technique to match the room's lighting before you choose the colour.</p>
+        <h2>Then the boring part: the fitting</h2>
+        <p>Budget time for one fitting. A hem, a strap shortened or a waist taken in is normal, not a sign you bought the wrong dress, and it is the step most people skip until the week before the event. Avoid ordering two sizes to send one back unless the return window comfortably covers the date.</p>
+        <ul>
+            <li>Settle the shoe before the hem is cut. A gown is altered once, not twice.</li>
+            <li>Judge the fit at the ribs and the bust, not at the size on the label.</li>
+            <li>Order early enough for a fortnight with a tailor and still make the date.</li>
+            <li>Confirm the shipping threshold in the cart: the page states free shipping over USD300, which these pieces clear individually.</li>
+        </ul>
+        <h2>What to skip</h2>
+        <p>Skip the second gown. Two floor-length dresses in one season is one dress and one hanger. Skip buying a mini for a party you have not been invited to yet. Skip the sign-up discount as a reason to add something — ten percent off a dress you did not need is still a dress you did not need, and the same holds for the fifteen percent shown elsewhere on the page. And skip the accessories on the first order: if the dress is embellished or embroidered, jewellery competes with it rather than finishing it.</p>
+        <blockquote><p>A dress is not chosen by looking at dresses. It is chosen by working backwards from the room, and stopping as soon as one dress fits the answer.</p></blockquote>
+        <h2>The short version</h2>
+        <p>Name the room, let it set the length, choose the silhouette that puts the waist seam where your waist is, match the decoration to the light, and leave a fortnight for the tailor. If the calendar has two events, the corset top and velvet skirt at $820 is the only combination on the page that answers both; if it has one, buy the single dress and stop.</p>
+        <div class="buy-block">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=ae6fP3h9BGRNlv8MuT8Oh2CMHL1uJO7jSusxSUNUBSMWH6qKnrOIaZRSWYvoFPfgcilj03KbdBMSeT6ZRWNNKinEMFFUXALQFnMMdw_c_c&new=https%3A%2F%2Fwww.sau-lee.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Sau Lee</a></p>
+        </div>
+        <p>Pieces and prices were checked against the store listing. Stock, sizing and pricing change, so confirm the current listing before ordering.</p>
+        <p style="font-size:13px;color:#888;">Sau Lee 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=ae6fP3h9BGRNlv8MuT8Oh2CMHL1uJO7jSusxSUNUBSMWH6qKnrOIaZRSWYvoFPfgcilj03KbdBMSeT6ZRWNNKinEMFFUXALQFnMMdw_c_c&new=https%3A%2F%2Fwww.sau-lee.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>TopPick Reviews</h4>
+                <p>Independent review &amp; buying guide site covering fashion, home, pets, travel and everything in between. Honest verdicts, real experience.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Fashion &amp; Apparel</a>
+                <a href="#">Home &amp; Living</a>
+                <a href="#">Pets &amp; Pet Care</a>
+                <a href="#">Travel &amp; Flights</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 TopPick Reviews. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game keys as gifts: what the recipient needs before you pay | TopPick Reviews</title>
+    <meta name="description" content="A gift card, a Steam Gift, a Game Pass code and an account all fail differently. How to buy a game key for someone else without buying the wrong thing.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#262A2E;
+            --ink-soft:#4A5058;
+            --cream:#FAF7F2;
+            --cream-deep:#F1EBE1;
+            --terracotta:#C4552D;
+            --amber:#E8A33D;
+            --sage:#6F8F6C;
+            --white:#FFFFFF;
+            --muted:#8A8F96;
+            --line:#E6DED0;
+            --shadow:0 8px 24px rgba(38,42,46,0.10);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'Inter',sans-serif; background:var(--cream); color:var(--ink-soft); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Manrope',sans-serif; color:var(--ink); font-weight:700; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+        header {
+            position:sticky;
+            top:0;
+            z-index:999;
+            background:rgba(255,255,255,0.92);
+            backdrop-filter:blur(10px);
+            border-bottom:1px solid var(--line);
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:72px; }
+        .logo { font-family:'Manrope',sans-serif; font-size:23px; font-weight:700; color:var(--ink); text-decoration:none; letter-spacing:-0.5px; }
+        .logo span { color:var(--terracotta); }
+        .nav-links a { color:var(--ink-soft); text-decoration:none; margin-left:32px; font-size:15px; transition:var(--transition); }
+        .nav-links a:hover { color:var(--terracotta); }
+        .article-wrap { max-width:800px; margin:60px auto; }
+        .post-meta { color:var(--terracotta); font-size:14px; font-weight:600; margin-bottom:20px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:30px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:25px; margin:44px 0 16px; }
+        .article-body h3 { font-size:19px; margin:30px 0 12px; color:var(--ink-soft); }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--ink); }
+        .article-body a:not(.btn-dark) { color:var(--terracotta); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-dark):hover { color:var(--amber); text-decoration:underline; }
+        .tip-box {
+            background:rgba(111,143,108,0.08);
+            border-left:3px solid var(--sage);
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .tip-box strong { color:var(--sage); }
+        .warn-box {
+            background:rgba(208,90,90,0.06);
+            border-left:3px solid #D05A5A;
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .warn-box strong { color:#D05A5A; }
+        .price-table {
+            width:100%;
+            border-collapse:collapse;
+            margin:26px 0 30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:12px;
+            overflow:hidden;
+            font-size:15px;
+        }
+        .price-table th { background:var(--ink); color:#fff; text-align:left; padding:13px 16px; font-family:'Manrope',sans-serif; font-size:14px; letter-spacing:0.3px; }
+        .price-table td { padding:12px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        .price-table tr:last-child td { border-bottom:none; }
+        .price-table td:first-child { color:var(--ink); font-weight:600; }
+        .price-table td:nth-child(2) { color:var(--terracotta); font-weight:600; }
+        .pick-grid {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:30px 0 40px;
+        }
+        .pick-card {
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+            padding:24px 24px 22px;
+            transition:var(--transition);
+        }
+        .pick-card:hover { border-color:var(--terracotta); box-shadow:var(--shadow); }
+        .pick-card .pick-tag {
+            display:inline-block;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:0.6px;
+            text-transform:uppercase;
+            color:var(--sage);
+            background:rgba(111,143,108,0.10);
+            padding:4px 10px;
+            border-radius:20px;
+            margin-bottom:12px;
+        }
+        .pick-card h3 { margin:0 0 8px; font-size:18px; }
+        .pick-card .pick-price { color:var(--terracotta); font-weight:700; font-family:'Manrope',sans-serif; margin-bottom:10px; }
+        .pick-card p { font-size:15px; margin-bottom:0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:30px;
+            margin:40px 0;
+            padding:30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+        }
+        .pros h3 { color:var(--sage); margin-bottom:15px; }
+        .cons h3 { color:#D05A5A; margin-bottom:15px; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; }
+        .buy-block {
+            text-align:center;
+            padding:40px;
+            background:linear-gradient(135deg, var(--ink), #3A4048);
+            border-radius:14px;
+            margin:50px 0;
+            box-shadow:var(--shadow);
+        }
+        .buy-block h3 { color:#fff; margin-bottom:14px; font-size:24px; }
+        .buy-block p { color:#C9C5BE; margin-bottom:24px; }
+        .btn-dark {
+            display:inline-block;
+            padding:15px 40px;
+            background:var(--terracotta);
+            color:#fff;
+            text-decoration:none;
+            font-weight:600;
+            border-radius:30px;
+            transition:var(--transition);
+        }
+        .btn-dark:hover { background:var(--amber); transform:translateY(-3px); box-shadow:var(--shadow); }
+        .related-posts { margin-top:70px; }
+        .related-posts h2 { text-align:center; margin-bottom:30px; }
+        .related-posts a { color:var(--terracotta); text-decoration:none; }
+        .related-posts a:hover { color:var(--ink); }
+        footer {
+            background:var(--ink);
+            padding:60px 0 30px;
+            margin-top:80px;
+        }
+        .footer-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:40px;
+            margin-bottom:50px;
+        }
+        .footer-col h4 { color:#fff; margin-bottom:20px; font-size:18px; }
+        .footer-col p { color:#B6B3AC; font-size:14px; }
+        .footer-col a {
+            display:block;
+            color:#B6B3AC;
+            text-decoration:none;
+            margin-bottom:10px;
+            font-size:14px;
+            transition:var(--transition);
+        }
+        .footer-col a:hover { color:var(--amber); }
+        .copyright {
+            text-align:center;
+            color:#8E8B85;
+            font-size:13px;
+            padding-top:20px;
+            border-top:1px solid rgba(255,255,255,0.12);
+        }
+        @media(max-width:768px) {
+            .pros-cons, .pick-grid { grid-template-columns:1fr; }
+            .footer-grid { grid-template-columns:1fr 1fr; }
+            .article-wrap h1 { font-size:28px; }
+        }
+        @media(max-width:600px) {
+            .footer-grid { grid-template-columns:1fr; }
+            .nav-links { display:none; }
+            .price-table { font-size:14px; }
+            .price-table th, .price-table td { padding:10px 10px; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Top<span>Pick</span> Reviews</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">Buying Guides</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published: November 6, 2025 | Category: Software</div>
+    <h1>Game keys as gifts: what the recipient needs before you pay</h1>
+
+    <div class="article-body">
+        <p>Buying a game key for yourself is a small decision. Buying one for somebody else is a small logistics project. The code has to match their platform, their region and their account, and none of those three things can be fixed after the purchase. GameSeal sells all of it in one catalogue — games, gift cards, subscriptions, top-ups, software — and the difference between a gift that works and one that becomes an apology is almost always in the item title.</p>
+        <h2>A gift is a redemption problem first</h2>
+        <p>The recipient cannot use what you bought unless four things line up: the platform they play on, the country their account is registered in, the format the code arrives in, and whether the code is transferable at all. Get any one wrong and the price you paid stops mattering. So the order of the conversation is: what do they play on, which account do they use, and do they want a game, time, or credit to choose for themselves? Only then does the catalogue make sense.</p>
+        <h2>Five gift formats and what each one asks of the recipient</h2>
+        <table class="price-table">
+            <thead><tr><th>Format</th><th>What the recipient needs</th><th>Where it is redeemed</th><th>The trap</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Game key</td><td>The right platform and the right region</td><td>Steam, PlayStation, Xbox, Nintendo, Microsoft Store</td><td>A Microsoft Store key is not a Steam key</td></tr>
+            <tr>
+            <td>Gift card</td><td>An account in the country the card was issued for</td><td>The store that issued the balance</td><td>Wrong country is the single most common failure</td></tr>
+            <tr>
+            <td>Subscription code</td><td>An active account for that service</td><td>The service's own redemption page</td><td>The period starts at redemption, not purchase</td></tr>
+            <tr>
+            <td>Top-up</td><td>The exact player ID and server</td><td>In-game currency balance</td><td>A wrong ID cannot be reversed</td></tr>
+            <tr>
+            <td>Account</td><td>Willingness to take over someone else's login</td><td>Nowhere — you receive credentials</td><td>Cheapest option, and the one that can be taken back</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/c641ny3Znm74vh2nTxl1_al879K6YI6yYoVFXmPVD7pnUqf9gKNdF_ag46_b1NxTAUMejV_bD9OPkyCI54GLYvcPe_a0PCt076JVQtqqz7RhQtw_c_c?url=https%3A%2F%2Fgameseal.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Gameseal</a>.</p>
+        <p>Read the fourth column as a list of things that cannot be undone. A game key in the wrong region is dead. A gift card for the wrong country is dead. A top-up to a wrong ID is gone. An account can be recovered by its original owner. Everything else on the site is a normal purchase with a normal return path.</p>
+        <h2>Gift cards: country first, then the amount</h2>
+        <p>The gift card section runs across Roblox and Robux, Apple, Amazon, Netflix, gaming platforms, lifestyle cards and even a cryptocurrency category. The amount is the easy part. The country of issue is the part that decides whether the balance can be added at all, and it is written on the card listing rather than guessed from the language of the page. A card bought for the wrong country is the one gift on this list that has no workaround: the recipient cannot convert it, and neither can you.</p>
+        <h2>Subscriptions: the clock starts at redemption</h2>
+        <p>Game Pass codes and other subscription keys are gifts of time, which makes them generous and awkward in equal measure. The period begins when the code is redeemed, not when it is bought, so a code bought in November and opened in January is still a full period — that part is in the recipient's favour. The awkward part is stacking: two codes redeemed onto an account that already has an active period may not add up the way the buyer expected. If the gift is meant to extend something, check the account's current end date first.</p>
+        <h2>Steam Gifts, Steam Accounts, and the difference that costs money</h2>
+        <p>Behind the word Steam the catalogue holds three different products. A <strong>Steam key</strong> is a code you redeem in your own library. A <strong>Steam Gift</strong> is sent to an account, so the recipient has to accept it from the right friend list, in the right region. A <strong>Steam Account</strong> is a ready-made login with the game already attached — cheaper than a key, and the only format where the seller may still be able to take the account back. As a gift, the key is the safest, the Gift is the friendliest, and the account is the one to avoid unless the recipient understands exactly what they are receiving.</p>
+        <h2>Currency: why the receipt is in euros</h2>
+        <p>Prices on the version of the store consulted are shown in euros, not pounds, so a UK buyer should expect the card to be charged in euros and the bank to apply its own conversion. That is worth knowing before comparing the total against a UK retailer, because a favourable sticker price can be eaten by a conversion fee. It also means the listed price is not the final price, and the gap depends on the card rather than on the shop.</p>
+        <h2>Mystery keys and preorders are gifts for a particular person</h2>
+        <p>Mystery keys are cheap and fun and completely unsuitable for most recipients, because the buyer does not know what the gift is and neither does the person opening it. Preorders are the opposite: a known title delivered at release, which is ideal for someone counting the days and useless for someone who wanted to play this evening. Both are legitimate products; both are the wrong choice for a gift to a person whose taste you are guessing at.</p>
+        <h2>Delivery and what to do when it goes wrong</h2>
+        <p>Delivery is digital and the shop advertises activation in around fifteen seconds, with the order visible in the customer account and the code either displayed there or sent by email. That is fast enough that the gift can be given on the day, and fast enough that a mistake is discovered immediately. If it does go wrong, the shop runs customer support and publishes buying guides on its blog, and the order record is the thing to quote. Keep the order email: it is the proof of purchase that a support conversation needs.</p>
+        <ul>
+            <li>Ask what platform they play on before opening the catalogue.</li>
+            <li>Ask which country their account is registered in, not where they live.</li>
+            <li>Prefer a key over an account when the gift is for someone else.</li>
+            <li>For a gift card, match the country of issue first and the amount second.</li>
+            <li>For a subscription, check the account's current end date before stacking.</li>
+            <li>Assume the charge is in euros and check what the card adds.</li>
+        </ul>
+        <blockquote><p>The best-value gift is the one the recipient can actually redeem, and that is decided by three lines on the listing, not by the discount.</p></blockquote>
+        <div class="buy-block">
+            <p><a href="https://app.partnermatic.com/track/c641ny3Znm74vh2nTxl1_al879K6YI6yYoVFXmPVD7pnUqf9gKNdF_ag46_b1NxTAUMejV_bD9OPkyCI54GLYvcPe_a0PCt076JVQtqqz7RhQtw_c_c?url=https%3A%2F%2Fgameseal.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop GameSeal</a></p>
+        </div>
+        <p>Prices, currency and available regions are those shown on the store at the time of writing and change with each promotion; confirm the platform, region and delivery format on the listing before paying.</p>
+        <p style="font-size:13px;color:#888;">Gameseal 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/c641ny3Znm74vh2nTxl1_al879K6YI6yYoVFXmPVD7pnUqf9gKNdF_ag46_b1NxTAUMejV_bD9OPkyCI54GLYvcPe_a0PCt076JVQtqqz7RhQtw_c_c?url=https%3A%2F%2Fgameseal.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>TopPick Reviews</h4>
+                <p>Independent review &amp; buying guide site covering fashion, home, pets, travel and everything in between. Honest verdicts, real experience.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Fashion &amp; Apparel</a>
+                <a href="#">Home &amp; Living</a>
+                <a href="#">Pets &amp; Pet Care</a>
+                <a href="#">Travel &amp; Flights</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 TopPick Reviews. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+</body>
+</html>

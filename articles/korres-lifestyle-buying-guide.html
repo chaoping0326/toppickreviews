@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Korres Sets vs Singles: What the "$167 Value" Actually Buys | TopPick Reviews</title>
+    <meta name="description" content="Korres puts a value figure on every routine, yet the $40 Wrinkle Defying set and the $167 Protein Facial Set follow different logic. How to read the gaps.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#262A2E;
+            --ink-soft:#4A5058;
+            --cream:#FAF7F2;
+            --cream-deep:#F1EBE1;
+            --terracotta:#C4552D;
+            --amber:#E8A33D;
+            --sage:#6F8F6C;
+            --white:#FFFFFF;
+            --muted:#8A8F96;
+            --line:#E6DED0;
+            --shadow:0 8px 24px rgba(38,42,46,0.10);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'Inter',sans-serif; background:var(--cream); color:var(--ink-soft); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Manrope',sans-serif; color:var(--ink); font-weight:700; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+        header {
+            position:sticky;
+            top:0;
+            z-index:999;
+            background:rgba(255,255,255,0.92);
+            backdrop-filter:blur(10px);
+            border-bottom:1px solid var(--line);
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:72px; }
+        .logo { font-family:'Manrope',sans-serif; font-size:23px; font-weight:700; color:var(--ink); text-decoration:none; letter-spacing:-0.5px; }
+        .logo span { color:var(--terracotta); }
+        .nav-links a { color:var(--ink-soft); text-decoration:none; margin-left:32px; font-size:15px; transition:var(--transition); }
+        .nav-links a:hover { color:var(--terracotta); }
+        .article-wrap { max-width:800px; margin:60px auto; }
+        .post-meta { color:var(--terracotta); font-size:14px; font-weight:600; margin-bottom:20px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:30px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:25px; margin:44px 0 16px; }
+        .article-body h3 { font-size:19px; margin:30px 0 12px; color:var(--ink-soft); }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--ink); }
+        .article-body a:not(.btn-dark) { color:var(--terracotta); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-dark):hover { color:var(--amber); text-decoration:underline; }
+        .tip-box {
+            background:rgba(111,143,108,0.08);
+            border-left:3px solid var(--sage);
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .tip-box strong { color:var(--sage); }
+        .warn-box {
+            background:rgba(208,90,90,0.06);
+            border-left:3px solid #D05A5A;
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .warn-box strong { color:#D05A5A; }
+        .price-table {
+            width:100%;
+            border-collapse:collapse;
+            margin:26px 0 30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:12px;
+            overflow:hidden;
+            font-size:15px;
+        }
+        .price-table th { background:var(--ink); color:#fff; text-align:left; padding:13px 16px; font-family:'Manrope',sans-serif; font-size:14px; letter-spacing:0.3px; }
+        .price-table td { padding:12px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        .price-table tr:last-child td { border-bottom:none; }
+        .price-table td:first-child { color:var(--ink); font-weight:600; }
+        .price-table td:nth-child(2) { color:var(--terracotta); font-weight:600; }
+        .pick-grid {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:30px 0 40px;
+        }
+        .pick-card {
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+            padding:24px 24px 22px;
+            transition:var(--transition);
+        }
+        .pick-card:hover { border-color:var(--terracotta); box-shadow:var(--shadow); }
+        .pick-card .pick-tag {
+            display:inline-block;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:0.6px;
+            text-transform:uppercase;
+            color:var(--sage);
+            background:rgba(111,143,108,0.10);
+            padding:4px 10px;
+            border-radius:20px;
+            margin-bottom:12px;
+        }
+        .pick-card h3 { margin:0 0 8px; font-size:18px; }
+        .pick-card .pick-price { color:var(--terracotta); font-weight:700; font-family:'Manrope',sans-serif; margin-bottom:10px; }
+        .pick-card p { font-size:15px; margin-bottom:0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:30px;
+            margin:40px 0;
+            padding:30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+        }
+        .pros h3 { color:var(--sage); margin-bottom:15px; }
+        .cons h3 { color:#D05A5A; margin-bottom:15px; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; }
+        .buy-block {
+            text-align:center;
+            padding:40px;
+            background:linear-gradient(135deg, var(--ink), #3A4048);
+            border-radius:14px;
+            margin:50px 0;
+            box-shadow:var(--shadow);
+        }
+        .buy-block h3 { color:#fff; margin-bottom:14px; font-size:24px; }
+        .buy-block p { color:#C9C5BE; margin-bottom:24px; }
+        .btn-dark {
+            display:inline-block;
+            padding:15px 40px;
+            background:var(--terracotta);
+            color:#fff;
+            text-decoration:none;
+            font-weight:600;
+            border-radius:30px;
+            transition:var(--transition);
+        }
+        .btn-dark:hover { background:var(--amber); transform:translateY(-3px); box-shadow:var(--shadow); }
+        .related-posts { margin-top:70px; }
+        .related-posts h2 { text-align:center; margin-bottom:30px; }
+        .related-posts a { color:var(--terracotta); text-decoration:none; }
+        .related-posts a:hover { color:var(--ink); }
+        footer {
+            background:var(--ink);
+            padding:60px 0 30px;
+            margin-top:80px;
+        }
+        .footer-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:40px;
+            margin-bottom:50px;
+        }
+        .footer-col h4 { color:#fff; margin-bottom:20px; font-size:18px; }
+        .footer-col p { color:#B6B3AC; font-size:14px; }
+        .footer-col a {
+            display:block;
+            color:#B6B3AC;
+            text-decoration:none;
+            margin-bottom:10px;
+            font-size:14px;
+            transition:var(--transition);
+        }
+        .footer-col a:hover { color:var(--amber); }
+        .copyright {
+            text-align:center;
+            color:#8E8B85;
+            font-size:13px;
+            padding-top:20px;
+            border-top:1px solid rgba(255,255,255,0.12);
+        }
+        @media(max-width:768px) {
+            .pros-cons, .pick-grid { grid-template-columns:1fr; }
+            .footer-grid { grid-template-columns:1fr 1fr; }
+            .article-wrap h1 { font-size:28px; }
+        }
+        @media(max-width:600px) {
+            .footer-grid { grid-template-columns:1fr; }
+            .nav-links { display:none; }
+            .price-table { font-size:14px; }
+            .price-table th, .price-table td { padding:10px 10px; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Top<span>Pick</span> Reviews</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">Buying Guides</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published: May 9, 2026 | Category: Beauty</div>
+    <h1>Korres Sets vs Singles: What the "$167 Value" Actually Buys</h1>
+
+    <div class="article-body">
+        <p>Six routines on Korres.com carry a dollar amount in the product name — $167 Value, $196 Value, $176 Value, $188 Value, $54 Value, $118 Value — and two of them break the pattern on sight. The Wrinkle Defying Routine claims $188 of value and asks $40. The Protein Facial Set claims $167 and asks exactly $167. Same shelf, opposite logic, and that is the whole lesson: the number in the name describes what is in the box, not what you save. Read the sets as routines first and as bargains second, and the singles, the two Santorini Grape products, the Black Pine eye serum and the $81 shipping line all start to make sense together.</p>
+        <h2>A Value Label Is a Contents List, Not a Discount</h2>
+        <p>Every set here is built from full-size products, and the value figure is what those products cost bought one at a time. That makes the label an inventory note written as arithmetic. It also explains why the Protein Facial Set shows no reduction at all: a protein-led facial can be a handful of expensive items, so the bundle price lands on the sum. The Needle Free Facelift Day Routine is the opposite shape, $196 of contents for $98, and the Wrinkle Defying Routine is the most aggressive pairing on the page at $40 against $188. Judge a set by the concern its name states, then by the size of the gap. A large gap on a routine you do not need is still money spent.</p>
+        <h2>The Routines, Side by Side</h2>
+        <table class="price-table">
+            <thead><tr><th>Routine</th><th>Stated value</th><th>Price shown</th><th>Buy it when</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Protein Facial Set</td><td>$167</td><td>$167</td><td>One complete facial, boxed</td></tr>
+            <tr>
+            <td>Needle Free Facelift Day Routine</td><td>$196</td><td>$98</td><td>Firmness is the concern</td></tr>
+            <tr>
+            <td>Brightening + Dark Spot Routine</td><td>$176</td><td>$142</td><td>Tone and dark spots</td></tr>
+            <tr>
+            <td>Wrinkle Defying Routine</td><td>$188</td><td>$40</td><td>First fine lines, small entry</td></tr>
+            <tr>
+            <td>Under the Greek Sun Essentials</td><td>$54</td><td>$49</td><td>Sun-exposed skin</td></tr>
+            <tr>
+            <td>Greek Skincare Discovery Kit</td><td>$118</td><td>as listed</td><td>Never used the brand</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=fba6mySZQckaP1SpIi_amRnOh7yH0hLZsbGLgmimSODnQS1j7Bs8xbjJH47tzbb9Q_a666s1dHpBGHSAXYYwm0jKJOKsNn6TnhrSe0Vw_c_c&new=https%3A%2F%2Fwww.korres.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Korres</a>.</p>
+        <h2>Two Collections, Two Different Promises</h2>
+        <p>The singles are organised around collections rather than around steps, and the two that matter most sit at opposite ends of the price list. Black Pine is the lifting side — the 360° Eye-Lift Super Serum at $45 is the cheapest way into it, and eye care is its own category on the site, so the serum is not an add-on to a face routine but the start of one. Santorini Grape is the texture side, with the Velvet Skin Drink at $48 and the Poreless Skin Cream at $56 aimed at the look of pores. Greek Yoghurt sits underneath both as the probiotic base: the foaming cream cleanser at $32, the super serum at $55, the gel-cream at $45. If two of those collections sound like your skin, you are already holding two routines, and buying both is the most common way an order here gets too big.</p>
+        <h2>Where a Single Beats a Set</h2>
+        <p>A set is a commitment to four or five steps you have not tried together, and it only works if the first step suits you. Buy the single instead when exactly one thing is wrong: the eye serum at $45 if the concern is the eye area, the Poreless Skin Cream at $56 if it is visible pores, the foaming cleanser at $32 if it is congestion. The Pure Greek Olive 3-In-1 Nourishing Oil is the other single worth knowing, partly because it is a multi-use product and partly because the 15ML mini at $24 is the cheapest honest test of whether you like an oil at all — a full bottle of something you will not finish is worse value than a $167 set you will.</p>
+        <h2>The $81 Line Does the Deciding</h2>
+        <p>Free shipping starts at $81, and that single number reorganises the whole basket. The Wrinkle Defying Routine at $40 does not reach it. The Wrinkle Defying Routine plus the mini oil at $24 reaches $64 and still does not. The $40 set plus the $45 eye serum reaches $85 and does — and that is a two-concern order rather than a filler item, which is the difference between using the threshold and being used by it. On the other end, most of the bigger routines clear $81 on their own, so the threshold is only a real decision at the cheap end of the catalogue, which is exactly where people add something they do not want.</p>
+        <h2>What to Skip</h2>
+        <p>Skip the Advent Calendar 2026, listed at $472 value, unless it is a gift and you know the recipient's routine already — it is a calendar, not a diagnosis. Skip a second routine while the first is unopened. Skip stocking up on a set you have never used, however wide the gap between value and price looks, because the gap does not shrink if the products sit in a cupboard. And skip treating the newsletter as a discount club: the sign-up promises new launches, exclusive offers and stories from Greece, which is a reason to read it, not a reason to wait for a code.</p>
+        <h2>Five Rules Before Checkout</h2>
+        <ul>
+            <li>Name your one concern, then find the product whose name matches it. Do not start from the value figure.</li>
+            <li>Compare the gap only between sets that address the same concern — $40 against $188 and $167 against $167 are not the same decision.</li>
+            <li>If one step is the problem, buy the single: $45 eye serum, $56 pore cream, $32 cleanser.</li>
+            <li>Use the $81 threshold as a test of the basket, not as an invitation to add a filler.</li>
+            <li>Test an oil or a texture with the smallest size, then commit to the full routine.</li>
+        </ul>
+        <blockquote><p>The value figure tells you what is in the box. Only your skin tells you whether the box is worth opening.</p></blockquote>
+        <h2>One Concern, One Order</h2>
+        <p>The cleanest first order here is one set that names a concern you recognise, one single that supports it, and nothing else. If firmness is the issue, the Needle Free Facelift Day Routine at $98 plus the Black Pine eye serum at $45 gives you a day routine and an eye step that reinforce each other. If tone is the issue, the Brightening + Dark Spot Routine at $142 already clears the shipping line and needs no partner. If you are simply curious, the Greek Skincare Discovery Kit is the honest purchase, because it exists to be a test rather than a commitment.</p>
+        <div class="buy-block">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=fba6mySZQckaP1SpIi_amRnOh7yH0hLZsbGLgmimSODnQS1j7Bs8xbjJH47tzbb9Q_a666s1dHpBGHSAXYYwm0jKJOKsNn6TnhrSe0Vw_c_c&new=https%3A%2F%2Fwww.korres.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Korres</a></p>
+        </div>
+        <p>Set contents, prices and the free-shipping threshold are the ones shown on korres.com at the time of writing, and bundle pricing changes with promotions, so confirm the current listing before you check out.</p>
+        <p style="font-size:13px;color:#888;">Korres 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=fba6mySZQckaP1SpIi_amRnOh7yH0hLZsbGLgmimSODnQS1j7Bs8xbjJH47tzbb9Q_a666s1dHpBGHSAXYYwm0jKJOKsNn6TnhrSe0Vw_c_c&new=https%3A%2F%2Fwww.korres.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>TopPick Reviews</h4>
+                <p>Independent review &amp; buying guide site covering fashion, home, pets, travel and everything in between. Honest verdicts, real experience.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Fashion &amp; Apparel</a>
+                <a href="#">Home &amp; Living</a>
+                <a href="#">Pets &amp; Pet Care</a>
+                <a href="#">Travel &amp; Flights</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 TopPick Reviews. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+</body>
+</html>

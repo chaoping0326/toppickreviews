@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Klook Gift Cards: Three Details That Decide If They Work | TopPick Reviews</title>
+    <meta name="description" content="A gift voucher is the only travel purchase where buyer and user differ. Check what it can be spent on, where it can be redeemed and how the handover survives.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#262A2E;
+            --ink-soft:#4A5058;
+            --cream:#FAF7F2;
+            --cream-deep:#F1EBE1;
+            --terracotta:#C4552D;
+            --amber:#E8A33D;
+            --sage:#6F8F6C;
+            --white:#FFFFFF;
+            --muted:#8A8F96;
+            --line:#E6DED0;
+            --shadow:0 8px 24px rgba(38,42,46,0.10);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'Inter',sans-serif; background:var(--cream); color:var(--ink-soft); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Manrope',sans-serif; color:var(--ink); font-weight:700; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+        header {
+            position:sticky;
+            top:0;
+            z-index:999;
+            background:rgba(255,255,255,0.92);
+            backdrop-filter:blur(10px);
+            border-bottom:1px solid var(--line);
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:72px; }
+        .logo { font-family:'Manrope',sans-serif; font-size:23px; font-weight:700; color:var(--ink); text-decoration:none; letter-spacing:-0.5px; }
+        .logo span { color:var(--terracotta); }
+        .nav-links a { color:var(--ink-soft); text-decoration:none; margin-left:32px; font-size:15px; transition:var(--transition); }
+        .nav-links a:hover { color:var(--terracotta); }
+        .article-wrap { max-width:800px; margin:60px auto; }
+        .post-meta { color:var(--terracotta); font-size:14px; font-weight:600; margin-bottom:20px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:30px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:25px; margin:44px 0 16px; }
+        .article-body h3 { font-size:19px; margin:30px 0 12px; color:var(--ink-soft); }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--ink); }
+        .article-body a:not(.btn-dark) { color:var(--terracotta); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-dark):hover { color:var(--amber); text-decoration:underline; }
+        .tip-box {
+            background:rgba(111,143,108,0.08);
+            border-left:3px solid var(--sage);
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .tip-box strong { color:var(--sage); }
+        .warn-box {
+            background:rgba(208,90,90,0.06);
+            border-left:3px solid #D05A5A;
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .warn-box strong { color:#D05A5A; }
+        .price-table {
+            width:100%;
+            border-collapse:collapse;
+            margin:26px 0 30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:12px;
+            overflow:hidden;
+            font-size:15px;
+        }
+        .price-table th { background:var(--ink); color:#fff; text-align:left; padding:13px 16px; font-family:'Manrope',sans-serif; font-size:14px; letter-spacing:0.3px; }
+        .price-table td { padding:12px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        .price-table tr:last-child td { border-bottom:none; }
+        .price-table td:first-child { color:var(--ink); font-weight:600; }
+        .price-table td:nth-child(2) { color:var(--terracotta); font-weight:600; }
+        .pick-grid {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:30px 0 40px;
+        }
+        .pick-card {
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+            padding:24px 24px 22px;
+            transition:var(--transition);
+        }
+        .pick-card:hover { border-color:var(--terracotta); box-shadow:var(--shadow); }
+        .pick-card .pick-tag {
+            display:inline-block;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:0.6px;
+            text-transform:uppercase;
+            color:var(--sage);
+            background:rgba(111,143,108,0.10);
+            padding:4px 10px;
+            border-radius:20px;
+            margin-bottom:12px;
+        }
+        .pick-card h3 { margin:0 0 8px; font-size:18px; }
+        .pick-card .pick-price { color:var(--terracotta); font-weight:700; font-family:'Manrope',sans-serif; margin-bottom:10px; }
+        .pick-card p { font-size:15px; margin-bottom:0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:30px;
+            margin:40px 0;
+            padding:30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+        }
+        .pros h3 { color:var(--sage); margin-bottom:15px; }
+        .cons h3 { color:#D05A5A; margin-bottom:15px; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; }
+        .buy-block {
+            text-align:center;
+            padding:40px;
+            background:linear-gradient(135deg, var(--ink), #3A4048);
+            border-radius:14px;
+            margin:50px 0;
+            box-shadow:var(--shadow);
+        }
+        .buy-block h3 { color:#fff; margin-bottom:14px; font-size:24px; }
+        .buy-block p { color:#C9C5BE; margin-bottom:24px; }
+        .btn-dark {
+            display:inline-block;
+            padding:15px 40px;
+            background:var(--terracotta);
+            color:#fff;
+            text-decoration:none;
+            font-weight:600;
+            border-radius:30px;
+            transition:var(--transition);
+        }
+        .btn-dark:hover { background:var(--amber); transform:translateY(-3px); box-shadow:var(--shadow); }
+        .related-posts { margin-top:70px; }
+        .related-posts h2 { text-align:center; margin-bottom:30px; }
+        .related-posts a { color:var(--terracotta); text-decoration:none; }
+        .related-posts a:hover { color:var(--ink); }
+        footer {
+            background:var(--ink);
+            padding:60px 0 30px;
+            margin-top:80px;
+        }
+        .footer-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:40px;
+            margin-bottom:50px;
+        }
+        .footer-col h4 { color:#fff; margin-bottom:20px; font-size:18px; }
+        .footer-col p { color:#B6B3AC; font-size:14px; }
+        .footer-col a {
+            display:block;
+            color:#B6B3AC;
+            text-decoration:none;
+            margin-bottom:10px;
+            font-size:14px;
+            transition:var(--transition);
+        }
+        .footer-col a:hover { color:var(--amber); }
+        .copyright {
+            text-align:center;
+            color:#8E8B85;
+            font-size:13px;
+            padding-top:20px;
+            border-top:1px solid rgba(255,255,255,0.12);
+        }
+        @media(max-width:768px) {
+            .pros-cons, .pick-grid { grid-template-columns:1fr; }
+            .footer-grid { grid-template-columns:1fr 1fr; }
+            .article-wrap h1 { font-size:28px; }
+        }
+        @media(max-width:600px) {
+            .footer-grid { grid-template-columns:1fr; }
+            .nav-links { display:none; }
+            .price-table { font-size:14px; }
+            .price-table th, .price-table td { padding:10px 10px; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Top<span>Pick</span> Reviews</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">Buying Guides</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published: February 26, 2026 | Category: Travel</div>
+    <h1>Klook Gift Cards: Three Details That Decide If They Work</h1>
+
+    <div class="article-body">
+        <p>Most travel purchases are decided by the person who pays. A gift voucher is not. The buyer hands over an amount; the recipient decides where it goes, and every question the buyer should have asked lands on somebody who never saw the listing. Klook's catalogue is broad — the home page offers "Your world of joy", "Things to do", "Nearby Hotels & Places to Stay" and a further "Explore more on Klook" route — which is what makes a voucher attractive as a present and what makes it fragile as one. Breadth is only useful if the person holding it can find something they want inside the rules.</p>
+        <h2>Who ends up holding the value</h2>
+        <p>The first thing to establish is the shape of the product. A stored-value voucher sits in an account until it is spent, and the account belongs to whoever it was issued to. A single-use code for a named experience is closer to a ticket: it is already tied to a product, sometimes to a date. The two are sold with similar language and behave like opposites. A stored-value card is flexible and can be forgotten. A named-experience voucher is memorable and cannot be redirected. If the recipient is the kind of traveller who plans, buy the second. If not, buy the first and accept that flexibility is the gift.</p>
+        <h2>The amount is never quite the amount</h2>
+        <p>Gift value and purchase price are different numbers whenever the catalogue is priced across several currencies. An amount loaded in one currency, redeemed against a product listed in another, is worth whatever the conversion says on the day of redemption. That is not a scandal, it is arithmetic, but it explains why a gift that looked generous can cover slightly less than expected. Check which currency the voucher is denominated in, whether a balance can be topped up, and whether a part-spend leaves a remainder that can be used again or quietly disappears.</p>
+        <h2>Where the voucher can actually be spent</h2>
+        <p>A voucher is only as wide as its redemption rules. Some are restricted to a regional edition of the site, which matters if the recipient lives in a different country from the buyer. Some exclude particular categories: hotels, insurance products, transport passes, or anything already discounted. Before paying, read the exclusion list and test it against the gift you have in mind. A voucher meant to fund a weekend hotel stay is a poor gift if accommodation is excluded, and a voucher meant for a birthday dinner is useless if dining sits outside its scope.</p>
+        <h2>The three clauses that matter most</h2>
+        <table class="price-table">
+            <thead><tr><th>Clause</th><th>What to confirm</th><th>Why it decides the gift</th><th>Where to look</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Validity</td><td>Expiry date or none</td><td>A code that lapses is money lost</td><td>Voucher terms</td></tr>
+            <tr>
+            <td>Scope</td><td>Which categories it covers</td><td>Narrow scope, narrow gift</td><td>Exclusion list</td></tr>
+            <tr>
+            <td>Currency</td><td>Denomination and conversion</td><td>Value shifts across borders</td><td>Checkout page</td></tr>
+            <tr>
+            <td>Delivery</td><td>Email, print, or account</td><td>A lost code needs a record</td><td>Confirmation mail</td></tr>
+            <tr>
+            <td>Balance</td><td>Reusable or single use</td><td>Remainders get stranded</td><td>Terms</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/ae6dwdJy0UbjKhY98gVoaDr_b1c4ydXH0BCxqEZDA5XBF2KcGrErJt1DEVUClOyhkYLduzI199PUvf_a3Uc_aAt73orpmpbNicB1YVHFhNCxQ_c_c?url=https%3A%2F%2Fwww.klook.com" target="_blank" rel="sponsored nofollow noopener">Shop Klook</a>.</p>
+        <h2>The handover is the weakest link</h2>
+        <p>Codes get lost in chat threads, screenshots get cropped, and a voucher forwarded through three apps can arrive without the terms attached. The buyer should keep a copy with the original confirmation, and send the recipient the redemption steps in the same message as the code. If the voucher is tied to an account, the account has to change hands or the purchase has to be made by the recipient with the value transferred, and that mechanics should be settled before the gift is wrapped rather than on the morning it is opened.</p>
+        <h2>What a voucher is bad at buying</h2>
+        <p>Some things should not be gifted as a code. Anything with a fixed time slot — a timed entry, a dinner sitting, a tour departure at seven in the morning — needs a decision about a date, and a date decided by a buyer is a date imposed on a recipient. Anything with identity attached, such as accommodation booked under a guest name or an insurance product, is worse still, because the name on the document has to match the person travelling. For those, gift the value and let the recipient make the booking.</p>
+        <h2>Reading past the discount banner</h2>
+        <p>Promotional lines such as "At least 10% off" belong to the shop window, and small listing figures like a $5 entry describe an add-on rather than a night out. Neither changes the value loaded on a gift card. What changes the value is the redemption currency and the catalogue at the moment of use, so a good gift card is one with a generous scope and a long horizon rather than one bought on the strength of a banner.</p>
+        <h2>A buyer's checklist before checkout</h2>
+        <ul>
+            <li>Is it stored value or a code for a named experience?</li>
+            <li>Which currency is loaded, and what happens at redemption in another one?</li>
+            <li>Does it expire, and is the expiry date printed in the confirmation?</li>
+            <li>Which categories and which regional editions are excluded?</li>
+            <li>Can the balance be part-spent, topped up, or transferred?</li>
+            <li>How does the recipient redeem it, step by step, in writing?</li>
+            <li>Is the delivery method one the recipient can actually keep?</li>
+        </ul>
+        <h2>Matching the gift to the traveller</h2>
+        <p>A voucher suits the person who already knows where they are going and needs the extras around it: an airport transfer, a table, a ticket for the thing that sells out. For the person who has not chosen a destination, the gift is really permission to browse, and permission only works if the scope is wide. Look at "Things to do" and "Nearby Hotels & Places to Stay" together before buying; if the categories you would want for the recipient sit in both, a broad voucher is the right shape.</p>
+        <blockquote><p>A gift card is a promise with an expiry date. Read the date before you write the message.</p></blockquote>
+        <div class="buy-block">
+            <p><a href="https://app.partnermatic.com/track/ae6dwdJy0UbjKhY98gVoaDr_b1c4ydXH0BCxqEZDA5XBF2KcGrErJt1DEVUClOyhkYLduzI199PUvf_a3Uc_aAt73orpmpbNicB1YVHFhNCxQ_c_c?url=https%3A%2F%2Fwww.klook.com" target="_blank" rel="sponsored nofollow noopener">Buy a Klook gift card</a></p>
+        </div>
+        <p>Terms, currencies and available products change, and the current version sits on the voucher page rather than in any summary. <strong>Confirm the scope, the currency and the expiry once, and the gift arrives with no small print attached.</strong></p>
+        <p style="font-size:13px;color:#888;">Klook 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/ae6dwdJy0UbjKhY98gVoaDr_b1c4ydXH0BCxqEZDA5XBF2KcGrErJt1DEVUClOyhkYLduzI199PUvf_a3Uc_aAt73orpmpbNicB1YVHFhNCxQ_c_c?url=https%3A%2F%2Fwww.klook.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>TopPick Reviews</h4>
+                <p>Independent review &amp; buying guide site covering fashion, home, pets, travel and everything in between. Honest verdicts, real experience.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Fashion &amp; Apparel</a>
+                <a href="#">Home &amp; Living</a>
+                <a href="#">Pets &amp; Pet Care</a>
+                <a href="#">Travel &amp; Flights</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 TopPick Reviews. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+</body>
+</html>

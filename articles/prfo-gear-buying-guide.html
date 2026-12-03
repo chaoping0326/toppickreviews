@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PRFO: The Order to Buy Snow, Bike and Outdoor Gear | TopPick Reviews</title>
+    <meta name="description" content="Buying order for PRFO gear: protection first, then boots and fit, then the board, skis or bike. Hardgoods and softgoods, sales, and the $99 shipping line.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#262A2E;
+            --ink-soft:#4A5058;
+            --cream:#FAF7F2;
+            --cream-deep:#F1EBE1;
+            --terracotta:#C4552D;
+            --amber:#E8A33D;
+            --sage:#6F8F6C;
+            --white:#FFFFFF;
+            --muted:#8A8F96;
+            --line:#E6DED0;
+            --shadow:0 8px 24px rgba(38,42,46,0.10);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'Inter',sans-serif; background:var(--cream); color:var(--ink-soft); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Manrope',sans-serif; color:var(--ink); font-weight:700; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+        header {
+            position:sticky;
+            top:0;
+            z-index:999;
+            background:rgba(255,255,255,0.92);
+            backdrop-filter:blur(10px);
+            border-bottom:1px solid var(--line);
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:72px; }
+        .logo { font-family:'Manrope',sans-serif; font-size:23px; font-weight:700; color:var(--ink); text-decoration:none; letter-spacing:-0.5px; }
+        .logo span { color:var(--terracotta); }
+        .nav-links a { color:var(--ink-soft); text-decoration:none; margin-left:32px; font-size:15px; transition:var(--transition); }
+        .nav-links a:hover { color:var(--terracotta); }
+        .article-wrap { max-width:800px; margin:60px auto; }
+        .post-meta { color:var(--terracotta); font-size:14px; font-weight:600; margin-bottom:20px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:30px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:25px; margin:44px 0 16px; }
+        .article-body h3 { font-size:19px; margin:30px 0 12px; color:var(--ink-soft); }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--ink); }
+        .article-body a:not(.btn-dark) { color:var(--terracotta); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-dark):hover { color:var(--amber); text-decoration:underline; }
+        .tip-box {
+            background:rgba(111,143,108,0.08);
+            border-left:3px solid var(--sage);
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .tip-box strong { color:var(--sage); }
+        .warn-box {
+            background:rgba(208,90,90,0.06);
+            border-left:3px solid #D05A5A;
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .warn-box strong { color:#D05A5A; }
+        .price-table {
+            width:100%;
+            border-collapse:collapse;
+            margin:26px 0 30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:12px;
+            overflow:hidden;
+            font-size:15px;
+        }
+        .price-table th { background:var(--ink); color:#fff; text-align:left; padding:13px 16px; font-family:'Manrope',sans-serif; font-size:14px; letter-spacing:0.3px; }
+        .price-table td { padding:12px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        .price-table tr:last-child td { border-bottom:none; }
+        .price-table td:first-child { color:var(--ink); font-weight:600; }
+        .price-table td:nth-child(2) { color:var(--terracotta); font-weight:600; }
+        .pick-grid {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:30px 0 40px;
+        }
+        .pick-card {
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+            padding:24px 24px 22px;
+            transition:var(--transition);
+        }
+        .pick-card:hover { border-color:var(--terracotta); box-shadow:var(--shadow); }
+        .pick-card .pick-tag {
+            display:inline-block;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:0.6px;
+            text-transform:uppercase;
+            color:var(--sage);
+            background:rgba(111,143,108,0.10);
+            padding:4px 10px;
+            border-radius:20px;
+            margin-bottom:12px;
+        }
+        .pick-card h3 { margin:0 0 8px; font-size:18px; }
+        .pick-card .pick-price { color:var(--terracotta); font-weight:700; font-family:'Manrope',sans-serif; margin-bottom:10px; }
+        .pick-card p { font-size:15px; margin-bottom:0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:30px;
+            margin:40px 0;
+            padding:30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+        }
+        .pros h3 { color:var(--sage); margin-bottom:15px; }
+        .cons h3 { color:#D05A5A; margin-bottom:15px; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; }
+        .buy-block {
+            text-align:center;
+            padding:40px;
+            background:linear-gradient(135deg, var(--ink), #3A4048);
+            border-radius:14px;
+            margin:50px 0;
+            box-shadow:var(--shadow);
+        }
+        .buy-block h3 { color:#fff; margin-bottom:14px; font-size:24px; }
+        .buy-block p { color:#C9C5BE; margin-bottom:24px; }
+        .btn-dark {
+            display:inline-block;
+            padding:15px 40px;
+            background:var(--terracotta);
+            color:#fff;
+            text-decoration:none;
+            font-weight:600;
+            border-radius:30px;
+            transition:var(--transition);
+        }
+        .btn-dark:hover { background:var(--amber); transform:translateY(-3px); box-shadow:var(--shadow); }
+        .related-posts { margin-top:70px; }
+        .related-posts h2 { text-align:center; margin-bottom:30px; }
+        .related-posts a { color:var(--terracotta); text-decoration:none; }
+        .related-posts a:hover { color:var(--ink); }
+        footer {
+            background:var(--ink);
+            padding:60px 0 30px;
+            margin-top:80px;
+        }
+        .footer-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:40px;
+            margin-bottom:50px;
+        }
+        .footer-col h4 { color:#fff; margin-bottom:20px; font-size:18px; }
+        .footer-col p { color:#B6B3AC; font-size:14px; }
+        .footer-col a {
+            display:block;
+            color:#B6B3AC;
+            text-decoration:none;
+            margin-bottom:10px;
+            font-size:14px;
+            transition:var(--transition);
+        }
+        .footer-col a:hover { color:var(--amber); }
+        .copyright {
+            text-align:center;
+            color:#8E8B85;
+            font-size:13px;
+            padding-top:20px;
+            border-top:1px solid rgba(255,255,255,0.12);
+        }
+        @media(max-width:768px) {
+            .pros-cons, .pick-grid { grid-template-columns:1fr; }
+            .footer-grid { grid-template-columns:1fr 1fr; }
+            .article-wrap h1 { font-size:28px; }
+        }
+        @media(max-width:600px) {
+            .footer-grid { grid-template-columns:1fr; }
+            .nav-links { display:none; }
+            .price-table { font-size:14px; }
+            .price-table th, .price-table td { padding:10px 10px; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Top<span>Pick</span> Reviews</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">Buying Guides</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published: November 12, 2026 | Category: Outdoor Gear</div>
+    <h1>PRFO: The Order to Buy Snow, Bike and Outdoor Gear</h1>
+
+    <div class="article-body">
+        <p>The first purchase for a new snowboarder should not be a snowboard. It should be a helmet, then boots that fit, then the board — not because the board is unimportant, but because the board is the last thing you can judge and the first thing that goes on sale. The same sequence holds in every discipline PRFO stocks: snow, skiing, mountain bikes, and the shoes and layers that go around them. Protection sets the budget, fit sets the size, and the hardware comes last, when there is something left to spend.</p>
+        <h2>The Rule: Protection, Fit, Then Hardware</h2>
+        <p>Ask three questions in this order and the shop gets much smaller. What will hit the ground, and what protects it? What touches the body for six hours, and does it fit? What is left of the budget for the thing that actually slides or rolls? People invert it, buy a board in summer because it was cheap, then discover that the bindings they can afford do not suit it and the boots they bought hurt by noon. Outdoors, the item nearest the skin or the ground decides whether the day works. The item with the graphics on it decides only how the photographs look.</p>
+        <h2>Hardgoods and Softgoods: the Retail Split, Used as a Budget Rule</h2>
+        <p>The sale section on the site is already divided into <strong>hardgoods</strong> and <strong>softgoods</strong>, and that split is the most useful thing on the page. Hardgoods are the boards, skis, bikes, bindings and boots — the parts that carry a rider and have to match each other. Softgoods are jackets, pants, base layers, gloves and the rest of what you wear. Budget in that order: softgoods can be bought a size up for layering and can be the previous season's colour, while hardgoods have to be right the first time. If a budget is tight, let the jacket wait. A cheap jacket is still warm.</p>
+        <h2>Snowboards and Skis: the Boot Decides the Board</h2>
+        <p>Boots are the only snow purchase that cannot be corrected later, so start there and bring the boot size with you when you look at boards. A board is chosen around the boot: its waist width has to suit the boot's footprint, its length has to suit the rider's weight and the kind of riding planned, and its flex has to suit the terrain the rider actually skis, not the terrain in the video. For skis the logic is the same and stricter — the ski boot's last and flex come first, then the ski's length and waist, then the binding's release setting, which is a technician's job and not a guess.</p>
+        <h2>Mountain Bikes: Fit, Then Contact Points, Then the Bike</h2>
+        <p>For a mountain bike the order is helmet, then the three contact points — shoes, grips, saddle — then the bike. A rider who is uncomfortable on a borrowed bike will blame the bike, and the fix is usually a saddle height, a stem length or a shoe with a stiffer sole. Frame size is decided by reach and standover, not by the size letter on the sticker, and a bike that is one size out will feel wrong on every climb no matter what it cost. Pads belong in the first purchase for anyone riding lift-served or technical terrain. For a first season, budget for a helmet and pads before you budget for the drivetrain upgrade.</p>
+        <h2>The Order per Sport</h2>
+        <table class="price-table">
+            <thead><tr><th>Discipline</th><th>Buy first</th><th>Then</th><th>Then</th><th>Where the money goes</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Snowboarding</td><td>Helmet, goggles</td><td>Boots that fit</td><td>Board and bindings</td><td>Boots, not graphics</td></tr>
+            <tr>
+            <td>Skiing</td><td>Helmet, goggles</td><td>Ski boots, fitted</td><td>Skis and bindings set by a tech</td><td>Boot last and flex</td></tr>
+            <tr>
+            <td>Mountain biking</td><td>Helmet, pads</td><td>Shoes, grips, saddle</td><td>The bike, in the right reach</td><td>Fit before components</td></tr>
+            <tr>
+            <td>Outdoor on foot</td><td>Insulated, waterproof boots</td><td>Socks and base layers</td><td>Shell and insulation</td><td>Waterproofing over warmth</td></tr>
+            <tr>
+            <td>Travel between them</td><td>One softgoods layer that packs</td><td>Gloves and a spare pair</td><td>Bags</td><td>The layer you will rewear</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=efbeXRdMX0vDYAWdqPBQRtLViYTq610GCdCJoLUOBCIMKqgsM0_aPjR5RMfzfrP_bJGLvJGKUhDhEoP_b8ivmXPMh78wOIE1XjkiQ5kTg_c_c&new=https%3A%2F%2Fwww.prfo.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop PRFO</a>.</p>
+        <h2>Outdoor Shoes and Layers: Fit Beats Spec</h2>
+        <p>In the footwear and apparel side of the store the specification sheet will not save you, because a boot that is waterproof but narrow is a boot you will not wear. Try on with the sock you will actually use, at the end of the day when feet are larger, and check the heel hold by walking downhill on a ramp if the shop allows it. In layers, the order that works is a base layer that moves sweat, an insulating mid, and a shell that stops wind and rain. Do not buy two mid layers to compensate for a shell that does not breathe; that is the most common way people spend more and stay colder.</p>
+        <h2>Where the $99 Line Sits</h2>
+        <p>Shipping is free on orders over <strong>$99</strong> in Canada, with easy returns, and the cart will nudge you with "Almost there! Add $99.00 to unlock free shipping" when you are short. That is a genuine line to plan around rather than a marketing device: a pair of gloves or a set of socks is the sensible way to clear it, because both are things you will use and both are cheap. What is not sensible is adding a hardgood you did not choose in order to reach a threshold — the shipping you save is smaller than the mistake.</p>
+        <h2>New Arrivals, the 686 Shelf, and the Sales Pages</h2>
+        <p>There are three doors into the catalogue and they suit different shoppers. <strong>New Arrivals</strong> is for the current season and current sizing, and it is where you should look for anything fit-critical — boots, helmets, bike frames — because last season's run is where the odd sizes are left. The featured brand shelf is <strong>686</strong>, a reasonable starting point for the snow softgoods side if you want one label to build a kit around. The sales pages, split into hardgoods and softgoods, are for the things that do not need to fit precisely: gloves, socks, a spare mid layer, a bag.</p>
+        <h2>What to Skip in Season One</h2>
+        <ul>
+            <li>Do not buy a board or bike before the boots and the helmet, however good the discount looks.</li>
+            <li>Do not size a frame or a ski by the letter on the sticker; use reach, standover or boot footprint.</li>
+            <li>Do not buy a second insulating layer to fix a shell that does not breathe.</li>
+            <li>Do not pad a basket to $99 with a hardgood you have not chosen.</li>
+            <li>Do buy the cheap, fitted, boring items — socks, gloves, a base layer — because they get used every time.</li>
+        </ul>
+        <blockquote><p>Buy what protects you, then what fits you, then what you ride. The order is also the budget, and reversing it is how a season ends early.</p></blockquote>
+        <div class="buy-block">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=efbeXRdMX0vDYAWdqPBQRtLViYTq610GCdCJoLUOBCIMKqgsM0_aPjR5RMfzfrP_bJGLvJGKUhDhEoP_b8ivmXPMh78wOIE1XjkiQ5kTg_c_c&new=https%3A%2F%2Fwww.prfo.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop PRFO</a></p>
+        </div>
+        <p>Product prices are not carried in the category listings, so confirm the figure on the individual product page, check the size against the maker's chart, and note that the free-shipping line and returns terms are the ones shown on the site at the time of ordering.</p>
+        <p style="font-size:13px;color:#888;">PRFO 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=efbeXRdMX0vDYAWdqPBQRtLViYTq610GCdCJoLUOBCIMKqgsM0_aPjR5RMfzfrP_bJGLvJGKUhDhEoP_b8ivmXPMh78wOIE1XjkiQ5kTg_c_c&new=https%3A%2F%2Fwww.prfo.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>TopPick Reviews</h4>
+                <p>Independent review &amp; buying guide site covering fashion, home, pets, travel and everything in between. Honest verdicts, real experience.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Fashion &amp; Apparel</a>
+                <a href="#">Home &amp; Living</a>
+                <a href="#">Pets &amp; Pet Care</a>
+                <a href="#">Travel &amp; Flights</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 TopPick Reviews. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+</body>
+</html>

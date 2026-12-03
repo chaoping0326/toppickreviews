@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selfridges gifts: what the “exclusive” label is really worth | TopPick Reviews</title>
+    <meta name="description" content="A $9.50 chocolate bar next to a $2,980 necklace: how to read Selfridges gift pricing, the exclusive label and the sets that quote a “worth” figure.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#262A2E;
+            --ink-soft:#4A5058;
+            --cream:#FAF7F2;
+            --cream-deep:#F1EBE1;
+            --terracotta:#C4552D;
+            --amber:#E8A33D;
+            --sage:#6F8F6C;
+            --white:#FFFFFF;
+            --muted:#8A8F96;
+            --line:#E6DED0;
+            --shadow:0 8px 24px rgba(38,42,46,0.10);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'Inter',sans-serif; background:var(--cream); color:var(--ink-soft); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Manrope',sans-serif; color:var(--ink); font-weight:700; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+        header {
+            position:sticky;
+            top:0;
+            z-index:999;
+            background:rgba(255,255,255,0.92);
+            backdrop-filter:blur(10px);
+            border-bottom:1px solid var(--line);
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:72px; }
+        .logo { font-family:'Manrope',sans-serif; font-size:23px; font-weight:700; color:var(--ink); text-decoration:none; letter-spacing:-0.5px; }
+        .logo span { color:var(--terracotta); }
+        .nav-links a { color:var(--ink-soft); text-decoration:none; margin-left:32px; font-size:15px; transition:var(--transition); }
+        .nav-links a:hover { color:var(--terracotta); }
+        .article-wrap { max-width:800px; margin:60px auto; }
+        .post-meta { color:var(--terracotta); font-size:14px; font-weight:600; margin-bottom:20px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:30px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:25px; margin:44px 0 16px; }
+        .article-body h3 { font-size:19px; margin:30px 0 12px; color:var(--ink-soft); }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--ink); }
+        .article-body a:not(.btn-dark) { color:var(--terracotta); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-dark):hover { color:var(--amber); text-decoration:underline; }
+        .tip-box {
+            background:rgba(111,143,108,0.08);
+            border-left:3px solid var(--sage);
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .tip-box strong { color:var(--sage); }
+        .warn-box {
+            background:rgba(208,90,90,0.06);
+            border-left:3px solid #D05A5A;
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .warn-box strong { color:#D05A5A; }
+        .price-table {
+            width:100%;
+            border-collapse:collapse;
+            margin:26px 0 30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:12px;
+            overflow:hidden;
+            font-size:15px;
+        }
+        .price-table th { background:var(--ink); color:#fff; text-align:left; padding:13px 16px; font-family:'Manrope',sans-serif; font-size:14px; letter-spacing:0.3px; }
+        .price-table td { padding:12px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        .price-table tr:last-child td { border-bottom:none; }
+        .price-table td:first-child { color:var(--ink); font-weight:600; }
+        .price-table td:nth-child(2) { color:var(--terracotta); font-weight:600; }
+        .pick-grid {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:30px 0 40px;
+        }
+        .pick-card {
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+            padding:24px 24px 22px;
+            transition:var(--transition);
+        }
+        .pick-card:hover { border-color:var(--terracotta); box-shadow:var(--shadow); }
+        .pick-card .pick-tag {
+            display:inline-block;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:0.6px;
+            text-transform:uppercase;
+            color:var(--sage);
+            background:rgba(111,143,108,0.10);
+            padding:4px 10px;
+            border-radius:20px;
+            margin-bottom:12px;
+        }
+        .pick-card h3 { margin:0 0 8px; font-size:18px; }
+        .pick-card .pick-price { color:var(--terracotta); font-weight:700; font-family:'Manrope',sans-serif; margin-bottom:10px; }
+        .pick-card p { font-size:15px; margin-bottom:0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:30px;
+            margin:40px 0;
+            padding:30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+        }
+        .pros h3 { color:var(--sage); margin-bottom:15px; }
+        .cons h3 { color:#D05A5A; margin-bottom:15px; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; }
+        .buy-block {
+            text-align:center;
+            padding:40px;
+            background:linear-gradient(135deg, var(--ink), #3A4048);
+            border-radius:14px;
+            margin:50px 0;
+            box-shadow:var(--shadow);
+        }
+        .buy-block h3 { color:#fff; margin-bottom:14px; font-size:24px; }
+        .buy-block p { color:#C9C5BE; margin-bottom:24px; }
+        .btn-dark {
+            display:inline-block;
+            padding:15px 40px;
+            background:var(--terracotta);
+            color:#fff;
+            text-decoration:none;
+            font-weight:600;
+            border-radius:30px;
+            transition:var(--transition);
+        }
+        .btn-dark:hover { background:var(--amber); transform:translateY(-3px); box-shadow:var(--shadow); }
+        .related-posts { margin-top:70px; }
+        .related-posts h2 { text-align:center; margin-bottom:30px; }
+        .related-posts a { color:var(--terracotta); text-decoration:none; }
+        .related-posts a:hover { color:var(--ink); }
+        footer {
+            background:var(--ink);
+            padding:60px 0 30px;
+            margin-top:80px;
+        }
+        .footer-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:40px;
+            margin-bottom:50px;
+        }
+        .footer-col h4 { color:#fff; margin-bottom:20px; font-size:18px; }
+        .footer-col p { color:#B6B3AC; font-size:14px; }
+        .footer-col a {
+            display:block;
+            color:#B6B3AC;
+            text-decoration:none;
+            margin-bottom:10px;
+            font-size:14px;
+            transition:var(--transition);
+        }
+        .footer-col a:hover { color:var(--amber); }
+        .copyright {
+            text-align:center;
+            color:#8E8B85;
+            font-size:13px;
+            padding-top:20px;
+            border-top:1px solid rgba(255,255,255,0.12);
+        }
+        @media(max-width:768px) {
+            .pros-cons, .pick-grid { grid-template-columns:1fr; }
+            .footer-grid { grid-template-columns:1fr 1fr; }
+            .article-wrap h1 { font-size:28px; }
+        }
+        @media(max-width:600px) {
+            .footer-grid { grid-template-columns:1fr; }
+            .nav-links { display:none; }
+            .price-table { font-size:14px; }
+            .price-table th, .price-table td { padding:10px 10px; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Top<span>Pick</span> Reviews</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">Buying Guides</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published: February 8, 2026 | Category: Lifestyle</div>
+    <h1>Selfridges gifts: what the “exclusive” label is really worth</h1>
+
+    <div class="article-body">
+        <p>A $9.50 chocolate bar and a $2,980 necklace appear on the same Selfridges page. That is the first useful fact about shopping here for gifts: the range is not organised by budget, so bring a ceiling of your own. The US storefront runs Jellycat toys, a Diptyque candle set, a Stanley mug and a pre-loved Chanel bag through one “New in” feed, and the only thing separating them is a small line under the price — “Exclusive to Selfridges”, “Just launched”, “New Brand”.</p>
+        <h2>Decide the number before you browse</h2>
+        <p>Browsing without a number is how a gift for a colleague turns into a gift for yourself. The practical order is: pick the band, then the person, then the product. A $30 to $70 band covers the Jellycat keychain at $34.00, the Stanley District Pulse Mug at $46.00, the Bartholomew Bear at $61.00 and the Billion Avenue single earstud at $61.00 — four very different gifts at almost the same price. A $100 to $150 band is the candle-and-fragrance zone. Above $300 you are buying a brand, not a present, and the decision changes shape entirely.</p>
+        <h2>Nine gifts, four price bands</h2>
+        <table class="price-table">
+            <thead><tr><th>Gift</th><th>Price shown</th><th>Label</th><th>Best for</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Jenki Matcha 40% Blonde Chocolate Bar 70g</td><td>$9.50</td><td>Selfridges Selection</td><td>a small thank-you, not a main gift</td></tr>
+            <tr>
+            <td>Amuseables Selfridges Bag Soft Keychain 22cm</td><td>$34.00</td><td>Exclusive to Selfridges</td><td>someone who already collects Jellycat</td></tr>
+            <tr>
+            <td>The District Pulse Mug 12oz</td><td>$46.00</td><td>Stanley</td><td>a desk gift that gets used daily</td></tr>
+            <tr>
+            <td>Bartholomew Bear With Present Soft Toy</td><td>$61.00</td><td>Exclusive to Selfridges</td><td>a child, or an adult who asked for one</td></tr>
+            <tr>
+            <td>Holiday Miniature Scented Candle Set 5 x 35g</td><td>$112.00</td><td>Diptyque</td><td>a host, five chances to get it right</td></tr>
+            <tr>
+            <td>The Ultimate Fragrance Edit 2026 Worth £458</td><td>$109.00</td><td>Exclusive to Selfridges</td><td>volume, not a single bottle</td></tr>
+            <tr>
+            <td>Rabanne Advent Calendar 2026 Worth £463</td><td>$360.00</td><td>Exclusive to Selfridges</td><td>a December gift, given early</td></tr>
+            <tr>
+            <td>Burberry Prorsum Knight Eau de Parfum 100ml</td><td>$310.00</td><td>Exclusive to Selfridges</td><td>a signature scent, not a sample set</td></tr>
+            <tr>
+            <td>Infinite Beaded Mini Rondelle Necklace</td><td>$2,980.00</td><td>New Brand</td><td>a milestone, with a return plan</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=4aeasziqlqDJh0jaL_ayTKs0tNUjzG4MDF23x2twqmdJC5O5fjHF_aNqQ7sL_aozv0KgtotHcgLxSg59x_bmUtjA9Zn3GXe_baIWZJUUm3Q_c_c&new=https%3A%2F%2Fwww.selfridges.com%2Ftw%2Fzh%2F" target="_blank" rel="sponsored nofollow noopener">Shop Selfridges</a>.</p>
+        <p>Two things stand out. The mid-band is crowded: $46.00, $61.00 and $61.00 are three gifts that look nothing alike, which makes price a weak way to choose here. And the two items advertising a “worth” figure both cost less than the number in their own name.</p>
+        <h2>What “Exclusive to Selfridges” actually changes</h2>
+        <p>Six products on the page carry the label: the Jellycat keychain, the Bartholomew Bear, the Victoria Beckham Isabella gown, the Burberry Knight eau de parfum, the fragrance edit and the Rabanne advent calendar. Exclusivity does two things. It removes the price comparison, because the item does not exist elsewhere, and it removes the option of buying the same thing in another shop. It does not make a gift better. If the person you are buying for does not care where a present came from, the label is worth nothing to them.</p>
+        <h2>The £458 question: sets that print their own value</h2>
+        <p>The Ultimate Fragrance Edit 2026 is titled “Worth £458” and priced at $109.00 on the US storefront. The Rabanne Advent Calendar 2026 is titled “Worth £463” and priced at $360.00. Both titles quote pounds while the storefront prices in dollars — the “worth” is a headline in the product name, not a saving you can verify. The fragrance edit is the more interesting of the two: a $109 set built around a stated £458 value is the classic gift-with-volume play, many small items and one price, where the value only holds if every piece gets used. The advent calendar has a harder problem, a December deadline.</p>
+        <h2>Vice City at the Corner Shop is not a gift</h2>
+        <p>The loudest thing on the homepage is not in the gift edit at all. “World exclusive: Vice City at The Corner Shop” announces that Rockstar Games has brought Vice City to Selfridges to launch Grand Theft Auto VI, with a Grand Theft Auto VI Collection on the site — the Postcard Clothing Shorts at $230.00, for example. This is the trap of a department store homepage: the biggest banner sells an experience, and an experience does not wrap. Unless the person is already counting the days to the game, in which case the shorts are a specific, legible gift.</p>
+        <h2>Five checks before you check out</h2>
+        <ul>
+            <li>Match the currency: prices show in dollars, several product names quote pounds, and your card may add a conversion.</li>
+            <li>Read the small label: exclusive, just launched and new brand each say something different about availability.</li>
+            <li>Check the band, not the total: $46.00, $61.00 and $61.00 look identical on a receipt and nothing alike in a box.</li>
+            <li>Above $1,000 — the sandals at $1,875.00, the gown at $1,200.00, the necklace at $2,980.00 — confirm the return window first.</li>
+            <li>If the gift has a date, buy early: an advent calendar at $360.00 is worthless on 2 December.</li>
+        </ul>
+        <h2>Reselfridges: the pre-loved route</h2>
+        <p>A pre-loved Chanel Double Flap shoulder bag is listed at $5,705.00 inside the same feed as the new-season items, under the same design language. That is deliberate: second-hand is not a separate wing here, it is a brand in the list. For gifting, the case for it is that a pre-loved piece is unique and cannot be undercut online; the case against it is that condition is subjective, the price is high, and the recipient may not want a used item at all. Ask first. At this level the surprise is the risk.</p>
+        <blockquote><p>Exclusivity removes the price comparison. It does not tell you whether the person on the other side of the box wanted it.</p></blockquote>
+        <h2>What not to buy here</h2>
+        <p>Three things are easy to get wrong. Do not buy a “worth” set as your main gift without checking the contents — the number in the title is the most persuasive thing about it and the least verifiable. Do not spend the top of your budget on a single fashion item — a $450.00 Fusalp quilted jacket or a $515.00 Loewe wool scarf — for someone whose size you have guessed. And do not treat the loyalty scheme as a discount: Selfridges Unlocked collects keys to unlock products, experiences and services, which is a reason to keep shopping, not to buy today.</p>
+        <div class="buy-block">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=4aeasziqlqDJh0jaL_ayTKs0tNUjzG4MDF23x2twqmdJC5O5fjHF_aNqQ7sL_aozv0KgtotHcgLxSg59x_bmUtjA9Zn3GXe_baIWZJUUm3Q_c_c&new=https%3A%2F%2Fwww.selfridges.com%2Ftw%2Fzh%2F" target="_blank" rel="sponsored nofollow noopener">Shop Selfridges gifts</a></p>
+        </div>
+        <p>Every figure here is the price displayed on the US storefront at the time of checking, and the labels were read from those same listings. Availability and “worth” claims change with the season, so the price at checkout is the one that counts.</p>
+        <p style="font-size:13px;color:#888;">Selfridges 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=4aeasziqlqDJh0jaL_ayTKs0tNUjzG4MDF23x2twqmdJC5O5fjHF_aNqQ7sL_aozv0KgtotHcgLxSg59x_bmUtjA9Zn3GXe_baIWZJUUm3Q_c_c&new=https%3A%2F%2Fwww.selfridges.com%2Ftw%2Fzh%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>TopPick Reviews</h4>
+                <p>Independent review &amp; buying guide site covering fashion, home, pets, travel and everything in between. Honest verdicts, real experience.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Fashion &amp; Apparel</a>
+                <a href="#">Home &amp; Living</a>
+                <a href="#">Pets &amp; Pet Care</a>
+                <a href="#">Travel &amp; Flights</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 TopPick Reviews. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoFlow Italia: STREAM, DELTA o OCEAN prima del prezzo | TopPick Reviews</title>
+    <meta name="description" content="STREAM 5000, DELTA 3 Max Plus e OCEAN 2 Trifase: capacità, potenza e prezzi da 360 a 1.499 euro. Come scegliere la famiglia prima dello sconto.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#262A2E;
+            --ink-soft:#4A5058;
+            --cream:#FAF7F2;
+            --cream-deep:#F1EBE1;
+            --terracotta:#C4552D;
+            --amber:#E8A33D;
+            --sage:#6F8F6C;
+            --white:#FFFFFF;
+            --muted:#8A8F96;
+            --line:#E6DED0;
+            --shadow:0 8px 24px rgba(38,42,46,0.10);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'Inter',sans-serif; background:var(--cream); color:var(--ink-soft); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Manrope',sans-serif; color:var(--ink); font-weight:700; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+        header {
+            position:sticky;
+            top:0;
+            z-index:999;
+            background:rgba(255,255,255,0.92);
+            backdrop-filter:blur(10px);
+            border-bottom:1px solid var(--line);
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:72px; }
+        .logo { font-family:'Manrope',sans-serif; font-size:23px; font-weight:700; color:var(--ink); text-decoration:none; letter-spacing:-0.5px; }
+        .logo span { color:var(--terracotta); }
+        .nav-links a { color:var(--ink-soft); text-decoration:none; margin-left:32px; font-size:15px; transition:var(--transition); }
+        .nav-links a:hover { color:var(--terracotta); }
+        .article-wrap { max-width:800px; margin:60px auto; }
+        .post-meta { color:var(--terracotta); font-size:14px; font-weight:600; margin-bottom:20px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:30px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:25px; margin:44px 0 16px; }
+        .article-body h3 { font-size:19px; margin:30px 0 12px; color:var(--ink-soft); }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--ink); }
+        .article-body a:not(.btn-dark) { color:var(--terracotta); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-dark):hover { color:var(--amber); text-decoration:underline; }
+        .tip-box {
+            background:rgba(111,143,108,0.08);
+            border-left:3px solid var(--sage);
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .tip-box strong { color:var(--sage); }
+        .warn-box {
+            background:rgba(208,90,90,0.06);
+            border-left:3px solid #D05A5A;
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .warn-box strong { color:#D05A5A; }
+        .price-table {
+            width:100%;
+            border-collapse:collapse;
+            margin:26px 0 30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:12px;
+            overflow:hidden;
+            font-size:15px;
+        }
+        .price-table th { background:var(--ink); color:#fff; text-align:left; padding:13px 16px; font-family:'Manrope',sans-serif; font-size:14px; letter-spacing:0.3px; }
+        .price-table td { padding:12px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        .price-table tr:last-child td { border-bottom:none; }
+        .price-table td:first-child { color:var(--ink); font-weight:600; }
+        .price-table td:nth-child(2) { color:var(--terracotta); font-weight:600; }
+        .pick-grid {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:30px 0 40px;
+        }
+        .pick-card {
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+            padding:24px 24px 22px;
+            transition:var(--transition);
+        }
+        .pick-card:hover { border-color:var(--terracotta); box-shadow:var(--shadow); }
+        .pick-card .pick-tag {
+            display:inline-block;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:0.6px;
+            text-transform:uppercase;
+            color:var(--sage);
+            background:rgba(111,143,108,0.10);
+            padding:4px 10px;
+            border-radius:20px;
+            margin-bottom:12px;
+        }
+        .pick-card h3 { margin:0 0 8px; font-size:18px; }
+        .pick-card .pick-price { color:var(--terracotta); font-weight:700; font-family:'Manrope',sans-serif; margin-bottom:10px; }
+        .pick-card p { font-size:15px; margin-bottom:0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:30px;
+            margin:40px 0;
+            padding:30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+        }
+        .pros h3 { color:var(--sage); margin-bottom:15px; }
+        .cons h3 { color:#D05A5A; margin-bottom:15px; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; }
+        .buy-block {
+            text-align:center;
+            padding:40px;
+            background:linear-gradient(135deg, var(--ink), #3A4048);
+            border-radius:14px;
+            margin:50px 0;
+            box-shadow:var(--shadow);
+        }
+        .buy-block h3 { color:#fff; margin-bottom:14px; font-size:24px; }
+        .buy-block p { color:#C9C5BE; margin-bottom:24px; }
+        .btn-dark {
+            display:inline-block;
+            padding:15px 40px;
+            background:var(--terracotta);
+            color:#fff;
+            text-decoration:none;
+            font-weight:600;
+            border-radius:30px;
+            transition:var(--transition);
+        }
+        .btn-dark:hover { background:var(--amber); transform:translateY(-3px); box-shadow:var(--shadow); }
+        .related-posts { margin-top:70px; }
+        .related-posts h2 { text-align:center; margin-bottom:30px; }
+        .related-posts a { color:var(--terracotta); text-decoration:none; }
+        .related-posts a:hover { color:var(--ink); }
+        footer {
+            background:var(--ink);
+            padding:60px 0 30px;
+            margin-top:80px;
+        }
+        .footer-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:40px;
+            margin-bottom:50px;
+        }
+        .footer-col h4 { color:#fff; margin-bottom:20px; font-size:18px; }
+        .footer-col p { color:#B6B3AC; font-size:14px; }
+        .footer-col a {
+            display:block;
+            color:#B6B3AC;
+            text-decoration:none;
+            margin-bottom:10px;
+            font-size:14px;
+            transition:var(--transition);
+        }
+        .footer-col a:hover { color:var(--amber); }
+        .copyright {
+            text-align:center;
+            color:#8E8B85;
+            font-size:13px;
+            padding-top:20px;
+            border-top:1px solid rgba(255,255,255,0.12);
+        }
+        @media(max-width:768px) {
+            .pros-cons, .pick-grid { grid-template-columns:1fr; }
+            .footer-grid { grid-template-columns:1fr 1fr; }
+            .article-wrap h1 { font-size:28px; }
+        }
+        @media(max-width:600px) {
+            .footer-grid { grid-template-columns:1fr; }
+            .nav-links { display:none; }
+            .price-table { font-size:14px; }
+            .price-table th, .price-table td { padding:10px 10px; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Top<span>Pick</span> Reviews</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">Buying Guides</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published: August 29, 2026 | Category: Home Tech</div>
+    <h1>EcoFlow Italia: STREAM, DELTA o OCEAN prima del prezzo</h1>
+
+    <div class="article-body">
+        <p>Il prodotto più interessante della home di EcoFlow Italia non è una batteria: è il <strong>Kit Fotovoltaico con Accumulo STREAM</strong>, cioè un impianto che si compra come un elettrodomestico e non come un cantiere. Da quella voce discende tutto il resto del catalogo: se i pannelli si possono mettere, la domanda diventa quanta energia serve; se non si possono mettere, la domanda diventa quanta autonomia serve e per quante ore. Sono due percorsi diversi, e il sito li mescola nella stessa griglia.</p>
+        <h2>Tre domande prima di guardare i modelli</h2>
+        <p>La prima: hai un posto dove i pannelli prendono sole senza essere spostati ogni settimana, un balcone, un terrazzo, un muro? La seconda: quanto consumi mentre il sole c'è, e quanto di quel consumo puoi spostare in quelle ore? La terza: cosa deve restare acceso quando la rete manca, per quanto tempo e con quale picco di potenza. Chi risponde a queste tre domande sceglie in dieci minuti. Chi parte dal banner Black Friday finisce per comprare la capacità più grande in offerta, che è il modo più costoso di sbagliare.</p>
+        <table class="price-table">
+            <thead><tr><th>Famiglia</th><th>Cosa dichiara la pagina</th><th>A cosa serve</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Kit Fotovoltaico con Accumulo STREAM</td><td>Impianto plug-in con accumulo della serie STREAM</td><td>Produrre in giornata e accumulare la sera</td></tr>
+            <tr>
+            <td>STREAM AC 5000</td><td>Capacità da 2 a 5 kWh</td><td>Accumulo domestico senza lavori importanti</td></tr>
+            <tr>
+            <td>STREAM AC Pro</td><td>1,92 kWh, 4 MPPT, ingresso solare 2.000 W</td><td>Più esposizioni dei pannelli, ingresso solare ampio</td></tr>
+            <tr>
+            <td>STREAM 5000</td><td>Nuova batteria della serie, espandibile</td><td>Chi vuole partire piccolo e crescere dopo</td></tr>
+            <tr>
+            <td>DELTA 3 Plus</td><td>1.024 Wh, fino a 5 kWh con batterie aggiuntive, 1.800 W</td><td>Emergenze e trasportabilità in casa</td></tr>
+            <tr>
+            <td>DELTA 3 Max Plus</td><td>2.048 Wh, fino a 10 kWh, 3.000 W</td><td>Blackout lunghi, più elettrodomestici insieme</td></tr>
+            <tr>
+            <td>DELTA Pro 3</td><td>4 kWh, 4.000 W, LFP, 30 dB</td><td>Chi vuole una presa da cantiere dentro casa</td></tr>
+            <tr>
+            <td>OCEAN 2 Trifase</td><td>96 kWh, uscita 12 kW</td><td>Casa intera con impianto trifase</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=58d6XsoETDZAIJ6iekQU_aAekgf_aE_b8mjfkTOqSJDV6Vg_bE9uFwEX_b2JnHqJrqTqC4ZqIY3EoRaeGHCf1nJwii_bDuqElx8DgEg9Y8_aA_c_c&new=https%3A%2F%2Fit.ecoflow.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Ecoflow</a>.</p>
+        <h2>Generare, accumulare e portare sono tre mestieri</h2>
+        <p>La serie <strong>STREAM</strong> è il lato della generazione: STREAM 5000, STREAM AC 5000, STREAM AC Pro e STREAM Ultra X, più il kit fotovoltaico che li mette insieme. Le <strong>DELTA</strong> e la <strong>RIVER 260 Gen 4</strong>, segnalata come appena disponibile, sono il lato del trasporto e dell'emergenza. Le <strong>OCEAN 2</strong>, in versione monofase da 48 kWh e trifase da 96 kWh, sono il lato dell'impianto fisso. Chiamarle tutte “batterie” è l'errore che rende il catalogo illeggibile: sono tre risposte a tre problemi diversi, e solo una delle tre si installa in cantina.</p>
+        <h2>Il numero che decide non è sul sito</h2>
+        <p>Il dato che conta è il tuo consumo giornaliero, non la capacità in offerta. Prendi le tre utenze che vuoi tenere accese in caso di interruzione, scrivi i watt di ciascuna e le ore di cui ha bisogno, moltiplica e somma: ottieni un numero in wattora con un tempo attaccato. A quel punto la capacità dichiarata dai modelli diventa un confronto, non un desiderio. Serve anche il picco: frigorifero che parte, bollitore e microonde insieme possono chiedere in due minuti più di una serata di luci, e la potenza di uscita continua non è la potenza di picco.</p>
+        <h2>STREAM AC Pro: perché i quattro MPPT contano</h2>
+        <p>La scheda dello <strong>STREAM AC Pro</strong> dichiara <strong>1,92 kWh</strong>, <strong>4 MPPT</strong> e un ingresso solare da <strong>2.000 W</strong>. I quattro inseguitori non sono un dettaglio da brochure: significano che i pannelli possono stare su superfici con esposizioni diverse, un balcone a est e una ringhiera a sud, senza che il gruppo più debole trascini giù tutto il resto. L'ingresso solare da 2.000 W dice quanti pannelli ha senso collegare. La capacità di 1,92 kWh dice per quante ore quella produzione resta disponibile dopo il tramonto.</p>
+        <h2>Le due percentuali del Black Friday</h2>
+        <p>La pagina mostra due tetti: <strong>fino al 60%</strong> sulla serie STREAM e <strong>fino al 50%</strong> sulle offerte Black Friday generali. Sono due messaggi diversi. Il primo riguarda la linea che il marchio vuole spingere in questa stagione, cioè la generazione; il secondo è un blocco più ampio e più generico. In nessuno dei due casi la percentuale è il prezzo: “fino al” descrive il caso migliore di un gruppo. Se lo sconto del 60% è su un modello che non ti serve, non hai risparmiato nulla.</p>
+        <h2>Prezzi, consegna e quel dettaglio da 9,9 euro</h2>
+        <p>I prezzi visibili sulla home vanno da <strong>360 euro</strong> a <strong>1.499 euro</strong>, con diversi modelli intorno a <strong>499</strong>, <strong>599</strong>, <strong>699</strong>, <strong>899</strong> e <strong>979 euro</strong>. La pagina indica una consegna in <strong>3-7 giorni lavorativi</strong> e una garanzia completa su tutti i prodotti. C'è poi una riga facile da perdere: un accessorio a partire da <strong>9,9 euro</strong> con l'acquisto della batteria STREAM, con il limite di un accessorio per ordine. Se stai comprando la batteria, quell'accessorio va deciso nello stesso ordine, perché dopo non è più disponibile a quel prezzo.</p>
+        <h2>Dove finisce il fai-da-te</h2>
+        <p>Un impianto plug-in si compra come un elettrodomestico, ma non vive come un elettrodomestico: ha bisogno di un posto, di una presa adatta e, soprattutto, di regole locali che cambiano da comune a comune. Il sito vende in Italia, quindi la domanda da fare prima dell'acquisto non è “quanti kWh”, ma “posso collegarlo così, qui, alla potenza che dichiara”. Nessuna scheda prodotto risponde a questa domanda al posto tuo, e nessuno sconto la rende meno vincolante.</p>
+        <ul>
+            <li>Misura il consumo delle utenze che vuoi tenere accese e per quante ore.</li>
+            <li>Annota anche il picco simultaneo, non solo la media della giornata.</li>
+            <li>Controlla dove metteresti i pannelli e se le regole locali lo permettono.</li>
+            <li>Scegli prima la famiglia (generare, accumulare, portare) e poi il modello.</li>
+            <li>Verifica che la percentuale di sconto si applichi al modello esatto che vuoi.</li>
+            <li>Se compri una batteria STREAM, decidi l'accessorio da 9,9 euro nello stesso ordine.</li>
+        </ul>
+        <blockquote><p>Lo sconto dice quale linea il marchio vuole vendere adesso; il tuo consumo dice quale linea ti serve davvero.</p></blockquote>
+        <h2>L'ordine di acquisto che funziona</h2>
+        <p>Prima il fabbisogno, poi la generazione, poi l'accumulo. Se i pannelli non sono possibili, la famiglia giusta è quella portatile: DELTA 3 Plus o DELTA 3 Max Plus per l'emergenza, DELTA Pro 3 se serve una presa potente, RIVER 260 Gen 4 se il consumo è piccolo. Se i pannelli sono possibili, si parte dal kit o dallo STREAM AC Pro e si dimensiona l'accumulo sul consumo serale, non sul numero più alto in listino.</p>
+        <div class="buy-block">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=58d6XsoETDZAIJ6iekQU_aAekgf_aE_b8mjfkTOqSJDV6Vg_bE9uFwEX_b2JnHqJrqTqC4ZqIY3EoRaeGHCf1nJwii_bDuqElx8DgEg9Y8_aA_c_c&new=https%3A%2F%2Fit.ecoflow.com%2F" target="_blank" rel="sponsored nofollow noopener">Vai allo shop EcoFlow Italia</a></p>
+        </div>
+        <p>Le capacità e le potenze citate sono quelle dichiarate nelle schede del sito italiano; prezzi, sconti e disponibilità cambiano con le promozioni. Il totale del carrello è l'unica cifra che conta davvero.</p>
+        <p style="font-size:13px;color:#888;">Ecoflow 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=58d6XsoETDZAIJ6iekQU_aAekgf_aE_b8mjfkTOqSJDV6Vg_bE9uFwEX_b2JnHqJrqTqC4ZqIY3EoRaeGHCf1nJwii_bDuqElx8DgEg9Y8_aA_c_c&new=https%3A%2F%2Fit.ecoflow.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>TopPick Reviews</h4>
+                <p>Independent review &amp; buying guide site covering fashion, home, pets, travel and everything in between. Honest verdicts, real experience.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Fashion &amp; Apparel</a>
+                <a href="#">Home &amp; Living</a>
+                <a href="#">Pets &amp; Pet Care</a>
+                <a href="#">Travel &amp; Flights</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 TopPick Reviews. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acrasport: vybavení na zimu podle sportu, který opravdu děláte | TopPick Reviews</title>
+    <meta name="description" content="Jak projít nabídkou Acrasport.cz: od domácí posilovny s činkami ACRA přes box s RDX a stolní tenis Sponeta až po boby a saně. Co koupit první a co vydrží.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#262A2E;
+            --ink-soft:#4A5058;
+            --cream:#FAF7F2;
+            --cream-deep:#F1EBE1;
+            --terracotta:#C4552D;
+            --amber:#E8A33D;
+            --sage:#6F8F6C;
+            --white:#FFFFFF;
+            --muted:#8A8F96;
+            --line:#E6DED0;
+            --shadow:0 8px 24px rgba(38,42,46,0.10);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'Inter',sans-serif; background:var(--cream); color:var(--ink-soft); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Manrope',sans-serif; color:var(--ink); font-weight:700; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+        header {
+            position:sticky;
+            top:0;
+            z-index:999;
+            background:rgba(255,255,255,0.92);
+            backdrop-filter:blur(10px);
+            border-bottom:1px solid var(--line);
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:72px; }
+        .logo { font-family:'Manrope',sans-serif; font-size:23px; font-weight:700; color:var(--ink); text-decoration:none; letter-spacing:-0.5px; }
+        .logo span { color:var(--terracotta); }
+        .nav-links a { color:var(--ink-soft); text-decoration:none; margin-left:32px; font-size:15px; transition:var(--transition); }
+        .nav-links a:hover { color:var(--terracotta); }
+        .article-wrap { max-width:800px; margin:60px auto; }
+        .post-meta { color:var(--terracotta); font-size:14px; font-weight:600; margin-bottom:20px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:30px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:25px; margin:44px 0 16px; }
+        .article-body h3 { font-size:19px; margin:30px 0 12px; color:var(--ink-soft); }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--ink); }
+        .article-body a:not(.btn-dark) { color:var(--terracotta); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-dark):hover { color:var(--amber); text-decoration:underline; }
+        .tip-box {
+            background:rgba(111,143,108,0.08);
+            border-left:3px solid var(--sage);
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .tip-box strong { color:var(--sage); }
+        .warn-box {
+            background:rgba(208,90,90,0.06);
+            border-left:3px solid #D05A5A;
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .warn-box strong { color:#D05A5A; }
+        .price-table {
+            width:100%;
+            border-collapse:collapse;
+            margin:26px 0 30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:12px;
+            overflow:hidden;
+            font-size:15px;
+        }
+        .price-table th { background:var(--ink); color:#fff; text-align:left; padding:13px 16px; font-family:'Manrope',sans-serif; font-size:14px; letter-spacing:0.3px; }
+        .price-table td { padding:12px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        .price-table tr:last-child td { border-bottom:none; }
+        .price-table td:first-child { color:var(--ink); font-weight:600; }
+        .price-table td:nth-child(2) { color:var(--terracotta); font-weight:600; }
+        .pick-grid {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:30px 0 40px;
+        }
+        .pick-card {
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+            padding:24px 24px 22px;
+            transition:var(--transition);
+        }
+        .pick-card:hover { border-color:var(--terracotta); box-shadow:var(--shadow); }
+        .pick-card .pick-tag {
+            display:inline-block;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:0.6px;
+            text-transform:uppercase;
+            color:var(--sage);
+            background:rgba(111,143,108,0.10);
+            padding:4px 10px;
+            border-radius:20px;
+            margin-bottom:12px;
+        }
+        .pick-card h3 { margin:0 0 8px; font-size:18px; }
+        .pick-card .pick-price { color:var(--terracotta); font-weight:700; font-family:'Manrope',sans-serif; margin-bottom:10px; }
+        .pick-card p { font-size:15px; margin-bottom:0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:30px;
+            margin:40px 0;
+            padding:30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+        }
+        .pros h3 { color:var(--sage); margin-bottom:15px; }
+        .cons h3 { color:#D05A5A; margin-bottom:15px; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; }
+        .buy-block {
+            text-align:center;
+            padding:40px;
+            background:linear-gradient(135deg, var(--ink), #3A4048);
+            border-radius:14px;
+            margin:50px 0;
+            box-shadow:var(--shadow);
+        }
+        .buy-block h3 { color:#fff; margin-bottom:14px; font-size:24px; }
+        .buy-block p { color:#C9C5BE; margin-bottom:24px; }
+        .btn-dark {
+            display:inline-block;
+            padding:15px 40px;
+            background:var(--terracotta);
+            color:#fff;
+            text-decoration:none;
+            font-weight:600;
+            border-radius:30px;
+            transition:var(--transition);
+        }
+        .btn-dark:hover { background:var(--amber); transform:translateY(-3px); box-shadow:var(--shadow); }
+        .related-posts { margin-top:70px; }
+        .related-posts h2 { text-align:center; margin-bottom:30px; }
+        .related-posts a { color:var(--terracotta); text-decoration:none; }
+        .related-posts a:hover { color:var(--ink); }
+        footer {
+            background:var(--ink);
+            padding:60px 0 30px;
+            margin-top:80px;
+        }
+        .footer-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:40px;
+            margin-bottom:50px;
+        }
+        .footer-col h4 { color:#fff; margin-bottom:20px; font-size:18px; }
+        .footer-col p { color:#B6B3AC; font-size:14px; }
+        .footer-col a {
+            display:block;
+            color:#B6B3AC;
+            text-decoration:none;
+            margin-bottom:10px;
+            font-size:14px;
+            transition:var(--transition);
+        }
+        .footer-col a:hover { color:var(--amber); }
+        .copyright {
+            text-align:center;
+            color:#8E8B85;
+            font-size:13px;
+            padding-top:20px;
+            border-top:1px solid rgba(255,255,255,0.12);
+        }
+        @media(max-width:768px) {
+            .pros-cons, .pick-grid { grid-template-columns:1fr; }
+            .footer-grid { grid-template-columns:1fr 1fr; }
+            .article-wrap h1 { font-size:28px; }
+        }
+        @media(max-width:600px) {
+            .footer-grid { grid-template-columns:1fr; }
+            .nav-links { display:none; }
+            .price-table { font-size:14px; }
+            .price-table th, .price-table td { padding:10px 10px; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Top<span>Pick</span> Reviews</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">Buying Guides</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published: May 23, 2026 | Category: Sportswear</div>
+    <h1>Acrasport: vybavení na zimu podle sportu, který opravdu děláte</h1>
+
+    <div class="article-body">
+        <p>Nejdelší fronta u sportovního e-shopu vzniká před Vánoci a nejvíc peněz se utratí za věci, které se používají dvakrát. Acrasport.cz je proto užitečné číst opačně, než je napsaný: ne od akcí a vánočních tipů, ale od sportu, který v rodině skutečně provozujete od listopadu do března. Když si nejdřív odpovíte na tuhle otázku, zůstane z nabídky pět nebo šest kategorií a zbytek je jen šum. Následující postup není o tom, co je v akci, ale o tom, co se za zimu opravdu použije.</p>
+        <h2>Začněte sportem, ne kategorií</h2>
+        <p>Nabídka je rozdělená na fitness a posilování, kemping a turistiku, kola a koloběžky, míčové sporty, raketové sporty, vodní sporty, bojové sporty, zimní sporty, volný čas a zábavu a sportovní oblečení a doplňky. Zvlášť stojí stolní tenis, boby, saně a kluzáky a trenažery s běžeckými pásy. V zimě se používá hlavně první, třetí a poslední trojice – tedy to, co se dá dělat doma nebo na malém prostoru. Pokud dětem kupujete dárek, rozhoduje spíš to, jestli se u toho udrží celou hodinu, než to, jestli je to zrovna trend.</p>
+        <h2>Domácí posilovna: stroj, nebo činky</h2>
+        <p>Značka ACRA pokrývá obojí a je to jediná část nabídky, kde se vyplatí začít u místa. Stroj na běhání nebo trenažer potřebuje stálé místo a toleranci hluku od sousedů; činky se uklidí pod postel, ale vyžadují, abyste měli kde ležet. Pro většinu domácností je rozumnější začít činkami a expanderem a stroj dokoupit až ve chvíli, kdy je jasné, že trénink vydrží dýl než tři týdny. Běžecký pás je navíc věc, kterou je lepší kupovat podle parametrů, ne podle fotky – rozhoduje nosnost, šířka pásu a to, jak se skládá, pokud ho budete uklízet.</p>
+        <table class="price-table">
+            <thead><tr><th>Kde trénujete</th><th>Kategorie</th><th>Co před koupí ověřit</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Obývák, každý den</td><td>Fitness a posilování, činky ACRA</td><td>Hmotnost sady a jestli se vejde pod nábytek</td></tr>
+            <tr>
+            <td>Sklep nebo garáž</td><td>Trenažery a běžecké pásy</td><td>Rozměry složeného stroje a hlučnost</td></tr>
+            <tr>
+            <td>Balkon, malý byt</td><td>Volný čas a zábava, stolní tenis</td><td>Jestli jde stůl složit a kolik zabere</td></tr>
+            <tr>
+            <td>Ruce, ring, pytel</td><td>Bojové sporty, RDX</td><td>Velikost rukavic a váhu pytle</td></tr>
+            <tr>
+            <td>Sníh za domem</td><td>Boby, saně a kluzáky</td><td>Nosnost a jestli se vejdou do auta</td></tr>
+            <tr>
+            <td>Výšlap celý rok</td><td>Kola a koloběžky</td><td>Velikost rámu podle výšky, ne podle věku</td></tr>
+            <tr>
+            <td>Voda a léto</td><td>Vodní sporty</td><td>Sezónnost – co potřebujete až v květnu</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/ce01BGDxnU3HkkxCsPgKuOj2MhdR2yJvH3yjCeu6rjtz0CFldX2r_awHgsk_b_aI_awEytTQPb0RPmBmNqlvFL2SgmQyg_bpQDmt8Ab7D4DQm3g_c_c?url=https%3A%2F%2Fwww.acrasport.cz%2F" target="_blank" rel="sponsored nofollow noopener">Shop Acrasport</a>.</p>
+        <h2>Bojové sporty: RDX je exkluzivně tady</h2>
+        <p>RDX se na Acrasport.cz prodává exkluzivně a zahrnuje rukavice, chrániče i boxovací pytle, takže se dá vybavit celý trénink na jednom místě. U rukavic je rozhodující velikost a to, jestli je budete používat na pytel, nebo na sparing – první varianta snese tvrdší materiál, druhá potřebuje víc výplně. Chrániče se kupují podle toho, co bolí: holeně, pěst, zuby. Pytel je pak otázka váhy a zavěšení, ne loga. Pokud začínáte, stačí rukavice, ovinky a pytel; chrániče dokupujte až ve chvíli, kdy víte, který trénink vás baví.</p>
+        <h2>Stolní tenis a zimní radost pro děti</h2>
+        <p>Značka Sponeta je v nabídce uvedená jako volba hráčů po celém světě a stolní tenis je nejlepší zimní sport pro rodinu, protože ho lze hrát v obýváku i ve sklepě a nezabere tolik místa jako trenažer. U stolu rozhoduje tloušťka desky, možnost složení a to, jestli k němu dostanete síťku a pálky v ceně. Pro děti je lepší nižší a lehčí stůl, který samy přenesou, než turnajový, u kterého je bude muset někdo skládat. A pro ty úplně nejmenší jsou v nabídce boby, saně a kluzáky – tam platí jediné: čím nižší těžiště, tím méně pádů, a vždycky helma.</p>
+        <h2>Dárky a vánoční termín</h2>
+        <ul>
+            <li>Vánoční tipy jsou na webu rozdělené podle obdarovaného – babička, děda, táta, máma, děti – a objednávat se doporučuje do 21. prosince.</li>
+            <li>Pro dospělé, kteří sportují, funguje nejlíp spotřební vybavení: míče, pálky, rukavice, ovinky.</li>
+            <li>Pro děti je lepší jedna věc, kterou použijí hned, než sada, ze které zůstane půlka ve skříni.</li>
+            <li>Pro ty, kdo sportují doma, je nejrozumnější dárek ve stylu doplňku k tomu, co už mají – ne nový sport.</li>
+            <li>Pokud si nejste jistí velikostí, kupte raději doplněk než oblečení; výměna je pak jednodušší.</li>
+        </ul>
+        <p>Vánoční nabídka je letos postavená na tom, že sport je pro každého, levnější, dostupnější a zábavnější – a té nabídce odpovídá i skladba dárků. Nejde o závodní vybavení, ale o věci, které se dají použít hned 25. prosince: míč, pálka, boby, činky. Právě proto je termín 21. prosince důležitější než sleva: dárek, který dorazí 28., už nikoho nepotěší, i když byl o třetinu levnější. Pro rodiny s dětmi se navíc vyplatí koupit jednu věc, kterou použijí hned, a druhou odložit na jaro, kdy se ukáže, co je opravdu baví – vybavení na sport, který dítě zkusí jednou, je nejdražší položka sezóny.</p>
+        <h2>Co nekupovat</h2>
+        <p>Nekupujte trenažer jako první nákup. Nekupujte boxovací pytel, pokud nemáte kam ho zavěsit. Nekupujte si tři sporty naráz – nabídka je široká právě proto, že každý sport má jiné vybavení, a sada na všechno skončí jako sada na nic. A nekupujte dětem vybavení o dvě čísla větší: kolo ani brusle se nedají použít, když nesedí, a dítě je odloží dřív, než z něj vyroste. Jestliže se rozhodujete mezi dvěma kategoriemi, vyberte tu, kterou budete provozovat i v lednu.</p>
+        <h2>Údržba: co rozhodne o druhé sezóně</h2>
+        <p>Vybavení na domácí sport vydrží překvapivě dlouho, pokud se o něj staráte tři minuty po tréninku. Činky je dobré odkládat na podložku, ne na plovoucí podlahu, a kontrolovat, jestli se neuvolňuje uzávěr. U běžeckého pásu stačí pás čistit a mazat podle návodu, jinak začne klouzat a nakonec se prodře. Stůl na ping pong neponechávejte přes noc venku, deska nasákne vlhkost a už nikdy nebude rovná. Boxerské rukavice větrejte a nevytírejte je do topení, jinak ztvrdnou. A saně nebo boby po každém použití otřete a jednou za sezónu přetřete kluznou plochu, aby se na jaře daly odložit bez rzi.</p>
+        <blockquote><p>Vybavení na sport, který děláte jen v prosinci, je dražší než vybavení na sport, který děláte celou zimu.</p></blockquote>
+        <h2>Pořadí nákupu, které funguje</h2>
+        <p>Nejdřív to, co potřebujete na trénink, který už děláte: činky, rukavice, pálky, míče. Potom to, co ten trénink rozšíří: trenažer, stůl na ping pong, pytel. Potom dárek pro někoho jiného a nakonec sezónní radost pro děti, protože ta se kupuje podle počasí, ne podle plánu. Ceny, dostupnost velikostí i termíny dodání najdete u konkrétního produktu – nabídka se v sezóně mění a akce se doplňují, takže se vyplatí ověřit je přímo na stránce, ne z přehledu.</p>
+        <div class="buy-block">
+            <p><a href="https://app.partnermatic.com/track/ce01BGDxnU3HkkxCsPgKuOj2MhdR2yJvH3yjCeu6rjtz0CFldX2r_awHgsk_b_aI_awEytTQPb0RPmBmNqlvFL2SgmQyg_bpQDmt8Ab7D4DQm3g_c_c?url=https%3A%2F%2Fwww.acrasport.cz%2F" target="_blank" rel="sponsored nofollow noopener">Do e-shopu Acrasport</a></p>
+        </div>
+        <p>Otevřete kategorii podle sportu, který chcete provozovat, a teprve uvnitř filtrujte podle značky – ACRA, Sponeta, RDX. U dárků začněte vánočními tipy a hlídejte termín objednání.</p>
+        <p style="font-size:13px;color:#888;">Acrasport 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/ce01BGDxnU3HkkxCsPgKuOj2MhdR2yJvH3yjCeu6rjtz0CFldX2r_awHgsk_b_aI_awEytTQPb0RPmBmNqlvFL2SgmQyg_bpQDmt8Ab7D4DQm3g_c_c?url=https%3A%2F%2Fwww.acrasport.cz%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>TopPick Reviews</h4>
+                <p>Independent review &amp; buying guide site covering fashion, home, pets, travel and everything in between. Honest verdicts, real experience.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Fashion &amp; Apparel</a>
+                <a href="#">Home &amp; Living</a>
+                <a href="#">Pets &amp; Pet Care</a>
+                <a href="#">Travel &amp; Flights</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 TopPick Reviews. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+</body>
+</html>

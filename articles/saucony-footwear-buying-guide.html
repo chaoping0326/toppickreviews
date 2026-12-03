@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saucony: Pick the Rotation Slot, Not the Model Number | TopPick Reviews</title>
+    <meta name="description" content="Daily trainer, tempo, race or max cushion: how Saucony's Endorphin line splits by plate and feel, and where the 25% code changes the maths on a $175 shoe.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#262A2E;
+            --ink-soft:#4A5058;
+            --cream:#FAF7F2;
+            --cream-deep:#F1EBE1;
+            --terracotta:#C4552D;
+            --amber:#E8A33D;
+            --sage:#6F8F6C;
+            --white:#FFFFFF;
+            --muted:#8A8F96;
+            --line:#E6DED0;
+            --shadow:0 8px 24px rgba(38,42,46,0.10);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'Inter',sans-serif; background:var(--cream); color:var(--ink-soft); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Manrope',sans-serif; color:var(--ink); font-weight:700; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+        header {
+            position:sticky;
+            top:0;
+            z-index:999;
+            background:rgba(255,255,255,0.92);
+            backdrop-filter:blur(10px);
+            border-bottom:1px solid var(--line);
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:72px; }
+        .logo { font-family:'Manrope',sans-serif; font-size:23px; font-weight:700; color:var(--ink); text-decoration:none; letter-spacing:-0.5px; }
+        .logo span { color:var(--terracotta); }
+        .nav-links a { color:var(--ink-soft); text-decoration:none; margin-left:32px; font-size:15px; transition:var(--transition); }
+        .nav-links a:hover { color:var(--terracotta); }
+        .article-wrap { max-width:800px; margin:60px auto; }
+        .post-meta { color:var(--terracotta); font-size:14px; font-weight:600; margin-bottom:20px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:30px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:25px; margin:44px 0 16px; }
+        .article-body h3 { font-size:19px; margin:30px 0 12px; color:var(--ink-soft); }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--ink); }
+        .article-body a:not(.btn-dark) { color:var(--terracotta); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-dark):hover { color:var(--amber); text-decoration:underline; }
+        .tip-box {
+            background:rgba(111,143,108,0.08);
+            border-left:3px solid var(--sage);
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .tip-box strong { color:var(--sage); }
+        .warn-box {
+            background:rgba(208,90,90,0.06);
+            border-left:3px solid #D05A5A;
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .warn-box strong { color:#D05A5A; }
+        .price-table {
+            width:100%;
+            border-collapse:collapse;
+            margin:26px 0 30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:12px;
+            overflow:hidden;
+            font-size:15px;
+        }
+        .price-table th { background:var(--ink); color:#fff; text-align:left; padding:13px 16px; font-family:'Manrope',sans-serif; font-size:14px; letter-spacing:0.3px; }
+        .price-table td { padding:12px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        .price-table tr:last-child td { border-bottom:none; }
+        .price-table td:first-child { color:var(--ink); font-weight:600; }
+        .price-table td:nth-child(2) { color:var(--terracotta); font-weight:600; }
+        .pick-grid {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:30px 0 40px;
+        }
+        .pick-card {
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+            padding:24px 24px 22px;
+            transition:var(--transition);
+        }
+        .pick-card:hover { border-color:var(--terracotta); box-shadow:var(--shadow); }
+        .pick-card .pick-tag {
+            display:inline-block;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:0.6px;
+            text-transform:uppercase;
+            color:var(--sage);
+            background:rgba(111,143,108,0.10);
+            padding:4px 10px;
+            border-radius:20px;
+            margin-bottom:12px;
+        }
+        .pick-card h3 { margin:0 0 8px; font-size:18px; }
+        .pick-card .pick-price { color:var(--terracotta); font-weight:700; font-family:'Manrope',sans-serif; margin-bottom:10px; }
+        .pick-card p { font-size:15px; margin-bottom:0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:30px;
+            margin:40px 0;
+            padding:30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+        }
+        .pros h3 { color:var(--sage); margin-bottom:15px; }
+        .cons h3 { color:#D05A5A; margin-bottom:15px; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; }
+        .buy-block {
+            text-align:center;
+            padding:40px;
+            background:linear-gradient(135deg, var(--ink), #3A4048);
+            border-radius:14px;
+            margin:50px 0;
+            box-shadow:var(--shadow);
+        }
+        .buy-block h3 { color:#fff; margin-bottom:14px; font-size:24px; }
+        .buy-block p { color:#C9C5BE; margin-bottom:24px; }
+        .btn-dark {
+            display:inline-block;
+            padding:15px 40px;
+            background:var(--terracotta);
+            color:#fff;
+            text-decoration:none;
+            font-weight:600;
+            border-radius:30px;
+            transition:var(--transition);
+        }
+        .btn-dark:hover { background:var(--amber); transform:translateY(-3px); box-shadow:var(--shadow); }
+        .related-posts { margin-top:70px; }
+        .related-posts h2 { text-align:center; margin-bottom:30px; }
+        .related-posts a { color:var(--terracotta); text-decoration:none; }
+        .related-posts a:hover { color:var(--ink); }
+        footer {
+            background:var(--ink);
+            padding:60px 0 30px;
+            margin-top:80px;
+        }
+        .footer-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:40px;
+            margin-bottom:50px;
+        }
+        .footer-col h4 { color:#fff; margin-bottom:20px; font-size:18px; }
+        .footer-col p { color:#B6B3AC; font-size:14px; }
+        .footer-col a {
+            display:block;
+            color:#B6B3AC;
+            text-decoration:none;
+            margin-bottom:10px;
+            font-size:14px;
+            transition:var(--transition);
+        }
+        .footer-col a:hover { color:var(--amber); }
+        .copyright {
+            text-align:center;
+            color:#8E8B85;
+            font-size:13px;
+            padding-top:20px;
+            border-top:1px solid rgba(255,255,255,0.12);
+        }
+        @media(max-width:768px) {
+            .pros-cons, .pick-grid { grid-template-columns:1fr; }
+            .footer-grid { grid-template-columns:1fr 1fr; }
+            .article-wrap h1 { font-size:28px; }
+        }
+        @media(max-width:600px) {
+            .footer-grid { grid-template-columns:1fr; }
+            .nav-links { display:none; }
+            .price-table { font-size:14px; }
+            .price-table th, .price-table td { padding:10px 10px; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Top<span>Pick</span> Reviews</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">Buying Guides</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published: February 16, 2026 | Category: Footwear</div>
+    <h1>Saucony: Pick the Rotation Slot, Not the Model Number</h1>
+
+    <div class="article-body">
+        <p>Saucony's own homepage calls it a rotation, and the first block is literally headed Next in Your Rotation. That is a more useful framing than a model list, because the difference between an Endorphin Azura and an Endorphin Pro 5 is not the number – it is the job the shoe is built to do. Buy by job and the range collapses to six decisions. Buy by number and you end up with two shoes that do the same thing and none that does the thing you actually needed.</p>
+        <h2>The range splits by slot, and the slots are labelled</h2>
+        <p>Saucony labels every key model with three attributes: Best For, Platform and Feel, plus whether there is a plate. The daily trainer group – Ride 19, Guide 19 and the Endorphin Azura – is for everyday miles on paved roads. The race-and-train group is the Endorphin Speed 6 with its nylon plate. Pro performance is the Endorphin Pro 5, with a slotted carbon plate, and the Endorphin Elite 3 above it. Around those sit the comfort and speciality shoes: Triumph 24 as the premium trainer, Hurricane 26 as the guided max-comfort option, Kinvara 16 as the light and minimal one, Cohesion 19 as the accessible ride, and the GTX versions for wet weather.</p>
+        <table class="price-table">
+            <thead><tr><th>Slot</th><th>Models</th><th>Plate</th><th>Feel</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Daily trainer</td><td>Ride 19, Guide 19, Endorphin Azura</td><td>No plate on the Azura</td><td>Firm and responsive</td></tr>
+            <tr>
+            <td>Tempo and race-train</td><td>Endorphin Speed 6</td><td>Nylon</td><td>Firm and responsive</td></tr>
+            <tr>
+            <td>Race</td><td>Endorphin Pro 5, Endorphin Elite 3</td><td>Slotted carbon on the Pro 5</td><td>Pro performance</td></tr>
+            <tr>
+            <td>Premium trainer</td><td>Triumph 24</td><td>No plate</td><td>Cushioned daily</td></tr>
+            <tr>
+            <td>Max comfort</td><td>Hurricane 26</td><td>No plate</td><td>Guided max comfort</td></tr>
+            <tr>
+            <td>Light and minimal</td><td>Kinvara 16</td><td>No plate</td><td>Light and minimal</td></tr>
+            <tr>
+            <td>Wet weather and trail</td><td>Ride TR3 GTX, Guide 19 TR GTX, Triumph 24 GTX</td><td>No plate</td><td>Waterproof all-terrain</td></tr>
+            <tr>
+            <td>Accessible ride</td><td>Cohesion 19</td><td>No plate</td><td>Value daily miles</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=1af6kEd_bvbYPCUpq000xtExknkr_a_a1wYENmFCN_a1n4DjVaMuWdyc3Nie8yxqMKOWTsR_aUOZBu0dm_bMkt_agXNryuyud5uRkchatzvBw_c_c&new=https%3A%2F%2Fwww.saucony.com%2Fca%2Fen_ca%2Fhome" target="_blank" rel="sponsored nofollow noopener">Shop Saucony</a>.</p>
+        <h2>The plate decides the price, not the foam</h2>
+        <p>The useful distinction in the Endorphin range is the plate. The Azura has none, which is why Saucony files it as a daily trainer: the ride comes from geometry and foam, not from a stiffening layer. The Speed 6 uses a nylon plate, which the brand itself describes as more forgiving and versatile than carbon, aimed at training and everyday speedwork. The Pro 5 uses a slotted carbon plate, which is a race-day construction. If you run three or four times a week and race twice a year, the nylon plate is the one that will get used most; the carbon shoe is the one that gets saved.</p>
+        <h2>The three-shoe lineup is a ladder, not a ranking</h2>
+        <p>The models the homepage puts side by side are the Azura, the Speed 6 and the Pro 5, and that trio is easy to misread as good, better, best. It is not. It is a ladder of purpose: a daily trainer with no plate, the same idea with a nylon plate for fast training, and a carbon-plated race shoe. Climbing the ladder does not make you faster on its own; it only makes sense when there is a race on the calendar and a training block underneath it. Most runners will spend the year on the first rung and hire the second one for a few weeks.</p>
+        <h2>Waterproof is a different shoe, not a treatment</h2>
+        <p>Three GTX models answer a question that a spray cannot: the Ride TR3 GTX for all-terrain, the Guide 19 TR3 GTX for the same job with more support, and the Triumph 24 GTX as the waterproof version of the premium trainer. They exist as separate products because a waterproof upper changes the fit and the feel, and because a wet-weather shoe is usually a second pair rather than a replacement. If you run through a Canadian winter, budget for the GTX as an addition to the daily trainer, not as an upgrade to it.</p>
+        <h2>The 25% code against the sale price</h2>
+        <p>There are two offers in play. A 25% off code, CHEER, applies to almost everything, and there is a separate 25% off orders over $75 for new subscribers that explicitly excludes gift cards. Against that, some models are already reduced – one is listed at $115.95 against a $175.00 regular price, and the homepage shoes run from $80.95 to $240.00. If the shoe you want is already cut, check whether the code stacks before you fall in love with the total; if it is at full price, the code is the whole saving. On a $175 shoe the difference between the two outcomes is roughly $40.</p>
+        <ul>
+            <li>Name the slot you are filling before you open the Endorphin page.</li>
+            <li>Take the Azura or a Ride as the daily trainer and save the plate for speed days.</li>
+            <li>Choose nylon over carbon unless you are actually racing.</li>
+            <li>Add a GTX model as a second pair if you run through winter.</li>
+            <li>Check whether the item is already reduced before applying the 25% code.</li>
+            <li>Rotate two pairs rather than replacing one every few months.</li>
+        </ul>
+        <h2>What I would not buy</h2>
+        <p>Not the Pro 5 as a first pair, however good the carbon plate sounds – a race shoe is a specialist tool and most weekly miles should not be run in it. Not the Kinvara 16 if you are looking for a cushioning upgrade; it is the light and minimal end of the range, not the soft end. And not three pairs at once from the same slot: the Triumph 24 and the Hurricane 26 answer similar questions, and owning both is a rotation with a duplicate in it.</p>
+        <blockquote><p>Two shoes that do different jobs beat three that do the same one – and the plate, not the price, is what makes the jobs different.</p></blockquote>
+        <div class="buy-block">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=1af6kEd_bvbYPCUpq000xtExknkr_a_a1wYENmFCN_a1n4DjVaMuWdyc3Nie8yxqMKOWTsR_aUOZBu0dm_bMkt_agXNryuyud5uRkchatzvBw_c_c&new=https%3A%2F%2Fwww.saucony.com%2Fca%2Fen_ca%2Fhome" target="_blank" rel="sponsored nofollow noopener">Shop Saucony</a></p>
+        </div>
+        <p>Fill the daily slot first, add a plated shoe only if you train at pace, and treat the GTX as a winter pair rather than an upgrade. Then check the code against the price you are actually being charged, because that is the part of the decision the homepage cannot make for you.</p>
+        <p style="font-size:13px;color:#888;">Saucony 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=1af6kEd_bvbYPCUpq000xtExknkr_a_a1wYENmFCN_a1n4DjVaMuWdyc3Nie8yxqMKOWTsR_aUOZBu0dm_bMkt_agXNryuyud5uRkchatzvBw_c_c&new=https%3A%2F%2Fwww.saucony.com%2Fca%2Fen_ca%2Fhome" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>TopPick Reviews</h4>
+                <p>Independent review &amp; buying guide site covering fashion, home, pets, travel and everything in between. Honest verdicts, real experience.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Fashion &amp; Apparel</a>
+                <a href="#">Home &amp; Living</a>
+                <a href="#">Pets &amp; Pet Care</a>
+                <a href="#">Travel &amp; Flights</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 TopPick Reviews. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+</body>
+</html>

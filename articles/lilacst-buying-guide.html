@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lilac St: Choose Lashes by Eye Shape and Wear Frequency | TopPick Reviews</title>
+    <meta name="description" content="Fit along the lash line decides more than price does. How to pick the style, the kit tier and the bond for how often you will actually wear Lilac St lashes.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#262A2E;
+            --ink-soft:#4A5058;
+            --cream:#FAF7F2;
+            --cream-deep:#F1EBE1;
+            --terracotta:#C4552D;
+            --amber:#E8A33D;
+            --sage:#6F8F6C;
+            --white:#FFFFFF;
+            --muted:#8A8F96;
+            --line:#E6DED0;
+            --shadow:0 8px 24px rgba(38,42,46,0.10);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'Inter',sans-serif; background:var(--cream); color:var(--ink-soft); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Manrope',sans-serif; color:var(--ink); font-weight:700; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+        header {
+            position:sticky;
+            top:0;
+            z-index:999;
+            background:rgba(255,255,255,0.92);
+            backdrop-filter:blur(10px);
+            border-bottom:1px solid var(--line);
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:72px; }
+        .logo { font-family:'Manrope',sans-serif; font-size:23px; font-weight:700; color:var(--ink); text-decoration:none; letter-spacing:-0.5px; }
+        .logo span { color:var(--terracotta); }
+        .nav-links a { color:var(--ink-soft); text-decoration:none; margin-left:32px; font-size:15px; transition:var(--transition); }
+        .nav-links a:hover { color:var(--terracotta); }
+        .article-wrap { max-width:800px; margin:60px auto; }
+        .post-meta { color:var(--terracotta); font-size:14px; font-weight:600; margin-bottom:20px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:30px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:25px; margin:44px 0 16px; }
+        .article-body h3 { font-size:19px; margin:30px 0 12px; color:var(--ink-soft); }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--ink); }
+        .article-body a:not(.btn-dark) { color:var(--terracotta); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-dark):hover { color:var(--amber); text-decoration:underline; }
+        .tip-box {
+            background:rgba(111,143,108,0.08);
+            border-left:3px solid var(--sage);
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .tip-box strong { color:var(--sage); }
+        .warn-box {
+            background:rgba(208,90,90,0.06);
+            border-left:3px solid #D05A5A;
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .warn-box strong { color:#D05A5A; }
+        .price-table {
+            width:100%;
+            border-collapse:collapse;
+            margin:26px 0 30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:12px;
+            overflow:hidden;
+            font-size:15px;
+        }
+        .price-table th { background:var(--ink); color:#fff; text-align:left; padding:13px 16px; font-family:'Manrope',sans-serif; font-size:14px; letter-spacing:0.3px; }
+        .price-table td { padding:12px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        .price-table tr:last-child td { border-bottom:none; }
+        .price-table td:first-child { color:var(--ink); font-weight:600; }
+        .price-table td:nth-child(2) { color:var(--terracotta); font-weight:600; }
+        .pick-grid {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:30px 0 40px;
+        }
+        .pick-card {
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+            padding:24px 24px 22px;
+            transition:var(--transition);
+        }
+        .pick-card:hover { border-color:var(--terracotta); box-shadow:var(--shadow); }
+        .pick-card .pick-tag {
+            display:inline-block;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:0.6px;
+            text-transform:uppercase;
+            color:var(--sage);
+            background:rgba(111,143,108,0.10);
+            padding:4px 10px;
+            border-radius:20px;
+            margin-bottom:12px;
+        }
+        .pick-card h3 { margin:0 0 8px; font-size:18px; }
+        .pick-card .pick-price { color:var(--terracotta); font-weight:700; font-family:'Manrope',sans-serif; margin-bottom:10px; }
+        .pick-card p { font-size:15px; margin-bottom:0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:30px;
+            margin:40px 0;
+            padding:30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+        }
+        .pros h3 { color:var(--sage); margin-bottom:15px; }
+        .cons h3 { color:#D05A5A; margin-bottom:15px; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; }
+        .buy-block {
+            text-align:center;
+            padding:40px;
+            background:linear-gradient(135deg, var(--ink), #3A4048);
+            border-radius:14px;
+            margin:50px 0;
+            box-shadow:var(--shadow);
+        }
+        .buy-block h3 { color:#fff; margin-bottom:14px; font-size:24px; }
+        .buy-block p { color:#C9C5BE; margin-bottom:24px; }
+        .btn-dark {
+            display:inline-block;
+            padding:15px 40px;
+            background:var(--terracotta);
+            color:#fff;
+            text-decoration:none;
+            font-weight:600;
+            border-radius:30px;
+            transition:var(--transition);
+        }
+        .btn-dark:hover { background:var(--amber); transform:translateY(-3px); box-shadow:var(--shadow); }
+        .related-posts { margin-top:70px; }
+        .related-posts h2 { text-align:center; margin-bottom:30px; }
+        .related-posts a { color:var(--terracotta); text-decoration:none; }
+        .related-posts a:hover { color:var(--ink); }
+        footer {
+            background:var(--ink);
+            padding:60px 0 30px;
+            margin-top:80px;
+        }
+        .footer-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:40px;
+            margin-bottom:50px;
+        }
+        .footer-col h4 { color:#fff; margin-bottom:20px; font-size:18px; }
+        .footer-col p { color:#B6B3AC; font-size:14px; }
+        .footer-col a {
+            display:block;
+            color:#B6B3AC;
+            text-decoration:none;
+            margin-bottom:10px;
+            font-size:14px;
+            transition:var(--transition);
+        }
+        .footer-col a:hover { color:var(--amber); }
+        .copyright {
+            text-align:center;
+            color:#8E8B85;
+            font-size:13px;
+            padding-top:20px;
+            border-top:1px solid rgba(255,255,255,0.12);
+        }
+        @media(max-width:768px) {
+            .pros-cons, .pick-grid { grid-template-columns:1fr; }
+            .footer-grid { grid-template-columns:1fr 1fr; }
+            .article-wrap h1 { font-size:28px; }
+        }
+        @media(max-width:600px) {
+            .footer-grid { grid-template-columns:1fr; }
+            .nav-links { display:none; }
+            .price-table { font-size:14px; }
+            .price-table th, .price-table td { padding:10px 10px; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Top<span>Pick</span> Reviews</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">Buying Guides</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published: November 2, 2026 | Category: Beauty</div>
+    <h1>Lilac St: Choose Lashes by Eye Shape and Wear Frequency</h1>
+
+    <div class="article-body">
+        <p>The same pair of lashes can look wrong on one face and invisible on another, and price is rarely the reason. What changes is fit along the lash line and how many mornings a week you are willing to sit down and apply them. Lilac St sells both halves of that decision — the lashes, and the bond, coat and prep that keep them on — so the sensible way to shop the site is to answer two questions before adding anything to the basket: what shape suits your eye, and how committed are you to the routine?</p>
+        <h2>Settle Frequency Before Style</h2>
+        <p>The site runs from $13 single sets up to $124 kits, and the expensive option is not a better lash — it is a larger commitment arriving in one box. Buying a $118 Deluxe Starter Kit Set and discovering you dislike the routine is the costly version of the mistake. Buying one $13 set and discovering you love it is the cheap one. So start with the calendar. If you are testing the idea, the Beginner Application Kit at $55 is the smaller step; if you already know you will wear them most weeks, the Expert Application Kit at $74 or the Intro Starter Kit at $82 puts the whole routine in one order. The Deluxe Starter Kit Sets at $118 — Originals, Midnight and Prism — are for the point where you want variety in the box, and Ember sits at $124.</p>
+        <table class="price-table">
+            <thead><tr><th>If this is you</th><th>Start here</th><th>Listed price</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Never worn them, want to try the routine</td><td>Beginner Application Kit</td><td>$55</td></tr>
+            <tr>
+            <td>Will wear them a few times a month</td><td>Expert Application Kit</td><td>$74</td></tr>
+            <tr>
+            <td>Want the full routine in one order</td><td>Intro Starter Kit</td><td>$82</td></tr>
+            <tr>
+            <td>Want a choice of sets, not one look</td><td>Deluxe Starter Kit Set — Originals, Midnight or Prism</td><td>$118</td></tr>
+            <tr>
+            <td>Same, in the Ember set</td><td>Deluxe Starter Kit Set — Ember</td><td>$124</td></tr>
+            <tr>
+            <td>Already own lashes, refreshing the bond</td><td>Eternal Bond and Crystal Coat</td><td>$19 and $15</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=7c8fFxFI7CE2vJKPC3fABZjO9vQdOktZC7B4esqrs1aaRMvQs7xFKsqLTkDGky1828ielHWRV1ONCJbjna0Pfsos6pbQGPhiudyUxQ_c_c&new=https%3A%2F%2Flilacst.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Lilac St</a>.</p>
+        <h2>What Eye Shape Actually Changes</h2>
+        <p>Eye shape is not about what looks flattering in a photo. It changes where the band has to sit and how much lift a set can take before the corners of the lash line start to pull. Four things are worth checking in a mirror before you order, and a fifth once you know your own lid:</p>
+        <ul>
+            <li>Almond and slightly upturned — most shapes work; choose the set you like rather than the one that corrects something.</li>
+            <li>Round — a set with more length at the outer third keeps the eye from reading wider than it is.</li>
+            <li>Hooded — the lash line disappears when you look straight ahead, so lighter, shorter sets sit better than dense ones.</li>
+            <li>Monolid — the band needs to follow the lid's own curve; measure the line before trimming anything.</li>
+            <li>Downturned — lift matters more than volume, and a set that droops at the outer corner will exaggerate the droop.</li>
+        </ul>
+        <h2>The Bond Is the Part You Rebuy</h2>
+        <p>Lashes get replaced; the bottle does not. Eternal Bond at $19 is the adhesive the whole system runs on, Crystal Coat at $15 is the finishing layer, and Prelude Priming Pads at $15 are the prep step that decides whether either of them holds. That is why the one review quoted on the site is about the glue rather than the lashes — the writer says they have tried all the glues out there and that this one offers the best hold and the most control. If you are shopping on a budget, spend it here. A cheap set with a good bond outperforms a good set with a tired bottle, and the bond is the item that runs out first.</p>
+        <h2>Whether Ten Days Is Realistic</h2>
+        <p>The page says wear up to 10 days, twice over. Treat that as the ceiling on a good application rather than the average. The variables are all in the first ten minutes: a lash line stripped of oil, a bond thin enough to cure rather than stay tacky, and no tugging at the corners for the first hour. Sleep on your back for the first night if you can. Skip oil-based cleansers around the eyes, because they will loosen the bond faster than anything else you do. Get those right and the ten days is plausible; get them wrong and the set lifts at one corner on day two, which is not a lash fault.</p>
+        <h2>The $13 Test Set Is the Smartest Buy</h2>
+        <p>Pre-Mapped Cherie NanoSoft, Ember NanoSoft and Aura NanoSoft all list at $13. Pre-mapped matters more than it sounds: the mapping work — which lash goes where along the curve — is already done, so the set is a test of the bond and your patience rather than of your eye for placement. Buy one, wear it for a week, and you will know three things: whether the shape suits you, whether the routine fits your morning, and whether the bond holds on your skin. That is more information than any product page can give, and it costs less than a single evening out.</p>
+        <h2>Kits, Shipping and the Threshold</h2>
+        <p>Free U.S. shipping appears on the site at two different thresholds — $65+ and $20+ in separate banners — so check which one your basket qualifies for at checkout rather than assuming. There is also up to 40% off lashes and accessories running alongside, and a subscribe option for the items you rebuy. The practical effect is that a single $13 set and a $15 bond can sit either side of a shipping threshold, and adding a $12 Travel Bag to clear one is only worth it if you would have bought the bag anyway. Build the basket around what you will reorder, not around the postage line.</p>
+        <h2>What Not to Buy First</h2>
+        <ul>
+            <li>The $118 kit as a first purchase — the routine, not the lashes, is the thing being tested.</li>
+            <li>A second bond before the first is finished, since it is the item most likely to sit and thicken.</li>
+            <li>The Travel Bag at $12 before you have worn a set away from home.</li>
+            <li>Three styles at once, when one good fit is what you are actually looking for.</li>
+        </ul>
+        <blockquote><p>Fit and frequency pick the lash; prep and bond decide whether you still like it on day six.</p></blockquote>
+        <h2>The Short Version</h2>
+        <p>Read your own eye in a mirror, decide how many mornings a week the routine is realistic, and buy at that level: a $13 pre-mapped set to test, the $55 Beginner or $74 Expert kit if you already know, the $118 Deluxe sets when variety is the point. Put the money into the bond and the prep, replace those before you replace the lashes, and treat ten days as the best case rather than the promise. The lashes are the visible part; the bottle is what decides whether you get a second week out of them.</p>
+        <div class="buy-block">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=7c8fFxFI7CE2vJKPC3fABZjO9vQdOktZC7B4esqrs1aaRMvQs7xFKsqLTkDGky1828ielHWRV1ONCJbjna0Pfsos6pbQGPhiudyUxQ_c_c&new=https%3A%2F%2Flilacst.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Lilac St</a></p>
+        </div>
+        <p>Prices, shipping thresholds and promotion details are shown on the site and can change, so confirm the total and the current offer at checkout before ordering.</p>
+        <p style="font-size:13px;color:#888;">Lilac St 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=7c8fFxFI7CE2vJKPC3fABZjO9vQdOktZC7B4esqrs1aaRMvQs7xFKsqLTkDGky1828ielHWRV1ONCJbjna0Pfsos6pbQGPhiudyUxQ_c_c&new=https%3A%2F%2Flilacst.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>TopPick Reviews</h4>
+                <p>Independent review &amp; buying guide site covering fashion, home, pets, travel and everything in between. Honest verdicts, real experience.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Fashion &amp; Apparel</a>
+                <a href="#">Home &amp; Living</a>
+                <a href="#">Pets &amp; Pet Care</a>
+                <a href="#">Travel &amp; Flights</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 TopPick Reviews. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+</body>
+</html>

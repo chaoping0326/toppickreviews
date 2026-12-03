@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Livique: Möbel kaufen, bevor die Aktion endet | TopPick Reviews</title>
+    <meta name="description" content="30 Prozent auf alles, bis zu 70 Prozent im Flyer, Lieferzeiten von 1 bis 4 Wochen. Wie Sie bei Livique Mass nehmen, richtig bestellen und Fehlkäufe vermeiden.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#262A2E;
+            --ink-soft:#4A5058;
+            --cream:#FAF7F2;
+            --cream-deep:#F1EBE1;
+            --terracotta:#C4552D;
+            --amber:#E8A33D;
+            --sage:#6F8F6C;
+            --white:#FFFFFF;
+            --muted:#8A8F96;
+            --line:#E6DED0;
+            --shadow:0 8px 24px rgba(38,42,46,0.10);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'Inter',sans-serif; background:var(--cream); color:var(--ink-soft); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Manrope',sans-serif; color:var(--ink); font-weight:700; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+        header {
+            position:sticky;
+            top:0;
+            z-index:999;
+            background:rgba(255,255,255,0.92);
+            backdrop-filter:blur(10px);
+            border-bottom:1px solid var(--line);
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:72px; }
+        .logo { font-family:'Manrope',sans-serif; font-size:23px; font-weight:700; color:var(--ink); text-decoration:none; letter-spacing:-0.5px; }
+        .logo span { color:var(--terracotta); }
+        .nav-links a { color:var(--ink-soft); text-decoration:none; margin-left:32px; font-size:15px; transition:var(--transition); }
+        .nav-links a:hover { color:var(--terracotta); }
+        .article-wrap { max-width:800px; margin:60px auto; }
+        .post-meta { color:var(--terracotta); font-size:14px; font-weight:600; margin-bottom:20px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:30px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:25px; margin:44px 0 16px; }
+        .article-body h3 { font-size:19px; margin:30px 0 12px; color:var(--ink-soft); }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--ink); }
+        .article-body a:not(.btn-dark) { color:var(--terracotta); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-dark):hover { color:var(--amber); text-decoration:underline; }
+        .tip-box {
+            background:rgba(111,143,108,0.08);
+            border-left:3px solid var(--sage);
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .tip-box strong { color:var(--sage); }
+        .warn-box {
+            background:rgba(208,90,90,0.06);
+            border-left:3px solid #D05A5A;
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .warn-box strong { color:#D05A5A; }
+        .price-table {
+            width:100%;
+            border-collapse:collapse;
+            margin:26px 0 30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:12px;
+            overflow:hidden;
+            font-size:15px;
+        }
+        .price-table th { background:var(--ink); color:#fff; text-align:left; padding:13px 16px; font-family:'Manrope',sans-serif; font-size:14px; letter-spacing:0.3px; }
+        .price-table td { padding:12px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        .price-table tr:last-child td { border-bottom:none; }
+        .price-table td:first-child { color:var(--ink); font-weight:600; }
+        .price-table td:nth-child(2) { color:var(--terracotta); font-weight:600; }
+        .pick-grid {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:30px 0 40px;
+        }
+        .pick-card {
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+            padding:24px 24px 22px;
+            transition:var(--transition);
+        }
+        .pick-card:hover { border-color:var(--terracotta); box-shadow:var(--shadow); }
+        .pick-card .pick-tag {
+            display:inline-block;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:0.6px;
+            text-transform:uppercase;
+            color:var(--sage);
+            background:rgba(111,143,108,0.10);
+            padding:4px 10px;
+            border-radius:20px;
+            margin-bottom:12px;
+        }
+        .pick-card h3 { margin:0 0 8px; font-size:18px; }
+        .pick-card .pick-price { color:var(--terracotta); font-weight:700; font-family:'Manrope',sans-serif; margin-bottom:10px; }
+        .pick-card p { font-size:15px; margin-bottom:0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:30px;
+            margin:40px 0;
+            padding:30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+        }
+        .pros h3 { color:var(--sage); margin-bottom:15px; }
+        .cons h3 { color:#D05A5A; margin-bottom:15px; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; }
+        .buy-block {
+            text-align:center;
+            padding:40px;
+            background:linear-gradient(135deg, var(--ink), #3A4048);
+            border-radius:14px;
+            margin:50px 0;
+            box-shadow:var(--shadow);
+        }
+        .buy-block h3 { color:#fff; margin-bottom:14px; font-size:24px; }
+        .buy-block p { color:#C9C5BE; margin-bottom:24px; }
+        .btn-dark {
+            display:inline-block;
+            padding:15px 40px;
+            background:var(--terracotta);
+            color:#fff;
+            text-decoration:none;
+            font-weight:600;
+            border-radius:30px;
+            transition:var(--transition);
+        }
+        .btn-dark:hover { background:var(--amber); transform:translateY(-3px); box-shadow:var(--shadow); }
+        .related-posts { margin-top:70px; }
+        .related-posts h2 { text-align:center; margin-bottom:30px; }
+        .related-posts a { color:var(--terracotta); text-decoration:none; }
+        .related-posts a:hover { color:var(--ink); }
+        footer {
+            background:var(--ink);
+            padding:60px 0 30px;
+            margin-top:80px;
+        }
+        .footer-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:40px;
+            margin-bottom:50px;
+        }
+        .footer-col h4 { color:#fff; margin-bottom:20px; font-size:18px; }
+        .footer-col p { color:#B6B3AC; font-size:14px; }
+        .footer-col a {
+            display:block;
+            color:#B6B3AC;
+            text-decoration:none;
+            margin-bottom:10px;
+            font-size:14px;
+            transition:var(--transition);
+        }
+        .footer-col a:hover { color:var(--amber); }
+        .copyright {
+            text-align:center;
+            color:#8E8B85;
+            font-size:13px;
+            padding-top:20px;
+            border-top:1px solid rgba(255,255,255,0.12);
+        }
+        @media(max-width:768px) {
+            .pros-cons, .pick-grid { grid-template-columns:1fr; }
+            .footer-grid { grid-template-columns:1fr 1fr; }
+            .article-wrap h1 { font-size:28px; }
+        }
+        @media(max-width:600px) {
+            .footer-grid { grid-template-columns:1fr; }
+            .nav-links { display:none; }
+            .price-table { font-size:14px; }
+            .price-table th, .price-table td { padding:10px 10px; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Top<span>Pick</span> Reviews</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">Buying Guides</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published: October 19, 2025 | Category: Lifestyle</div>
+    <h1>Livique: Möbel kaufen, bevor die Aktion endet</h1>
+
+    <div class="article-body">
+        <p>Bei Livique entscheidet nicht der Rabatt über den Erfolg einer Bestellung, sondern die Lieferzeit. Auf derselben Seite stehen Artikel, die in ein bis zwei Werktagen beim Kunden sind, und andere, für die vier Wochen angegeben werden. Wer das vor dem Klick auf den Warenkorb prüft, plant anders, bestellt anders und ärgert sich seltener. Der Rest ist Massarbeit mit dem Zollstock.</p>
+        <h2>Die Aktion richtig lesen</h2>
+        <p>Während der Black Friday Weeks wirbt der Shop mit <strong>30 Prozent auf alles</strong> und zusätzlich mit <strong>bis zu 70 Prozent auf über 1000 Artikel</strong> aus dem Flyer. Das sind zwei verschiedene Versprechen. Die 30 Prozent gelten breit, die 70 Prozent gelten für eine begrenzte Auswahl, die im gedruckten Flyer steht. Wer nur die Prozentzahl liest, sucht später nach einem Sofa, das nie im Angebot war. Wer den Flyer aufschlägt, findet die Ausreisser, und genau dort liegen die Preise, die den Unterschied machen.</p>
+        <h2>Was die Preise im Vergleich sagen</h2>
+        <table class="price-table">
+            <thead><tr><th>Artikel</th><th>Masse</th><th>Preis</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Sessel Eden, Stoff orange</td><td>B 53 × T 58 × H 92 cm</td><td>CHF 49.95 statt 169.95</td></tr>
+            <tr>
+            <td>Bett Josh, Fichte schwarz</td><td>140 × 200 cm</td><td>CHF 249.95 statt 649.-</td></tr>
+            <tr>
+            <td>Kleiderschrank Jutzler, 4 Türen</td><td>H 220 × B 202.5 × T 58.5 cm</td><td>CHF 599.- statt 999.-</td></tr>
+            <tr>
+            <td>Sofa Melon, Stoff Sand</td><td>B 312 × T 154 cm</td><td>CHF 1'199.- statt 1'999.-</td></tr>
+            <tr>
+            <td>Esstisch Nussbaum, Massivholz</td><td>B 200 × T 90 cm</td><td>CHF 999.- statt 1'799.-</td></tr>
+            <tr>
+            <td>Matratze Prestige Diamond Platinum</td><td>90 × 200 cm, Härtegrad H3</td><td>CHF 999.- statt 1'699.-</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/4a28a2h5n_b9P5_aP_bwJDwL0sQqafURNAcbDdnFE7yV2WD7XcPjrCFGpoe2Ifb3_as527q55ZCmJAlc7k0bQjyzoFRhBb1Qv_bghvTG8FgKbpw_c_c?url=https%3A%2F%2Fwww.livique.ch" target="_blank" rel="sponsored nofollow noopener">Shop Livique</a>.</p>
+        <h2>Erst messen, dann bestellen</h2>
+        <p>Jede Produktseite nennt die Masse in der Reihenfolge Breite, Tiefe, Höhe, und das ist keine Formalie. Ein Sofa mit 312 Zentimetern Breite und 154 Zentimetern Tiefe braucht nicht nur eine freie Wand, sondern auch einen Weg dorthin: Treppenhaus, Türbreite, Lift. Prüfen Sie beides, bevor Sie den Rabatt als Argument nehmen. Bei Betten zählt zusätzlich die Matratzengrösse, bei Schränken die Höhe im Verhältnis zur Raumhöhe, denn ein 220 Zentimeter hoher Schrank lässt sich nicht mehr aufrichten, wenn die Decke niedriger ist.</p>
+        <h2>Die Lieferzeit ist das eigentliche Kriterium</h2>
+        <p>Der Shop gibt pro Artikel ein Fenster an: <strong>1 bis 2 Werktage</strong>, <strong>3 bis 5 Werktage</strong>, <strong>innerhalb von 7 Tagen</strong>, <strong>innerhalb von 2 Wochen</strong> oder <strong>innerhalb von 4 Wochen</strong>. Wenn Sie umziehen und in der ersten Woche schlafen müssen, ist ein Bett mit vier Wochen Lieferzeit die falsche Bestellung, egal wie günstig es ist. Bestellen Sie in diesem Fall zuerst das Bett mit kurzem Fenster und den Rest danach. Und prüfen Sie die Verfügbarkeit im Laden: Der Shop bietet diese Abfrage bei jedem Artikel an.</p>
+        <p>Praktische Reihenfolge für eine Bestellung:</p>
+        <ul>
+            <li>Raum ausmessen und die Türbreite notieren, nicht nur die Wandlänge.</li>
+            <li>Lieferfenster pro Artikel vergleichen, bevor Sie den Warenkorb füllen.</li>
+            <li>Prüfen, ob der Artikel konfigurierbar ist: Grösse, Bezug oder Variante ändern Preis und Termin.</li>
+            <li>Verfügbarkeit im nächsten Laden abfragen, wenn es schnell gehen muss.</li>
+            <li>Bei Matratzen den Härtegrad mit dem eigenen Gewicht abgleichen, nicht mit dem Etikett.</li>
+        </ul>
+        <h2>Konfigurierbare Möbel: der unterschätzte Teil</h2>
+        <p>Livique bietet bei Sofas und Boxspringbetten an, Grösse und Bezug anzupassen, und dieser Punkt ist wichtiger als er klingt. Ein Standardschnitt passt selten in ein Altbauzimmer mit 280 Zentimetern Wand. Wer konfiguriert, zahlt mehr und wartet länger, bekommt aber ein Möbelstück, das nicht an der Heizung klemmt. Umgekehrt gilt: Wenn die Standardgrösse passt und das Lager sie hat, ist die schnelle Variante fast immer die bessere Entscheidung, weil sich der Aufpreis nicht in Alltag übersetzt.</p>
+        <h2>Matratzen und Betten ohne Fehlkauf</h2>
+        <p>Bei den Matratzen steht der Härtegrad im Namen, etwa H3 mit der Bezeichnung Medium. Das ist eine Orientierung, keine Garantie. Wer schwerer ist oder auf der Seite schläft, braucht oft die festere Variante; wer leicht ist, liegt auf H3 manchmal zu hart. Prüfen Sie, ob die Matratze eine Standardgrösse hat, die auch in ein vorhandenes Bett passt, und ob das Bettgestell dieselbe Grösse führt. Ein Boxspringbett mit 180 × 200 Zentimetern und eine Matratze mit 90 × 200 Zentimetern sind zwei verschiedene Einkäufe, nicht einer.</p>
+        <h2>Der Rest des Sortiments</h2>
+        <p>Neben Sofa, Bett und Schrank führt der Shop Esstische, Stühle, Hocker, Sideboards, Kommoden, Nachttische, Kinderzimmer und Büromöbel, dazu Textilien und Accessoires. Diese kleineren Positionen sind der günstige Einstieg: ein Nachttisch Milo aus Eichenholz, ein Hocker für 49.95 Franken, ein Beistelltisch aus Aluminium. Wer ein Zimmer neu einrichtet, sollte mit diesen Teilen anfangen, weil sie den Stil festlegen und in ein bis zwei Werktagen da sind, während das Sofa noch unterwegs ist.</p>
+        <blockquote><p>Wer die Lieferzeit vor dem Preis liest, bestellt seltener zweimal.</p></blockquote>
+        <h2>Was Sie sich sparen können</h2>
+        <p>Sparen Sie sich den Kauf eines zweiten Sofas in einer Trendfarbe, wenn das erste noch nicht steht. Sparen Sie sich Matratzen ohne Härtegradangabe, weil Sie dann raten. Und sparen Sie sich die Annahme, dass ein Rabatt von 70 Prozent auf ein Möbelstück bedeutet, dass es billig ist: Der Streichpreis entscheidet, was Sie tatsächlich zahlen. Vergleichen Sie den Endpreis mit dem, was ein vergleichbares Möbel kostet, und lassen Sie den Prozentwert erst danach wirken.</p>
+        <p>Der praktische Ablauf bleibt unspektakulär: Flyer öffnen, drei Kandidaten notieren, Masse prüfen, Lieferfenster vergleichen, dann bestellen. Die Aktion läuft zeitlich begrenzt, die Wohnung bleibt aber gleich gross, und ein Möbelstück, das nicht durch die Tür passt, ist auch mit dreissig Prozent Rabatt zu teuer. Prüfen Sie die Verfügbarkeit im Laden, wenn der Termin eng ist, und nehmen Sie bei Sofa und Bett die konfigurierbare Variante nur dann, wenn die Standardgrösse wirklich nicht passt.</p>
+        <div class="buy-block">
+            <p><a href="https://app.partnermatic.com/track/4a28a2h5n_b9P5_aP_bwJDwL0sQqafURNAcbDdnFE7yV2WD7XcPjrCFGpoe2Ifb3_as527q55ZCmJAlc7k0bQjyzoFRhBb1Qv_bghvTG8FgKbpw_c_c?url=https%3A%2F%2Fwww.livique.ch" target="_blank" rel="sponsored nofollow noopener">Zum Livique-Shop</a></p>
+        </div>
+        <p>Preise und Lieferzeiten ändern sich mit der Aktion, die Masse nicht. Notieren Sie Breite, Tiefe und Höhe Ihres Zimmers, lesen Sie bei jedem Artikel das Lieferfenster und entscheiden Sie dann, was zuerst kommen muss. Alles andere ist eine Frage des Flyers, nicht der Vernunft.</p>
+        <p style="font-size:13px;color:#888;">Livique 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/4a28a2h5n_b9P5_aP_bwJDwL0sQqafURNAcbDdnFE7yV2WD7XcPjrCFGpoe2Ifb3_as527q55ZCmJAlc7k0bQjyzoFRhBb1Qv_bghvTG8FgKbpw_c_c?url=https%3A%2F%2Fwww.livique.ch" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>TopPick Reviews</h4>
+                <p>Independent review &amp; buying guide site covering fashion, home, pets, travel and everything in between. Honest verdicts, real experience.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Fashion &amp; Apparel</a>
+                <a href="#">Home &amp; Living</a>
+                <a href="#">Pets &amp; Pet Care</a>
+                <a href="#">Travel &amp; Flights</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 TopPick Reviews. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Igloo Coolers: Pick by Capacity, Then by Cold Retention | TopPick Reviews</title>
+    <meta name="description" content="How to choose an Igloo cooler by quarts and cold retention: Party Bar 125, Trailmate Journey 70, Tag Along Too Spinner, Legacy 20 and 54, and what to skip.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#262A2E;
+            --ink-soft:#4A5058;
+            --cream:#FAF7F2;
+            --cream-deep:#F1EBE1;
+            --terracotta:#C4552D;
+            --amber:#E8A33D;
+            --sage:#6F8F6C;
+            --white:#FFFFFF;
+            --muted:#8A8F96;
+            --line:#E6DED0;
+            --shadow:0 8px 24px rgba(38,42,46,0.10);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'Inter',sans-serif; background:var(--cream); color:var(--ink-soft); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Manrope',sans-serif; color:var(--ink); font-weight:700; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+        header {
+            position:sticky;
+            top:0;
+            z-index:999;
+            background:rgba(255,255,255,0.92);
+            backdrop-filter:blur(10px);
+            border-bottom:1px solid var(--line);
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:72px; }
+        .logo { font-family:'Manrope',sans-serif; font-size:23px; font-weight:700; color:var(--ink); text-decoration:none; letter-spacing:-0.5px; }
+        .logo span { color:var(--terracotta); }
+        .nav-links a { color:var(--ink-soft); text-decoration:none; margin-left:32px; font-size:15px; transition:var(--transition); }
+        .nav-links a:hover { color:var(--terracotta); }
+        .article-wrap { max-width:800px; margin:60px auto; }
+        .post-meta { color:var(--terracotta); font-size:14px; font-weight:600; margin-bottom:20px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:30px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:25px; margin:44px 0 16px; }
+        .article-body h3 { font-size:19px; margin:30px 0 12px; color:var(--ink-soft); }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--ink); }
+        .article-body a:not(.btn-dark) { color:var(--terracotta); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-dark):hover { color:var(--amber); text-decoration:underline; }
+        .tip-box {
+            background:rgba(111,143,108,0.08);
+            border-left:3px solid var(--sage);
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .tip-box strong { color:var(--sage); }
+        .warn-box {
+            background:rgba(208,90,90,0.06);
+            border-left:3px solid #D05A5A;
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .warn-box strong { color:#D05A5A; }
+        .price-table {
+            width:100%;
+            border-collapse:collapse;
+            margin:26px 0 30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:12px;
+            overflow:hidden;
+            font-size:15px;
+        }
+        .price-table th { background:var(--ink); color:#fff; text-align:left; padding:13px 16px; font-family:'Manrope',sans-serif; font-size:14px; letter-spacing:0.3px; }
+        .price-table td { padding:12px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        .price-table tr:last-child td { border-bottom:none; }
+        .price-table td:first-child { color:var(--ink); font-weight:600; }
+        .price-table td:nth-child(2) { color:var(--terracotta); font-weight:600; }
+        .pick-grid {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:30px 0 40px;
+        }
+        .pick-card {
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+            padding:24px 24px 22px;
+            transition:var(--transition);
+        }
+        .pick-card:hover { border-color:var(--terracotta); box-shadow:var(--shadow); }
+        .pick-card .pick-tag {
+            display:inline-block;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:0.6px;
+            text-transform:uppercase;
+            color:var(--sage);
+            background:rgba(111,143,108,0.10);
+            padding:4px 10px;
+            border-radius:20px;
+            margin-bottom:12px;
+        }
+        .pick-card h3 { margin:0 0 8px; font-size:18px; }
+        .pick-card .pick-price { color:var(--terracotta); font-weight:700; font-family:'Manrope',sans-serif; margin-bottom:10px; }
+        .pick-card p { font-size:15px; margin-bottom:0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:30px;
+            margin:40px 0;
+            padding:30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+        }
+        .pros h3 { color:var(--sage); margin-bottom:15px; }
+        .cons h3 { color:#D05A5A; margin-bottom:15px; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; }
+        .buy-block {
+            text-align:center;
+            padding:40px;
+            background:linear-gradient(135deg, var(--ink), #3A4048);
+            border-radius:14px;
+            margin:50px 0;
+            box-shadow:var(--shadow);
+        }
+        .buy-block h3 { color:#fff; margin-bottom:14px; font-size:24px; }
+        .buy-block p { color:#C9C5BE; margin-bottom:24px; }
+        .btn-dark {
+            display:inline-block;
+            padding:15px 40px;
+            background:var(--terracotta);
+            color:#fff;
+            text-decoration:none;
+            font-weight:600;
+            border-radius:30px;
+            transition:var(--transition);
+        }
+        .btn-dark:hover { background:var(--amber); transform:translateY(-3px); box-shadow:var(--shadow); }
+        .related-posts { margin-top:70px; }
+        .related-posts h2 { text-align:center; margin-bottom:30px; }
+        .related-posts a { color:var(--terracotta); text-decoration:none; }
+        .related-posts a:hover { color:var(--ink); }
+        footer {
+            background:var(--ink);
+            padding:60px 0 30px;
+            margin-top:80px;
+        }
+        .footer-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:40px;
+            margin-bottom:50px;
+        }
+        .footer-col h4 { color:#fff; margin-bottom:20px; font-size:18px; }
+        .footer-col p { color:#B6B3AC; font-size:14px; }
+        .footer-col a {
+            display:block;
+            color:#B6B3AC;
+            text-decoration:none;
+            margin-bottom:10px;
+            font-size:14px;
+            transition:var(--transition);
+        }
+        .footer-col a:hover { color:var(--amber); }
+        .copyright {
+            text-align:center;
+            color:#8E8B85;
+            font-size:13px;
+            padding-top:20px;
+            border-top:1px solid rgba(255,255,255,0.12);
+        }
+        @media(max-width:768px) {
+            .pros-cons, .pick-grid { grid-template-columns:1fr; }
+            .footer-grid { grid-template-columns:1fr 1fr; }
+            .article-wrap h1 { font-size:28px; }
+        }
+        @media(max-width:600px) {
+            .footer-grid { grid-template-columns:1fr; }
+            .nav-links { display:none; }
+            .price-table { font-size:14px; }
+            .price-table th, .price-table td { padding:10px 10px; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Top<span>Pick</span> Reviews</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">Buying Guides</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published: November 14, 2026 | Category: Coolers</div>
+    <h1>Igloo Coolers: Pick by Capacity, Then by Cold Retention</h1>
+
+    <div class="article-body">
+        <p>Quarts are the only number in a cooler name that changes what you can do with a day. A 20-quart box carries lunch for two; a 70-quart box carries a weekend for a family; a 125-quart box stops being a cooler and becomes the counter the party stands around. Igloo puts capacity in the product name, which removes most of the guesswork — but capacity, cold retention and price do not move together, and the most expensive box on the page is not the biggest one.</p>
+        <h2>Divide the Quarts Before You Decide</h2>
+        <p>Every ice chest is really two containers: one for ice, one for everything else. A day trip works at roughly half and half, a two-night trip wants closer to two parts ice to one part food and drink. That ratio is why quoted capacity is not usable capacity. A <strong>70-quart</strong> box packed for two nights is really carrying about thirty-five quarts of product, and the rest of the volume is the cold engine that keeps it safe. The common mistake is buying the largest box you can lift, filling it with one bag of ice and warm drinks, and blaming the cooler when the ice is gone by afternoon. If you cannot fill the box, you cannot keep it cold.</p>
+        <h2>The Shortlist by Size</h2>
+        <table class="price-table">
+            <thead><tr><th>Model</th><th>Capacity</th><th>What it is actually for</th><th>Price</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Party Bar 125 Qt Cooler</td><td>125 qt</td><td>Parties, catering, an all-day serving surface</td><td>$219.99</td></tr>
+            <tr>
+            <td>Trailmate Journey 70 Qt Cooler</td><td>70 qt</td><td>Two-night trips, family camping, tailgates</td><td>$229.99</td></tr>
+            <tr>
+            <td>Legacy 54 Qt Cooler</td><td>54 qt</td><td>Long day trips for four, car boot and picnic table</td><td>See listing</td></tr>
+            <tr>
+            <td>Legacy 20 Qt Cooler</td><td>20 qt</td><td>Day trips for two, back seat, boat, jobsite</td><td>See listing</td></tr>
+            <tr>
+            <td>Tag Along Too Spinner Cooler</td><td>Compact, wheeled</td><td>Travel, errands, station platforms and stairs</td><td>$119.99</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=fa8fZ48utnGSgvAV0wYMf3aVlypJ_b973cBNpF0t2sCgdAucgHBrQB82toK_bioD6vhECiIou6LjNcfKQn8w3uIm9_aWH0j8nUElUcbRQ_c_c&new=https%3A%2F%2Fwww.igloocoolers.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Igloo</a>.</p>
+        <h2>Why the 70-Quart Costs More Than the 125-Quart</h2>
+        <p>The <strong>Trailmate Journey 70 Qt Cooler</strong> is <strong>$229.99</strong> and the <strong>Party Bar 125 Qt Cooler</strong> is <strong>$219.99</strong>, which looks wrong until you read them as two different products. The Party Bar is stationary: a large body, a flat lid that works as a table, and no expectation that one person will carry it far. The Trailmate Journey is the mobile one, and wheels, a handle and a body built to be dragged across a car park cost money that has nothing to do with quarts. So the question is not which size is better value, it is whether the box leaves your garden.</p>
+        <h2>The Spinner Belongs to a Different Trip</h2>
+        <p>The <strong>Tag Along Too Spinner Cooler</strong> at <strong>$119.99</strong> is the one to buy when the cooler travels by train, plane or boot rather than by truck. A spinner is suitcase logic: upright, one-handed, small enough to sit in a hotel room without becoming furniture. It will not hold a party's worth of drinks; it will keep a picnic and a few bottles cold through a day of moving, which the big boxes cannot do without two people and a plan. Buy it as a second cooler, unless your outings are genuinely city-sized.</p>
+        <h2>Ratings, Read as Counts, Not Averages</h2>
+        <p>The page shows three different sample sizes, and the sample matters more than the score. The <strong>Trailmate Journey 70 Qt</strong> carries <strong>4.4</strong> from <strong>2,471</strong> ratings, a very large crowd and a score you can trust to be stable. The <strong>Tag Along Too Spinner</strong> sits at <strong>4.6</strong> from <strong>112</strong>. The <strong>Party Bar 125 Qt Cooler</strong> is at <strong>3.9</strong> from <strong>765</strong>, and that is the number worth reading the reviews for: a big stationary box attracts buyers who expect it to behave like a fridge, so read what the low scores are about before deciding they matter to your use.</p>
+        <h2>Pre-Chill: One Bag, Wasted on Purpose</h2>
+        <p>No cooler chills warm contents; it only slows heat coming in. Load drinks and food cold, never at room temperature, and pre-chill the empty box with a bag of ice for an hour before the real load goes in, then tip that water out. Block ice and frozen bottles last far longer than cubes. Keep the lid shut, and put the box in shade rather than on a hot deck. These habits buy back more retention than any upgrade between two boxes of the same size.</p>
+        <h2>The Legacy Pair, and Colors That Change Nothing</h2>
+        <p>The <strong>Legacy 20 Qt Cooler</strong> and <strong>Legacy 54 Qt Cooler</strong> are the plain boxes in the range: no wheels, no party lid, sizes that map onto a solo day and a family day. They are the sensible first cooler, because almost everyone's real use is one day within driving distance. Colors are where the range gets wide — the Party Bar alone lists Oil Green, Flamingo, Rugged Blue and Gray — and none of them change retention or capacity. Pick the color last.</p>
+        <h2>Free Shipping and Where the 20% Lands</h2>
+        <p>Shipping is free on orders of <strong>$99 and over</strong>, a line any cooler clears on its own, so there is no reason to pad a basket. The current offers are <strong>20% off the Tag Along Too Spinner</strong>, <strong>20% off the Party Bar</strong>, and <strong>20% off Igloo Custom</strong>, applied in the cart rather than pre-marked on the shelf. Treat that as an ordering discount, not a reason to buy a model you had ruled out: a discounted 125-quart box is still a box you cannot lift.</p>
+        <h2>The Order to Buy In</h2>
+        <ul>
+            <li>Decide how far the box travels — garden, car park, or station platform — before you look at quarts.</li>
+            <li>Match capacity to people and nights: 20 qt for a day for two, 54 to 70 qt for a family day and a weekend.</li>
+            <li>Add wheels only if one person moves it alone; that is what the Trailmate Journey price buys.</li>
+            <li>Pre-chill with sacrificial ice and load everything already cold, or the size will not save you.</li>
+            <li>Treat the spinner as a second box for travel, not a replacement for the one in the garage.</li>
+        </ul>
+        <blockquote><p>Capacity tells you how much ice you can carry. Cold retention tells you how long that ice is worth carrying — and only one of the two is printed in the product name.</p></blockquote>
+        <h2>What Not to Buy</h2>
+        <p>Skip the 125-quart box if you have no way to fill it and no second person to carry it; it will spend its life half full. Skip a color you love in the wrong size, because the job is done by quarts. Skip the accessories bundle on the first order — dividers and cup holders matter once you know how you load the box. And skip buying two mid-size coolers to cover big and small; one right-sized box plus, later, a spinner covers more trips.</p>
+        <div class="buy-block">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=fa8fZ48utnGSgvAV0wYMf3aVlypJ_b973cBNpF0t2sCgdAucgHBrQB82toK_bioD6vhECiIou6LjNcfKQn8w3uIm9_aWH0j8nUElUcbRQ_c_c&new=https%3A%2F%2Fwww.igloocoolers.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Igloo Coolers</a></p>
+        </div>
+        <p>Prices, ratings and the 20% cart offers above are the ones shown on the site at the time of writing and change with each sale; check the current listing for capacity, the color you want, and the offer that applies at checkout before you order.</p>
+        <p style="font-size:13px;color:#888;">Igloo 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=fa8fZ48utnGSgvAV0wYMf3aVlypJ_b973cBNpF0t2sCgdAucgHBrQB82toK_bioD6vhECiIou6LjNcfKQn8w3uIm9_aWH0j8nUElUcbRQ_c_c&new=https%3A%2F%2Fwww.igloocoolers.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>TopPick Reviews</h4>
+                <p>Independent review &amp; buying guide site covering fashion, home, pets, travel and everything in between. Honest verdicts, real experience.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Fashion &amp; Apparel</a>
+                <a href="#">Home &amp; Living</a>
+                <a href="#">Pets &amp; Pet Care</a>
+                <a href="#">Travel &amp; Flights</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 TopPick Reviews. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+</body>
+</html>

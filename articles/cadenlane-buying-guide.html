@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Newborn Checklist in the Order You Will Actually Use It | TopPick Reviews</title>
+    <meta name="description" content="Which Caden Lane pieces belong in the hospital bag, which wait for the first photo, and why a $28 plush beats a fourth romper in month one.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#262A2E;
+            --ink-soft:#4A5058;
+            --cream:#FAF7F2;
+            --cream-deep:#F1EBE1;
+            --terracotta:#C4552D;
+            --amber:#E8A33D;
+            --sage:#6F8F6C;
+            --white:#FFFFFF;
+            --muted:#8A8F96;
+            --line:#E6DED0;
+            --shadow:0 8px 24px rgba(38,42,46,0.10);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'Inter',sans-serif; background:var(--cream); color:var(--ink-soft); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Manrope',sans-serif; color:var(--ink); font-weight:700; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+        header {
+            position:sticky;
+            top:0;
+            z-index:999;
+            background:rgba(255,255,255,0.92);
+            backdrop-filter:blur(10px);
+            border-bottom:1px solid var(--line);
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:72px; }
+        .logo { font-family:'Manrope',sans-serif; font-size:23px; font-weight:700; color:var(--ink); text-decoration:none; letter-spacing:-0.5px; }
+        .logo span { color:var(--terracotta); }
+        .nav-links a { color:var(--ink-soft); text-decoration:none; margin-left:32px; font-size:15px; transition:var(--transition); }
+        .nav-links a:hover { color:var(--terracotta); }
+        .article-wrap { max-width:800px; margin:60px auto; }
+        .post-meta { color:var(--terracotta); font-size:14px; font-weight:600; margin-bottom:20px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:30px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:25px; margin:44px 0 16px; }
+        .article-body h3 { font-size:19px; margin:30px 0 12px; color:var(--ink-soft); }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--ink); }
+        .article-body a:not(.btn-dark) { color:var(--terracotta); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-dark):hover { color:var(--amber); text-decoration:underline; }
+        .tip-box {
+            background:rgba(111,143,108,0.08);
+            border-left:3px solid var(--sage);
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .tip-box strong { color:var(--sage); }
+        .warn-box {
+            background:rgba(208,90,90,0.06);
+            border-left:3px solid #D05A5A;
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .warn-box strong { color:#D05A5A; }
+        .price-table {
+            width:100%;
+            border-collapse:collapse;
+            margin:26px 0 30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:12px;
+            overflow:hidden;
+            font-size:15px;
+        }
+        .price-table th { background:var(--ink); color:#fff; text-align:left; padding:13px 16px; font-family:'Manrope',sans-serif; font-size:14px; letter-spacing:0.3px; }
+        .price-table td { padding:12px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        .price-table tr:last-child td { border-bottom:none; }
+        .price-table td:first-child { color:var(--ink); font-weight:600; }
+        .price-table td:nth-child(2) { color:var(--terracotta); font-weight:600; }
+        .pick-grid {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:30px 0 40px;
+        }
+        .pick-card {
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+            padding:24px 24px 22px;
+            transition:var(--transition);
+        }
+        .pick-card:hover { border-color:var(--terracotta); box-shadow:var(--shadow); }
+        .pick-card .pick-tag {
+            display:inline-block;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:0.6px;
+            text-transform:uppercase;
+            color:var(--sage);
+            background:rgba(111,143,108,0.10);
+            padding:4px 10px;
+            border-radius:20px;
+            margin-bottom:12px;
+        }
+        .pick-card h3 { margin:0 0 8px; font-size:18px; }
+        .pick-card .pick-price { color:var(--terracotta); font-weight:700; font-family:'Manrope',sans-serif; margin-bottom:10px; }
+        .pick-card p { font-size:15px; margin-bottom:0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:30px;
+            margin:40px 0;
+            padding:30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+        }
+        .pros h3 { color:var(--sage); margin-bottom:15px; }
+        .cons h3 { color:#D05A5A; margin-bottom:15px; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; }
+        .buy-block {
+            text-align:center;
+            padding:40px;
+            background:linear-gradient(135deg, var(--ink), #3A4048);
+            border-radius:14px;
+            margin:50px 0;
+            box-shadow:var(--shadow);
+        }
+        .buy-block h3 { color:#fff; margin-bottom:14px; font-size:24px; }
+        .buy-block p { color:#C9C5BE; margin-bottom:24px; }
+        .btn-dark {
+            display:inline-block;
+            padding:15px 40px;
+            background:var(--terracotta);
+            color:#fff;
+            text-decoration:none;
+            font-weight:600;
+            border-radius:30px;
+            transition:var(--transition);
+        }
+        .btn-dark:hover { background:var(--amber); transform:translateY(-3px); box-shadow:var(--shadow); }
+        .related-posts { margin-top:70px; }
+        .related-posts h2 { text-align:center; margin-bottom:30px; }
+        .related-posts a { color:var(--terracotta); text-decoration:none; }
+        .related-posts a:hover { color:var(--ink); }
+        footer {
+            background:var(--ink);
+            padding:60px 0 30px;
+            margin-top:80px;
+        }
+        .footer-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:40px;
+            margin-bottom:50px;
+        }
+        .footer-col h4 { color:#fff; margin-bottom:20px; font-size:18px; }
+        .footer-col p { color:#B6B3AC; font-size:14px; }
+        .footer-col a {
+            display:block;
+            color:#B6B3AC;
+            text-decoration:none;
+            margin-bottom:10px;
+            font-size:14px;
+            transition:var(--transition);
+        }
+        .footer-col a:hover { color:var(--amber); }
+        .copyright {
+            text-align:center;
+            color:#8E8B85;
+            font-size:13px;
+            padding-top:20px;
+            border-top:1px solid rgba(255,255,255,0.12);
+        }
+        @media(max-width:768px) {
+            .pros-cons, .pick-grid { grid-template-columns:1fr; }
+            .footer-grid { grid-template-columns:1fr 1fr; }
+            .article-wrap h1 { font-size:28px; }
+        }
+        @media(max-width:600px) {
+            .footer-grid { grid-template-columns:1fr; }
+            .nav-links { display:none; }
+            .price-table { font-size:14px; }
+            .price-table th, .price-table td { padding:10px 10px; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Top<span>Pick</span> Reviews</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">Buying Guides</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published: November 6, 2026 | Category: Baby</div>
+    <h1>A Newborn Checklist in the Order You Will Actually Use It</h1>
+
+    <div class="article-body">
+        <p>Most newborn lists are written as one long column, which is exactly why they feel impossible: forty items, no sequence. A coming-home layer and a cot sheet are not the same kind of purchase — one is infrastructure, the other is a photograph — and a store like Caden Lane, where a $38 bamboo pyjama set sits a few scrolls away from an $80 piece and a $28 plush, only starts to make sense once you sort it by when it is used. Buy in the order the first month actually arrives and the list collapses to six decisions.</p>
+        <h2>Five Purchases, Five Moments</h2>
+        <p>The page sorts itself into stages as soon as you stop reading it as a catalogue. Each stage below is a moment, not a category, and the moment tells you how many of a thing you need.</p>
+        <table class="price-table">
+            <thead><tr><th>Moment</th><th>What you are buying</th><th>Pieces on the page</th><th>How many</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Before the birth</td><td>Hospital bag and coming-home layers</td><td>Labor & Delivery Nightgowns collection; Glow-in-the-Dark Two-Piece Bamboo Pajama Set in Stellar Snuggles, $38</td><td>One of each</td></tr>
+            <tr>
+            <td>Week one</td><td>Something soft on and off all day</td><td>Embroidered Knit Sweater Bubble Romper in Sand or Iris, $42</td><td>Two colourways</td></tr>
+            <tr>
+            <td>Week two to four</td><td>The comfort object</td><td>Cuddle Plush Friends — Parker Puppy $28, Bodhi Bear $28, Bentley Bunny</td><td>One, then a spare</td></tr>
+            <tr>
+            <td>Photo day</td><td>The outfit that exists for twenty minutes</td><td>Baby's First Photo Outfits — romper in Snow, Tea Rose or Red</td><td>One, bought in a sale</td></tr>
+            <tr>
+            <td>Month three onward</td><td>The top of the price ladder</td><td>The $80 group in Winter White, Barely Pink, Sand and Chocolate</td><td>Last, not first</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=ea5doVWnFOoYRMGRKNQHu_aCbK2Qy5xzikbnn_bwh5jBE0edTXDA5Qu_aHQ3u3kFUVTez50oOlMYW0ykCuZkbK72dAwDWKR9W_bNrvZ45w_c_c&new=https%3A%2F%2Fcadenlane.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Caden Lane</a>.</p>
+        <h2>The Hospital Bag Is a Layering Problem</h2>
+        <p>The Labor & Delivery Nightgowns collection is the only part of the site that is about you rather than the baby, and it is the part people leave until week thirty-eight. Two layers is the right number: one that you will not mind being seen in, and one that opens in a way you can manage one-handed. The <strong>Glow-in-the-Dark Two-Piece Bamboo Pajama Set</strong> in the Stellar Snuggles print at <strong>$38</strong> is the second layer, but be honest about where it belongs — a glow print is a home item, not a ward item. Nobody is studying a print at three in the morning under hospital lighting, and you will notice it far more in your own bed at the same hour.</p>
+        <h2>One Photo Outfit, Chosen Before the Birth</h2>
+        <p>The Baby's First Photo Outfits section is small for a reason: it is not a wardrobe, it is a single decision. The Embroidered Knit Sweater Bubble Romper at <strong>$42</strong> comes in Sand, Iris, Snow, Tea Rose and Red, and the colourway is the whole question. Snow and Tea Rose photograph softest against a pale blanket; Red is a holiday card rather than a newborn portrait; Sand and Iris survive being handed down. Pick the one that matches the blanket or the wall you already own, and stop there. Buying three colourways to 'see which one works' is the most common $126 spent on a photograph.</p>
+        <h2>The $28 Decision</h2>
+        <p>The Cuddle Plush Friends are the cheapest thing on this page and the one item with a genuine deadline, because a comfort object has to be washed twice and left in the cot before it is chosen. Parker Puppy and Bodhi Bear are both $28; Bentley Bunny is listed without a price next to it, which usually means a variant rather than a different product. Buy one, wash it, and wait. If the baby attaches, buy the second one immediately — a spare bought in week two is a spare; a spare bought in month six is a replacement nobody accepts.</p>
+        <h2>What Waits, and What to Skip</h2>
+        <p>The $80 group — Winter White, Barely Pink, Sand and Chocolate — is the top of the ladder on this page, and it is the purchase most often made too early for the wrong reason: it looks like a finished nursery in a photograph. It is a month-three buy, once you know whether you are a household that uses the good things or saves them. Skip the second size of anything, skip the newest print in three pieces, and treat Shop Our Newest Prints and Popular Today as merchandising rather than advice. A print released this week will be on the sale page in a season.</p>
+        <h2>Reading the Black Friday Banner Correctly</h2>
+        <p>The homepage currently opens with Black Friday early access, and the collection menu carries All Sale and Holiday Sale underneath it. The useful habit is to build the list first and open the sale page second, because a sale page ranks by discount and a discount is not a reason to own a fourth romper. The exception is the photo outfit: that is the one item where waiting for a markdown costs nothing, since the photograph can be taken in week three as easily as week one.</p>
+        <h2>The Order, in Five Lines</h2>
+        <ul>
+            <li>Hospital bag first: one nightgown, one two-piece set, both washed before the bag is zipped.</li>
+            <li>One coming-home layer for the baby, in the colourway you will still like in photographs.</li>
+            <li>One $28 plush, bought early enough to be washed twice before it matters.</li>
+            <li>One photo outfit at $42, bought from the sale page rather than in a panic at full price.</li>
+            <li>The $80 pieces last, once you know what you actually reach for at 2 a.m.</li>
+        </ul>
+        <h2>The Registry Version</h2>
+        <p>If the list is going on a registry, add the boring stages and leave the pretty ones off. Nobody duplicates a nightgown or a second plush, and everybody duplicates a romper in a size the baby will not reach until spring. Put the $38 pyjama set and the $42 romper on the list, keep the $80 group off it, and let the photo outfit be the one thing you buy yourself, because it is the only purchase on this page with no practical defence at all.</p>
+        <blockquote><p>A newborn list is not a shopping list. It is a schedule with prices attached.</p></blockquote>
+        <h2>Buy in This Order</h2>
+        <p>Nightgown, pyjama set, one romper, one plush, one photo outfit, then the $80 pieces. That is six decisions spread over four months, and it is the whole list — everything else on the page is either a variation on a slot you have already filled or a print you can buy in the next sale.</p>
+        <div class="buy-block">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=ea5doVWnFOoYRMGRKNQHu_aCbK2Qy5xzikbnn_bwh5jBE0edTXDA5Qu_aHQ3u3kFUVTez50oOlMYW0ykCuZkbK72dAwDWKR9W_bNrvZ45w_c_c&new=https%3A%2F%2Fcadenlane.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Caden Lane</a></p>
+        </div>
+        <p>Prices above are the ones shown on the product pages at the time of writing; sale collections move quickly, so confirm the current listing before you build the basket.</p>
+        <p style="font-size:13px;color:#888;">Caden Lane 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=ea5doVWnFOoYRMGRKNQHu_aCbK2Qy5xzikbnn_bwh5jBE0edTXDA5Qu_aHQ3u3kFUVTez50oOlMYW0ykCuZkbK72dAwDWKR9W_bNrvZ45w_c_c&new=https%3A%2F%2Fcadenlane.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>TopPick Reviews</h4>
+                <p>Independent review &amp; buying guide site covering fashion, home, pets, travel and everything in between. Honest verdicts, real experience.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Fashion &amp; Apparel</a>
+                <a href="#">Home &amp; Living</a>
+                <a href="#">Pets &amp; Pet Care</a>
+                <a href="#">Travel &amp; Flights</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 TopPick Reviews. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+</body>
+</html>

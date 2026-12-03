@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harney & Sons: Buy the Sachet Before the Tin | TopPick Reviews</title>
+    <meta name="description" content="Harney & Sons sells one tea in four formats at four prices. Start with the $4 sachets, use the $29.95 sampler to compare, and let the $59 line shape the basket.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#262A2E;
+            --ink-soft:#4A5058;
+            --cream:#FAF7F2;
+            --cream-deep:#F1EBE1;
+            --terracotta:#C4552D;
+            --amber:#E8A33D;
+            --sage:#6F8F6C;
+            --white:#FFFFFF;
+            --muted:#8A8F96;
+            --line:#E6DED0;
+            --shadow:0 8px 24px rgba(38,42,46,0.10);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'Inter',sans-serif; background:var(--cream); color:var(--ink-soft); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Manrope',sans-serif; color:var(--ink); font-weight:700; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+        header {
+            position:sticky;
+            top:0;
+            z-index:999;
+            background:rgba(255,255,255,0.92);
+            backdrop-filter:blur(10px);
+            border-bottom:1px solid var(--line);
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:72px; }
+        .logo { font-family:'Manrope',sans-serif; font-size:23px; font-weight:700; color:var(--ink); text-decoration:none; letter-spacing:-0.5px; }
+        .logo span { color:var(--terracotta); }
+        .nav-links a { color:var(--ink-soft); text-decoration:none; margin-left:32px; font-size:15px; transition:var(--transition); }
+        .nav-links a:hover { color:var(--terracotta); }
+        .article-wrap { max-width:800px; margin:60px auto; }
+        .post-meta { color:var(--terracotta); font-size:14px; font-weight:600; margin-bottom:20px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:30px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:25px; margin:44px 0 16px; }
+        .article-body h3 { font-size:19px; margin:30px 0 12px; color:var(--ink-soft); }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--ink); }
+        .article-body a:not(.btn-dark) { color:var(--terracotta); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-dark):hover { color:var(--amber); text-decoration:underline; }
+        .tip-box {
+            background:rgba(111,143,108,0.08);
+            border-left:3px solid var(--sage);
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .tip-box strong { color:var(--sage); }
+        .warn-box {
+            background:rgba(208,90,90,0.06);
+            border-left:3px solid #D05A5A;
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .warn-box strong { color:#D05A5A; }
+        .price-table {
+            width:100%;
+            border-collapse:collapse;
+            margin:26px 0 30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:12px;
+            overflow:hidden;
+            font-size:15px;
+        }
+        .price-table th { background:var(--ink); color:#fff; text-align:left; padding:13px 16px; font-family:'Manrope',sans-serif; font-size:14px; letter-spacing:0.3px; }
+        .price-table td { padding:12px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        .price-table tr:last-child td { border-bottom:none; }
+        .price-table td:first-child { color:var(--ink); font-weight:600; }
+        .price-table td:nth-child(2) { color:var(--terracotta); font-weight:600; }
+        .pick-grid {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:30px 0 40px;
+        }
+        .pick-card {
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+            padding:24px 24px 22px;
+            transition:var(--transition);
+        }
+        .pick-card:hover { border-color:var(--terracotta); box-shadow:var(--shadow); }
+        .pick-card .pick-tag {
+            display:inline-block;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:0.6px;
+            text-transform:uppercase;
+            color:var(--sage);
+            background:rgba(111,143,108,0.10);
+            padding:4px 10px;
+            border-radius:20px;
+            margin-bottom:12px;
+        }
+        .pick-card h3 { margin:0 0 8px; font-size:18px; }
+        .pick-card .pick-price { color:var(--terracotta); font-weight:700; font-family:'Manrope',sans-serif; margin-bottom:10px; }
+        .pick-card p { font-size:15px; margin-bottom:0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:30px;
+            margin:40px 0;
+            padding:30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+        }
+        .pros h3 { color:var(--sage); margin-bottom:15px; }
+        .cons h3 { color:#D05A5A; margin-bottom:15px; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; }
+        .buy-block {
+            text-align:center;
+            padding:40px;
+            background:linear-gradient(135deg, var(--ink), #3A4048);
+            border-radius:14px;
+            margin:50px 0;
+            box-shadow:var(--shadow);
+        }
+        .buy-block h3 { color:#fff; margin-bottom:14px; font-size:24px; }
+        .buy-block p { color:#C9C5BE; margin-bottom:24px; }
+        .btn-dark {
+            display:inline-block;
+            padding:15px 40px;
+            background:var(--terracotta);
+            color:#fff;
+            text-decoration:none;
+            font-weight:600;
+            border-radius:30px;
+            transition:var(--transition);
+        }
+        .btn-dark:hover { background:var(--amber); transform:translateY(-3px); box-shadow:var(--shadow); }
+        .related-posts { margin-top:70px; }
+        .related-posts h2 { text-align:center; margin-bottom:30px; }
+        .related-posts a { color:var(--terracotta); text-decoration:none; }
+        .related-posts a:hover { color:var(--ink); }
+        footer {
+            background:var(--ink);
+            padding:60px 0 30px;
+            margin-top:80px;
+        }
+        .footer-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:40px;
+            margin-bottom:50px;
+        }
+        .footer-col h4 { color:#fff; margin-bottom:20px; font-size:18px; }
+        .footer-col p { color:#B6B3AC; font-size:14px; }
+        .footer-col a {
+            display:block;
+            color:#B6B3AC;
+            text-decoration:none;
+            margin-bottom:10px;
+            font-size:14px;
+            transition:var(--transition);
+        }
+        .footer-col a:hover { color:var(--amber); }
+        .copyright {
+            text-align:center;
+            color:#8E8B85;
+            font-size:13px;
+            padding-top:20px;
+            border-top:1px solid rgba(255,255,255,0.12);
+        }
+        @media(max-width:768px) {
+            .pros-cons, .pick-grid { grid-template-columns:1fr; }
+            .footer-grid { grid-template-columns:1fr 1fr; }
+            .article-wrap h1 { font-size:28px; }
+        }
+        @media(max-width:600px) {
+            .footer-grid { grid-template-columns:1fr; }
+            .nav-links { display:none; }
+            .price-table { font-size:14px; }
+            .price-table th, .price-table td { padding:10px 10px; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Top<span>Pick</span> Reviews</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">Buying Guides</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published: July 14, 2026 | Category: Lifestyle</div>
+    <h1>Harney & Sons: Buy the Sachet Before the Tin</h1>
+
+    <div class="article-body">
+        <p>Harney & Sons sells the same tea in four different formats — a single sachet, a tin of thirty, a sampler box, and a loose-leaf pouch — and the gap between those prices is a format gap rather than a quality gap. Hot Cinnamon Spice turns up at the top of the page in a $30 presentation, inside a $29.95 sampler, and as a $4 single sachet. The first decision is therefore not which tea to buy but which format to buy it in, and the store is unusually willing to let you test the cheapest one first.</p>
+        <h2>Start With the $4 Sachet, Not the $30 Tin</h2>
+        <p>Earl Grey Supreme and Victorian London Fog both sit at $4.00, and Paris at $9.00, which makes three one-cup trials cost less than a coffee. That is the correct first order for anyone who has not had Harney tea before, because it answers the only question that matters at that stage: does the base blend suit you? An $18.50 tin of Nutcracker Blend bought before the question is answered is only a larger bet on the same unknown. Two sachets teach you more about the people blending the tea than one $30 gift tin ever will.</p>
+        <h2>The Four Formats, Priced</h2>
+        <table class="price-table">
+            <thead><tr><th>Format</th><th>What it is for</th><th>On this page</th><th>Price</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Single sachet</td><td>One cup, no commitment</td><td>Earl Grey Supreme; Victorian London Fog; Paris</td><td>$4.00 to $9.00</td></tr>
+            <tr>
+            <td>Tin of 30 sachets</td><td>A month of one flavour</td><td>Nutcracker Blend Tin of 30 Sachets; Holiday Tea Tin of 30</td><td>$18.50</td></tr>
+            <tr>
+            <td>Sampler</td><td>Comparing several teas at once</td><td>Teabag & Honey Sampler; Tea Chest Featuring Eight Teas</td><td>$29.95 each</td></tr>
+            <tr>
+            <td>Loose leaf and single origin</td><td>The specialist shelf</td><td>Dragon Pearl Jasmine; Japanese Sencha; Supreme Matcha</td><td>$16.50 to $19.95</td></tr>
+            <tr>
+            <td>Gift and starter kit</td><td>A ritual, not just tea</td><td>The Book of Holiday Tea; Supreme Matcha Starter Kit</td><td>$55.00 to $59.85</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=2428YtrCoo44anLLy_aQ5OC8P5ecaTn_bnCFdxpuPnqKt8iLjCcLwCcPfxNFtVcmvYa4lW398Hlt2aVmEZP_bs4Jw5l2ynqmNrq_a6vpTA_c_c&new=https%3A%2F%2Fwww.harney.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Harney</a>.</p>
+        <p>Read that ladder from the bottom up. Single sachets are the cheapest way to learn, thirty-sachet tins are the cheapest way to drink, samplers are the cheapest way to compare, and the loose-leaf and matcha shelves are where the store stops being a grocery and starts being a specialist.</p>
+        <h2>What Each $29.95 Sampler Is Actually For</h2>
+        <p>Teabag & Honey Sampler and Tea Chest Featuring Eight Teas cost the same $29.95 and do completely different jobs. The Tea Chest is a survey — eight teas, one decision, ideal if you genuinely cannot say whether yours is a black-tea or a green-tea household. The honey sampler assumes you already know you like black tea and only want to settle the sweetener question. Buy the chest first. Buy the honey version on a restock, when you are provisioning a household rather than exploring a range.</p>
+        <h2>The $59 Line Decides the Basket</h2>
+        <p>Free shipping starts at $59, which quietly sets the shape of every order on the site. One $30 tin sits about $29 short of the line; two tins cross it. That is merchandising rather than coincidence, and the sensible response is not to resist it but to close the gap with something you would have bought next month anyway — a $16.50 Japanese Sencha, a $19.95 Supreme Matcha — instead of an $18.50 novelty tin that exists only to reach the number. The difference between those two choices is whether the fourth item ever gets drunk.</p>
+        <h2>Matcha Is a Separate Purchase</h2>
+        <p>Supreme Matcha at $19.95 and the Supreme Matcha Starter Kit at $59.85 are not the same decision at two prices. The kit only pays for itself if you own no bowl, no whisk and no scoop, because those are the parts a kitchen cannot improvise convincingly. If you already whisk matcha in a cereal bowl with a fork — and plenty of people do — buy the $19.95 tin and spend the difference on tea you will actually finish.</p>
+        <h2>Timing the 20% Code Against Shipping</h2>
+        <p>The Holiday Hub is open with 20% off orders of $30 or more using code HOLIDAY, and this is where the arithmetic gets interesting. A $30 order qualifies for the discount but not for free shipping, so the saving and the delivery charge can cancel each other out almost exactly. Either push the basket past $59 so that both apply, or accept that one $30 tin with 20% off plus shipping costs roughly what the tin costs at full price — in which case the honest move is to wait.</p>
+        <h2>What to Skip on a First Order</h2>
+        <p>Skip the gift packaging, skip the second matcha kit, and skip the seasonal blends in thirty-sachet tins until a $4 sachet has told you that you like the blend. The Historic Royal Palaces Collection and Fresh Brew Iced Teas are two shelves built around a specific occasion, and both are easy to buy in a format you will not finish. The Book of Holiday Tea at $55.00 is a gift object first and a tea second; treat it as one.</p>
+        <h2>The First Order, in Four Lines</h2>
+        <ul>
+            <li>Two or three sachets at $4.00: Earl Grey Supreme, Victorian London Fog, and one you cannot pronounce.</li>
+            <li>One $29.95 Tea Chest Featuring Eight Teas, to map the range in a single purchase.</li>
+            <li>A $16.50 Japanese Sencha or a $19.95 Supreme Matcha to cross the $59 shipping line deliberately.</li>
+            <li>Nothing in a thirty-sachet tin until a single sachet has earned it.</li>
+        </ul>
+        <blockquote><p>A tea store with four formats is not asking you to pick a favourite. It is asking you to pick a size.</p></blockquote>
+        <h2>The Short Version</h2>
+        <p>Sachets first, sampler second, tin third, and the $59 line last, because it is the only number on the page that changes what your basket should contain. Hot Cinnamon Spice at $30 and Nutcracker Blend at $18.50 are both fine places to end up; neither is a sensible place to start, and the $4 shelf between them is the reason this store is easy to shop.</p>
+        <div class="buy-block">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=2428YtrCoo44anLLy_aQ5OC8P5ecaTn_bnCFdxpuPnqKt8iLjCcLwCcPfxNFtVcmvYa4lW398Hlt2aVmEZP_bs4Jw5l2ynqmNrq_a6vpTA_c_c&new=https%3A%2F%2Fwww.harney.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Harney & Sons</a></p>
+        </div>
+        <p>Prices, pack sizes and the free-shipping threshold above were checked against the store at the time of writing; seasonal codes move, so confirm both before checkout.</p>
+        <p style="font-size:13px;color:#888;">Harney 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=2428YtrCoo44anLLy_aQ5OC8P5ecaTn_bnCFdxpuPnqKt8iLjCcLwCcPfxNFtVcmvYa4lW398Hlt2aVmEZP_bs4Jw5l2ynqmNrq_a6vpTA_c_c&new=https%3A%2F%2Fwww.harney.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>TopPick Reviews</h4>
+                <p>Independent review &amp; buying guide site covering fashion, home, pets, travel and everything in between. Honest verdicts, real experience.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Fashion &amp; Apparel</a>
+                <a href="#">Home &amp; Living</a>
+                <a href="#">Pets &amp; Pet Care</a>
+                <a href="#">Travel &amp; Flights</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 TopPick Reviews. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+</body>
+</html>

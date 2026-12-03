@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pond Planet: The Order to Buy Pond Gear in, and Why | TopPick Reviews</title>
+    <meta name="description" content="Buy pond kit in the right order: volume first, then filtration and UV, then treatments and food. What Pond Planet's range and £49 threshold mean.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#262A2E;
+            --ink-soft:#4A5058;
+            --cream:#FAF7F2;
+            --cream-deep:#F1EBE1;
+            --terracotta:#C4552D;
+            --amber:#E8A33D;
+            --sage:#6F8F6C;
+            --white:#FFFFFF;
+            --muted:#8A8F96;
+            --line:#E6DED0;
+            --shadow:0 8px 24px rgba(38,42,46,0.10);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'Inter',sans-serif; background:var(--cream); color:var(--ink-soft); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Manrope',sans-serif; color:var(--ink); font-weight:700; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+        header {
+            position:sticky;
+            top:0;
+            z-index:999;
+            background:rgba(255,255,255,0.92);
+            backdrop-filter:blur(10px);
+            border-bottom:1px solid var(--line);
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:72px; }
+        .logo { font-family:'Manrope',sans-serif; font-size:23px; font-weight:700; color:var(--ink); text-decoration:none; letter-spacing:-0.5px; }
+        .logo span { color:var(--terracotta); }
+        .nav-links a { color:var(--ink-soft); text-decoration:none; margin-left:32px; font-size:15px; transition:var(--transition); }
+        .nav-links a:hover { color:var(--terracotta); }
+        .article-wrap { max-width:800px; margin:60px auto; }
+        .post-meta { color:var(--terracotta); font-size:14px; font-weight:600; margin-bottom:20px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:30px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:25px; margin:44px 0 16px; }
+        .article-body h3 { font-size:19px; margin:30px 0 12px; color:var(--ink-soft); }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--ink); }
+        .article-body a:not(.btn-dark) { color:var(--terracotta); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-dark):hover { color:var(--amber); text-decoration:underline; }
+        .tip-box {
+            background:rgba(111,143,108,0.08);
+            border-left:3px solid var(--sage);
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .tip-box strong { color:var(--sage); }
+        .warn-box {
+            background:rgba(208,90,90,0.06);
+            border-left:3px solid #D05A5A;
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .warn-box strong { color:#D05A5A; }
+        .price-table {
+            width:100%;
+            border-collapse:collapse;
+            margin:26px 0 30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:12px;
+            overflow:hidden;
+            font-size:15px;
+        }
+        .price-table th { background:var(--ink); color:#fff; text-align:left; padding:13px 16px; font-family:'Manrope',sans-serif; font-size:14px; letter-spacing:0.3px; }
+        .price-table td { padding:12px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        .price-table tr:last-child td { border-bottom:none; }
+        .price-table td:first-child { color:var(--ink); font-weight:600; }
+        .price-table td:nth-child(2) { color:var(--terracotta); font-weight:600; }
+        .pick-grid {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:30px 0 40px;
+        }
+        .pick-card {
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+            padding:24px 24px 22px;
+            transition:var(--transition);
+        }
+        .pick-card:hover { border-color:var(--terracotta); box-shadow:var(--shadow); }
+        .pick-card .pick-tag {
+            display:inline-block;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:0.6px;
+            text-transform:uppercase;
+            color:var(--sage);
+            background:rgba(111,143,108,0.10);
+            padding:4px 10px;
+            border-radius:20px;
+            margin-bottom:12px;
+        }
+        .pick-card h3 { margin:0 0 8px; font-size:18px; }
+        .pick-card .pick-price { color:var(--terracotta); font-weight:700; font-family:'Manrope',sans-serif; margin-bottom:10px; }
+        .pick-card p { font-size:15px; margin-bottom:0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:30px;
+            margin:40px 0;
+            padding:30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+        }
+        .pros h3 { color:var(--sage); margin-bottom:15px; }
+        .cons h3 { color:#D05A5A; margin-bottom:15px; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; }
+        .buy-block {
+            text-align:center;
+            padding:40px;
+            background:linear-gradient(135deg, var(--ink), #3A4048);
+            border-radius:14px;
+            margin:50px 0;
+            box-shadow:var(--shadow);
+        }
+        .buy-block h3 { color:#fff; margin-bottom:14px; font-size:24px; }
+        .buy-block p { color:#C9C5BE; margin-bottom:24px; }
+        .btn-dark {
+            display:inline-block;
+            padding:15px 40px;
+            background:var(--terracotta);
+            color:#fff;
+            text-decoration:none;
+            font-weight:600;
+            border-radius:30px;
+            transition:var(--transition);
+        }
+        .btn-dark:hover { background:var(--amber); transform:translateY(-3px); box-shadow:var(--shadow); }
+        .related-posts { margin-top:70px; }
+        .related-posts h2 { text-align:center; margin-bottom:30px; }
+        .related-posts a { color:var(--terracotta); text-decoration:none; }
+        .related-posts a:hover { color:var(--ink); }
+        footer {
+            background:var(--ink);
+            padding:60px 0 30px;
+            margin-top:80px;
+        }
+        .footer-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:40px;
+            margin-bottom:50px;
+        }
+        .footer-col h4 { color:#fff; margin-bottom:20px; font-size:18px; }
+        .footer-col p { color:#B6B3AC; font-size:14px; }
+        .footer-col a {
+            display:block;
+            color:#B6B3AC;
+            text-decoration:none;
+            margin-bottom:10px;
+            font-size:14px;
+            transition:var(--transition);
+        }
+        .footer-col a:hover { color:var(--amber); }
+        .copyright {
+            text-align:center;
+            color:#8E8B85;
+            font-size:13px;
+            padding-top:20px;
+            border-top:1px solid rgba(255,255,255,0.12);
+        }
+        @media(max-width:768px) {
+            .pros-cons, .pick-grid { grid-template-columns:1fr; }
+            .footer-grid { grid-template-columns:1fr 1fr; }
+            .article-wrap h1 { font-size:28px; }
+        }
+        @media(max-width:600px) {
+            .footer-grid { grid-template-columns:1fr; }
+            .nav-links { display:none; }
+            .price-table { font-size:14px; }
+            .price-table th, .price-table td { padding:10px 10px; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Top<span>Pick</span> Reviews</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">Buying Guides</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published: March 2, 2026 | Category: Home & Living</div>
+    <h1>Pond Planet: The Order to Buy Pond Gear in, and Why</h1>
+
+    <div class="article-body">
+        <p>Every pond purchase sits downstream of one number, and it is not a price. It is the volume in litres. Get that wrong and the filter is undersized, the treatment dose is wrong, and the pump moves water it cannot clean. Pond Planet puts two calculators on its own homepage for exactly this reason – one for pond volume, one for liner and underlay – which tells you where the shop thinks the decision starts. It starts before the basket.</p>
+        <h2>Work out the litres before you look at filters</h2>
+        <p>The two calculators are not marketing extras; they are the only tools on the site that produce a number you will use three more times. Volume sets the filter rating, the treatment dose and, indirectly, how much food your stock actually needs. Liner maths sets the underlay and the shape of the hole, which is the one mistake that cannot be fixed by ordering again. Do those two sums first, write the figures down, and the rest of the catalogue becomes a shortlist instead of a browse.</p>
+        <p>The shop has been selling pond supplies long enough to describe itself as drawing on over 40 years of pond keeping experience, and its range is organised the way a pond is actually built: pumps, filters, liner and underlay, treatments and testing, fish food, pond and garden lighting. That order is also a sensible buying order. Anything bought out of sequence – food before filtration, lighting before the electrics are settled – tends to be bought twice.</p>
+        <h2>Filtration and UV do two different jobs</h2>
+        <p>A filter removes what it can trap; a UV clarifier deals with what it cannot. Pond Planet's own guide is blunt about the mechanism: a UV clarifier clumps single-celled algae so that the filter can then remove them. That is why buying a bigger filter does not clear green water on its own, and why a UV unit without decent mechanical filtration just moves the problem along. Treat them as a pair, and size both against the litres you calculated, not against the size of the pond in your head. A filter cover is the cheap addition most people skip, and it is the one that keeps leaves out of the media before they rot.</p>
+        <table class="price-table">
+            <thead><tr><th>Job on the pond</th><th>What to look at</th><th>Why it comes at this point</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Know the volume</td><td>Volume and liner calculators</td><td>Every later number depends on it</td></tr>
+            <tr>
+            <td>Remove solids</td><td>Pond filters and filter covers</td><td>Sized against litres, not looks</td></tr>
+            <tr>
+            <td>Clear green water</td><td>UV clarifier matched to the filter</td><td>Clumps algae for the filter to catch</td></tr>
+            <tr>
+            <td>Fix water quality</td><td>Treatments and test kits</td><td>Only after a test says what is wrong</td></tr>
+            <tr>
+            <td>Feed the fish</td><td>Staple and colour foods</td><td>Last, because it follows the stocking level</td></tr>
+            <tr>
+            <td>Light the garden</td><td>Pond and garden lighting</td><td>Once the hard landscaping is settled</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=35c4p8bOBzkk6Ynx4epVTc9NKeUzJTC0WD6c7aJ1lVn_bkpwAunCIU4iZ8gsTnp39NcFcM98gW3_acQfCcFSQ_bGAwlUeJPMyHpRtK5xQ_c_c&new=https%3A%2F%2Fwww.pond-planet.co.uk" target="_blank" rel="sponsored nofollow noopener">Shop Pond Planet</a>.</p>
+        <h2>Fish food is where baskets quietly overspend</h2>
+        <p>The food shelf is the easiest place to spend money you did not plan to. Pond Planet lists Kockney Koi Bombay Mix from £6.49, Koi Cakes from £10.99 and Peaches and Cream from £13.99, while the specialist colour foods run from around £53.59 up to £62.69. That is a tenfold spread across products that all feed the same fish. The rational split is a staple food bought by weight as the everyday base, and a colour food used as a top-up for the fish you actually look at closely – not the other way round.</p>
+        <h2>The £49 threshold changes what a first order should be</h2>
+        <p>Delivery is free as standard on orders over £49, and there is a further £5 off a first order over £55. Put those two together and the arithmetic is unusually clear: a first basket at £55 or more clears both thresholds at once, so a £49 basket is the worst value on the site. If the pond needs a treatment, a test kit and a bag of food anyway, that combination is the natural way to land above the line without buying anything speculative. Same day dispatch means the timing is yours to choose, not the shop's.</p>
+        <ul>
+            <li>Volume in litres worked out and written down, not estimated.</li>
+            <li>Filter rated for that volume, with a UV clarifier sized to match it.</li>
+            <li>Test kit in the basket before any treatment, so the dose follows a reading.</li>
+            <li>Food bought as a staple first; colour food only as a deliberate extra.</li>
+            <li>Account opened before checkout – Pond Points pays 2 points for every £1 spent online.</li>
+            <li>Filter covers considered if the pond sits under trees.</li>
+        </ul>
+        <h2>Brands matter for one reason: spares</h2>
+        <p>Pond Planet describes itself as an official supplier for Oase, Laguna, Evolution Aqua, Pontec, NT Labs, Gordon Low, Nishikoi and Hozelock, which matters less at the moment of purchase than it does two years later. Filters need replacement media, UV units need lamps, pumps need seals. A pond built around a brand the shop stocks deeply is a pond you can maintain from one basket instead of three tabs. The Oase Organix aquarium food section and the Oase-branded pond range are the clearest example of that depth.</p>
+        <h2>What I would not buy yet</h2>
+        <p>Not a treatment before a test – the shop sells the test kits for a reason, and guessing at a dose is how ponds get worse. Not a second filter to solve green water, because the UV clarifier is the part that is missing. Not lighting until the planting and the electrics are settled, since pond and garden lighting is the last thing that should be positioned. And not a bulk bag of colour food for a pond whose stocking level you have not counted.</p>
+        <blockquote><p>The volume in litres decides the filter, the filter decides the UV, and the test decides the treatment. Buy in that order and the pond costs less than buying in any other.</p></blockquote>
+        <div class="buy-block">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=35c4p8bOBzkk6Ynx4epVTc9NKeUzJTC0WD6c7aJ1lVn_bkpwAunCIU4iZ8gsTnp39NcFcM98gW3_acQfCcFSQ_bGAwlUeJPMyHpRtK5xQ_c_c&new=https%3A%2F%2Fwww.pond-planet.co.uk" target="_blank" rel="sponsored nofollow noopener">Shop Pond Planet</a></p>
+        </div>
+        <p>Start with the two calculators, size the filter and UV against the result, keep a test kit in the cupboard, and treat food as a running cost rather than a purchase. Then check the basket against the £49 line before paying – the same pond, built in that order, is cheaper and easier to keep clear.</p>
+        <p style="font-size:13px;color:#888;">Pond Planet 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=35c4p8bOBzkk6Ynx4epVTc9NKeUzJTC0WD6c7aJ1lVn_bkpwAunCIU4iZ8gsTnp39NcFcM98gW3_acQfCcFSQ_bGAwlUeJPMyHpRtK5xQ_c_c&new=https%3A%2F%2Fwww.pond-planet.co.uk" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>TopPick Reviews</h4>
+                <p>Independent review &amp; buying guide site covering fashion, home, pets, travel and everything in between. Honest verdicts, real experience.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Fashion &amp; Apparel</a>
+                <a href="#">Home &amp; Living</a>
+                <a href="#">Pets &amp; Pet Care</a>
+                <a href="#">Travel &amp; Flights</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 TopPick Reviews. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+</body>
+</html>

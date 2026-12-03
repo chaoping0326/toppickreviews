@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ignition for bookkeepers: price first, proposal second | TopPick Reviews</title>
+    <meta name="description" content="Most proposal problems are pricing problems in disguise. How to set up pricing, proposals and payments in Ignition, in the order that gets invoices paid.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#262A2E;
+            --ink-soft:#4A5058;
+            --cream:#FAF7F2;
+            --cream-deep:#F1EBE1;
+            --terracotta:#C4552D;
+            --amber:#E8A33D;
+            --sage:#6F8F6C;
+            --white:#FFFFFF;
+            --muted:#8A8F96;
+            --line:#E6DED0;
+            --shadow:0 8px 24px rgba(38,42,46,0.10);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'Inter',sans-serif; background:var(--cream); color:var(--ink-soft); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Manrope',sans-serif; color:var(--ink); font-weight:700; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+        header {
+            position:sticky;
+            top:0;
+            z-index:999;
+            background:rgba(255,255,255,0.92);
+            backdrop-filter:blur(10px);
+            border-bottom:1px solid var(--line);
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:72px; }
+        .logo { font-family:'Manrope',sans-serif; font-size:23px; font-weight:700; color:var(--ink); text-decoration:none; letter-spacing:-0.5px; }
+        .logo span { color:var(--terracotta); }
+        .nav-links a { color:var(--ink-soft); text-decoration:none; margin-left:32px; font-size:15px; transition:var(--transition); }
+        .nav-links a:hover { color:var(--terracotta); }
+        .article-wrap { max-width:800px; margin:60px auto; }
+        .post-meta { color:var(--terracotta); font-size:14px; font-weight:600; margin-bottom:20px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:30px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:25px; margin:44px 0 16px; }
+        .article-body h3 { font-size:19px; margin:30px 0 12px; color:var(--ink-soft); }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--ink); }
+        .article-body a:not(.btn-dark) { color:var(--terracotta); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-dark):hover { color:var(--amber); text-decoration:underline; }
+        .tip-box {
+            background:rgba(111,143,108,0.08);
+            border-left:3px solid var(--sage);
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .tip-box strong { color:var(--sage); }
+        .warn-box {
+            background:rgba(208,90,90,0.06);
+            border-left:3px solid #D05A5A;
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .warn-box strong { color:#D05A5A; }
+        .price-table {
+            width:100%;
+            border-collapse:collapse;
+            margin:26px 0 30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:12px;
+            overflow:hidden;
+            font-size:15px;
+        }
+        .price-table th { background:var(--ink); color:#fff; text-align:left; padding:13px 16px; font-family:'Manrope',sans-serif; font-size:14px; letter-spacing:0.3px; }
+        .price-table td { padding:12px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        .price-table tr:last-child td { border-bottom:none; }
+        .price-table td:first-child { color:var(--ink); font-weight:600; }
+        .price-table td:nth-child(2) { color:var(--terracotta); font-weight:600; }
+        .pick-grid {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:30px 0 40px;
+        }
+        .pick-card {
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+            padding:24px 24px 22px;
+            transition:var(--transition);
+        }
+        .pick-card:hover { border-color:var(--terracotta); box-shadow:var(--shadow); }
+        .pick-card .pick-tag {
+            display:inline-block;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:0.6px;
+            text-transform:uppercase;
+            color:var(--sage);
+            background:rgba(111,143,108,0.10);
+            padding:4px 10px;
+            border-radius:20px;
+            margin-bottom:12px;
+        }
+        .pick-card h3 { margin:0 0 8px; font-size:18px; }
+        .pick-card .pick-price { color:var(--terracotta); font-weight:700; font-family:'Manrope',sans-serif; margin-bottom:10px; }
+        .pick-card p { font-size:15px; margin-bottom:0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:30px;
+            margin:40px 0;
+            padding:30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+        }
+        .pros h3 { color:var(--sage); margin-bottom:15px; }
+        .cons h3 { color:#D05A5A; margin-bottom:15px; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; }
+        .buy-block {
+            text-align:center;
+            padding:40px;
+            background:linear-gradient(135deg, var(--ink), #3A4048);
+            border-radius:14px;
+            margin:50px 0;
+            box-shadow:var(--shadow);
+        }
+        .buy-block h3 { color:#fff; margin-bottom:14px; font-size:24px; }
+        .buy-block p { color:#C9C5BE; margin-bottom:24px; }
+        .btn-dark {
+            display:inline-block;
+            padding:15px 40px;
+            background:var(--terracotta);
+            color:#fff;
+            text-decoration:none;
+            font-weight:600;
+            border-radius:30px;
+            transition:var(--transition);
+        }
+        .btn-dark:hover { background:var(--amber); transform:translateY(-3px); box-shadow:var(--shadow); }
+        .related-posts { margin-top:70px; }
+        .related-posts h2 { text-align:center; margin-bottom:30px; }
+        .related-posts a { color:var(--terracotta); text-decoration:none; }
+        .related-posts a:hover { color:var(--ink); }
+        footer {
+            background:var(--ink);
+            padding:60px 0 30px;
+            margin-top:80px;
+        }
+        .footer-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:40px;
+            margin-bottom:50px;
+        }
+        .footer-col h4 { color:#fff; margin-bottom:20px; font-size:18px; }
+        .footer-col p { color:#B6B3AC; font-size:14px; }
+        .footer-col a {
+            display:block;
+            color:#B6B3AC;
+            text-decoration:none;
+            margin-bottom:10px;
+            font-size:14px;
+            transition:var(--transition);
+        }
+        .footer-col a:hover { color:var(--amber); }
+        .copyright {
+            text-align:center;
+            color:#8E8B85;
+            font-size:13px;
+            padding-top:20px;
+            border-top:1px solid rgba(255,255,255,0.12);
+        }
+        @media(max-width:768px) {
+            .pros-cons, .pick-grid { grid-template-columns:1fr; }
+            .footer-grid { grid-template-columns:1fr 1fr; }
+            .article-wrap h1 { font-size:28px; }
+        }
+        @media(max-width:600px) {
+            .footer-grid { grid-template-columns:1fr; }
+            .nav-links { display:none; }
+            .price-table { font-size:14px; }
+            .price-table th, .price-table td { padding:10px 10px; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Top<span>Pick</span> Reviews</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">Buying Guides</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published: March 14, 2026 | Category: Lifestyle</div>
+    <h1>Ignition for bookkeepers: price first, proposal second</h1>
+
+    <div class="article-body">
+        <p>Most bookkeeping and advisory firms do not have a proposal problem. They have a pricing problem that arrives disguised as a proposal problem. The symptom is familiar: a client says yes and you feel relief rather than satisfaction, or a proposal sits unanswered for three weeks while you quietly hope it dies. Both are signals that the price was set by feel, and that the document meant to explain it had nothing to explain. Fix the order of the work — price, then proposal, then collection — and the rest of the workflow gets simpler.</p>
+        <h2>The order that works</h2>
+        <p>Ignition is built around the sequence from prospect to paid, with pricing, proposals, e-signature and payments in one line. That matters less as a feature list than as a constraint on how you work: you cannot skip the pricing step and hope the proposal carries it. Decide the number before you open the proposal, and the document becomes a short explanation instead of a negotiation.</p>
+        <table class="price-table">
+            <thead><tr><th>Step</th><th>What it locks in</th><th>What breaks without it</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Price the service</td><td>A number you can defend in one sentence</td><td>Every proposal turns into a bespoke quote</td></tr>
+            <tr>
+            <td>Build the proposal</td><td>Scope, inclusions and the fee in one place</td><td>Clients compare on price alone, because scope is missing</td></tr>
+            <tr>
+            <td>Send for signature</td><td>A dated record of what was agreed</td><td>Work starts before anything is signed</td></tr>
+            <tr>
+            <td>Collect payment</td><td>A payment schedule attached to the engagement</td><td>Chasing becomes a monthly manual task</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/9ee27WVNH3d9R39n_ay5IHIBF5p9HhZNUqk21Ay_bLHH7nH7xSThm8D4p65sRNuiwv82C_bfni4Y3kgPT0od1uq9Ho74xDJNRAGujidWO3MZA_c_c?url=https%3A%2F%2Fwww.ignitionapp.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Ignitionapp</a>.</p>
+        <p>Read the middle column as a chain. If the price is vague, the proposal has to hedge; if the proposal hedges, the signature is delayed; if the signature is delayed, the payment schedule starts late. Almost every slow month in a service firm traces back to the first row of that table.</p>
+        <h2>A proposal is a pricing document</h2>
+        <p>The reason proposals get rewritten endlessly is that they carry two jobs at once: they describe what the client gets, and they justify what it costs. Those two jobs belong together, but only if the scope is written in the client's language rather than the firm's. "Monthly bookkeeping" describes an activity. "Books closed by the tenth, reconciled, with a monthly summary call" describes an outcome, and an outcome can be priced without argument. When the scope is written as outcomes, the fee stops looking arbitrary, and the option to raise it later stops feeling like a confrontation.</p>
+        <p>The same logic applies to tiers. If you offer three levels, make the middle one the one you want most clients to choose, and make the difference between levels something the client can feel — response time, reporting depth, the number of calls. A tier that differs only in price is not a tier, it is a test of how much the client likes you.</p>
+        <h2>Getting paid is a workflow</h2>
+        <p>Payment is where most firms still work manually, and where the software earns its place. A payment schedule attached to the engagement at signature turns collection from a monthly memory exercise into a default. The practical rule: never sign an engagement without a collection date attached to it. A proposal signed in March with no schedule attached will be invoiced in April, chased in May, and discounted in June.</p>
+        <h2>What 8,500 businesses actually tells you</h2>
+        <p>The site notes that more than 8,500 service-based businesses use the product, and it names a feature called Price Insights. Neither the number nor the feature makes your pricing correct. What they do tell you is that the workflow is not exotic: your peers are running proposals and payment schedules in the same shape, which makes peer pricing comparable and your own hesitation less special. Use it as a reference point, not as an answer.</p>
+        <h2>Set this up in week one</h2>
+        <ul>
+            <li>One service catalogue with your three most common engagements, each with a fixed fee and a written scope — no hourly fallback hidden in the notes.</li>
+            <li>A proposal template whose first page states the outcome and the fee, and whose second page lists what is not included.</li>
+            <li>A payment schedule attached to every engagement, with the first instalment due at signature rather than after the first month.</li>
+            <li>One pipeline board that shows proposal status honestly, including the ones you are waiting on rather than the ones you have won.</li>
+            <li>A single place where the signed proposal and the payment record live together, so the March conversation can be answered in April.</li>
+        </ul>
+        <h2>Automate follow-up, not judgement</h2>
+        <p>The two things genuinely worth automating are the boring ones: reminders on unsigned proposals, and reminders on unpaid instalments. Both are predictable, both are easy to forget, and neither requires taste. What is not worth automating is the conversation about scope. An automatic nudge after four days is helpful; an automatic proposal generated from a price list without looking at the client's books is how firms end up delivering work they never priced.</p>
+        <blockquote><p>"Ignition allowed us to more than double our revenue. It's replaced and sped up the proposal and sales process and we can scale the number of proposals we send out."</p></blockquote>
+        <p>That quote is instructive for what it does not say. It does not claim the software found the clients or set the prices. It says the process got faster and the volume became manageable — which is what a workflow tool can honestly promise, and what a firm should expect from it.</p>
+        <h2>What it costs to start</h2>
+        <p>The page advertises getting started as simple and free, and the price shown is 0 dollars, so the honest way to evaluate it is to build one real proposal rather than a demo. Take a client you already know, price the work in the tool, send it, and see whether the document reads the way you would explain it on a call. If it does, the rest of the setup is copying the pattern; if it does not, the problem is the scope wording, and no tool will fix that.</p>
+        <div class="buy-block">
+            <p><a href="https://app.partnermatic.com/track/9ee27WVNH3d9R39n_ay5IHIBF5p9HhZNUqk21Ay_bLHH7nH7xSThm8D4p65sRNuiwv82C_bfni4Y3kgPT0od1uq9Ho74xDJNRAGujidWO3MZA_c_c?url=https%3A%2F%2Fwww.ignitionapp.com%2F" target="_blank" rel="sponsored nofollow noopener">Start free with Ignition</a></p>
+        </div>
+        <p>Then set a review date, eight weeks out, and look at three numbers: how many proposals went out, how many were signed, and how many instalments arrived without a manual chase. Those three numbers describe the health of the practice better than any dashboard built to impress you.</p>
+        <p style="font-size:13px;color:#888;">Ignitionapp 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/9ee27WVNH3d9R39n_ay5IHIBF5p9HhZNUqk21Ay_bLHH7nH7xSThm8D4p65sRNuiwv82C_bfni4Y3kgPT0od1uq9Ho74xDJNRAGujidWO3MZA_c_c?url=https%3A%2F%2Fwww.ignitionapp.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>TopPick Reviews</h4>
+                <p>Independent review &amp; buying guide site covering fashion, home, pets, travel and everything in between. Honest verdicts, real experience.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Fashion &amp; Apparel</a>
+                <a href="#">Home &amp; Living</a>
+                <a href="#">Pets &amp; Pet Care</a>
+                <a href="#">Travel &amp; Flights</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 TopPick Reviews. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+</body>
+</html>

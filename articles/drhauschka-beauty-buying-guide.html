@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Hauschka: Sets, Singles and the $125 Gift Threshold | TopPick Reviews</title>
+    <meta name="description" content="How to shop Dr. Hauschka sensibly: holiday sets versus single products, the Signature Advent Calendar, the find-your-skin tool, and the free gift at $125.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#262A2E;
+            --ink-soft:#4A5058;
+            --cream:#FAF7F2;
+            --cream-deep:#F1EBE1;
+            --terracotta:#C4552D;
+            --amber:#E8A33D;
+            --sage:#6F8F6C;
+            --white:#FFFFFF;
+            --muted:#8A8F96;
+            --line:#E6DED0;
+            --shadow:0 8px 24px rgba(38,42,46,0.10);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'Inter',sans-serif; background:var(--cream); color:var(--ink-soft); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Manrope',sans-serif; color:var(--ink); font-weight:700; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+        header {
+            position:sticky;
+            top:0;
+            z-index:999;
+            background:rgba(255,255,255,0.92);
+            backdrop-filter:blur(10px);
+            border-bottom:1px solid var(--line);
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:72px; }
+        .logo { font-family:'Manrope',sans-serif; font-size:23px; font-weight:700; color:var(--ink); text-decoration:none; letter-spacing:-0.5px; }
+        .logo span { color:var(--terracotta); }
+        .nav-links a { color:var(--ink-soft); text-decoration:none; margin-left:32px; font-size:15px; transition:var(--transition); }
+        .nav-links a:hover { color:var(--terracotta); }
+        .article-wrap { max-width:800px; margin:60px auto; }
+        .post-meta { color:var(--terracotta); font-size:14px; font-weight:600; margin-bottom:20px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:30px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:25px; margin:44px 0 16px; }
+        .article-body h3 { font-size:19px; margin:30px 0 12px; color:var(--ink-soft); }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--ink); }
+        .article-body a:not(.btn-dark) { color:var(--terracotta); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-dark):hover { color:var(--amber); text-decoration:underline; }
+        .tip-box {
+            background:rgba(111,143,108,0.08);
+            border-left:3px solid var(--sage);
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .tip-box strong { color:var(--sage); }
+        .warn-box {
+            background:rgba(208,90,90,0.06);
+            border-left:3px solid #D05A5A;
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .warn-box strong { color:#D05A5A; }
+        .price-table {
+            width:100%;
+            border-collapse:collapse;
+            margin:26px 0 30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:12px;
+            overflow:hidden;
+            font-size:15px;
+        }
+        .price-table th { background:var(--ink); color:#fff; text-align:left; padding:13px 16px; font-family:'Manrope',sans-serif; font-size:14px; letter-spacing:0.3px; }
+        .price-table td { padding:12px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        .price-table tr:last-child td { border-bottom:none; }
+        .price-table td:first-child { color:var(--ink); font-weight:600; }
+        .price-table td:nth-child(2) { color:var(--terracotta); font-weight:600; }
+        .pick-grid {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:30px 0 40px;
+        }
+        .pick-card {
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+            padding:24px 24px 22px;
+            transition:var(--transition);
+        }
+        .pick-card:hover { border-color:var(--terracotta); box-shadow:var(--shadow); }
+        .pick-card .pick-tag {
+            display:inline-block;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:0.6px;
+            text-transform:uppercase;
+            color:var(--sage);
+            background:rgba(111,143,108,0.10);
+            padding:4px 10px;
+            border-radius:20px;
+            margin-bottom:12px;
+        }
+        .pick-card h3 { margin:0 0 8px; font-size:18px; }
+        .pick-card .pick-price { color:var(--terracotta); font-weight:700; font-family:'Manrope',sans-serif; margin-bottom:10px; }
+        .pick-card p { font-size:15px; margin-bottom:0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:30px;
+            margin:40px 0;
+            padding:30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+        }
+        .pros h3 { color:var(--sage); margin-bottom:15px; }
+        .cons h3 { color:#D05A5A; margin-bottom:15px; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; }
+        .buy-block {
+            text-align:center;
+            padding:40px;
+            background:linear-gradient(135deg, var(--ink), #3A4048);
+            border-radius:14px;
+            margin:50px 0;
+            box-shadow:var(--shadow);
+        }
+        .buy-block h3 { color:#fff; margin-bottom:14px; font-size:24px; }
+        .buy-block p { color:#C9C5BE; margin-bottom:24px; }
+        .btn-dark {
+            display:inline-block;
+            padding:15px 40px;
+            background:var(--terracotta);
+            color:#fff;
+            text-decoration:none;
+            font-weight:600;
+            border-radius:30px;
+            transition:var(--transition);
+        }
+        .btn-dark:hover { background:var(--amber); transform:translateY(-3px); box-shadow:var(--shadow); }
+        .related-posts { margin-top:70px; }
+        .related-posts h2 { text-align:center; margin-bottom:30px; }
+        .related-posts a { color:var(--terracotta); text-decoration:none; }
+        .related-posts a:hover { color:var(--ink); }
+        footer {
+            background:var(--ink);
+            padding:60px 0 30px;
+            margin-top:80px;
+        }
+        .footer-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:40px;
+            margin-bottom:50px;
+        }
+        .footer-col h4 { color:#fff; margin-bottom:20px; font-size:18px; }
+        .footer-col p { color:#B6B3AC; font-size:14px; }
+        .footer-col a {
+            display:block;
+            color:#B6B3AC;
+            text-decoration:none;
+            margin-bottom:10px;
+            font-size:14px;
+            transition:var(--transition);
+        }
+        .footer-col a:hover { color:var(--amber); }
+        .copyright {
+            text-align:center;
+            color:#8E8B85;
+            font-size:13px;
+            padding-top:20px;
+            border-top:1px solid rgba(255,255,255,0.12);
+        }
+        @media(max-width:768px) {
+            .pros-cons, .pick-grid { grid-template-columns:1fr; }
+            .footer-grid { grid-template-columns:1fr 1fr; }
+            .article-wrap h1 { font-size:28px; }
+        }
+        @media(max-width:600px) {
+            .footer-grid { grid-template-columns:1fr; }
+            .nav-links { display:none; }
+            .price-table { font-size:14px; }
+            .price-table th, .price-table td { padding:10px 10px; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Top<span>Pick</span> Reviews</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">Buying Guides</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published: November 22, 2025 | Category: Beauty</div>
+    <h1>Dr. Hauschka: Sets, Singles and the $125 Gift Threshold</h1>
+
+    <div class="article-body">
+        <p>A natural skincare brand that has been doing the same thing since 1967 is either stubborn or right, and Dr. Hauschka's homepage makes the case for right: certified natural formulations, a product range organised by skin condition rather than by trend, and a holiday programme that leads with sets. For a shopper, that history is practical information. It means the catalogue is stable enough to plan around, and the seasonal offers are the only part that moves.</p>
+        <p>The brand's own founding line is quoted on the site: the founder did not like the creams on offer and wanted to mix them herself, with ingredients she liked. Read that as an instruction rather than a story. This is a range built to be combined into a routine, which is exactly why sets work here better than they do at most brands.</p>
+        <h2>Sets First, Singles Later</h2>
+        <p>Holiday sets are discounted by up to 30%, and the range of single products runs from $17.50 to $145. That spread is the whole argument for starting with a set: for roughly the price of one mid-range single you can test a routine built by the brand, then replace only the step you actually finish. Buying singles first is how people end up with four half-used products and no routine.</p>
+        <table class="price-table">
+            <thead><tr><th>Your situation</th><th>What to buy</th><th>Price anchor</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>New to the brand</td><td>A holiday set, up to 30% off</td><td>Entry point below the $125 gift threshold</td></tr>
+            <tr>
+            <td>Already have a routine</td><td>Replace the one step you finish, as a single</td><td>$17.50 to $55.00</td></tr>
+            <tr>
+            <td>Buying a gift for a skincare person</td><td>A set, or a single above $125 combined</td><td>$125 triggers the free gift</td></tr>
+            <tr>
+            <td>An advent-calendar household</td><td>Signature Advent Calendar, 25% off</td><td>One purchase, whole December</td></tr>
+            <tr>
+            <td>You do not know your skin type</td><td>The find-the-right-products tool, then a set</td><td>Use the tool before the discount</td></tr>
+            <tr>
+            <td>A larger commitment</td><td>The higher-priced single range</td><td>$115 to $145</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/cfb6xKFbnODnNxDA3kEPrZWNqgjfQ9jd9zRhfMbTWs5x6k1ZkoKsWCwus2s1rqz6Jp8TLoeDiHYHS8kXqF6_aMfxrAP08UY52sbHTu_bZfBw_c_c?url=https%3A%2F%2Fdrhauschka.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Drhauschka</a>.</p>
+        <h2>Reading the Set Discount Properly</h2>
+        <p>Up to 30% off is a ceiling, not a promise, and the useful habit is to price the set against the singles it contains rather than against the number on the banner. A set that replaces three $25 to $55 products is a real saving at 30% and a modest one at 15%. Do that arithmetic once, on the product page, and the holiday programme stops being a puzzle.</p>
+        <h2>The Advent Calendar Is a Season Purchase</h2>
+        <p>The Signature Advent Calendar at 25% off is the most interesting product on the page and the easiest to buy for the wrong reason. It is not a bargain sampler; it is a December routine in twenty-four pieces, and it only works for someone who will open it daily. Buy it for a person who already likes the brand, or for yourself if you have been meaning to try the range and want the decision made for you. At the discounted price it is also the cheapest way to try twenty-four products, which is either the appeal or the warning, depending on the person.</p>
+        <p>The holiday sets are the more flexible version of the same idea: a smaller number of products, a clear routine, and a discount that goes up to 30%. If you are buying in November for a December gift, the set is the safer choice, because it does not depend on the recipient opening a door every morning.</p>
+        <h2>Find the Right Products Before the Discount</h2>
+        <p>The site's find-the-right-products section is the step most people skip and the one that determines whether a set was a good buy. Natural skincare is organised around skin condition, and a set chosen for the wrong condition is a set you will not finish, however good the discount. Use the tool first, note the category it suggests, then look for a set that covers it. If the tool gives you two categories, buy the smaller set for the one that bothers you most — a short routine you finish beats a complete routine you abandon.</p>
+        <h2>The $125 Gift and the Free Shipping</h2>
+        <p>Ground shipping is free on all orders, which removes the usual threshold maths, and a free gift arrives with purchases over $125. That makes $125 the number to build a cart around if you are buying a gift: a single at $115 plus a small item clears it, and two mid-range products clear it comfortably. Below $125 there is no penalty beyond the missing gift, so a $75 order is not a mistake — it is simply a smaller order. Do not add a product you do not want to reach a gift you did not plan for.</p>
+        <h2>What Not to Buy</h2>
+        <ul>
+            <li>An advent calendar for someone who will not open it daily. Twenty-four doors is a commitment, not a gift.</li>
+            <li>A set chosen without using the find-your-skin tool. The wrong condition is the only real way to waste a discount.</li>
+            <li>Singles at full price when the holiday sets are discounted. Buy the set, then replace the step you finish.</li>
+            <li>A gift just under $125 without checking whether one small addition clears the free-gift line.</li>
+            <li>Duplicates of a step you already own. Natural routines are short by design.</li>
+            <li>The largest single in the range as a first purchase. Start where the range is cheapest to test.</li>
+        </ul>
+        <blockquote><p>A brand that has not changed its philosophy since 1967 is telling you something useful: buy the routine, not the novelty.</p></blockquote>
+        <h2>Customer Favourites and the FAQ</h2>
+        <p>The customer favourites section and the FAQ are the two places worth reading before checkout. Favourites tell you which products survive a routine rather than a launch, and the FAQ answers the questions that decide whether a natural routine suits you at all — what to expect, how to layer, how long a product lasts. Between them they replace most of what a counter assistant would tell you, without the upsell. If a favourite appears in a set you were already considering, that is the closest thing to a recommendation this site offers.</p>
+        <div class="buy-block">
+            <p><a href="https://app.partnermatic.com/track/cfb6xKFbnODnNxDA3kEPrZWNqgjfQ9jd9zRhfMbTWs5x6k1ZkoKsWCwus2s1rqz6Jp8TLoeDiHYHS8kXqF6_aMfxrAP08UY52sbHTu_bZfBw_c_c?url=https%3A%2F%2Fdrhauschka.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Dr. Hauschka</a></p>
+        </div>
+        <p>Find the category for your skin, buy it as a discounted set, and replace single steps as they run out. That is a cheaper and more honest way through a sixty-year-old range than buying the prettiest jar on the page.</p>
+        <p style="font-size:13px;color:#888;">Drhauschka 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/cfb6xKFbnODnNxDA3kEPrZWNqgjfQ9jd9zRhfMbTWs5x6k1ZkoKsWCwus2s1rqz6Jp8TLoeDiHYHS8kXqF6_aMfxrAP08UY52sbHTu_bZfBw_c_c?url=https%3A%2F%2Fdrhauschka.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>TopPick Reviews</h4>
+                <p>Independent review &amp; buying guide site covering fashion, home, pets, travel and everything in between. Honest verdicts, real experience.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Fashion &amp; Apparel</a>
+                <a href="#">Home &amp; Living</a>
+                <a href="#">Pets &amp; Pet Care</a>
+                <a href="#">Travel &amp; Flights</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 TopPick Reviews. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+</body>
+</html>

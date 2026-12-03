@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fire pit buying guide: wood, gas, and what fits your patio | TopPick Reviews</title>
+    <meta name="description" content="How to choose a fire pit without overspending: wood versus gas, realistic sizing, clearance and delivery checks, and what to skip on the first order.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#262A2E;
+            --ink-soft:#4A5058;
+            --cream:#FAF7F2;
+            --cream-deep:#F1EBE1;
+            --terracotta:#C4552D;
+            --amber:#E8A33D;
+            --sage:#6F8F6C;
+            --white:#FFFFFF;
+            --muted:#8A8F96;
+            --line:#E6DED0;
+            --shadow:0 8px 24px rgba(38,42,46,0.10);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'Inter',sans-serif; background:var(--cream); color:var(--ink-soft); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Manrope',sans-serif; color:var(--ink); font-weight:700; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+        header {
+            position:sticky;
+            top:0;
+            z-index:999;
+            background:rgba(255,255,255,0.92);
+            backdrop-filter:blur(10px);
+            border-bottom:1px solid var(--line);
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:72px; }
+        .logo { font-family:'Manrope',sans-serif; font-size:23px; font-weight:700; color:var(--ink); text-decoration:none; letter-spacing:-0.5px; }
+        .logo span { color:var(--terracotta); }
+        .nav-links a { color:var(--ink-soft); text-decoration:none; margin-left:32px; font-size:15px; transition:var(--transition); }
+        .nav-links a:hover { color:var(--terracotta); }
+        .article-wrap { max-width:800px; margin:60px auto; }
+        .post-meta { color:var(--terracotta); font-size:14px; font-weight:600; margin-bottom:20px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:30px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:25px; margin:44px 0 16px; }
+        .article-body h3 { font-size:19px; margin:30px 0 12px; color:var(--ink-soft); }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--ink); }
+        .article-body a:not(.btn-dark) { color:var(--terracotta); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-dark):hover { color:var(--amber); text-decoration:underline; }
+        .tip-box {
+            background:rgba(111,143,108,0.08);
+            border-left:3px solid var(--sage);
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .tip-box strong { color:var(--sage); }
+        .warn-box {
+            background:rgba(208,90,90,0.06);
+            border-left:3px solid #D05A5A;
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .warn-box strong { color:#D05A5A; }
+        .price-table {
+            width:100%;
+            border-collapse:collapse;
+            margin:26px 0 30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:12px;
+            overflow:hidden;
+            font-size:15px;
+        }
+        .price-table th { background:var(--ink); color:#fff; text-align:left; padding:13px 16px; font-family:'Manrope',sans-serif; font-size:14px; letter-spacing:0.3px; }
+        .price-table td { padding:12px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        .price-table tr:last-child td { border-bottom:none; }
+        .price-table td:first-child { color:var(--ink); font-weight:600; }
+        .price-table td:nth-child(2) { color:var(--terracotta); font-weight:600; }
+        .pick-grid {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:30px 0 40px;
+        }
+        .pick-card {
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+            padding:24px 24px 22px;
+            transition:var(--transition);
+        }
+        .pick-card:hover { border-color:var(--terracotta); box-shadow:var(--shadow); }
+        .pick-card .pick-tag {
+            display:inline-block;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:0.6px;
+            text-transform:uppercase;
+            color:var(--sage);
+            background:rgba(111,143,108,0.10);
+            padding:4px 10px;
+            border-radius:20px;
+            margin-bottom:12px;
+        }
+        .pick-card h3 { margin:0 0 8px; font-size:18px; }
+        .pick-card .pick-price { color:var(--terracotta); font-weight:700; font-family:'Manrope',sans-serif; margin-bottom:10px; }
+        .pick-card p { font-size:15px; margin-bottom:0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:30px;
+            margin:40px 0;
+            padding:30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+        }
+        .pros h3 { color:var(--sage); margin-bottom:15px; }
+        .cons h3 { color:#D05A5A; margin-bottom:15px; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; }
+        .buy-block {
+            text-align:center;
+            padding:40px;
+            background:linear-gradient(135deg, var(--ink), #3A4048);
+            border-radius:14px;
+            margin:50px 0;
+            box-shadow:var(--shadow);
+        }
+        .buy-block h3 { color:#fff; margin-bottom:14px; font-size:24px; }
+        .buy-block p { color:#C9C5BE; margin-bottom:24px; }
+        .btn-dark {
+            display:inline-block;
+            padding:15px 40px;
+            background:var(--terracotta);
+            color:#fff;
+            text-decoration:none;
+            font-weight:600;
+            border-radius:30px;
+            transition:var(--transition);
+        }
+        .btn-dark:hover { background:var(--amber); transform:translateY(-3px); box-shadow:var(--shadow); }
+        .related-posts { margin-top:70px; }
+        .related-posts h2 { text-align:center; margin-bottom:30px; }
+        .related-posts a { color:var(--terracotta); text-decoration:none; }
+        .related-posts a:hover { color:var(--ink); }
+        footer {
+            background:var(--ink);
+            padding:60px 0 30px;
+            margin-top:80px;
+        }
+        .footer-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:40px;
+            margin-bottom:50px;
+        }
+        .footer-col h4 { color:#fff; margin-bottom:20px; font-size:18px; }
+        .footer-col p { color:#B6B3AC; font-size:14px; }
+        .footer-col a {
+            display:block;
+            color:#B6B3AC;
+            text-decoration:none;
+            margin-bottom:10px;
+            font-size:14px;
+            transition:var(--transition);
+        }
+        .footer-col a:hover { color:var(--amber); }
+        .copyright {
+            text-align:center;
+            color:#8E8B85;
+            font-size:13px;
+            padding-top:20px;
+            border-top:1px solid rgba(255,255,255,0.12);
+        }
+        @media(max-width:768px) {
+            .pros-cons, .pick-grid { grid-template-columns:1fr; }
+            .footer-grid { grid-template-columns:1fr 1fr; }
+            .article-wrap h1 { font-size:28px; }
+        }
+        @media(max-width:600px) {
+            .footer-grid { grid-template-columns:1fr; }
+            .nav-links { display:none; }
+            .price-table { font-size:14px; }
+            .price-table th, .price-table td { padding:10px 10px; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Top<span>Pick</span> Reviews</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">Buying Guides</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published: September 19, 2025 | Category: Home & Living</div>
+    <h1>Fire pit buying guide: wood, gas, and what fits your patio</h1>
+
+    <div class="article-body">
+        <p>A fire pit is one of the few home purchases where the wrong choice is obvious within an hour of the first burn: too much smoke, too little heat, or a unit that sits two feet too far from the seating. The catalogue at Woodland Direct runs from wood-burning fireplace inserts to sculpted fire pits and gas tables, so the hard part is not finding something. It is starting from the patio instead of the product page.</p>
+        <h2>Wood or gas: the decision that determines everything else</h2>
+        <p>The store frames the two paths clearly. Wood units are built around a wood-burning fire, which means real flame, real crackle, and a real supply of dry wood. Gas units are sold on a different promise entirely: <strong>instant heat and no cleanup</strong>. That short phrase is the whole trade-off. You give up the ritual and the smell, and you get a fire that starts in seconds and leaves nothing but a covered burner.</p>
+        <p>Choose wood if the fire is the point of the evening and you have somewhere to store fuel that stays dry. Choose gas if the fire is background to a conversation, if the patio is on a deck with restricted clearance, or if you know yourself well enough to admit you will not clean an ash pan on a Tuesday. What you should not do is buy wood for the look and gas for the convenience, then discover you wanted the other one.</p>
+        <h2>What the price range actually tells you</h2>
+        <p>Listings on the site span a wide band, from a few hundred dollars for a smaller unit to five figures for large sculpted pieces and full fireplace installations. That spread is not only about size. It tracks the material, the burner, whether the unit is a piece of furniture or a permanent build, and how much of the work is done before it ships. A cheap fire pit is a container for fire; an expensive one is usually a finished object with a designed surround.</p>
+        <p>The practical rule: set your budget by the patio, not by the product. A generous fire pit on a narrow balcony is money burned twice, first on the unit and again on the return.</p>
+        <h2>Three types, three different jobs</h2>
+        <table class="price-table">
+            <thead><tr><th>Type</th><th>Best for</th><th>What to plan for</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Wood-burning fire pit</td><td>Cool evenings, real flame, a yard with fuel storage</td><td>Ash removal, dry wood supply, smoke direction on windy nights</td></tr>
+            <tr>
+            <td>Gas fire pit or table</td><td>Decks, small patios, instant heat with no cleanup</td><td>A fuel source or tank, a cover, and clearance from anything that can melt</td></tr>
+            <tr>
+            <td>Fireplace insert or built-in</td><td>A wood-burning fireplace that already exists in the house</td><td>Opening dimensions, hearth depth, and whether the flue is sound</td></tr>
+            <tr>
+            <td>Sculpted statement piece</td><td>A patio designed around the fire as the centre of the space</td><td>Delivery access, weight on the surface, and where the seating goes</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/18c3rjeCA0MR9CN7HVdafxo2CJgrq_bx9d3ccLl7IVrcLLvqVsN6vpsWaL5A8v0tix0aT01v2_bQG_bCOWRvyf4Ft4_aMAYflJ3w4qhHE2QiBA_c_c?url=https%3A%2F%2Fwww.woodlanddirect.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Woodlanddirect</a>.</p>
+        <h2>Sizing: measure the seating, not the yard</h2>
+        <p>The useful measurement is the distance from the fire to the nearest chair. A fire pit that is too large for its circle forces guests to move back, and the evening ends with everyone in a semicircle at the far edge. A unit that is too small makes people lean in, which is worse once the flames are real. Draw the circle on the ground with a hose or a string before you order, put two chairs where they would actually go, and see how the space feels.</p>
+        <p>Height matters as much as width. Low bowls read as furniture and work with low seating; taller units throw heat at torso level and suit dining-height chairs. If you plan to cook over the fire, add the grill or cooking surface to the budget at the start, because retrofitting it later usually means buying a different unit.</p>
+        <h2>Smoke, wind and the neighbour question</h2>
+        <p>Smoke is the reason most wood-burning pits get retired early. It is not a defect, it is physics: a bowl with no chimney sends smoke wherever the wind pushes it, and a low-pressure evening pushes it at the house. Before you buy, stand where the pit would go and check which way the prevailing wind runs across the patio. If the answer is toward a window, a fence line or a neighbour's deck, a gas unit or a taller chimney-style design solves the problem that a bigger bowl will not.</p>
+        <p>The same walk-through answers the neighbour question honestly. Wood smoke travels, and a fire pit that is charming at eight in the evening can be a nuisance at eleven in a narrow garden. A gas unit removes that risk almost entirely, which is why it is often the better choice for a shared wall or a small lot.</p>
+        <h2>The checks that decide whether it gets used</h2>
+        <ul>
+            <li>Confirm the surface underneath: a wood deck, a composite deck and a stone patio have different rules for heat and weight.</li>
+            <li>Check overhead clearance, including branches, pergola slats and an awning that could be left out.</li>
+            <li>Measure the delivery path: gate width, steps and the turn at the corner are where large units fail.</li>
+            <li>For gas, decide now whether you want a hidden tank or a fixed line, because it changes where the unit can sit.</li>
+            <li>Ask what the cover costs and whether the unit needs one, since an uncovered fire pit is a seasonal purchase.</li>
+            <li>Read the return terms before the first burn: once a unit is used, most returns close.</li>
+        </ul>
+        <h2>What to skip on the first order</h2>
+        <p>Skip the accessory bundle. Log racks, spark screens, covers and cooking kits are the easiest add-ons and the ones most likely to sit in a garage. Buy the fire pit, use it for a month, and let the missing item tell you what to buy. Skip the oversized unit if your seating is still undecided, and skip any purchase made only because a promotion is running: the store advertises free shipping and seasonal discounts, but a discount on the wrong size is still the wrong size.</p>
+        <blockquote><p>The best fire pit is the one whose circle of chairs you already drew on the patio before you ordered it.</p></blockquote>
+        <h2>A buying order that holds up</h2>
+        <p>Decide <em>wood or gas</em> first, then measure the seating circle, then set the budget by the surface and the delivery path. Only after those three steps should you look at finishes. If you are replacing a fireplace rather than adding a fire pit, start from the opening dimensions and work outward, because an insert that does not fit the existing firebox is not a close call, it is a return.</p>
+        <div class="buy-block">
+            <p><a href="https://app.partnermatic.com/track/18c3rjeCA0MR9CN7HVdafxo2CJgrq_bx9d3ccLl7IVrcLLvqVsN6vpsWaL5A8v0tix0aT01v2_bQG_bCOWRvyf4Ft4_aMAYflJ3w4qhHE2QiBA_c_c?url=https%3A%2F%2Fwww.woodlanddirect.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Woodland Direct fire pits</a></p>
+        </div>
+        <p>Product types and promo mechanics described here come from the store's own pages. Prices, availability and shipping terms change through the season, so confirm the current listing before you order.</p>
+        <p style="font-size:13px;color:#888;">Woodlanddirect 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/18c3rjeCA0MR9CN7HVdafxo2CJgrq_bx9d3ccLl7IVrcLLvqVsN6vpsWaL5A8v0tix0aT01v2_bQG_bCOWRvyf4Ft4_aMAYflJ3w4qhHE2QiBA_c_c?url=https%3A%2F%2Fwww.woodlanddirect.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>TopPick Reviews</h4>
+                <p>Independent review &amp; buying guide site covering fashion, home, pets, travel and everything in between. Honest verdicts, real experience.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Fashion &amp; Apparel</a>
+                <a href="#">Home &amp; Living</a>
+                <a href="#">Pets &amp; Pet Care</a>
+                <a href="#">Travel &amp; Flights</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 TopPick Reviews. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yoek : composer une garde-robe avec la famille dolce | TopPick Reviews</title>
+    <meta name="description" content="Comment acheter chez Yoek sans se tromper : le pantalon large à 100 €, la veste longue à 150 €, les volumes à choisir et les pièces à laisser en rayon.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#262A2E;
+            --ink-soft:#4A5058;
+            --cream:#FAF7F2;
+            --cream-deep:#F1EBE1;
+            --terracotta:#C4552D;
+            --amber:#E8A33D;
+            --sage:#6F8F6C;
+            --white:#FFFFFF;
+            --muted:#8A8F96;
+            --line:#E6DED0;
+            --shadow:0 8px 24px rgba(38,42,46,0.10);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'Inter',sans-serif; background:var(--cream); color:var(--ink-soft); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Manrope',sans-serif; color:var(--ink); font-weight:700; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+        header {
+            position:sticky;
+            top:0;
+            z-index:999;
+            background:rgba(255,255,255,0.92);
+            backdrop-filter:blur(10px);
+            border-bottom:1px solid var(--line);
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:72px; }
+        .logo { font-family:'Manrope',sans-serif; font-size:23px; font-weight:700; color:var(--ink); text-decoration:none; letter-spacing:-0.5px; }
+        .logo span { color:var(--terracotta); }
+        .nav-links a { color:var(--ink-soft); text-decoration:none; margin-left:32px; font-size:15px; transition:var(--transition); }
+        .nav-links a:hover { color:var(--terracotta); }
+        .article-wrap { max-width:800px; margin:60px auto; }
+        .post-meta { color:var(--terracotta); font-size:14px; font-weight:600; margin-bottom:20px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:30px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:25px; margin:44px 0 16px; }
+        .article-body h3 { font-size:19px; margin:30px 0 12px; color:var(--ink-soft); }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--ink); }
+        .article-body a:not(.btn-dark) { color:var(--terracotta); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-dark):hover { color:var(--amber); text-decoration:underline; }
+        .tip-box {
+            background:rgba(111,143,108,0.08);
+            border-left:3px solid var(--sage);
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .tip-box strong { color:var(--sage); }
+        .warn-box {
+            background:rgba(208,90,90,0.06);
+            border-left:3px solid #D05A5A;
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .warn-box strong { color:#D05A5A; }
+        .price-table {
+            width:100%;
+            border-collapse:collapse;
+            margin:26px 0 30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:12px;
+            overflow:hidden;
+            font-size:15px;
+        }
+        .price-table th { background:var(--ink); color:#fff; text-align:left; padding:13px 16px; font-family:'Manrope',sans-serif; font-size:14px; letter-spacing:0.3px; }
+        .price-table td { padding:12px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        .price-table tr:last-child td { border-bottom:none; }
+        .price-table td:first-child { color:var(--ink); font-weight:600; }
+        .price-table td:nth-child(2) { color:var(--terracotta); font-weight:600; }
+        .pick-grid {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:30px 0 40px;
+        }
+        .pick-card {
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+            padding:24px 24px 22px;
+            transition:var(--transition);
+        }
+        .pick-card:hover { border-color:var(--terracotta); box-shadow:var(--shadow); }
+        .pick-card .pick-tag {
+            display:inline-block;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:0.6px;
+            text-transform:uppercase;
+            color:var(--sage);
+            background:rgba(111,143,108,0.10);
+            padding:4px 10px;
+            border-radius:20px;
+            margin-bottom:12px;
+        }
+        .pick-card h3 { margin:0 0 8px; font-size:18px; }
+        .pick-card .pick-price { color:var(--terracotta); font-weight:700; font-family:'Manrope',sans-serif; margin-bottom:10px; }
+        .pick-card p { font-size:15px; margin-bottom:0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:30px;
+            margin:40px 0;
+            padding:30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+        }
+        .pros h3 { color:var(--sage); margin-bottom:15px; }
+        .cons h3 { color:#D05A5A; margin-bottom:15px; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; }
+        .buy-block {
+            text-align:center;
+            padding:40px;
+            background:linear-gradient(135deg, var(--ink), #3A4048);
+            border-radius:14px;
+            margin:50px 0;
+            box-shadow:var(--shadow);
+        }
+        .buy-block h3 { color:#fff; margin-bottom:14px; font-size:24px; }
+        .buy-block p { color:#C9C5BE; margin-bottom:24px; }
+        .btn-dark {
+            display:inline-block;
+            padding:15px 40px;
+            background:var(--terracotta);
+            color:#fff;
+            text-decoration:none;
+            font-weight:600;
+            border-radius:30px;
+            transition:var(--transition);
+        }
+        .btn-dark:hover { background:var(--amber); transform:translateY(-3px); box-shadow:var(--shadow); }
+        .related-posts { margin-top:70px; }
+        .related-posts h2 { text-align:center; margin-bottom:30px; }
+        .related-posts a { color:var(--terracotta); text-decoration:none; }
+        .related-posts a:hover { color:var(--ink); }
+        footer {
+            background:var(--ink);
+            padding:60px 0 30px;
+            margin-top:80px;
+        }
+        .footer-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:40px;
+            margin-bottom:50px;
+        }
+        .footer-col h4 { color:#fff; margin-bottom:20px; font-size:18px; }
+        .footer-col p { color:#B6B3AC; font-size:14px; }
+        .footer-col a {
+            display:block;
+            color:#B6B3AC;
+            text-decoration:none;
+            margin-bottom:10px;
+            font-size:14px;
+            transition:var(--transition);
+        }
+        .footer-col a:hover { color:var(--amber); }
+        .copyright {
+            text-align:center;
+            color:#8E8B85;
+            font-size:13px;
+            padding-top:20px;
+            border-top:1px solid rgba(255,255,255,0.12);
+        }
+        @media(max-width:768px) {
+            .pros-cons, .pick-grid { grid-template-columns:1fr; }
+            .footer-grid { grid-template-columns:1fr 1fr; }
+            .article-wrap h1 { font-size:28px; }
+        }
+        @media(max-width:600px) {
+            .footer-grid { grid-template-columns:1fr; }
+            .nav-links { display:none; }
+            .price-table { font-size:14px; }
+            .price-table th, .price-table td { padding:10px 10px; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Top<span>Pick</span> Reviews</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">Buying Guides</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published: May 27, 2026 | Category: Lifestyle</div>
+    <h1>Yoek : composer une garde-robe avec la famille dolce</h1>
+
+    <div class="article-body">
+        <p>Chez Yoek, la plupart des pièces mises en avant partagent une même famille de coupes et de tissus : le pantalon très large dolce, le blazer long dolce, la tunique à bas large dolce, le cardigan dolce. Ce n'est pas un détail de présentation, c'est la logique d'achat. Quand plusieurs pièces sont coupées dans le même esprit, elles se combinent entre elles et le prix d'entrée baisse à mesure que la garde-robe se complète. À l'inverse, une pièce achetée seule et hors de cette famille reste souvent seule dans le placard. Voici l'ordre dans lequel composer, du bas vers le haut.</p>
+        <h2>Commencer par le pantalon, pas par la robe</h2>
+        <p>Le pantalon très large dolce est à 100 €, contre 135 € en prix de référence, et il existe en brun, noir, bleu et indigo. C'est la pièce à acheter en premier, pour une raison simple : c'est elle qui définit la longueur et le volume du reste. Une tunique à bas large à 80 € portée sur un pantalon large demande un tombé cohérent ; sur un jean ajusté, la même tunique change complètement de silhouette. Acheter le bas d'abord, c'est éviter de découvrir après coup que la pièce du dessus ne va avec rien.</p>
+        <h2>Ce que la famille dolce permet de combiner</h2>
+        <table class="price-table">
+            <thead><tr><th>Pièce</th><th>Prix affiché</th><th>Rôle dans la garde-robe</th><th>À éviter si</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Pantalon très large dolce</td><td>100 €</td><td>La base : définit la longueur et le volume</td><td>Vous cherchez une coupe ajustée</td></tr>
+            <tr>
+            <td>Tunique bas large dolce</td><td>80 €</td><td>Le haut qui suit la même ligne</td><td>Vous voulez marquer la taille</td></tr>
+            <tr>
+            <td>Blazer long dolce</td><td>150 €</td><td>La pièce qui structure l'ensemble</td><td>Vous portez surtout des vestes courtes</td></tr>
+            <tr>
+            <td>Cardigan dolce</td><td>150 €</td><td>La couche intermédiaire</td><td>Vous cherchez une pièce d'extérieur</td></tr>
+            <tr>
+            <td>Blazer long dolce, noir</td><td>150 €</td><td>La version habillée du même blazer</td><td>Vous possédez déjà la version brune</td></tr>
+            <tr>
+            <td>Robe mystero</td><td>289 €</td><td>La pièce autonome, hors famille</td><td>Votre budget couvre d'abord le bas</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=1148yaTD6SiY2dcJUy_axoyA1Bial27WxYCZH6dRky_bATjBJcjxVk9093d2PlmjPPYRon8ynTsQV58i88Pu2_bVoI_bC_b0O0gmBeFoGow_c_c&new=https%3A%2F%2Fwww.yoek.fr%2F" target="_blank" rel="sponsored nofollow noopener">Shop Yoek</a>.</p>
+        <p>La dernière colonne compte plus que la deuxième. Une pièce hors de la famille — la robe mystero à 289 €, par exemple — n'est pas un mauvais achat, mais elle ne se combine pas avec les autres et doit donc se justifier seule.</p>
+        <h2>Les volumes larges : quelle taille choisir</h2>
+        <p>Sur une coupe très large, la taille ne se choisit pas comme sur une coupe droite. Ce qui compte est la largeur d'épaule pour le blazer, et la hauteur de taille pour le pantalon, parce que le volume tombe depuis ces deux points. Trop petit, le pantalon large remonte et casse le tombé ; trop grand, il glisse et il faut le ceinturer, ce qui annule l'effet recherché. La bonne méthode est de mesurer un vêtement que vous portez déjà bien, à plat, et de comparer avec le tableau de mesures de la fiche produit plutôt qu'avec votre taille habituelle.</p>
+        <h2>La veste longue à 150 € est la pièce pivot</h2>
+        <p>Le blazer long dolce est proposé à 150 €, contre 195 € en référence, en brun et en noir. C'est la pièce qui transforme un ensemble de deux volumes en silhouette habillée, et c'est aussi celle qui se porte le plus souvent : sur le pantalon large, sur la tunique, sur une robe. Si vous n'achetez qu'une seule pièce de cette famille après le pantalon, prenez celle-là. Le cardigan dolce, au même prix, joue un rôle différent : il réchauffe mais ne structure pas, et il ne remplace donc pas le blazer dans une tenue de travail.</p>
+        <ul>
+            <li>Achetez le bas avant le haut : c'est le pantalon qui fixe la longueur et le volume du reste.</li>
+            <li>Comparez le tableau de mesures de la fiche produit avec un vêtement que vous possédez, pas avec votre taille habituelle.</li>
+            <li>Choisissez une seule version du blazer long, brune ou noire, avant d'envisager la seconde.</li>
+            <li>Gardez la tunique à bas large pour les tenues où la taille n'a pas besoin d'être marquée.</li>
+            <li>Vérifiez la composition avant le prix : deux pièces au même tarif ne demandent pas le même entretien.</li>
+        </ul>
+        <h2>Ce que la vente pré-Black Friday change vraiment</h2>
+        <p>Les remises affichées sont lisibles : le pantalon passe de 135 € à 100 €, la tunique de 99,90 € à 80 €, le blazer de 195 € à 150 €, et la veste courte oasi est à 239 €. Ce sont des écarts de 25 à 35 €, pas des soldes spectaculaires, et c'est justement ce qui les rend utilisables : la remise ne pousse pas à acheter une pièce qu'on n'aurait pas choisie. La bonne question n'est donc pas « combien j'économise » mais « est-ce que cette pièce était déjà sur ma liste ». Si la réponse est non, la remise ne change rien.</p>
+        <h2>Couleurs, entretien et tombé</h2>
+        <p>Les coloris tournent autour du brun, du noir, du bleu, de l'indigo et du blanc. Si vous composez un ensemble, prenez deux pièces de la même famille chromatique et une troisième qui tranche : c'est la combinaison la plus simple à porter et la plus facile à laver ensemble. Côté entretien, les volumes larges se déforment au séchage, donc séchez-les à plat et non suspendus, sinon le bas de la pièce s'allonge. Repassez à faible température sur l'envers, jamais directement sur un pli marqué.</p>
+        <h2>Les pièces qui ne sont pas dans la famille</h2>
+        <p>Deux pièces méritent une mention à part. La robe moonfleece à 179 € et la tunique a-line mystero à 249 € ont leur propre coupe et ne se combinent pas avec le pantalon large. Elles sont intéressantes si vous cherchez une tenue complète en une pièce, mais elles ne remplacent pas la base. Et la robe mystero à 289 €, la plus chère de la sélection, doit être jugée comme une pièce unique : si elle ne se porte pas avec au moins deux choses que vous possédez déjà, elle restera au placard.</p>
+        <blockquote><p>Une remise de 25 € ne rend pas meilleure une pièce qui ne va avec rien de ce que vous possédez.</p></blockquote>
+        <h2>Ce qu'il faut laisser</h2>
+        <p>Laissez la deuxième couleur du même blazer. Laissez la troisième tunique. Laissez la pièce hors famille tant que la base n'est pas complète. Et laissez la page des nouveautés pour la fin, une fois la liste écrite — sinon la nouveauté décide à votre place.</p>
+        <div class="buy-block">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=1148yaTD6SiY2dcJUy_axoyA1Bial27WxYCZH6dRky_bATjBJcjxVk9093d2PlmjPPYRon8ynTsQV58i88Pu2_bVoI_bC_b0O0gmBeFoGow_c_c&new=https%3A%2F%2Fwww.yoek.fr%2F" target="_blank" rel="sponsored nofollow noopener">Voir la collection Yoek</a></p>
+        </div>
+        <p>Les prix et les coloris disponibles évoluent au fil des collections, donc vérifiez la fiche produit et le tableau de mesures avant de commander ; la logique de composition, elle, ne change pas.</p>
+        <p style="font-size:13px;color:#888;">Yoek 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=1148yaTD6SiY2dcJUy_axoyA1Bial27WxYCZH6dRky_bATjBJcjxVk9093d2PlmjPPYRon8ynTsQV58i88Pu2_bVoI_bC_b0O0gmBeFoGow_c_c&new=https%3A%2F%2Fwww.yoek.fr%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>TopPick Reviews</h4>
+                <p>Independent review &amp; buying guide site covering fashion, home, pets, travel and everything in between. Honest verdicts, real experience.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Fashion &amp; Apparel</a>
+                <a href="#">Home &amp; Living</a>
+                <a href="#">Pets &amp; Pet Care</a>
+                <a href="#">Travel &amp; Flights</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 TopPick Reviews. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+</body>
+</html>

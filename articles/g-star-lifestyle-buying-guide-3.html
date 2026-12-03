@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>G-Star: Reading the Fit Ladder From 3301 to Arc 3D | TopPick Reviews</title>
+    <meta name="description" content="Denim should be chosen by silhouette and shoe, not by waist size alone. How the four cuts differ, where layering breaks, and when the app discount pays.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#262A2E;
+            --ink-soft:#4A5058;
+            --cream:#FAF7F2;
+            --cream-deep:#F1EBE1;
+            --terracotta:#C4552D;
+            --amber:#E8A33D;
+            --sage:#6F8F6C;
+            --white:#FFFFFF;
+            --muted:#8A8F96;
+            --line:#E6DED0;
+            --shadow:0 8px 24px rgba(38,42,46,0.10);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'Inter',sans-serif; background:var(--cream); color:var(--ink-soft); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Manrope',sans-serif; color:var(--ink); font-weight:700; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+        header {
+            position:sticky;
+            top:0;
+            z-index:999;
+            background:rgba(255,255,255,0.92);
+            backdrop-filter:blur(10px);
+            border-bottom:1px solid var(--line);
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:72px; }
+        .logo { font-family:'Manrope',sans-serif; font-size:23px; font-weight:700; color:var(--ink); text-decoration:none; letter-spacing:-0.5px; }
+        .logo span { color:var(--terracotta); }
+        .nav-links a { color:var(--ink-soft); text-decoration:none; margin-left:32px; font-size:15px; transition:var(--transition); }
+        .nav-links a:hover { color:var(--terracotta); }
+        .article-wrap { max-width:800px; margin:60px auto; }
+        .post-meta { color:var(--terracotta); font-size:14px; font-weight:600; margin-bottom:20px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:30px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:25px; margin:44px 0 16px; }
+        .article-body h3 { font-size:19px; margin:30px 0 12px; color:var(--ink-soft); }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--ink); }
+        .article-body a:not(.btn-dark) { color:var(--terracotta); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-dark):hover { color:var(--amber); text-decoration:underline; }
+        .tip-box {
+            background:rgba(111,143,108,0.08);
+            border-left:3px solid var(--sage);
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .tip-box strong { color:var(--sage); }
+        .warn-box {
+            background:rgba(208,90,90,0.06);
+            border-left:3px solid #D05A5A;
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .warn-box strong { color:#D05A5A; }
+        .price-table {
+            width:100%;
+            border-collapse:collapse;
+            margin:26px 0 30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:12px;
+            overflow:hidden;
+            font-size:15px;
+        }
+        .price-table th { background:var(--ink); color:#fff; text-align:left; padding:13px 16px; font-family:'Manrope',sans-serif; font-size:14px; letter-spacing:0.3px; }
+        .price-table td { padding:12px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        .price-table tr:last-child td { border-bottom:none; }
+        .price-table td:first-child { color:var(--ink); font-weight:600; }
+        .price-table td:nth-child(2) { color:var(--terracotta); font-weight:600; }
+        .pick-grid {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:30px 0 40px;
+        }
+        .pick-card {
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+            padding:24px 24px 22px;
+            transition:var(--transition);
+        }
+        .pick-card:hover { border-color:var(--terracotta); box-shadow:var(--shadow); }
+        .pick-card .pick-tag {
+            display:inline-block;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:0.6px;
+            text-transform:uppercase;
+            color:var(--sage);
+            background:rgba(111,143,108,0.10);
+            padding:4px 10px;
+            border-radius:20px;
+            margin-bottom:12px;
+        }
+        .pick-card h3 { margin:0 0 8px; font-size:18px; }
+        .pick-card .pick-price { color:var(--terracotta); font-weight:700; font-family:'Manrope',sans-serif; margin-bottom:10px; }
+        .pick-card p { font-size:15px; margin-bottom:0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:30px;
+            margin:40px 0;
+            padding:30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+        }
+        .pros h3 { color:var(--sage); margin-bottom:15px; }
+        .cons h3 { color:#D05A5A; margin-bottom:15px; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; }
+        .buy-block {
+            text-align:center;
+            padding:40px;
+            background:linear-gradient(135deg, var(--ink), #3A4048);
+            border-radius:14px;
+            margin:50px 0;
+            box-shadow:var(--shadow);
+        }
+        .buy-block h3 { color:#fff; margin-bottom:14px; font-size:24px; }
+        .buy-block p { color:#C9C5BE; margin-bottom:24px; }
+        .btn-dark {
+            display:inline-block;
+            padding:15px 40px;
+            background:var(--terracotta);
+            color:#fff;
+            text-decoration:none;
+            font-weight:600;
+            border-radius:30px;
+            transition:var(--transition);
+        }
+        .btn-dark:hover { background:var(--amber); transform:translateY(-3px); box-shadow:var(--shadow); }
+        .related-posts { margin-top:70px; }
+        .related-posts h2 { text-align:center; margin-bottom:30px; }
+        .related-posts a { color:var(--terracotta); text-decoration:none; }
+        .related-posts a:hover { color:var(--ink); }
+        footer {
+            background:var(--ink);
+            padding:60px 0 30px;
+            margin-top:80px;
+        }
+        .footer-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:40px;
+            margin-bottom:50px;
+        }
+        .footer-col h4 { color:#fff; margin-bottom:20px; font-size:18px; }
+        .footer-col p { color:#B6B3AC; font-size:14px; }
+        .footer-col a {
+            display:block;
+            color:#B6B3AC;
+            text-decoration:none;
+            margin-bottom:10px;
+            font-size:14px;
+            transition:var(--transition);
+        }
+        .footer-col a:hover { color:var(--amber); }
+        .copyright {
+            text-align:center;
+            color:#8E8B85;
+            font-size:13px;
+            padding-top:20px;
+            border-top:1px solid rgba(255,255,255,0.12);
+        }
+        @media(max-width:768px) {
+            .pros-cons, .pick-grid { grid-template-columns:1fr; }
+            .footer-grid { grid-template-columns:1fr 1fr; }
+            .article-wrap h1 { font-size:28px; }
+        }
+        @media(max-width:600px) {
+            .footer-grid { grid-template-columns:1fr; }
+            .nav-links { display:none; }
+            .price-table { font-size:14px; }
+            .price-table th, .price-table td { padding:10px 10px; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Top<span>Pick</span> Reviews</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">Buying Guides</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published: March 28, 2026 | Category: Lifestyle</div>
+    <h1>G-Star: Reading the Fit Ladder From 3301 to Arc 3D</h1>
+
+    <div class="article-body">
+        <p>Most people buy jeans by waist measurement and then wonder why one pair looks right and another looks borrowed. Waist size describes your body; the cut describes the relationship between your body and your shoes, your jacket and the room you walk into. G-Star sells four denim silhouettes side by side, plus one utility pant that is not denim at all, and the useful way to shop is to pick the silhouette first and the size second. That reverses the order most fitting rooms encourage.</p>
+        <h2>Silhouette Is a Proportion Decision</h2>
+        <p>A leg is a vertical line and a shoe is a horizontal one, and the cut decides how those two meet. A tapered leg narrows toward the ankle, so it reads clean over a low sneaker and awkward over a boot. A straight leg keeps its width, which makes it forgiving over heavier footwear and harder to wear with anything chunky at the top. A loose, articulated leg like the Arc 3D is a third thing entirely: it is built around the bend of the knee, so it looks intentional rather than oversized.</p>
+        <h2>Match the Cut to the Build</h2>
+        <p>Build matters less than most fit guides claim, but two things genuinely do: thigh volume and whether you tuck. The table below is the shortest version of the decision.</p>
+        <table class="price-table">
+            <thead><tr><th>If this is you</th><th>Start with</th><th>Why it works</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Slim build, low sneakers, wants a narrow line</td><td>3301 Slim Jeans</td><td>The narrowest leg in the range without a stretch fabric look</td></tr>
+            <tr>
+            <td>Bigger thigh or seat, wants room to move</td><td>G-Star Arc 3D Loose Jeans</td><td>Articulation at the knee adds space where sitting demands it</td></tr>
+            <tr>
+            <td>Wears boots, likes a clean column</td><td>Mosa Straight Jeans</td><td>Straight leg breaks over a boot instead of catching on it</td></tr>
+            <tr>
+            <td>Already knows the brand, wants the statement</td><td>WTC Neo Raw Jeans</td><td>A raw, collaborative cut that is not a first pair</td></tr>
+            <tr>
+            <td>Wants pockets and utility, not raw denim</td><td>Rovic Zip 3D Regular Tapered Pants</td><td>Tapered cargo shape with the same proportions as the denim</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/e847y33zyq7WdnOagwi6EEyRCrEgkqbfxBTr0RN8CaqA98ZFcYcETfVRtV64jUG4ou_bOr6j2hQ_aeA6FhtSceMDomFTGXKsWThBgaRP4RHQ_c_c?url=https%3A%2F%2Fwww.g-star.com%2Fen" target="_blank" rel="sponsored nofollow noopener">Shop G Star</a>.</p>
+        <p>Pick the row that describes your week rather than the row that describes your ideal wardrobe. The pair you reach for on a Tuesday is the pair worth buying well.</p>
+        <h2>Shoes Change the Length</h2>
+        <p>The single most common fit complaint about denim is that the leg is too long, and it is usually a shoe problem in disguise. A tapered leg over a chunky sneaker stacks and looks untidy; the same leg over a slim sneaker breaks once and looks right. Before you commit, put on the shoes you wear most and look at the hem from the side, not from above. If the hem folds three times, the cut is fighting the shoe, and no amount of tailoring fixes a silhouette mismatch.</p>
+        <h2>The Waist Is the Easy Part</h2>
+        <p>Waist and leg length are the two numbers everyone knows, and once the silhouette is right they are the only ones you need. What trips people up is the rise — where the waistband sits — because it changes the length of the leg in the mirror without changing the measurement. A pair that sits lower makes the leg look shorter; a higher rise does the opposite. If you are between sizes, choose the one that lets you sit down without the waistband digging, then let the hem be adjusted.</p>
+        <h2>Layering Without Turning Into a Column</h2>
+        <p>Outerwear is where the proportions either hold or collapse. A jacket that ends at the hip keeps the leg long, which suits the tapered and slim cuts. A longer coat over a straight leg produces a single vertical line, which can look deliberate or can look like a uniform, depending on the width of the shoulder. The outerwear section on the page is heavy on structured shapes, and those work best over the slimmer two cuts rather than the loose one.</p>
+        <h2>When the Discount Actually Helps</h2>
+        <p>Two promotions are running in parallel: an extra 25% off sale during the holiday preview, and an app-early-access offer advertised at an extra 40% off with exclusions. Both are conditional, and the condition is the same one that ruins most denim purchases — availability of your size. A discount on a cut that does not fit you is a 100% loss. Check stock in your size first, then check the discount, and never the other way round.</p>
+        <h2>Four Checks Before Checkout</h2>
+        <ul>
+            <li>Try the cut with the shoes you wear most, and look at the hem from the side.</li>
+            <li>Sit down: raw and rigid denim gives least across the seat.</li>
+            <li>Confirm your size is in stock before you count on the promotion.</li>
+            <li>Decide the silhouette first and the colourway second, never the reverse.</li>
+        </ul>
+        <h2>What Not to Buy</h2>
+        <p>Do not buy two cuts at once to compare them at home if you are unsure of your size in this brand, because the return window becomes a second job. Do not buy the raw collaborative pair as a first purchase; the stiffness is the point, and it is unforgiving when you are still working out your silhouette. Do not buy the utility pant as a substitute for denim if you wanted denim. And do not buy a discounted pair in the last size left just because the price is good.</p>
+        <p>The temptation in sale season is to buy the shape you already own in a second wash. That is the least interesting purchase available: you learn nothing about what suits you and you spend the money that would have bought the neighbouring silhouette. Buy the adjacent cut instead. If you already own a slim, the straight or the loose is the purchase that teaches you something, and the second pair is where a wardrobe starts rather than where it repeats.</p>
+        <blockquote><p>A pair of jeans is a proportion decision with a price tag attached. Get the proportion right and the price stops mattering.</p></blockquote>
+        <h2>One Pair, Then Another</h2>
+        <p>Buy one pair in the silhouette your week demands, wear it for a month with your real shoes, and let that tell you whether you want the neighbouring cut or the same cut in another colour. The second purchase is where the wardrobe forms; the first is only a test. Do it in that order and the sale seasons become useful rather than expensive.</p>
+        <div class="buy-block">
+            <p><a href="https://app.partnermatic.com/track/e847y33zyq7WdnOagwi6EEyRCrEgkqbfxBTr0RN8CaqA98ZFcYcETfVRtV64jUG4ou_bOr6j2hQ_aeA6FhtSceMDomFTGXKsWThBgaRP4RHQ_c_c?url=https%3A%2F%2Fwww.g-star.com%2Fen" target="_blank" rel="sponsored nofollow noopener">Shop G-Star</a></p>
+        </div>
+        <p>Prices and promotion conditions change, so check the current listing, the exclusions and the stock in your size before you buy.</p>
+        <p style="font-size:13px;color:#888;">G Star 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/e847y33zyq7WdnOagwi6EEyRCrEgkqbfxBTr0RN8CaqA98ZFcYcETfVRtV64jUG4ou_bOr6j2hQ_aeA6FhtSceMDomFTGXKsWThBgaRP4RHQ_c_c?url=https%3A%2F%2Fwww.g-star.com%2Fen" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>TopPick Reviews</h4>
+                <p>Independent review &amp; buying guide site covering fashion, home, pets, travel and everything in between. Honest verdicts, real experience.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Fashion &amp; Apparel</a>
+                <a href="#">Home &amp; Living</a>
+                <a href="#">Pets &amp; Pet Care</a>
+                <a href="#">Travel &amp; Flights</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 TopPick Reviews. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+</body>
+</html>

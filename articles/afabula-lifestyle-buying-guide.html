@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Afabula: Buy Kids' Clothes by Size, Not by Age Label | TopPick Reviews</title>
+    <meta name="description" content="How to shop Afabula without guessing: the real size ladder from RN to 14 anos, the price ceilings that filter the catalogue, and which drops are worth it.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#262A2E;
+            --ink-soft:#4A5058;
+            --cream:#FAF7F2;
+            --cream-deep:#F1EBE1;
+            --terracotta:#C4552D;
+            --amber:#E8A33D;
+            --sage:#6F8F6C;
+            --white:#FFFFFF;
+            --muted:#8A8F96;
+            --line:#E6DED0;
+            --shadow:0 8px 24px rgba(38,42,46,0.10);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'Inter',sans-serif; background:var(--cream); color:var(--ink-soft); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Manrope',sans-serif; color:var(--ink); font-weight:700; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+        header {
+            position:sticky;
+            top:0;
+            z-index:999;
+            background:rgba(255,255,255,0.92);
+            backdrop-filter:blur(10px);
+            border-bottom:1px solid var(--line);
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:72px; }
+        .logo { font-family:'Manrope',sans-serif; font-size:23px; font-weight:700; color:var(--ink); text-decoration:none; letter-spacing:-0.5px; }
+        .logo span { color:var(--terracotta); }
+        .nav-links a { color:var(--ink-soft); text-decoration:none; margin-left:32px; font-size:15px; transition:var(--transition); }
+        .nav-links a:hover { color:var(--terracotta); }
+        .article-wrap { max-width:800px; margin:60px auto; }
+        .post-meta { color:var(--terracotta); font-size:14px; font-weight:600; margin-bottom:20px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:30px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:25px; margin:44px 0 16px; }
+        .article-body h3 { font-size:19px; margin:30px 0 12px; color:var(--ink-soft); }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--ink); }
+        .article-body a:not(.btn-dark) { color:var(--terracotta); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-dark):hover { color:var(--amber); text-decoration:underline; }
+        .tip-box {
+            background:rgba(111,143,108,0.08);
+            border-left:3px solid var(--sage);
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .tip-box strong { color:var(--sage); }
+        .warn-box {
+            background:rgba(208,90,90,0.06);
+            border-left:3px solid #D05A5A;
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .warn-box strong { color:#D05A5A; }
+        .price-table {
+            width:100%;
+            border-collapse:collapse;
+            margin:26px 0 30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:12px;
+            overflow:hidden;
+            font-size:15px;
+        }
+        .price-table th { background:var(--ink); color:#fff; text-align:left; padding:13px 16px; font-family:'Manrope',sans-serif; font-size:14px; letter-spacing:0.3px; }
+        .price-table td { padding:12px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        .price-table tr:last-child td { border-bottom:none; }
+        .price-table td:first-child { color:var(--ink); font-weight:600; }
+        .price-table td:nth-child(2) { color:var(--terracotta); font-weight:600; }
+        .pick-grid {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:30px 0 40px;
+        }
+        .pick-card {
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+            padding:24px 24px 22px;
+            transition:var(--transition);
+        }
+        .pick-card:hover { border-color:var(--terracotta); box-shadow:var(--shadow); }
+        .pick-card .pick-tag {
+            display:inline-block;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:0.6px;
+            text-transform:uppercase;
+            color:var(--sage);
+            background:rgba(111,143,108,0.10);
+            padding:4px 10px;
+            border-radius:20px;
+            margin-bottom:12px;
+        }
+        .pick-card h3 { margin:0 0 8px; font-size:18px; }
+        .pick-card .pick-price { color:var(--terracotta); font-weight:700; font-family:'Manrope',sans-serif; margin-bottom:10px; }
+        .pick-card p { font-size:15px; margin-bottom:0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:30px;
+            margin:40px 0;
+            padding:30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+        }
+        .pros h3 { color:var(--sage); margin-bottom:15px; }
+        .cons h3 { color:#D05A5A; margin-bottom:15px; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; }
+        .buy-block {
+            text-align:center;
+            padding:40px;
+            background:linear-gradient(135deg, var(--ink), #3A4048);
+            border-radius:14px;
+            margin:50px 0;
+            box-shadow:var(--shadow);
+        }
+        .buy-block h3 { color:#fff; margin-bottom:14px; font-size:24px; }
+        .buy-block p { color:#C9C5BE; margin-bottom:24px; }
+        .btn-dark {
+            display:inline-block;
+            padding:15px 40px;
+            background:var(--terracotta);
+            color:#fff;
+            text-decoration:none;
+            font-weight:600;
+            border-radius:30px;
+            transition:var(--transition);
+        }
+        .btn-dark:hover { background:var(--amber); transform:translateY(-3px); box-shadow:var(--shadow); }
+        .related-posts { margin-top:70px; }
+        .related-posts h2 { text-align:center; margin-bottom:30px; }
+        .related-posts a { color:var(--terracotta); text-decoration:none; }
+        .related-posts a:hover { color:var(--ink); }
+        footer {
+            background:var(--ink);
+            padding:60px 0 30px;
+            margin-top:80px;
+        }
+        .footer-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:40px;
+            margin-bottom:50px;
+        }
+        .footer-col h4 { color:#fff; margin-bottom:20px; font-size:18px; }
+        .footer-col p { color:#B6B3AC; font-size:14px; }
+        .footer-col a {
+            display:block;
+            color:#B6B3AC;
+            text-decoration:none;
+            margin-bottom:10px;
+            font-size:14px;
+            transition:var(--transition);
+        }
+        .footer-col a:hover { color:var(--amber); }
+        .copyright {
+            text-align:center;
+            color:#8E8B85;
+            font-size:13px;
+            padding-top:20px;
+            border-top:1px solid rgba(255,255,255,0.12);
+        }
+        @media(max-width:768px) {
+            .pros-cons, .pick-grid { grid-template-columns:1fr; }
+            .footer-grid { grid-template-columns:1fr 1fr; }
+            .article-wrap h1 { font-size:28px; }
+        }
+        @media(max-width:600px) {
+            .footer-grid { grid-template-columns:1fr; }
+            .nav-links { display:none; }
+            .price-table { font-size:14px; }
+            .price-table th, .price-table td { padding:10px 10px; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Top<span>Pick</span> Reviews</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">Buying Guides</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published: November 9, 2026 | Category: Lifestyle</div>
+    <h1>Afabula: Buy Kids' Clothes by Size, Not by Age Label</h1>
+
+    <div class="article-body">
+        <p>Most children's clothing sites organise themselves around age. Afabula organises itself around size, and the menu says so twice: <em>compre por tamanho</em> appears under the baby section, under the girls and boys sections, and again under the 8 to 14 rail. That single choice changes how you should shop here. Start with the measurement in front of you, not with the birthday.</p>
+        <h2>The size ladder is the real menu</h2>
+        <p>The baby rail runs from RN through PP, P, M, G and U, and also lists sizes by month: 6 meses, 12 meses, 18 meses. The children's rail moves in years — 2, 4, 6, 8, 10 — and the teen rail takes over at 8, 10, 12 and 14 anos. Overlap is deliberate. A tall seven-year-old often belongs in the 8 anos filters, and a slim ten-year-old may still fit the 8 anos cut. Shopping by the number on the label rather than the age band is what keeps a delivery from becoming a return.</p>
+        <p>Two practical consequences follow. First, the filters are reliable: choosing a size narrows the catalogue to items that actually exist in it, which is faster than browsing a category and hoping. Second, sizing is not consistent across categories — a <em>vestido</em> and a <em>calça</em> in the same size will not sit the same way, because one hangs from the shoulders and the other from the waist.</p>
+        <p>There is a third consequence that matters if you are buying from outside Brazil. The labels are Brazilian, so a size that reads M on this site is not the same M as on a British or American high street. The safe method is to measure the child once, write the two or three numbers down, and compare them with the chart on the product page instead of translating between countries in your head.</p>
+        <h2>What each band actually contains</h2>
+        <p>The catalogue splits by garment type inside each band, and the split is more useful than it looks. Babies get dresses, rompers, coats, trousers and beachwear. Girls get dresses, rompers, blouses, skirts and shorts, trousers, coats, costumes and accessory kits. Boys get T-shirts, shirts, shorts, coats, trousers, beachwear and kits. Teens get the widest list, including jeans and short skirts.</p>
+        <ul>
+            <li><strong>Bebês</strong> — vestido, macacão, casaco, calça and praia, in RN to U and 6, 12, 18 months.</li>
+            <li><strong>Meninas</strong> — vestido, macacão, blusa or bata, saia or short, calça, casaco, fantasia and accessory kits.</li>
+            <li><strong>Meninos</strong> — camiseta, camisa, bermuda, calça, casaco, praia and accessory kits.</li>
+            <li><strong>8 to 14 anos</strong> — jeans, short, saia, short-saia and blusas for older children.</li>
+            <li><strong>Novidades</strong> — the new-in rail, filterable by the same size numbers.</li>
+        </ul>
+        <h2>Price ceilings do the filtering</h2>
+        <p>Afabula sells by price ceiling rather than by discount percentage, and the ceilings are the fastest way to make the catalogue manageable. On the seasonal rails the buckets are <em>até R$198</em>, <em>até R$298</em> and <em>até R$398</em>. On the sale rail the same idea runs at <em>até R$99</em>, <em>até R$229</em> and <em>até R$329</em>. On the current promotion the split is <em>até R$99</em>, <em>até R$149</em>, <em>até R$189</em> and <em>até R$249</em>.</p>
+        <table class="price-table">
+            <thead><tr><th>Price ceiling</th><th>Where it applies</th><th>What it is good for</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>até R$99</td><td>Promotion rail, bazar</td><td>Single basics, beach pieces, small gifts</td></tr>
+            <tr>
+            <td>até R$149</td><td>Promotion rail</td><td>Everyday T-shirts, shorts, simple dresses</td></tr>
+            <tr>
+            <td>até R$189</td><td>Promotion rail</td><td>Dresses and sets with a bit more construction</td></tr>
+            <tr>
+            <td>até R$249</td><td>Promotion rail</td><td>Coats, party pieces, multi-piece kits</td></tr>
+            <tr>
+            <td>até R$298</td><td>Verão 27 rail</td><td>Full seasonal outfits</td></tr>
+            <tr>
+            <td>até R$398</td><td>Verão 27 rail</td><td>The top of the summer catalogue</td></tr>
+            <tr>
+            <td>até R$229 / R$329</td><td>Bazar</td><td>Mid and upper tiers of the last-chance rail</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=ba99u7ZyaiiiFBM8iJcFCIsBK_bW3HvHS0m3_aGrO3KvRUoQdVaXqt6IAT_bFM4HjVU_awp_amlwIMeHwWUEynGnlr1ITIApSCYmvjqDbOw_c_c&new=https%3A%2F%2Fwww.afabula.com.br%2F" target="_blank" rel="sponsored nofollow noopener">Shop Afabula</a>.</p>
+        <h2>Reading the seasonal rails</h2>
+        <p>The current promotion is labelled <em>40% verão e 20% alto verão</em>, which is worth decoding before you click. It refers to two different summer collections — the standard summer drop and the high-summer drop — and the deeper reduction sits on the earlier one. If you are buying for a trip that is still months away, the older collection is where the value is; if you need something for the next few weeks, the high-summer pieces are the ones still in stock in useful sizes.</p>
+        <p>There are also named capsules worth knowing: a <em>fábula</em> and SmileyWorld collaboration, a <em>linha praia</em> for beachwear, a <em>fresquinhos</em> rail for light pieces, and the <em>linha zumzum</em> for accessories. Capsules behave differently from core stock — they are short-run, so a size that disappears rarely comes back.</p>
+        <p>One thing the site does not do is explain the difference between those ceilings in words, so it is worth stating plainly: a ceiling is not a discount. <em>Até R$198</em> tells you the most you will pay on that rail, not how much you saved. If you want the actual reduction, read the promotion label instead — the percentage there applies to the collection it names.</p>
+        <blockquote><p>Cadastre-se e ganhe 20% de desconto na primeira compra.</p></blockquote>
+        <h2>What not to buy on a first order</h2>
+        <p>Skip anything that depends on an exact fit in a fabric you have not handled: structured coats and formal <em>fantasia</em> pieces are the two categories where a small sizing error shows immediately. Multipacks and accessory kits are the opposite — they are forgiving, useful, and rarely the reason a parcel goes back. First orders should be built from the forgiving end.</p>
+        <p>The newsletter offer is genuine but easy to waste. Signing up returns 20% off a first purchase, and the sensible move is to spend it on the pieces you were already going to buy at full price rather than on something added to justify the discount.</p>
+        <div class="buy-block">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=ba99u7ZyaiiiFBM8iJcFCIsBK_bW3HvHS0m3_aGrO3KvRUoQdVaXqt6IAT_bFM4HjVU_awp_amlwIMeHwWUEynGnlr1ITIApSCYmvjqDbOw_c_c&new=https%3A%2F%2Fwww.afabula.com.br%2F" target="_blank" rel="sponsored nofollow noopener">Shop Afabula</a></p>
+        </div>
+        <p>A low-risk first basket: one <em>camiseta</em> or <em>blusa</em>, one pair of <em>calça</em> or <em>bermuda</em>, one <em>praia</em> piece if the season calls for it, and an accessory kit. Confirm the size chart on the product page and check the exchange and delivery pages before checkout, because both are set out in Portuguese and both decide whether a wrong size is a minor annoyance or a cost.</p>
+        <p style="font-size:13px;color:#888;">Afabula 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=ba99u7ZyaiiiFBM8iJcFCIsBK_bW3HvHS0m3_aGrO3KvRUoQdVaXqt6IAT_bFM4HjVU_awp_amlwIMeHwWUEynGnlr1ITIApSCYmvjqDbOw_c_c&new=https%3A%2F%2Fwww.afabula.com.br%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>TopPick Reviews</h4>
+                <p>Independent review &amp; buying guide site covering fashion, home, pets, travel and everything in between. Honest verdicts, real experience.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Fashion &amp; Apparel</a>
+                <a href="#">Home &amp; Living</a>
+                <a href="#">Pets &amp; Pet Care</a>
+                <a href="#">Travel &amp; Flights</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 TopPick Reviews. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+</body>
+</html>

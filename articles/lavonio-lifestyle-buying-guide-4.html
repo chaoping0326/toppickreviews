@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acties bij Lavonio.nl: zo lees je ze zonder te veel te kopen | TopPick Reviews</title>
+    <meta name="description" content="Acties, voordeelverpakkingen en seizoensaanbiedingen bij Lavonio.nl: hoe je per stuk rekent, welke actievormen voordeel opleveren en wat je laat liggen.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#262A2E;
+            --ink-soft:#4A5058;
+            --cream:#FAF7F2;
+            --cream-deep:#F1EBE1;
+            --terracotta:#C4552D;
+            --amber:#E8A33D;
+            --sage:#6F8F6C;
+            --white:#FFFFFF;
+            --muted:#8A8F96;
+            --line:#E6DED0;
+            --shadow:0 8px 24px rgba(38,42,46,0.10);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'Inter',sans-serif; background:var(--cream); color:var(--ink-soft); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Manrope',sans-serif; color:var(--ink); font-weight:700; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+        header {
+            position:sticky;
+            top:0;
+            z-index:999;
+            background:rgba(255,255,255,0.92);
+            backdrop-filter:blur(10px);
+            border-bottom:1px solid var(--line);
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:72px; }
+        .logo { font-family:'Manrope',sans-serif; font-size:23px; font-weight:700; color:var(--ink); text-decoration:none; letter-spacing:-0.5px; }
+        .logo span { color:var(--terracotta); }
+        .nav-links a { color:var(--ink-soft); text-decoration:none; margin-left:32px; font-size:15px; transition:var(--transition); }
+        .nav-links a:hover { color:var(--terracotta); }
+        .article-wrap { max-width:800px; margin:60px auto; }
+        .post-meta { color:var(--terracotta); font-size:14px; font-weight:600; margin-bottom:20px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:30px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:25px; margin:44px 0 16px; }
+        .article-body h3 { font-size:19px; margin:30px 0 12px; color:var(--ink-soft); }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--ink); }
+        .article-body a:not(.btn-dark) { color:var(--terracotta); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-dark):hover { color:var(--amber); text-decoration:underline; }
+        .tip-box {
+            background:rgba(111,143,108,0.08);
+            border-left:3px solid var(--sage);
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .tip-box strong { color:var(--sage); }
+        .warn-box {
+            background:rgba(208,90,90,0.06);
+            border-left:3px solid #D05A5A;
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .warn-box strong { color:#D05A5A; }
+        .price-table {
+            width:100%;
+            border-collapse:collapse;
+            margin:26px 0 30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:12px;
+            overflow:hidden;
+            font-size:15px;
+        }
+        .price-table th { background:var(--ink); color:#fff; text-align:left; padding:13px 16px; font-family:'Manrope',sans-serif; font-size:14px; letter-spacing:0.3px; }
+        .price-table td { padding:12px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        .price-table tr:last-child td { border-bottom:none; }
+        .price-table td:first-child { color:var(--ink); font-weight:600; }
+        .price-table td:nth-child(2) { color:var(--terracotta); font-weight:600; }
+        .pick-grid {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:30px 0 40px;
+        }
+        .pick-card {
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+            padding:24px 24px 22px;
+            transition:var(--transition);
+        }
+        .pick-card:hover { border-color:var(--terracotta); box-shadow:var(--shadow); }
+        .pick-card .pick-tag {
+            display:inline-block;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:0.6px;
+            text-transform:uppercase;
+            color:var(--sage);
+            background:rgba(111,143,108,0.10);
+            padding:4px 10px;
+            border-radius:20px;
+            margin-bottom:12px;
+        }
+        .pick-card h3 { margin:0 0 8px; font-size:18px; }
+        .pick-card .pick-price { color:var(--terracotta); font-weight:700; font-family:'Manrope',sans-serif; margin-bottom:10px; }
+        .pick-card p { font-size:15px; margin-bottom:0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:30px;
+            margin:40px 0;
+            padding:30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+        }
+        .pros h3 { color:var(--sage); margin-bottom:15px; }
+        .cons h3 { color:#D05A5A; margin-bottom:15px; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; }
+        .buy-block {
+            text-align:center;
+            padding:40px;
+            background:linear-gradient(135deg, var(--ink), #3A4048);
+            border-radius:14px;
+            margin:50px 0;
+            box-shadow:var(--shadow);
+        }
+        .buy-block h3 { color:#fff; margin-bottom:14px; font-size:24px; }
+        .buy-block p { color:#C9C5BE; margin-bottom:24px; }
+        .btn-dark {
+            display:inline-block;
+            padding:15px 40px;
+            background:var(--terracotta);
+            color:#fff;
+            text-decoration:none;
+            font-weight:600;
+            border-radius:30px;
+            transition:var(--transition);
+        }
+        .btn-dark:hover { background:var(--amber); transform:translateY(-3px); box-shadow:var(--shadow); }
+        .related-posts { margin-top:70px; }
+        .related-posts h2 { text-align:center; margin-bottom:30px; }
+        .related-posts a { color:var(--terracotta); text-decoration:none; }
+        .related-posts a:hover { color:var(--ink); }
+        footer {
+            background:var(--ink);
+            padding:60px 0 30px;
+            margin-top:80px;
+        }
+        .footer-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:40px;
+            margin-bottom:50px;
+        }
+        .footer-col h4 { color:#fff; margin-bottom:20px; font-size:18px; }
+        .footer-col p { color:#B6B3AC; font-size:14px; }
+        .footer-col a {
+            display:block;
+            color:#B6B3AC;
+            text-decoration:none;
+            margin-bottom:10px;
+            font-size:14px;
+            transition:var(--transition);
+        }
+        .footer-col a:hover { color:var(--amber); }
+        .copyright {
+            text-align:center;
+            color:#8E8B85;
+            font-size:13px;
+            padding-top:20px;
+            border-top:1px solid rgba(255,255,255,0.12);
+        }
+        @media(max-width:768px) {
+            .pros-cons, .pick-grid { grid-template-columns:1fr; }
+            .footer-grid { grid-template-columns:1fr 1fr; }
+            .article-wrap h1 { font-size:28px; }
+        }
+        @media(max-width:600px) {
+            .footer-grid { grid-template-columns:1fr; }
+            .nav-links { display:none; }
+            .price-table { font-size:14px; }
+            .price-table th, .price-table td { padding:10px 10px; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Top<span>Pick</span> Reviews</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">Buying Guides</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published: February 4, 2026 | Category: Lifestyle</div>
+    <h1>Acties bij Lavonio.nl: zo lees je ze zonder te veel te kopen</h1>
+
+    <div class="article-body">
+        <p>Het woord <em>Acties</em> boven aan een webshop is geen informatie, het is een uitnodiging. Bij Lavonio.nl staat het blok prominent naast <em>Meest gezochte categorieën</em>, en daar begint de verleiding: je komt voor zeep en je vertrekt met vier flessen waarvan je de derde pas volgend jaar opent. De kunst is niet om acties te vermijden, maar om ze in de juiste volgorde te lezen — eerst het product, dan de prijs per stuk, en pas daarna het label. Deze gids werkt die volgorde uit, met de vier actievormen die je op de pagina tegenkomt en de momenten waarop je beter niets bestelt.</p>
+        <h2>Twee bedragen naast elkaar: welke is welke</h2>
+        <p>Op veel productkaarten staan twee bedragen dicht bij elkaar. Bijna altijd is één daarvan de prijs die je betaalt en de andere een referentie: een oude prijs, een prijs per stuk binnen een pak, of een bedrag per eenheid. Wie alleen naar het laagste getal kijkt, koopt soms een halve verpakking voor een hele prijs. Lees daarom de eenheid die achter het bedrag staat — per stuk, per pak, per liter — en vergelijk pas daarna. Twee seconden extra op de productkaart bespaart een verkeerde aankoop in de kast.</p>
+        <h2>Vier soorten acties, vier verschillende rekensommen</h2>
+        <p>Acties komen in een paar vaste vormen, en elke vorm heeft zijn eigen valkuil. Een tijdelijke prijsverlaging is de eerlijkste: hetzelfde product, minder geld, mits je het product toch al kocht. Een bundel of voordeelverpakking werkt alleen als je de hele bundel gebruikt. Een tweede-halve-prijs-constructie is alleen voordeel als je twee stuks nodig hebt. En een actie op een merk dat je niet kent, is geen korting maar een proefabonnement dat je zelf betaalt.</p>
+        <table class="price-table">
+            <thead><tr><th>Actievorm</th><th>Wat het doet</th><th>Wanneer het voordeel is</th><th>Waar het misgaat</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Tijdelijke prijsverlaging</td><td>Zelfde product, lager bedrag</td><td>Als het product al op je lijst stond</td><td>Je koopt een extra eenheid die je niet nodig hebt</td></tr>
+            <tr>
+            <td>Voordeelverpakking</td><td>Meer stuks voor minder per stuk</td><td>Bij vaste producten met lange houdbaarheid</td><td>De verpakking past niet in de kast en blijft staan</td></tr>
+            <tr>
+            <td>Tweede stuk korting</td><td>Korting op de tweede eenheid</td><td>Als je twee gebruikers of twee badkamers hebt</td><td>Je betaalt alsnog voor een product dat je niet wilde</td></tr>
+            <tr>
+            <td>Seizoensactie</td><td>Korting op seizoensartikelen</td><td>Als je het volgend seizoen opnieuw gebruikt</td><td>Eenmalig gebruik tegen een kleine korting</td></tr>
+            <tr>
+            <td>Actie op een onbekend merk</td><td>Probeerformaat of bundel</td><td>Als je het eerst één keer wil testen</td><td>Groot formaat kopen van iets dat niet bevalt</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/6510AAc_brDNmSAB9X1j3q_bmyjgiTaxez0wkdillolRK4wsJ92UxBwdsgwS39m_b5G9F2QAxw_a6_bQXsSIezaHm0vOrjS_aQVIMVuJRKHrFqyw_c_c?url=https%3A%2F%2Fwww.lavonio.nl%2F" target="_blank" rel="sponsored nofollow noopener">Shop Lavonio</a>.</p>
+        <p>De laatste kolom is de enige die je hoeft te onthouden. Vrijwel elke miskoop in een grote webshop valt samen met een rij waarin je die kolom hebt genegeerd, en vrijwel nooit met een gemiste aanbieding.</p>
+        <h2>Reken per stuk, niet per verpakking</h2>
+        <p>De rekensom die werkt is saai en snel: deel het bedrag door het aantal stuks of liters en vergelijk dat getal met wat je nu gebruikt. Doe dat alleen binnen dezelfde productsoort, want een liter wasmiddel en een liter azijn zijn niet vergelijkbaar. Bij <em>Je favorieten in voordeelverpakkingen</em> staat het verschil per stuk vaak klein, en dan is de vraag niet of het goedkoper is, maar of je het op tijd opmaakt.</p>
+        <ul>
+            <li>Kijk naar de eenheid achter het bedrag: per stuk, per pak of per liter maakt het verschil.</li>
+            <li>Vergelijk alleen binnen dezelfde productsoort; anders vergelijk je appels met wasmiddel.</li>
+            <li>Vraag je bij elke bundel af of alle onderdelen opgaan binnen de houdbaarheid.</li>
+            <li>Onthoud de prijs van je vaste producten, zodat je weet of een actie echt iets doet.</li>
+            <li>Bewaar het retourbeleid voordat je bestelt; de site heeft een aparte pagina voor retour en terugbetaling.</li>
+        </ul>
+        <h2>Cosmetica in de actie is de grootste valkuil</h2>
+        <p>Bij <em>Populaire cosmetica</em> geldt een andere logica dan bij schoonmaakmiddel. Een reiniger die niet bevalt, gebruik je op; een crème die niet bevalt, blijft staan. Juist in deze afdeling staan de bundels van twee of drie, en juist hier zijn ze riskant. Koop één stuk, gebruik het een maand en bestel pas bij als je zeker weet dat het past bij je huid. Heb je twee gebruikers in huis, dan wordt een bundel pas verstandig, want dan is de kans groot dat de tweede unit ook echt gebruikt wordt.</p>
+        <h2>Seizoensaanbiedingen en houdbaarheid</h2>
+        <p><em>Onze selectie van het seizoen</em> en <em>Levensmiddelen en snacks</em> staan naast elkaar, en dat is een waarschuwing waard. Bij voeding bepaalt de houdbaarheid of een grote verpakking voordeel is of verspilling; bij seizoensartikelen bepaalt de opslag of je ze terugvindt. Koop een seizoensartikel één keer en bewaar het op een vaste plek, in plaats van elk jaar een nieuwe lading tegen een kleine korting.</p>
+        <blockquote><p>Een actie die je niet nodig had, is geen korting maar een aankoop.</p></blockquote>
+        <h2>Eén grote bestelling is niet altijd één goede bestelling</h2>
+        <p>Een volle winkelwagen voelt efficiënt, maar hij maakt één fout duur: als één artikel niet bevalt of beschadigd aankomt, sleep je het hele pakket mee in de afhandeling. Bij zware verbruiksgoederen is dat meestal geen probleem, want die gaan toch op. Bij beauty en bij breekbare artikelen is het verstandiger om de eerste keer klein te bestellen en pas bij te vullen als het bevalt. De site is daar groot genoeg voor, en de verzendkosten wegen zelden op tegen een verkeerde aankoop in groot formaat. Reken dus bij elke volle winkelwagen één keer uit wat een miskoop zou kosten; dat getal is meestal hoger dan de korting die je binnenhaalt.</p>
+        <h2>Wat je overslaat</h2>
+        <p>Sla de tweede verpakking over als de eerste nog niet leeg is. Sla bundels over van merken die je niet kent. Sla een seizoensartikel over dat je vorig jaar ook al niet hebt gebruikt. En laat de hele actiepagina links liggen tot je lijst klaar is: lijst, product, prijs per stuk, en pas daarna de actie.</p>
+        <h2>Bestellen, leveren, retourneren</h2>
+        <p>Voor retour en terugbetaling heeft de site een eigen pagina met voorwaarden; bekijk die vóór een grote bestelling, want bij verbruiksgoederen is terugsturen vaak duurder dan het product zelf. Grotere afnames en zakelijke bestellingen lopen via een aparte route met eigen condities, dus vraag die eerst op. Het mandje voor thuis is niet hetzelfde als het mandje voor een zaak.</p>
+        <div class="buy-block">
+            <p><a href="https://app.partnermatic.com/track/6510AAc_brDNmSAB9X1j3q_bmyjgiTaxez0wkdillolRK4wsJ92UxBwdsgwS39m_b5G9F2QAxw_a6_bQXsSIezaHm0vOrjS_aQVIMVuJRKHrFqyw_c_c?url=https%3A%2F%2Fwww.lavonio.nl%2F" target="_blank" rel="sponsored nofollow noopener">Bekijk de acties bij Lavonio</a></p>
+        </div>
+        <p>Aanbiedingen en prijzen wisselen per week, dus check de actuele prijs op de productkaart voordat je bestelt. De regel blijft gelijk: eerst het product, dan de prijs per stuk, dan pas het actielabel.</p>
+        <p style="font-size:13px;color:#888;">Lavonio 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/6510AAc_brDNmSAB9X1j3q_bmyjgiTaxez0wkdillolRK4wsJ92UxBwdsgwS39m_b5G9F2QAxw_a6_bQXsSIezaHm0vOrjS_aQVIMVuJRKHrFqyw_c_c?url=https%3A%2F%2Fwww.lavonio.nl%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>TopPick Reviews</h4>
+                <p>Independent review &amp; buying guide site covering fashion, home, pets, travel and everything in between. Honest verdicts, real experience.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Fashion &amp; Apparel</a>
+                <a href="#">Home &amp; Living</a>
+                <a href="#">Pets &amp; Pet Care</a>
+                <a href="#">Travel &amp; Flights</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 TopPick Reviews. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+</body>
+</html>

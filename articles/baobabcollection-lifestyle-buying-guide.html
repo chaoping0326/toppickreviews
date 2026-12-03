@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Baobab Collection: The Candle Ladder, Read Bottom Up | TopPick Reviews</title>
+    <meta name="description" content="Baobab Collection sells candles at three clear prices, and the free-shipping line sits inside the middle one. How the tiers differ and which to buy for a room.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#262A2E;
+            --ink-soft:#4A5058;
+            --cream:#FAF7F2;
+            --cream-deep:#F1EBE1;
+            --terracotta:#C4552D;
+            --amber:#E8A33D;
+            --sage:#6F8F6C;
+            --white:#FFFFFF;
+            --muted:#8A8F96;
+            --line:#E6DED0;
+            --shadow:0 8px 24px rgba(38,42,46,0.10);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'Inter',sans-serif; background:var(--cream); color:var(--ink-soft); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Manrope',sans-serif; color:var(--ink); font-weight:700; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+        header {
+            position:sticky;
+            top:0;
+            z-index:999;
+            background:rgba(255,255,255,0.92);
+            backdrop-filter:blur(10px);
+            border-bottom:1px solid var(--line);
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:72px; }
+        .logo { font-family:'Manrope',sans-serif; font-size:23px; font-weight:700; color:var(--ink); text-decoration:none; letter-spacing:-0.5px; }
+        .logo span { color:var(--terracotta); }
+        .nav-links a { color:var(--ink-soft); text-decoration:none; margin-left:32px; font-size:15px; transition:var(--transition); }
+        .nav-links a:hover { color:var(--terracotta); }
+        .article-wrap { max-width:800px; margin:60px auto; }
+        .post-meta { color:var(--terracotta); font-size:14px; font-weight:600; margin-bottom:20px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:30px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:25px; margin:44px 0 16px; }
+        .article-body h3 { font-size:19px; margin:30px 0 12px; color:var(--ink-soft); }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--ink); }
+        .article-body a:not(.btn-dark) { color:var(--terracotta); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-dark):hover { color:var(--amber); text-decoration:underline; }
+        .tip-box {
+            background:rgba(111,143,108,0.08);
+            border-left:3px solid var(--sage);
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .tip-box strong { color:var(--sage); }
+        .warn-box {
+            background:rgba(208,90,90,0.06);
+            border-left:3px solid #D05A5A;
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .warn-box strong { color:#D05A5A; }
+        .price-table {
+            width:100%;
+            border-collapse:collapse;
+            margin:26px 0 30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:12px;
+            overflow:hidden;
+            font-size:15px;
+        }
+        .price-table th { background:var(--ink); color:#fff; text-align:left; padding:13px 16px; font-family:'Manrope',sans-serif; font-size:14px; letter-spacing:0.3px; }
+        .price-table td { padding:12px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        .price-table tr:last-child td { border-bottom:none; }
+        .price-table td:first-child { color:var(--ink); font-weight:600; }
+        .price-table td:nth-child(2) { color:var(--terracotta); font-weight:600; }
+        .pick-grid {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:30px 0 40px;
+        }
+        .pick-card {
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+            padding:24px 24px 22px;
+            transition:var(--transition);
+        }
+        .pick-card:hover { border-color:var(--terracotta); box-shadow:var(--shadow); }
+        .pick-card .pick-tag {
+            display:inline-block;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:0.6px;
+            text-transform:uppercase;
+            color:var(--sage);
+            background:rgba(111,143,108,0.10);
+            padding:4px 10px;
+            border-radius:20px;
+            margin-bottom:12px;
+        }
+        .pick-card h3 { margin:0 0 8px; font-size:18px; }
+        .pick-card .pick-price { color:var(--terracotta); font-weight:700; font-family:'Manrope',sans-serif; margin-bottom:10px; }
+        .pick-card p { font-size:15px; margin-bottom:0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:30px;
+            margin:40px 0;
+            padding:30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+        }
+        .pros h3 { color:var(--sage); margin-bottom:15px; }
+        .cons h3 { color:#D05A5A; margin-bottom:15px; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; }
+        .buy-block {
+            text-align:center;
+            padding:40px;
+            background:linear-gradient(135deg, var(--ink), #3A4048);
+            border-radius:14px;
+            margin:50px 0;
+            box-shadow:var(--shadow);
+        }
+        .buy-block h3 { color:#fff; margin-bottom:14px; font-size:24px; }
+        .buy-block p { color:#C9C5BE; margin-bottom:24px; }
+        .btn-dark {
+            display:inline-block;
+            padding:15px 40px;
+            background:var(--terracotta);
+            color:#fff;
+            text-decoration:none;
+            font-weight:600;
+            border-radius:30px;
+            transition:var(--transition);
+        }
+        .btn-dark:hover { background:var(--amber); transform:translateY(-3px); box-shadow:var(--shadow); }
+        .related-posts { margin-top:70px; }
+        .related-posts h2 { text-align:center; margin-bottom:30px; }
+        .related-posts a { color:var(--terracotta); text-decoration:none; }
+        .related-posts a:hover { color:var(--ink); }
+        footer {
+            background:var(--ink);
+            padding:60px 0 30px;
+            margin-top:80px;
+        }
+        .footer-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:40px;
+            margin-bottom:50px;
+        }
+        .footer-col h4 { color:#fff; margin-bottom:20px; font-size:18px; }
+        .footer-col p { color:#B6B3AC; font-size:14px; }
+        .footer-col a {
+            display:block;
+            color:#B6B3AC;
+            text-decoration:none;
+            margin-bottom:10px;
+            font-size:14px;
+            transition:var(--transition);
+        }
+        .footer-col a:hover { color:var(--amber); }
+        .copyright {
+            text-align:center;
+            color:#8E8B85;
+            font-size:13px;
+            padding-top:20px;
+            border-top:1px solid rgba(255,255,255,0.12);
+        }
+        @media(max-width:768px) {
+            .pros-cons, .pick-grid { grid-template-columns:1fr; }
+            .footer-grid { grid-template-columns:1fr 1fr; }
+            .article-wrap h1 { font-size:28px; }
+        }
+        @media(max-width:600px) {
+            .footer-grid { grid-template-columns:1fr; }
+            .nav-links { display:none; }
+            .price-table { font-size:14px; }
+            .price-table th, .price-table td { padding:10px 10px; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Top<span>Pick</span> Reviews</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">Buying Guides</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published: October 22, 2026 | Category: Lifestyle</div>
+    <h1>Baobab Collection: The Candle Ladder, Read Bottom Up</h1>
+
+    <div class="article-body">
+        <p>There are three prices on the Baobab Collection store and almost everything else is detail: <strong>$88</strong>, <strong>$145</strong> to <strong>$155</strong>, and <strong>$240</strong>. That is a short ladder, and it is worth reading bottom up rather than top down, because the cheapest tier is not a smaller version of the expensive one — it is a different format with a different job. The other number that matters is <strong>$150</strong>, the free-shipping line, which happens to fall exactly inside the middle tier. That single coincidence decides most sensible orders.</p>
+        <h2>Three Tiers, Not a Range</h2>
+        <p>The bottom tier is the <strong>Pearls</strong> pair: <strong>SCENTED CANDLE PEARLS BLACK</strong> and <strong>SCENTED CANDLE WHITE PEARLS</strong>, both at <strong>$88</strong>. The middle tier is the widest and holds the stone and sand pieces — <strong>STONES MARBLE</strong>, <strong>STONES LAZULI</strong> and <strong>STONES AGATE</strong> at <strong>$155</strong>, <strong>SAND SONORA</strong> and <strong>SAND SILOLI</strong> at <strong>$155</strong>, and <strong>EDEN SEASIDE</strong> at <strong>$145</strong>. The top tier is the <strong>TOTEM</strong> format at <strong>$240</strong>, in <strong>PEARLS BLACK</strong> and <strong>WHITE PEARLS</strong>. Reading that structure tells you what the brand thinks its own range is: two entry candles, a broad middle of textured pieces, and a single object at the top.</p>
+        <h2>The $150 Line Sits in the Middle</h2>
+        <p>Free shipping applies to orders over <strong>$150</strong>, and the arithmetic of that line is unusually clean. One <strong>$88</strong> candle does not qualify on its own. Two of them, at <strong>$176</strong>, do — which is why the entry tier is really sold in pairs whether or not the page says so. A single <strong>$145</strong> or <strong>$155</strong> candle qualifies by itself, so the middle tier is the one where a single-item order makes sense. A <strong>$240</strong> totem qualifies comfortably and leaves no gap to fill. In other words: the cheap tier needs a partner, the middle tier does not, and the top tier never thinks about the threshold at all.</p>
+        <table class="price-table">
+            <thead><tr><th>Tier</th><th>Pieces</th><th>Price</th><th>How to order it</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Entry</td><td>SCENTED CANDLE PEARLS BLACK / WHITE PEARLS</td><td>$88</td><td>Buy two, or add a gift</td></tr>
+            <tr>
+            <td>Middle, stone</td><td>STONES MARBLE / LAZULI / AGATE</td><td>$155</td><td>One qualifies for free shipping</td></tr>
+            <tr>
+            <td>Middle, sand</td><td>SAND SONORA / SAND SILOLI</td><td>$155</td><td>One qualifies for free shipping</td></tr>
+            <tr>
+            <td>Middle, lower</td><td>EDEN SEASIDE</td><td>$145</td><td>One qualifies, barely</td></tr>
+            <tr>
+            <td>Top</td><td>TOTEM PEARLS BLACK / WHITE PEARLS</td><td>$240</td><td>The object purchase</td></tr>
+            <tr>
+            <td>Gift pair</td><td>Two entry candles</td><td>$176</td><td>The cheapest free-shipping order</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=c021_bETi45L8VXxsaHYKDZBtIk4VdhJpJooWqZFmSQCDEx3zSamDq7pJQN_bf64jeGqstIgWuP59celcjz5olx5b32QjCWEYbLdF8jQ_c_c&new=https%3A%2F%2Fus.baobabcollection.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Baobabcollection</a>.</p>
+        <h2>The Names Are the Only Guide</h2>
+        <p>This is a store that gives you names rather than descriptions, so the names are where the range sorts itself. The stone pieces — Marble, Lazuli, Agate — sound like the mineral end. The sand pieces, Sonora and Siloli, sit alongside them. Eden Seaside is the odd one out by name and the cheapest of the middle tier, which makes it the natural first step up from the Pearls pair. Pearls Black and White Pearls are offered at both the bottom and the top, which is the strongest signal on the site: the brand considers those two scents its reference, and it sells them in two formats rather than one. Start with the pairing you like, then choose the format.</p>
+        <p>Notes and burn times are not how this range is sold. The page points instead to the team, who offer personal advice to help you find the right scent. That is worth using rather than guessing, especially for a <strong>$155</strong> purchase where a wrong guess is expensive. If you would rather not ask, the safe method is to buy the two cheapest and treat them as a test: <strong>$176</strong> gets you both Pearls scents, free shipping, and enough information to know which family the next, more expensive candle should come from.</p>
+        <h2>Candle or Totem</h2>
+        <p>The <strong>TOTEM</strong> at <strong>$240</strong> is the only real step change in the range, and it uses the same two scent names as the <strong>$88</strong> candles — which suggests it is the same story told in a different object rather than a new scent entirely. That matters for how you buy it. If you already own a Pearls candle and like it, the totem is a safe upgrade. If you have never smelled either, spending <strong>$240</strong> on the object before knowing the scent is the one order on this site that can go wrong. Buy the candle first, then decide whether you want the object.</p>
+        <h2>Two Cheap Beats One Expensive</h2>
+        <p>The most common mistake here is buying one <strong>$88</strong> candle. It is the natural way to try a new brand, but it fails the free-shipping line, so the delivered price is higher than the sticker and you only learn one scent. Two entry candles cost <strong>$176</strong>, ship free, cover the two Pearls variants and give you a spare for a room you had not planned for. That is a better first order than a single middle-tier piece, even though the middle tier is where the more interesting textures live.</p>
+        <h2>Where Each Tier Belongs</h2>
+        <ul>
+            <li>Entry pair at $88 each: bedrooms and bathrooms, where a smaller candle is enough and two scents let you alternate.</li>
+            <li>Middle stone candle at $155: a living room or hallway, where the object is on display as much as the scent.</li>
+            <li>EDEN SEASIDE at $145: the cheapest single item that clears the free-shipping line, and the most giftable name in the range.</li>
+            <li>TOTEM at $240: the gift for someone who already owns the candle, or the piece you buy once for a room you care about.</li>
+            <li>Never buy one entry candle as a gift: the pair costs $176 and ships free, and the second one makes it a set.</li>
+        </ul>
+        <blockquote><p>The ladder is $88, $150, $240, and the free-shipping line lands in the middle rung. Buy the rung, not the picture.</p></blockquote>
+        <h2>The Order to Buy In</h2>
+        <p>Start with the two Pearls candles at <strong>$88</strong> each, which clears the <strong>$150</strong> line and teaches you both reference scents. If one of them turns out to be the one, the next purchase is the matching <strong>TOTEM</strong> at <strong>$240</strong> rather than a third candle. If neither is quite right, move sideways into the middle tier and choose a stone or sand piece at <strong>$155</strong>, which ships free on its own and gives you a different texture without repeating a scent you have already rejected. The wishlist on each product makes that second step easy to hold off on until you are sure.</p>
+        <div class="buy-block">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=c021_bETi45L8VXxsaHYKDZBtIk4VdhJpJooWqZFmSQCDEx3zSamDq7pJQN_bf64jeGqstIgWuP59celcjz5olx5b32QjCWEYbLdF8jQ_c_c&new=https%3A%2F%2Fus.baobabcollection.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Baobab Collection</a></p>
+        </div>
+        <p>Free delivery, a short ladder and a very clear top end make this an easy store to buy from once you stop treating the cheapest candle as the entry ticket. Treat the pair as the entry ticket and the middle tier as the real range.</p>
+        <p style="font-size:13px;color:#888;">Baobabcollection 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=c021_bETi45L8VXxsaHYKDZBtIk4VdhJpJooWqZFmSQCDEx3zSamDq7pJQN_bf64jeGqstIgWuP59celcjz5olx5b32QjCWEYbLdF8jQ_c_c&new=https%3A%2F%2Fus.baobabcollection.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>TopPick Reviews</h4>
+                <p>Independent review &amp; buying guide site covering fashion, home, pets, travel and everything in between. Honest verdicts, real experience.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Fashion &amp; Apparel</a>
+                <a href="#">Home &amp; Living</a>
+                <a href="#">Pets &amp; Pet Care</a>
+                <a href="#">Travel &amp; Flights</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 TopPick Reviews. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+</body>
+</html>

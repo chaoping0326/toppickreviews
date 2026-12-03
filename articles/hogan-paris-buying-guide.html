@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hogan: using the price bands to choose what to buy first | TopPick Reviews</title>
+    <meta name="description" content="From $325 to $2,925, Hogan's page is easier to read by band than by photo: the $625 Never Off, the shearling edit, bags and the Final Sale label.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#262A2E;
+            --ink-soft:#4A5058;
+            --cream:#FAF7F2;
+            --cream-deep:#F1EBE1;
+            --terracotta:#C4552D;
+            --amber:#E8A33D;
+            --sage:#6F8F6C;
+            --white:#FFFFFF;
+            --muted:#8A8F96;
+            --line:#E6DED0;
+            --shadow:0 8px 24px rgba(38,42,46,0.10);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'Inter',sans-serif; background:var(--cream); color:var(--ink-soft); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Manrope',sans-serif; color:var(--ink); font-weight:700; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+        header {
+            position:sticky;
+            top:0;
+            z-index:999;
+            background:rgba(255,255,255,0.92);
+            backdrop-filter:blur(10px);
+            border-bottom:1px solid var(--line);
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:72px; }
+        .logo { font-family:'Manrope',sans-serif; font-size:23px; font-weight:700; color:var(--ink); text-decoration:none; letter-spacing:-0.5px; }
+        .logo span { color:var(--terracotta); }
+        .nav-links a { color:var(--ink-soft); text-decoration:none; margin-left:32px; font-size:15px; transition:var(--transition); }
+        .nav-links a:hover { color:var(--terracotta); }
+        .article-wrap { max-width:800px; margin:60px auto; }
+        .post-meta { color:var(--terracotta); font-size:14px; font-weight:600; margin-bottom:20px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:30px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:25px; margin:44px 0 16px; }
+        .article-body h3 { font-size:19px; margin:30px 0 12px; color:var(--ink-soft); }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--ink); }
+        .article-body a:not(.btn-dark) { color:var(--terracotta); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-dark):hover { color:var(--amber); text-decoration:underline; }
+        .tip-box {
+            background:rgba(111,143,108,0.08);
+            border-left:3px solid var(--sage);
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .tip-box strong { color:var(--sage); }
+        .warn-box {
+            background:rgba(208,90,90,0.06);
+            border-left:3px solid #D05A5A;
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .warn-box strong { color:#D05A5A; }
+        .price-table {
+            width:100%;
+            border-collapse:collapse;
+            margin:26px 0 30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:12px;
+            overflow:hidden;
+            font-size:15px;
+        }
+        .price-table th { background:var(--ink); color:#fff; text-align:left; padding:13px 16px; font-family:'Manrope',sans-serif; font-size:14px; letter-spacing:0.3px; }
+        .price-table td { padding:12px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        .price-table tr:last-child td { border-bottom:none; }
+        .price-table td:first-child { color:var(--ink); font-weight:600; }
+        .price-table td:nth-child(2) { color:var(--terracotta); font-weight:600; }
+        .pick-grid {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:30px 0 40px;
+        }
+        .pick-card {
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+            padding:24px 24px 22px;
+            transition:var(--transition);
+        }
+        .pick-card:hover { border-color:var(--terracotta); box-shadow:var(--shadow); }
+        .pick-card .pick-tag {
+            display:inline-block;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:0.6px;
+            text-transform:uppercase;
+            color:var(--sage);
+            background:rgba(111,143,108,0.10);
+            padding:4px 10px;
+            border-radius:20px;
+            margin-bottom:12px;
+        }
+        .pick-card h3 { margin:0 0 8px; font-size:18px; }
+        .pick-card .pick-price { color:var(--terracotta); font-weight:700; font-family:'Manrope',sans-serif; margin-bottom:10px; }
+        .pick-card p { font-size:15px; margin-bottom:0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:30px;
+            margin:40px 0;
+            padding:30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+        }
+        .pros h3 { color:var(--sage); margin-bottom:15px; }
+        .cons h3 { color:#D05A5A; margin-bottom:15px; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; }
+        .buy-block {
+            text-align:center;
+            padding:40px;
+            background:linear-gradient(135deg, var(--ink), #3A4048);
+            border-radius:14px;
+            margin:50px 0;
+            box-shadow:var(--shadow);
+        }
+        .buy-block h3 { color:#fff; margin-bottom:14px; font-size:24px; }
+        .buy-block p { color:#C9C5BE; margin-bottom:24px; }
+        .btn-dark {
+            display:inline-block;
+            padding:15px 40px;
+            background:var(--terracotta);
+            color:#fff;
+            text-decoration:none;
+            font-weight:600;
+            border-radius:30px;
+            transition:var(--transition);
+        }
+        .btn-dark:hover { background:var(--amber); transform:translateY(-3px); box-shadow:var(--shadow); }
+        .related-posts { margin-top:70px; }
+        .related-posts h2 { text-align:center; margin-bottom:30px; }
+        .related-posts a { color:var(--terracotta); text-decoration:none; }
+        .related-posts a:hover { color:var(--ink); }
+        footer {
+            background:var(--ink);
+            padding:60px 0 30px;
+            margin-top:80px;
+        }
+        .footer-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:40px;
+            margin-bottom:50px;
+        }
+        .footer-col h4 { color:#fff; margin-bottom:20px; font-size:18px; }
+        .footer-col p { color:#B6B3AC; font-size:14px; }
+        .footer-col a {
+            display:block;
+            color:#B6B3AC;
+            text-decoration:none;
+            margin-bottom:10px;
+            font-size:14px;
+            transition:var(--transition);
+        }
+        .footer-col a:hover { color:var(--amber); }
+        .copyright {
+            text-align:center;
+            color:#8E8B85;
+            font-size:13px;
+            padding-top:20px;
+            border-top:1px solid rgba(255,255,255,0.12);
+        }
+        @media(max-width:768px) {
+            .pros-cons, .pick-grid { grid-template-columns:1fr; }
+            .footer-grid { grid-template-columns:1fr 1fr; }
+            .article-wrap h1 { font-size:28px; }
+        }
+        @media(max-width:600px) {
+            .footer-grid { grid-template-columns:1fr; }
+            .nav-links { display:none; }
+            .price-table { font-size:14px; }
+            .price-table th, .price-table td { padding:10px 10px; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Top<span>Pick</span> Reviews</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">Buying Guides</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published: November 1, 2026 | Category: Footwear</div>
+    <h1>Hogan: using the price bands to choose what to buy first</h1>
+
+    <div class="article-body">
+        <p>Hogan's homepage is short, and three numbers do most of the work of sorting it. The lowest price on the page sits at $325, the Never Off sneaker is $625 in each of its colourways, and the top of the range reaches $2,925. Between those figures sit the bags, the shearling edit and the rest of the women's selection. Read the numbers first and the page becomes a map of what you are actually choosing between, rather than a row of photographs taken in the same light.</p>
+        <h2>Two numbers do most of the sorting</h2>
+        <p>The entry price is the useful one, because it tells you what the cheapest honest piece in the house costs: $325 buys an accessory or an entry-level shoe, not a jacket. The ceiling, $2,925, is where the outerwear and the largest leather goods sit. Everything between is a category decision rather than a quality ladder — a bag at one price and a shoe at the same price are not comparable purchases, and the site deliberately presents them side by side. Compare only within a category and the number stops being a ranking.</p>
+        <p>The page also mixes two kinds of block, and knowing which is which saves a pass. Categories — women, bags — are where you end up, and they are organised for browsing. Edits — the shearling selection, the new arrivals — are where you start, because someone has already made a choice for you and a short list is easier to argue with than a long one.</p>
+        <table class="price-table">
+            <thead><tr><th>Block on the page</th><th>What is in it</th><th>Price anchor</th><th>Decision it forces</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Never Off</td><td>One sneaker model, several colourways</td><td>$625</td><td>Which colour you will actually look after</td></tr>
+            <tr>
+            <td>The shearling edit</td><td>Shearling-lined pieces</td><td>Above the entry band</td><td>Eight weeks of cold, or six months of wear</td></tr>
+            <tr>
+            <td>Bags</td><td>Leather goods and totes</td><td>Middle band and up</td><td>What you carry, not what the outfit wants</td></tr>
+            <tr>
+            <td>Women</td><td>The full clothing and shoe selection</td><td>$325 to $2,925</td><td>Category first, then size</td></tr>
+            <tr>
+            <td>New arrivals (23)</td><td>Twenty-three new pieces</td><td>Across the range</td><td>Whether new is a reason, or just timing</td></tr>
+            </tbody>
+        </table>
+        <p>Toute la collection et les prix actuels : <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=307eTdD5znVLwYgsaH6S5YPE2rnckHu_bFPSVX5GG8vzIb8UAtbIDwk7aAyaIZD1b8dJ4Yk_aiABoAUd4wz_bmEXDuqmOuZzKs93UYQ8A_c_c&new=https%3A%2F%2Fwww.hogan.com%2Ffr-fr%2Fhome%2F" target="_blank" rel="sponsored nofollow noopener">Découvrir Hogan</a>.</p>
+        <h2>The Never Off sneaker: one model, several colourways</h2>
+        <p>The Never Off appears repeatedly at $625, and the repetition is not a pricing accident: it is one model offered in several colourways, including off white and gold, with the variant count printed on each card. That changes the question from which shoe to which finish. An off-white sneaker and a gold one are the same purchase at the same price and a completely different maintenance contract; the gold survives a winter of pavements, the off white needs a cloth and a decision every week. Choose the colour by the life you have, not by the one in the photograph.</p>
+        <h2>The shearling edit is a season, not a wardrobe</h2>
+        <p>The page gives the shearling selection its own block, which is a hint about how to read it: as a short season rather than a long-term purchase. Lined shoes are wonderful for eight to ten weeks of real cold and unpleasant in March, when the lining holds warmth you no longer want. The question is not whether it is beautiful but how many weeks a year you will wear it. Under six, buy the unlined version and a warm sock; over ten, the lining earns its place.</p>
+        <h2>Bags: measure the contents</h2>
+        <p>The bags deserve their own pass because they fail for a reason that has nothing to do with taste. A tote that holds a laptop, an umbrella and a bottle is a different object from one that holds a phone and a cardholder, and the site shows both in the same tidy light. Decide the contents first — the largest thing you carry daily and the smallest thing you refuse to leave behind — then look at the bag that takes both. Check the strap as well: if it will not pass over a winter coat, the bag lives indoors until April.</p>
+        <h2>New arrivals (23)</h2>
+        <p>The new arrivals block is numbered, which is more useful than it looks: twenty-three pieces is small enough to read in one sitting and to compare properly. A numbered drop rewards a single slow pass, while a wall of two hundred rewards scrolling. It is also a list you can finish, and finishing is the only honest way to know whether a drop contains anything for you. If you are going to look at anything in order, look at this first, then at the category you actually came for.</p>
+        <h2>Final Sale is a label, not a discount</h2>
+        <p>Some cards carry a Final Sale note. Read it before the size, because it usually marks a piece that will not be restocked and will not return in another size. That makes it a good buy if you already know the model and the fit, and a poor one if this is your first pair from the brand. A discount cannot fix a shoe that is half a size wrong, and this is the one block on the page where a mistake is permanent.</p>
+        <ul>
+            <li>Category first: shoe, bag or outerwear, never mixed in one comparison.</li>
+            <li>The colour, priced against the maintenance it will ask for.</li>
+            <li>Weeks of wear, for anything shearling-lined.</li>
+            <li>The strap over a winter coat, for every bag.</li>
+            <li>The Final Sale note, before checking whether your size exists.</li>
+        </ul>
+        <blockquote><p>The pair you keep is not the one that looked best on the page. It is the one that still fits at six in the evening.</p></blockquote>
+        <h2>The order to buy in</h2>
+        <p>Start with the piece you will wear five days a week, in the colour you are willing to look after. Then the piece the weather asks for, if the season is right. Then the bag, whose size follows from what you carry rather than from the outfit. Leave the top of the range until last, not because it is the best, but because it is the piece worth buying only once the three below it are already in use.</p>
+        <div class="buy-block">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=307eTdD5znVLwYgsaH6S5YPE2rnckHu_bFPSVX5GG8vzIb8UAtbIDwk7aAyaIZD1b8dJ4Yk_aiABoAUd4wz_bmEXDuqmOuZzKs93UYQ8A_c_c&new=https%3A%2F%2Fwww.hogan.com%2Ffr-fr%2Fhome%2F" target="_blank" rel="sponsored nofollow noopener">Shop Hogan</a></p>
+        </div>
+        <p>Prices move between seasons and the sale labels change with the stock, so the figure that applies is the one on the product page when you order. The structure does not: category, colour, lining, size. <strong>Buy the pair you will still be wearing in November, not the one that photographs best today.</strong></p>
+        <p style="font-size:13px;color:#888;">Hogan 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=307eTdD5znVLwYgsaH6S5YPE2rnckHu_bFPSVX5GG8vzIb8UAtbIDwk7aAyaIZD1b8dJ4Yk_aiABoAUd4wz_bmEXDuqmOuZzKs93UYQ8A_c_c&new=https%3A%2F%2Fwww.hogan.com%2Ffr-fr%2Fhome%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>TopPick Reviews</h4>
+                <p>Independent review &amp; buying guide site covering fashion, home, pets, travel and everything in between. Honest verdicts, real experience.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Fashion &amp; Apparel</a>
+                <a href="#">Home &amp; Living</a>
+                <a href="#">Pets &amp; Pet Care</a>
+                <a href="#">Travel &amp; Flights</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 TopPick Reviews. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+</body>
+</html>

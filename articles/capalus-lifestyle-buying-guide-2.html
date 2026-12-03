@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Capalus: to rabattrin i november og pantfri flasker | TopPick Reviews</title>
+    <meta name="description" content="November har to rabattrin hos Capalus: 75 kr. ved 1.100 kr. og 190 kr. ved 1.900 kr. Sådan fyldes kurven med pantfri varer og danske klassikere.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#262A2E;
+            --ink-soft:#4A5058;
+            --cream:#FAF7F2;
+            --cream-deep:#F1EBE1;
+            --terracotta:#C4552D;
+            --amber:#E8A33D;
+            --sage:#6F8F6C;
+            --white:#FFFFFF;
+            --muted:#8A8F96;
+            --line:#E6DED0;
+            --shadow:0 8px 24px rgba(38,42,46,0.10);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'Inter',sans-serif; background:var(--cream); color:var(--ink-soft); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Manrope',sans-serif; color:var(--ink); font-weight:700; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+        header {
+            position:sticky;
+            top:0;
+            z-index:999;
+            background:rgba(255,255,255,0.92);
+            backdrop-filter:blur(10px);
+            border-bottom:1px solid var(--line);
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:72px; }
+        .logo { font-family:'Manrope',sans-serif; font-size:23px; font-weight:700; color:var(--ink); text-decoration:none; letter-spacing:-0.5px; }
+        .logo span { color:var(--terracotta); }
+        .nav-links a { color:var(--ink-soft); text-decoration:none; margin-left:32px; font-size:15px; transition:var(--transition); }
+        .nav-links a:hover { color:var(--terracotta); }
+        .article-wrap { max-width:800px; margin:60px auto; }
+        .post-meta { color:var(--terracotta); font-size:14px; font-weight:600; margin-bottom:20px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:30px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:25px; margin:44px 0 16px; }
+        .article-body h3 { font-size:19px; margin:30px 0 12px; color:var(--ink-soft); }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--ink); }
+        .article-body a:not(.btn-dark) { color:var(--terracotta); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-dark):hover { color:var(--amber); text-decoration:underline; }
+        .tip-box {
+            background:rgba(111,143,108,0.08);
+            border-left:3px solid var(--sage);
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .tip-box strong { color:var(--sage); }
+        .warn-box {
+            background:rgba(208,90,90,0.06);
+            border-left:3px solid #D05A5A;
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .warn-box strong { color:#D05A5A; }
+        .price-table {
+            width:100%;
+            border-collapse:collapse;
+            margin:26px 0 30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:12px;
+            overflow:hidden;
+            font-size:15px;
+        }
+        .price-table th { background:var(--ink); color:#fff; text-align:left; padding:13px 16px; font-family:'Manrope',sans-serif; font-size:14px; letter-spacing:0.3px; }
+        .price-table td { padding:12px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        .price-table tr:last-child td { border-bottom:none; }
+        .price-table td:first-child { color:var(--ink); font-weight:600; }
+        .price-table td:nth-child(2) { color:var(--terracotta); font-weight:600; }
+        .pick-grid {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:30px 0 40px;
+        }
+        .pick-card {
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+            padding:24px 24px 22px;
+            transition:var(--transition);
+        }
+        .pick-card:hover { border-color:var(--terracotta); box-shadow:var(--shadow); }
+        .pick-card .pick-tag {
+            display:inline-block;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:0.6px;
+            text-transform:uppercase;
+            color:var(--sage);
+            background:rgba(111,143,108,0.10);
+            padding:4px 10px;
+            border-radius:20px;
+            margin-bottom:12px;
+        }
+        .pick-card h3 { margin:0 0 8px; font-size:18px; }
+        .pick-card .pick-price { color:var(--terracotta); font-weight:700; font-family:'Manrope',sans-serif; margin-bottom:10px; }
+        .pick-card p { font-size:15px; margin-bottom:0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:30px;
+            margin:40px 0;
+            padding:30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+        }
+        .pros h3 { color:var(--sage); margin-bottom:15px; }
+        .cons h3 { color:#D05A5A; margin-bottom:15px; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; }
+        .buy-block {
+            text-align:center;
+            padding:40px;
+            background:linear-gradient(135deg, var(--ink), #3A4048);
+            border-radius:14px;
+            margin:50px 0;
+            box-shadow:var(--shadow);
+        }
+        .buy-block h3 { color:#fff; margin-bottom:14px; font-size:24px; }
+        .buy-block p { color:#C9C5BE; margin-bottom:24px; }
+        .btn-dark {
+            display:inline-block;
+            padding:15px 40px;
+            background:var(--terracotta);
+            color:#fff;
+            text-decoration:none;
+            font-weight:600;
+            border-radius:30px;
+            transition:var(--transition);
+        }
+        .btn-dark:hover { background:var(--amber); transform:translateY(-3px); box-shadow:var(--shadow); }
+        .related-posts { margin-top:70px; }
+        .related-posts h2 { text-align:center; margin-bottom:30px; }
+        .related-posts a { color:var(--terracotta); text-decoration:none; }
+        .related-posts a:hover { color:var(--ink); }
+        footer {
+            background:var(--ink);
+            padding:60px 0 30px;
+            margin-top:80px;
+        }
+        .footer-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:40px;
+            margin-bottom:50px;
+        }
+        .footer-col h4 { color:#fff; margin-bottom:20px; font-size:18px; }
+        .footer-col p { color:#B6B3AC; font-size:14px; }
+        .footer-col a {
+            display:block;
+            color:#B6B3AC;
+            text-decoration:none;
+            margin-bottom:10px;
+            font-size:14px;
+            transition:var(--transition);
+        }
+        .footer-col a:hover { color:var(--amber); }
+        .copyright {
+            text-align:center;
+            color:#8E8B85;
+            font-size:13px;
+            padding-top:20px;
+            border-top:1px solid rgba(255,255,255,0.12);
+        }
+        @media(max-width:768px) {
+            .pros-cons, .pick-grid { grid-template-columns:1fr; }
+            .footer-grid { grid-template-columns:1fr 1fr; }
+            .article-wrap h1 { font-size:28px; }
+        }
+        @media(max-width:600px) {
+            .footer-grid { grid-template-columns:1fr; }
+            .nav-links { display:none; }
+            .price-table { font-size:14px; }
+            .price-table th, .price-table td { padding:10px 10px; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Top<span>Pick</span> Reviews</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">Buying Guides</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published: September 26, 2026 | Category: Lifestyle</div>
+    <h1>Capalus: to rabattrin i november og pantfri flasker</h1>
+
+    <div class="article-body">
+        <p>November byder på to rabattrin, og det er forskellen mellem dem, der afgør, hvordan kurven skal fyldes. Ved <strong>1.100 kr.</strong> falder der <strong>75 kr.</strong> rabat, ved <strong>1.900 kr.</strong> falder der <strong>190 kr.</strong> Det andet trin er mere end dobbelt så stort, men kræver 800 kr. mere i kurven — og det er præcis de 800 kr., der afgør, om ordren er et indkøb eller en tilfældig samling dåser. Det tredje trin findes ikke, så der er ingen grund til at fylde videre op efter 1.900 kr.</p>
+        <h2>To trin, ikke én rabat</h2>
+        <p>Fristelsen ligger i at stoppe lige over det første trin. Kurven rammer lige over 1.100 kr., rabatten på 75 kr. bliver trukket, og man føler, at man har spillet spillet rigtigt. Men regnestykket mellem de to trin er skævt: fra 1.100 til 1.900 kr. betaler man 800 kr. mere og får 115 kr. mere i rabat. Det giver kun mening, hvis de 800 kr. er varer, man alligevel skulle bruge — ellers er det en dyr måde at jagte en rabat på.</p>
+        <table class="price-table">
+            <thead><tr><th>Trin</th><th>Krav</th><th>Rabat</th><th>Hvornår det giver mening</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Trin 1</td><td>Køb over 1.100 kr.</td><td>75 kr.</td><td>Når kurven allerede er tæt på — et par dåser mere gør det</td></tr>
+            <tr>
+            <td>Trin 2</td><td>Køb over 1.900 kr.</td><td>190 kr.</td><td>Når man køber ind til mere end en måned, eller deler ordren med nogen</td></tr>
+            <tr>
+            <td>Ingen</td><td>Under 1.100 kr.</td><td>0 kr.</td><td>Når man kun vil prøve enkelte varer — testkøb hører her</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=626ajHL_aAgwiTjLxjwUClVxB8YxZlkoybuhciVBqhaQH5ylpZqVL3Elv7FSscUuR_aUsM5MCQQg9NxCKeS0yJU3VD4PNcm8Dwv5V9pQ_c_c&new=https%3A%2F%2Fcapalus.dk" target="_blank" rel="sponsored nofollow noopener">Shop Capalus</a>.</p>
+        <h2>Pantfri er den praktiske forskel</h2>
+        <p>En stor del af sortimentet er markeret <strong>pantfri</strong> — <strong>Albani 1859 5,2 %</strong>, <strong>Monster Energy Ultra Paradise</strong>, <strong>EVIAN Vand naturligt mineralvand 1L</strong>, <strong>Pepsi Max Mango</strong> og <strong>Coca Cola Cherry</strong>. For en kurv, der skal op på 1.900 kr., betyder det noget: pantfri flasker fylder mindre i regnestykket ved levering og skal ikke samles sammen og afleveres retur. Køber man stort ind til lager, er pantfri den kategori, man bør bygge på.</p>
+        <h2>De danske klassikere bærer kurven</h2>
+        <p>Det, man ikke får i det lokale supermarked, er det, der gør butikken værd at handle i: <strong>Faxe Kondi 500 ml PET-flaske</strong>, <strong>FREM 250 ml</strong>, <strong>FREM 330 ml dåse</strong> og <strong>Albani 1859 5,2 % pantfri</strong>. De fire er kurvens rygrad, og de er også dem, der nemmest får et trin til at falde: en ekstra flaske Faxe Kondi eller en ekstra dåse FREM er en rimelig måde at runde 1.100 kr. på. Det er ikke en tilfældig vare, der bliver lagt i kurven for at nå et trin.</p>
+        <h2>Slik og husholdning fylder trinnet op</h2>
+        <p>Under <strong>Slik</strong> ligger <strong>Haribo Krudtugler 375 g</strong>, og det er den type vare, der gør forskellen mellem 1.100 og 1.900 kr. uden at man behøver at købe endnu en kasse sodavand. De øvrige kategorier — <strong>Dagligvarer</strong> og <strong>Husholdning</strong> — fungerer på samme måde: de fylder kurven med noget, der bliver brugt, i stedet for noget, der bare står. Det er hele pointen med at planlægge efter trin to frem for at jagte første trin.</p>
+        <h2>Start med det, der er populært lige nu</h2>
+        <p>Butikken har en blok, der hedder <strong>Populært lige nu</strong>, og den er et bedre udgangspunkt end en tilfældig kategori, når kurven skal bygges første gang. Pointen er ikke, at populære varer smager bedre, men at de viser, hvilke mærker og hvilke emballager butikken selv prioriterer — og dermed hvilke varer der bliver genbestilt. Byg den første kurv på den blok, og brug kategorierne til at fylde op, når du ved, hvad der faktisk bliver drukket.</p>
+        <h2>Storkøb kræver et blik på emballagen</h2>
+        <p>Et par varer i sortimentet er tydeligt storkøb: <strong>Red Bull Energy 24 x 250 ml</strong> og <strong>Heineken Original 330 ml dåse</strong>. Her er det antallet, der afgør, hvad man egentlig får — en 24-pak er ikke en enkeltdåse, og en kurv, der bliver fyldt med kasser, rammer trin to uden at man har tænkt over det. Læs derfor emballagen, inden du lægger i kurven, og beslut om storkøbet hører i denne ordre eller i den næste.</p>
+        <h2>Sådan rammer du trin to uden at købe forkert</h2>
+        <ul>
+            <li>Start med de fire danske klassikere — Faxe Kondi, FREM i to størrelser og Albani 1859 — og se, hvor langt de bærer.</li>
+            <li>Vælg pantfri varer, hvis ordren skal være stor og stå længe: EVIAN 1L, Pepsi Max Mango, Coca Cola Cherry, Monster Ultra Paradise.</li>
+            <li>Brug Haribo Krudtugler 375 g og de øvrige slik- og dagligvarer til at lukke hullet mellem de to trin.</li>
+            <li>Læg Red Bull 24 x 250 ml og Heineken i kurven, hvis du alligevel køber stort — men tjek antallet først.</li>
+            <li>Stop ved 1.900 kr.: der er ikke noget tredje trin at jagte.</li>
+            <li>Kig på Tilbud-siden, før du bestiller, så rabatten ikke bliver brugt på en vare, der allerede er sat ned.</li>
+        </ul>
+        <h2>Det, man ikke skal købe for rabattens skyld</h2>
+        <p>Den klassiske fejl i en butik med to trin er at fylde kurven med varer, man ikke kender, for at nå det øverste trin. En dåse man ikke har smagt, er ikke 115 kr. værd i ekstra rabat. Den anden fejl er at købe et helt kasseparti af en enkeltvare, før man ved, om den bliver drukket. Test med enkelte dåser og flasker først, og brug det næste trin, når du ved, hvad der forsvinder fra lageret.</p>
+        <blockquote><p>Det andet trin er ikke en rabat, man jagter — det er en kurv, man planlægger. Ellers køber man 800 kr. varer for at få 115 kr.</p></blockquote>
+        <h2>Kort fortalt</h2>
+        <p>Byg kurven på de danske klassikere og de pantfri varer, fyld op med slik og dagligvarer, og stop ved 1.900 kr., hvor rabatten er 190 kr. Er kurven under 1.100 kr., er et rent testkøb det rigtige — og så venter man med trinnet til næste måned. Rabatterne gælder hele november og trækkes på ordren, så beløbet i kurven er det, man skal regne ud fra.</p>
+        <div class="buy-block">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=626ajHL_aAgwiTjLxjwUClVxB8YxZlkoybuhciVBqhaQH5ylpZqVL3Elv7FSscUuR_aUsM5MCQQg9NxCKeS0yJU3VD4PNcm8Dwv5V9pQ_c_c&new=https%3A%2F%2Fcapalus.dk" target="_blank" rel="sponsored nofollow noopener">Til butikken</a></p>
+        </div>
+        <p>Rabattrinnene og vareudvalget blev læst på butikken i november. Kampagnen har en udløbsdato, og sortiment og emballagestørrelser kan ændre sig, så tjek beløbet og antallet i kurven, før du bestiller.</p>
+        <p style="font-size:13px;color:#888;">Capalus 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=626ajHL_aAgwiTjLxjwUClVxB8YxZlkoybuhciVBqhaQH5ylpZqVL3Elv7FSscUuR_aUsM5MCQQg9NxCKeS0yJU3VD4PNcm8Dwv5V9pQ_c_c&new=https%3A%2F%2Fcapalus.dk" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>TopPick Reviews</h4>
+                <p>Independent review &amp; buying guide site covering fashion, home, pets, travel and everything in between. Honest verdicts, real experience.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Fashion &amp; Apparel</a>
+                <a href="#">Home &amp; Living</a>
+                <a href="#">Pets &amp; Pet Care</a>
+                <a href="#">Travel &amp; Flights</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 TopPick Reviews. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+</body>
+</html>

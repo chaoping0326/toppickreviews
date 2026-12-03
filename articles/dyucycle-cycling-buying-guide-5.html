@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DYU UK e-bikes: four bikes, four different journeys | TopPick Reviews</title>
+    <meta name="description" content="DYU UK sells a 14-inch folder, a 20-inch folder, a 26-inch city bike and the M20, with current prices from £359 to £799. How to match the bike to the ride.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#262A2E;
+            --ink-soft:#4A5058;
+            --cream:#FAF7F2;
+            --cream-deep:#F1EBE1;
+            --terracotta:#C4552D;
+            --amber:#E8A33D;
+            --sage:#6F8F6C;
+            --white:#FFFFFF;
+            --muted:#8A8F96;
+            --line:#E6DED0;
+            --shadow:0 8px 24px rgba(38,42,46,0.10);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'Inter',sans-serif; background:var(--cream); color:var(--ink-soft); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Manrope',sans-serif; color:var(--ink); font-weight:700; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+        header {
+            position:sticky;
+            top:0;
+            z-index:999;
+            background:rgba(255,255,255,0.92);
+            backdrop-filter:blur(10px);
+            border-bottom:1px solid var(--line);
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:72px; }
+        .logo { font-family:'Manrope',sans-serif; font-size:23px; font-weight:700; color:var(--ink); text-decoration:none; letter-spacing:-0.5px; }
+        .logo span { color:var(--terracotta); }
+        .nav-links a { color:var(--ink-soft); text-decoration:none; margin-left:32px; font-size:15px; transition:var(--transition); }
+        .nav-links a:hover { color:var(--terracotta); }
+        .article-wrap { max-width:800px; margin:60px auto; }
+        .post-meta { color:var(--terracotta); font-size:14px; font-weight:600; margin-bottom:20px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:30px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:25px; margin:44px 0 16px; }
+        .article-body h3 { font-size:19px; margin:30px 0 12px; color:var(--ink-soft); }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--ink); }
+        .article-body a:not(.btn-dark) { color:var(--terracotta); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-dark):hover { color:var(--amber); text-decoration:underline; }
+        .tip-box {
+            background:rgba(111,143,108,0.08);
+            border-left:3px solid var(--sage);
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .tip-box strong { color:var(--sage); }
+        .warn-box {
+            background:rgba(208,90,90,0.06);
+            border-left:3px solid #D05A5A;
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .warn-box strong { color:#D05A5A; }
+        .price-table {
+            width:100%;
+            border-collapse:collapse;
+            margin:26px 0 30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:12px;
+            overflow:hidden;
+            font-size:15px;
+        }
+        .price-table th { background:var(--ink); color:#fff; text-align:left; padding:13px 16px; font-family:'Manrope',sans-serif; font-size:14px; letter-spacing:0.3px; }
+        .price-table td { padding:12px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        .price-table tr:last-child td { border-bottom:none; }
+        .price-table td:first-child { color:var(--ink); font-weight:600; }
+        .price-table td:nth-child(2) { color:var(--terracotta); font-weight:600; }
+        .pick-grid {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:30px 0 40px;
+        }
+        .pick-card {
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+            padding:24px 24px 22px;
+            transition:var(--transition);
+        }
+        .pick-card:hover { border-color:var(--terracotta); box-shadow:var(--shadow); }
+        .pick-card .pick-tag {
+            display:inline-block;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:0.6px;
+            text-transform:uppercase;
+            color:var(--sage);
+            background:rgba(111,143,108,0.10);
+            padding:4px 10px;
+            border-radius:20px;
+            margin-bottom:12px;
+        }
+        .pick-card h3 { margin:0 0 8px; font-size:18px; }
+        .pick-card .pick-price { color:var(--terracotta); font-weight:700; font-family:'Manrope',sans-serif; margin-bottom:10px; }
+        .pick-card p { font-size:15px; margin-bottom:0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:30px;
+            margin:40px 0;
+            padding:30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+        }
+        .pros h3 { color:var(--sage); margin-bottom:15px; }
+        .cons h3 { color:#D05A5A; margin-bottom:15px; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; }
+        .buy-block {
+            text-align:center;
+            padding:40px;
+            background:linear-gradient(135deg, var(--ink), #3A4048);
+            border-radius:14px;
+            margin:50px 0;
+            box-shadow:var(--shadow);
+        }
+        .buy-block h3 { color:#fff; margin-bottom:14px; font-size:24px; }
+        .buy-block p { color:#C9C5BE; margin-bottom:24px; }
+        .btn-dark {
+            display:inline-block;
+            padding:15px 40px;
+            background:var(--terracotta);
+            color:#fff;
+            text-decoration:none;
+            font-weight:600;
+            border-radius:30px;
+            transition:var(--transition);
+        }
+        .btn-dark:hover { background:var(--amber); transform:translateY(-3px); box-shadow:var(--shadow); }
+        .related-posts { margin-top:70px; }
+        .related-posts h2 { text-align:center; margin-bottom:30px; }
+        .related-posts a { color:var(--terracotta); text-decoration:none; }
+        .related-posts a:hover { color:var(--ink); }
+        footer {
+            background:var(--ink);
+            padding:60px 0 30px;
+            margin-top:80px;
+        }
+        .footer-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:40px;
+            margin-bottom:50px;
+        }
+        .footer-col h4 { color:#fff; margin-bottom:20px; font-size:18px; }
+        .footer-col p { color:#B6B3AC; font-size:14px; }
+        .footer-col a {
+            display:block;
+            color:#B6B3AC;
+            text-decoration:none;
+            margin-bottom:10px;
+            font-size:14px;
+            transition:var(--transition);
+        }
+        .footer-col a:hover { color:var(--amber); }
+        .copyright {
+            text-align:center;
+            color:#8E8B85;
+            font-size:13px;
+            padding-top:20px;
+            border-top:1px solid rgba(255,255,255,0.12);
+        }
+        @media(max-width:768px) {
+            .pros-cons, .pick-grid { grid-template-columns:1fr; }
+            .footer-grid { grid-template-columns:1fr 1fr; }
+            .article-wrap h1 { font-size:28px; }
+        }
+        @media(max-width:600px) {
+            .footer-grid { grid-template-columns:1fr; }
+            .nav-links { display:none; }
+            .price-table { font-size:14px; }
+            .price-table th, .price-table td { padding:10px 10px; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Top<span>Pick</span> Reviews</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">Buying Guides</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published: April 9, 2026 | Category: Cycling</div>
+    <h1>DYU UK e-bikes: four bikes, four different journeys</h1>
+
+    <div class="article-body">
+        <p>The useful thing about DYU’s UK range is how few bikes it contains. Four families cover the whole catalogue — a 14-inch mini folder, a 20-inch folder, a 26-inch city bike and one all-terrain model — and each of them answers a different journey. That makes the choice a matter of describing your week rather than comparing specifications: the school run, the station, the hill on the way home, the errand that used to be a car trip. Start from the journey and the four families separate themselves; start from the discount badge and they blur into one another.</p>
+        <h2>The four families and the jobs they do</h2>
+        <p>The D3F is the 14-inch mini folding bike, the T1 is the 20-inch folder, the C6 is a 26-inch city bike, and the M20 is the all-terrain model at the top of the range. Small wheels fold smaller and turn faster in traffic; large wheels roll over potholes and cover distance with less effort. A 14-inch folder is a train-and-desk machine. A 20-inch folder is the compromise for someone who folds once a day but rides five kilometres. A 26-inch city bike is for a rider who mostly stays on the bike and rarely folds it at all. The M20 is for the person whose route includes gravel, hills or a long weekend ride.</p>
+        <h2>The 14-inch question: £190 or £359</h2>
+        <p>The D3F appears twice on the page and the two figures need reading carefully. One listing shows £190, and the Black Friday block advertises £190 off; the bike itself is also listed at £359 against a £549 reference, with three interest-free instalments through Klarna. That arithmetic — £549 minus £359 — is exactly £190, which suggests the £190 is the size of the discount rather than the price of the bike, even though it appears as a figure in its own right. Before ordering, confirm which number the basket charges. It is the single most confusing thing on the page and the one most likely to cause a disappointment at checkout.</p>
+        <h2>The C6 has two listings and one of them says 2023</h2>
+        <p>The 26-inch city bike is shown at £300 as the “C6 26 Inch City Electric Bike 2023” and at £499 as the “DYU C6 26 Inch City Electric Bike”. Those are not two prices for the same object: one is a previous model year, the other is the current listing, and the £199 gap is what the older model year is worth to the seller. For a city bike with few moving parts, a previous model year is often the better buy — but only if you know which one you are clicking, because the two listings look almost identical on a grid. Check the model year in the product title before comparing the numbers.</p>
+        <table class="price-table">
+            <thead><tr><th>Model</th><th>Format</th><th>Figures on the page</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>D3F 14 Inch Mini Folding</td><td>14-inch folder</td><td>£190 shown; £359 against £549 with 3 instalments</td></tr>
+            <tr>
+            <td>T1 20 Inch Foldable</td><td>20-inch folder</td><td>£659; grey shown at the same figure</td></tr>
+            <tr>
+            <td>C6 26 Inch City, 2023</td><td>26-inch city bike</td><td>£300 for the previous model year</td></tr>
+            <tr>
+            <td>C6 26 Inch City, current</td><td>26-inch city bike</td><td>£499 against £799</td></tr>
+            <tr>
+            <td>M20</td><td>All-terrain</td><td>£799 against £1,399</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/6b8bO_b3F_aePs0C9X368_ad_bdG4pYzWk2m6aceCeYNB5gBV5Rutt_aOvstrBQK8sFViaPtWHW10bHNsiIsc_bg1Z0y6khT56HuDNmVYTF1gWNA_c_c?url=https%3A%2F%2Fuk.dyucycle.com" target="_blank" rel="sponsored nofollow noopener">Shop Dyucycle</a>.</p>
+        <h2>The M20 and the meaning of £600 off</h2>
+        <p>The M20 is the only all-terrain bike in the range and the only one the page pairs with a four-figure reference: £799 against £1,399, advertised as £600 off, with three interest-free Klarna instalments. That is the largest absolute saving in the catalogue and also the largest commitment. An all-terrain bike earns its price when the route includes surfaces the city bike would refuse — gravel paths, farm tracks, a long climb — and it is wasted on a flat commute where the £499 C6 would be lighter and simpler. Before paying the extra, ask whether the terrain on your actual route needs it, not whether the discount is bigger.</p>
+        <h2>Delivery, instalments and what the page repeats</h2>
+        <p>The page states free shipping on e-bikes with delivery within three to five days, which is a specific enough promise to plan around and worth checking against your postcode before a weekend purchase. It also shows Klarna splitting payments into three interest-free instalments on the discounted models: £359 becomes three payments of roughly £120, £499 about £166, and £799 about £266. That does not reduce the cost, it moves it — and three payments is a short enough schedule that it is genuinely useful rather than a way of buying something you cannot afford. The repeated “Thousands shipped” and “Recommended by celebrities” lines are marketing, not evidence about your route.</p>
+        <h2>Five checks before you order</h2>
+        <ul>
+            <li>Measure the folded size and the weight of the 14-inch and 20-inch bikes against your stairs and your boot.</li>
+            <li>Confirm whether £190 is the price of the D3F or the discount against £549.</li>
+            <li>Check the model year on the C6 listings; £300 and £499 are not the same bike.</li>
+            <li>Decide whether your route genuinely needs the M20’s terrain ability before paying £300 more than the C6.</li>
+            <li>Check the delivery promise against your postcode, and read the blog for battery and range detail the homepage omits.</li>
+        </ul>
+        <blockquote><p>A 14-inch folder that comes onto the train beats a 26-inch bike that stays in the hall.</p></blockquote>
+        <h2>What the homepage does not answer</h2>
+        <p>Three things decide whether an e-bike gets used, and the homepage does not state any of them: the real range on your route, the availability of a replacement battery later, and the weight of the bike once the battery is in it. The page leans on riders and celebrities instead — @Premises187 and @BACONBUTTTIES are quoted, and a “Shop the look” section treats the bikes as styling. None of that is a specification. The recent blog posts and the product pages are where motor, battery and folded dimensions should be confirmed, and a question to support before ordering is cheaper than a return afterwards.</p>
+        <div class="buy-block">
+            <p><a href="https://app.partnermatic.com/track/6b8bO_b3F_aePs0C9X368_ad_bdG4pYzWk2m6aceCeYNB5gBV5Rutt_aOvstrBQK8sFViaPtWHW10bHNsiIsc_bg1Z0y6khT56HuDNmVYTF1gWNA_c_c?url=https%3A%2F%2Fuk.dyucycle.com" target="_blank" rel="sponsored nofollow noopener">Shop DYU UK e-bikes</a></p>
+        </div>
+        <p>The route through this range is short. Folding onto a train: the 14-inch D3F, once you have confirmed which price applies. Folding once a day and riding further: the 20-inch T1 at £659. Staying on the bike and staying on tarmac: the C6, at £300 for the 2023 model or £499 for the current one. Gravel and hills: the M20 at £799. Everything else on the page — the badges, the celebrity quotes — is there to make the last decision feel bigger than the first.</p>
+        <p style="font-size:13px;color:#888;">Dyucycle 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/6b8bO_b3F_aePs0C9X368_ad_bdG4pYzWk2m6aceCeYNB5gBV5Rutt_aOvstrBQK8sFViaPtWHW10bHNsiIsc_bg1Z0y6khT56HuDNmVYTF1gWNA_c_c?url=https%3A%2F%2Fuk.dyucycle.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>TopPick Reviews</h4>
+                <p>Independent review &amp; buying guide site covering fashion, home, pets, travel and everything in between. Honest verdicts, real experience.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Fashion &amp; Apparel</a>
+                <a href="#">Home &amp; Living</a>
+                <a href="#">Pets &amp; Pet Care</a>
+                <a href="#">Travel &amp; Flights</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 TopPick Reviews. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+</body>
+</html>

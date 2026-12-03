@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Airport parking: what meet & greet really covers | TopPick Reviews</title>
+    <meta name="description" content="Day rates from £3.71 to £10.43, 17,000 spaces and a photo of your car at drop-off. How to read a meet & greet booking before you confirm the date.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#262A2E;
+            --ink-soft:#4A5058;
+            --cream:#FAF7F2;
+            --cream-deep:#F1EBE1;
+            --terracotta:#C4552D;
+            --amber:#E8A33D;
+            --sage:#6F8F6C;
+            --white:#FFFFFF;
+            --muted:#8A8F96;
+            --line:#E6DED0;
+            --shadow:0 8px 24px rgba(38,42,46,0.10);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'Inter',sans-serif; background:var(--cream); color:var(--ink-soft); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Manrope',sans-serif; color:var(--ink); font-weight:700; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+        header {
+            position:sticky;
+            top:0;
+            z-index:999;
+            background:rgba(255,255,255,0.92);
+            backdrop-filter:blur(10px);
+            border-bottom:1px solid var(--line);
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:72px; }
+        .logo { font-family:'Manrope',sans-serif; font-size:23px; font-weight:700; color:var(--ink); text-decoration:none; letter-spacing:-0.5px; }
+        .logo span { color:var(--terracotta); }
+        .nav-links a { color:var(--ink-soft); text-decoration:none; margin-left:32px; font-size:15px; transition:var(--transition); }
+        .nav-links a:hover { color:var(--terracotta); }
+        .article-wrap { max-width:800px; margin:60px auto; }
+        .post-meta { color:var(--terracotta); font-size:14px; font-weight:600; margin-bottom:20px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:30px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:25px; margin:44px 0 16px; }
+        .article-body h3 { font-size:19px; margin:30px 0 12px; color:var(--ink-soft); }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--ink); }
+        .article-body a:not(.btn-dark) { color:var(--terracotta); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-dark):hover { color:var(--amber); text-decoration:underline; }
+        .tip-box {
+            background:rgba(111,143,108,0.08);
+            border-left:3px solid var(--sage);
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .tip-box strong { color:var(--sage); }
+        .warn-box {
+            background:rgba(208,90,90,0.06);
+            border-left:3px solid #D05A5A;
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .warn-box strong { color:#D05A5A; }
+        .price-table {
+            width:100%;
+            border-collapse:collapse;
+            margin:26px 0 30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:12px;
+            overflow:hidden;
+            font-size:15px;
+        }
+        .price-table th { background:var(--ink); color:#fff; text-align:left; padding:13px 16px; font-family:'Manrope',sans-serif; font-size:14px; letter-spacing:0.3px; }
+        .price-table td { padding:12px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        .price-table tr:last-child td { border-bottom:none; }
+        .price-table td:first-child { color:var(--ink); font-weight:600; }
+        .price-table td:nth-child(2) { color:var(--terracotta); font-weight:600; }
+        .pick-grid {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:30px 0 40px;
+        }
+        .pick-card {
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+            padding:24px 24px 22px;
+            transition:var(--transition);
+        }
+        .pick-card:hover { border-color:var(--terracotta); box-shadow:var(--shadow); }
+        .pick-card .pick-tag {
+            display:inline-block;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:0.6px;
+            text-transform:uppercase;
+            color:var(--sage);
+            background:rgba(111,143,108,0.10);
+            padding:4px 10px;
+            border-radius:20px;
+            margin-bottom:12px;
+        }
+        .pick-card h3 { margin:0 0 8px; font-size:18px; }
+        .pick-card .pick-price { color:var(--terracotta); font-weight:700; font-family:'Manrope',sans-serif; margin-bottom:10px; }
+        .pick-card p { font-size:15px; margin-bottom:0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:30px;
+            margin:40px 0;
+            padding:30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+        }
+        .pros h3 { color:var(--sage); margin-bottom:15px; }
+        .cons h3 { color:#D05A5A; margin-bottom:15px; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; }
+        .buy-block {
+            text-align:center;
+            padding:40px;
+            background:linear-gradient(135deg, var(--ink), #3A4048);
+            border-radius:14px;
+            margin:50px 0;
+            box-shadow:var(--shadow);
+        }
+        .buy-block h3 { color:#fff; margin-bottom:14px; font-size:24px; }
+        .buy-block p { color:#C9C5BE; margin-bottom:24px; }
+        .btn-dark {
+            display:inline-block;
+            padding:15px 40px;
+            background:var(--terracotta);
+            color:#fff;
+            text-decoration:none;
+            font-weight:600;
+            border-radius:30px;
+            transition:var(--transition);
+        }
+        .btn-dark:hover { background:var(--amber); transform:translateY(-3px); box-shadow:var(--shadow); }
+        .related-posts { margin-top:70px; }
+        .related-posts h2 { text-align:center; margin-bottom:30px; }
+        .related-posts a { color:var(--terracotta); text-decoration:none; }
+        .related-posts a:hover { color:var(--ink); }
+        footer {
+            background:var(--ink);
+            padding:60px 0 30px;
+            margin-top:80px;
+        }
+        .footer-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:40px;
+            margin-bottom:50px;
+        }
+        .footer-col h4 { color:#fff; margin-bottom:20px; font-size:18px; }
+        .footer-col p { color:#B6B3AC; font-size:14px; }
+        .footer-col a {
+            display:block;
+            color:#B6B3AC;
+            text-decoration:none;
+            margin-bottom:10px;
+            font-size:14px;
+            transition:var(--transition);
+        }
+        .footer-col a:hover { color:var(--amber); }
+        .copyright {
+            text-align:center;
+            color:#8E8B85;
+            font-size:13px;
+            padding-top:20px;
+            border-top:1px solid rgba(255,255,255,0.12);
+        }
+        @media(max-width:768px) {
+            .pros-cons, .pick-grid { grid-template-columns:1fr; }
+            .footer-grid { grid-template-columns:1fr 1fr; }
+            .article-wrap h1 { font-size:28px; }
+        }
+        @media(max-width:600px) {
+            .footer-grid { grid-template-columns:1fr; }
+            .nav-links { display:none; }
+            .price-table { font-size:14px; }
+            .price-table th, .price-table td { padding:10px 10px; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Top<span>Pick</span> Reviews</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">Buying Guides</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published: April 13, 2026 | Category: Lifestyle</div>
+    <h1>Airport parking: what meet & greet really covers</h1>
+
+    <div class="article-body">
+        <p>The price you see for airport parking is never the whole price, because it is quoted per day and the days are not equal. Maple Parking's own airport table runs from <strong>£3.71</strong> a day at the cheap end to <strong>£10.43</strong> at the expensive end, and those figures sit on the same page. Nothing else on the site changes the cost of a trip as much as the airport and the dates you choose, which is why the booking form asks for a drop-off date before it asks for anything else.</p>
+        <h2>What meet and greet actually is</h2>
+        <p>Meet and greet is not a car park you walk from. You drive to the terminal, hand the car over, and it is taken away and stored. The promise on the page is specific: your car is returned to the terminal, ready for the drive home. That single sentence is the whole product. Everything else, the spaces, the security, the thirty-four years, exists to make that handover trustworthy. If you would rather park yourself and keep the keys, this is the wrong service, however cheap the day rate looks.</p>
+        <table class="price-table">
+            <thead><tr><th>What the page states</th><th>What it means</th><th>What to check</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Over 34 years in airport parking</td><td>An established operator, not a seasonal one</td><td>Which airport and which terminal</td></tr>
+            <tr>
+            <td>Over 17,000 secure parking spaces</td><td>Capacity to store cars off-site</td><td>Whether your dates are peak</td></tr>
+            <tr>
+            <td>Every car photographed, mileage logged</td><td>A record exists at drop-off</td><td>Photograph the car yourself too</td></tr>
+            <tr>
+            <td>211,100 Trustpilot reviews</td><td>A large, external review base</td><td>Read recent reviews for your airport</td></tr>
+            <tr>
+            <td>Maple Rewards up to 25% off</td><td>Repeat bookings get cheaper</td><td>Whether the discount beats a code</td></tr>
+            <tr>
+            <td>Day rates from £3.71 to £10.43</td><td>Airport and date drive the price</td><td>Compare your airport, not the average</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=edbdTYmUn4ArBkDXuM5zUD0ACdwZctjtR_aAJ5e1Nhkgqjqpj9uQaLf4qSDqcQlEdakQYUpeDH4RTrsi6EwFiYG4gt7SxZ7us3z3vgg_c_c&new=https%3A%2F%2Fwww.mapleparking.co.uk" target="_blank" rel="sponsored nofollow noopener">Shop Mapleparking</a>.</p>
+        <h2>The photograph and the mileage are your protection</h2>
+        <p>Two lines on the page do more work than the marketing above them. <strong>Every car photographed and mileage logged</strong> means there is a record of the vehicle's condition and odometer at the moment you hand over the keys. That record protects both sides. It also tells you what to do: photograph the car yourself at drop-off, covering all four corners, the roof, the wheels and the dashboard. If a dispute arises, two records beat one, and yours is the one you can produce immediately.</p>
+        <h2>Your registration details are part of the booking</h2>
+        <p>The site is unusually direct about this: you can update the registration, make, model and colour in <strong>Manage my booking</strong> at any time before you drop off, and you should keep them accurate because the driver uses them to find you at the terminal. This is where bookings fail in practice: a hire car, a replacement plate or a change of vehicle turns an accurate booking into an unfindable one. Update it the moment anything changes, not on the morning of travel.</p>
+        <h2>Rewards: three tiers, one question</h2>
+        <p>Maple Rewards advertises <strong>up to 25 per cent off every booking</strong>, with the page showing discount levels of <strong>16, 20 and 25 per cent</strong>. The tiers reward frequency, so the honest calculation is how many times a year you will actually park at an airport. Twice a year, the entry tier is a small saving; monthly, the top tier changes the annual cost. Compare the rewards price with any code you have, because the two are not always stackable, and the code is often better on a single trip.</p>
+        <h2>Choosing between airports is choosing between prices</h2>
+        <p>The <strong>airport parking prices by airport</strong> table is the most useful thing on the site for anyone who has not booked yet. It shows that the same operator charges very differently depending on where you fly from, which is normal: proximity, demand and competition set the rate. If you have a choice of airports, price the parking before you price the flight. A cheaper fare from an airport with expensive parking can lose its advantage over a week, and the sum takes two minutes on this page.</p>
+        <p>A short pre-booking checklist:</p>
+        <ul>
+            <li>Enter the exact drop-off date and time, then the return, and compare your airport only.</li>
+            <li>Check the terminal instructions, because the handover point differs by airport.</li>
+            <li>Confirm the registration, make, model and colour match the car you will actually drive.</li>
+            <li>Photograph the car and note the mileage before handing over the keys.</li>
+            <li>Check whether a discount code or Maple Rewards gives the lower total, not both by assumption.</li>
+            <li>Save the booking reference and the phone number where you can reach it while travelling.</li>
+        </ul>
+        <h2>The independent bit, and why it matters</h2>
+        <p>The page describes Maple as the <strong>UK's largest independent meet and greet parking provider</strong>, which is a claim about structure rather than size: independent means it is not owned by an airport or an airline. For a traveller, the useful question is what happens when something goes wrong at eleven at night. An operator with its own drivers and its own storage can answer that question directly. A reseller can only pass the message on. When you compare quotes, compare who actually holds the keys.</p>
+        <blockquote><p>A meet and greet booking is a promise about a handover, not about a space. The terminal is the product.</p></blockquote>
+        <h2>What to skip</h2>
+        <p>Skip the cheapest quote if it does not say which terminal the car comes back to. Skip any booking where you cannot update the vehicle details, because a change of car is common and the driver needs the right one. Skip the assumption that rewards and a promotional code will combine, and skip booking before the flight is confirmed, since a date change can cost more than the saving you chased.</p>
+        <p>The order that works: confirm the flight, price the parking at that specific airport for those specific dates, check whether rewards or a code is cheaper, enter the exact vehicle details and update them if anything changes. Then photograph the car at drop-off, note the mileage, and keep the booking reference where you can find it in a hurry on the return leg.</p>
+        <div class="buy-block">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=edbdTYmUn4ArBkDXuM5zUD0ACdwZctjtR_aAJ5e1Nhkgqjqpj9uQaLf4qSDqcQlEdakQYUpeDH4RTrsi6EwFiYG4gt7SxZ7us3z3vgg_c_c&new=https%3A%2F%2Fwww.mapleparking.co.uk" target="_blank" rel="sponsored nofollow noopener">Book meet & greet parking</a></p>
+        </div>
+        <p>Day rates, terminals and availability all move with the season, so treat the figures on the page as a starting point for your own dates. What does not move is the record of your car, the details you enter and the terminal you return to.</p>
+        <p style="font-size:13px;color:#888;">Mapleparking 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=edbdTYmUn4ArBkDXuM5zUD0ACdwZctjtR_aAJ5e1Nhkgqjqpj9uQaLf4qSDqcQlEdakQYUpeDH4RTrsi6EwFiYG4gt7SxZ7us3z3vgg_c_c&new=https%3A%2F%2Fwww.mapleparking.co.uk" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>TopPick Reviews</h4>
+                <p>Independent review &amp; buying guide site covering fashion, home, pets, travel and everything in between. Honest verdicts, real experience.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Fashion &amp; Apparel</a>
+                <a href="#">Home &amp; Living</a>
+                <a href="#">Pets &amp; Pet Care</a>
+                <a href="#">Travel &amp; Flights</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 TopPick Reviews. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+</body>
+</html>

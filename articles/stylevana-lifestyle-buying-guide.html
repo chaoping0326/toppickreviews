@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stylevana 韓妝怎麼湊單最划算：$35 免運線、$59 與 $99 門檻，以及單位價格的算法 | TopPick Reviews</title>
+    <meta name="description" content="Stylevana 的折扣分三層：$35 免運、$59 拿 15%、$99 拿 18%。這篇用架上實際標價算給你看：哪些品項適合當湊單的最後一件、十片裝面膜與四入組為什麼常常買貴，以及常駐碼 SVPBF 與品牌促銷為什麼不能假設可以疊加，最後給出一張 $40 訂單的實際長相。">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#262A2E;
+            --ink-soft:#4A5058;
+            --cream:#FAF7F2;
+            --cream-deep:#F1EBE1;
+            --terracotta:#C4552D;
+            --amber:#E8A33D;
+            --sage:#6F8F6C;
+            --white:#FFFFFF;
+            --muted:#8A8F96;
+            --line:#E6DED0;
+            --shadow:0 8px 24px rgba(38,42,46,0.10);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'Inter',sans-serif; background:var(--cream); color:var(--ink-soft); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Manrope',sans-serif; color:var(--ink); font-weight:700; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+        header {
+            position:sticky;
+            top:0;
+            z-index:999;
+            background:rgba(255,255,255,0.92);
+            backdrop-filter:blur(10px);
+            border-bottom:1px solid var(--line);
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:72px; }
+        .logo { font-family:'Manrope',sans-serif; font-size:23px; font-weight:700; color:var(--ink); text-decoration:none; letter-spacing:-0.5px; }
+        .logo span { color:var(--terracotta); }
+        .nav-links a { color:var(--ink-soft); text-decoration:none; margin-left:32px; font-size:15px; transition:var(--transition); }
+        .nav-links a:hover { color:var(--terracotta); }
+        .article-wrap { max-width:800px; margin:60px auto; }
+        .post-meta { color:var(--terracotta); font-size:14px; font-weight:600; margin-bottom:20px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:30px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:25px; margin:44px 0 16px; }
+        .article-body h3 { font-size:19px; margin:30px 0 12px; color:var(--ink-soft); }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--ink); }
+        .article-body a:not(.btn-dark) { color:var(--terracotta); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-dark):hover { color:var(--amber); text-decoration:underline; }
+        .tip-box {
+            background:rgba(111,143,108,0.08);
+            border-left:3px solid var(--sage);
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .tip-box strong { color:var(--sage); }
+        .warn-box {
+            background:rgba(208,90,90,0.06);
+            border-left:3px solid #D05A5A;
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .warn-box strong { color:#D05A5A; }
+        .price-table {
+            width:100%;
+            border-collapse:collapse;
+            margin:26px 0 30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:12px;
+            overflow:hidden;
+            font-size:15px;
+        }
+        .price-table th { background:var(--ink); color:#fff; text-align:left; padding:13px 16px; font-family:'Manrope',sans-serif; font-size:14px; letter-spacing:0.3px; }
+        .price-table td { padding:12px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        .price-table tr:last-child td { border-bottom:none; }
+        .price-table td:first-child { color:var(--ink); font-weight:600; }
+        .price-table td:nth-child(2) { color:var(--terracotta); font-weight:600; }
+        .pick-grid {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:30px 0 40px;
+        }
+        .pick-card {
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+            padding:24px 24px 22px;
+            transition:var(--transition);
+        }
+        .pick-card:hover { border-color:var(--terracotta); box-shadow:var(--shadow); }
+        .pick-card .pick-tag {
+            display:inline-block;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:0.6px;
+            text-transform:uppercase;
+            color:var(--sage);
+            background:rgba(111,143,108,0.10);
+            padding:4px 10px;
+            border-radius:20px;
+            margin-bottom:12px;
+        }
+        .pick-card h3 { margin:0 0 8px; font-size:18px; }
+        .pick-card .pick-price { color:var(--terracotta); font-weight:700; font-family:'Manrope',sans-serif; margin-bottom:10px; }
+        .pick-card p { font-size:15px; margin-bottom:0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:30px;
+            margin:40px 0;
+            padding:30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+        }
+        .pros h3 { color:var(--sage); margin-bottom:15px; }
+        .cons h3 { color:#D05A5A; margin-bottom:15px; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; }
+        .buy-block {
+            text-align:center;
+            padding:40px;
+            background:linear-gradient(135deg, var(--ink), #3A4048);
+            border-radius:14px;
+            margin:50px 0;
+            box-shadow:var(--shadow);
+        }
+        .buy-block h3 { color:#fff; margin-bottom:14px; font-size:24px; }
+        .buy-block p { color:#C9C5BE; margin-bottom:24px; }
+        .btn-dark {
+            display:inline-block;
+            padding:15px 40px;
+            background:var(--terracotta);
+            color:#fff;
+            text-decoration:none;
+            font-weight:600;
+            border-radius:30px;
+            transition:var(--transition);
+        }
+        .btn-dark:hover { background:var(--amber); transform:translateY(-3px); box-shadow:var(--shadow); }
+        .related-posts { margin-top:70px; }
+        .related-posts h2 { text-align:center; margin-bottom:30px; }
+        .related-posts a { color:var(--terracotta); text-decoration:none; }
+        .related-posts a:hover { color:var(--ink); }
+        footer {
+            background:var(--ink);
+            padding:60px 0 30px;
+            margin-top:80px;
+        }
+        .footer-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:40px;
+            margin-bottom:50px;
+        }
+        .footer-col h4 { color:#fff; margin-bottom:20px; font-size:18px; }
+        .footer-col p { color:#B6B3AC; font-size:14px; }
+        .footer-col a {
+            display:block;
+            color:#B6B3AC;
+            text-decoration:none;
+            margin-bottom:10px;
+            font-size:14px;
+            transition:var(--transition);
+        }
+        .footer-col a:hover { color:var(--amber); }
+        .copyright {
+            text-align:center;
+            color:#8E8B85;
+            font-size:13px;
+            padding-top:20px;
+            border-top:1px solid rgba(255,255,255,0.12);
+        }
+        @media(max-width:768px) {
+            .pros-cons, .pick-grid { grid-template-columns:1fr; }
+            .footer-grid { grid-template-columns:1fr 1fr; }
+            .article-wrap h1 { font-size:28px; }
+        }
+        @media(max-width:600px) {
+            .footer-grid { grid-template-columns:1fr; }
+            .nav-links { display:none; }
+            .price-table { font-size:14px; }
+            .price-table th, .price-table td { padding:10px 10px; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Top<span>Pick</span> Reviews</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">Buying Guides</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published: November 1, 2026 | Category: Lifestyle</div>
+    <h1>Stylevana 韓妝怎麼湊單最划算：$35 免運線、$59 與 $99 門檻，以及單位價格的算法</h1>
+
+    <div class="article-body">
+        <p>Stylevana 的架上有一支 $18.08 的潤色護唇膏，也有一支 $16.00 的水感唇膏，兩者只隔兩個品牌頁的距離，卻正好說明了一件事：韓妝該用<strong>單位價格</strong>挑，而不是照著保養流程挑。這個站的品項從一片面膜到一整盒十片裝都有，價格低到讓五件購物車比百貨公司一瓶精華還便宜；真正的問題出在運費線——美國訂單滿 $35 免運，所以該問的不是「買什麼」，而是「還差多少、補哪一件才不會浪費」。</p>
+        <h2>先把購物車湊到 $35，而不是湊到 $99</h2>
+        <p>兩件商品到免運線之間通常只差十幾美元，這代表最後加進去的那一件，決定了整張訂單划不划算。補這個缺口要用你每天都會用完的東西：防曬、卸妝、護唇膏、睫毛膏。不要用新奇小物補。HOUSE OF HUR 的 Weightless Sun Fluid SPF50+ PA++++ 標價 $19.00，是合理的補位選項，因為防曬是韓系保養裡汰換最快的一項；Fwee 的 Glowy Smoothie Tinted Lip Balm 標價 $18.08，對每天上唇色的人來說功能一樣。兩者單獨買就接近門檻，這正是重點。</p>
+        <h2>架上其實分成三層價格</h2>
+        <p>把頁面往下讀，價格會自動分成三層。$10 以下是最日常的補貨層：HOUSE OF HUR 的 Every Cheek Blush 6.5g 是 $7.20，LION 的 Pair Acne Cream W 24g 五入組是 $9.61。$10 到 $30 之間是彩妝與中等重量保養的主戰場：BBIA 的 Last Auto Gel Eyeliner 是 $11.20、Ready To Wear Water Lipstick 3g 是 $16.00、CLIO 的 Kill Lash Superproof Mascara 7g 是 $20.00、Pudaier 的 Fluff &amp; Hold 眉蠟 8g 是 $18.00、TFIT 的 Cover Up Pro Concealer 15g 是 $22.00、ILLIYOON 的 Ceramide Ato Concentrate Cream 230ml 是 $24.95、CANMAKE 的 Mermaid Skin Gel 四入組是 $28.79。$50 以上是濃度較高的那一端：Kérastase 的 Genesis 抗落髮精華 90ml 是 $51.80，Mediheal 的 N.M.F 安瓶面膜十片裝是 $96.81。</p>
+        <table class="price-table">
+            <thead><tr><th>品項</th><th>容量</th><th>架上標價</th><th>它在哪一層</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>HOUSE OF HUR Every Cheek Blush</td><td>6.5g</td><td>$7.20</td><td>補貨層</td></tr>
+            <tr>
+            <td>LION Pair Acne Cream W 五入組</td><td>24g</td><td>$9.61</td><td>補貨層</td></tr>
+            <tr>
+            <td>BBIA Last Auto Gel Eyeliner</td><td>—</td><td>$11.20</td><td>彩妝中層</td></tr>
+            <tr>
+            <td>BBIA Ready To Wear Water Lipstick</td><td>3g</td><td>$16.00</td><td>彩妝中層</td></tr>
+            <tr>
+            <td>LANEIGE Lip Sleeping Mask EX</td><td>3g</td><td>$19.99</td><td>彩妝中層</td></tr>
+            <tr>
+            <td>ILLIYOON Ceramide Ato Cream</td><td>230ml</td><td>$24.95</td><td>保養中層</td></tr>
+            <tr>
+            <td>Kérastase Genesis 精華</td><td>90ml</td><td>$51.80</td><td>高單價端</td></tr>
+            <tr>
+            <td>Mediheal N.M.F 面膜十片裝</td><td>10 pcs</td><td>$96.81</td><td>高單價端</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=41c2eIa_beY4AaVsgEF5YnXoqnunANQFRKzo9y0_abwUT9_aEsr2wMRGKAJNa2kavGDExEez6viDNB3z_aqoujV7J7fMjDJvr_bMBXIKyCg_c_c&new=https%3A%2F%2Fwww.stylevana.com%2Fen_gb%2F" target="_blank" rel="sponsored nofollow noopener">Shop Stylevana</a>.</p>
+        <h2>彩妝先買，保養後買</h2>
+        <p>第一次買韓系品牌，建議從彩妝開始。顏色類商品便宜、效果立刻看得出來、買錯的代價只有幾美元；保養則是買錯代價較高的地方，一罐對你來說太滋潤的乳霜，是 $24.95 的錯誤，而且要用一週才會發現。LANEIGE 的 Lip Sleeping Mask EX 3g 標價 $19.99，剛好落在兩者之間：它是已知的品項、體積小、能讓你熟悉這個品牌的質地，再決定要不要投資整罐。</p>
+        <h2>單位價格要看容量，不要看標價</h2>
+        <p>6.5g 的腮紅與 230ml 的乳霜不是同一種計價單位，放在同一個購物車裡比較會失真。比較誠實的做法是自己換算：把標價除以容量，看每一毫升或每一公克多少錢，再對照你會用多久。十片裝面膜 $96.81 只有在「每週固定敷」的情況下才划算；如果你一個月敷兩次，那個盒子會在抽屜裡放到過期。同樣地，$28.79 的四入組凝膠，買之前先確認你是不是真的會用完四條。</p>
+        <h2>$59 拿 15%、$99 拿 18%，該不該追</h2>
+        <p>會員折扣分成兩階：$59 以上折 15%，$99 以上折 18%。這是一個很聰明的推力，因為第二階只有在你本來就快到了的時候才值得追。用 $40 的購物車去追 18%，等於為了省幾美元多買 $59 的東西，數學上是虧的；但如果清單本來就有 $90，補一件 $9.61 的痘痘藥膏或 $7.20 的腮紅把門檻補過，那 18% 才是真的省。判斷標準很簡單：這些加購品在你打開網站之前，是不是就已經寫在清單上。</p>
+        <h2>折價碼 SVPBF 與品牌折扣不能假設可疊</h2>
+        <p>站上有一個常駐碼 SVPBF，訴求是最高再折 18%，同時掛著「最高 50% 折扣」的活動價，以及像 numbuzin 最高 40% 這類品牌促銷。要注意的是頁面自己也寫了：優惠不可與站上其他優惠併用。所以結帳前該做的是看每一行的實際金額，而不是看橫幅上的百分比。贈品也一樣，頁面註明數量有限、先到先得，把它當成順便拿到的東西，不要當成下單的理由。</p>
+        <h2>第一張訂單該跳過什麼</h2>
+        <ul>
+            <li>除非敷面膜已經是習慣，否則先跳過十片裝 $96.81 的盒子。</li>
+            <li>沒試過的品項不要買多入組，就算 $28.79 四條平均下來很便宜。</li>
+            <li>不要一次把整套保養買齊，這裡的價格低到兩週後補買幾乎不痛。</li>
+            <li>不要為了 $99 的 18% 而去湊單，除非那些品項本來就在清單上。</li>
+            <li>容量標示要看清楚，一片面膜與一罐乳霜不能用同一個標準比價。</li>
+        </ul>
+        <blockquote><p>一張 $35 免運、全部用完的訂單，勝過一張為了 18% 而湊到 $99 的訂單。</p></blockquote>
+        <h2>一張 $40 的訂單長什麼樣</h2>
+        <p>具體組合是這樣：一支 $19.00 的防曬、一顆 $7.20 的腮紅、一支 $11.20 的眼線膠筆，總價 $37.40，剛好越過免運線，也順便試了三種不同品類。想再加一件就加 $9.61 的痘痘藥膏，總價 $47.01，離 $59 那階還有一段距離——這正是重點，不要為了跨階而亂加。第二張訂單再處理乳霜與面膜，那時你已經知道自己一個月用掉多少，也知道哪個品牌值得回購。</p>
+        <div class="buy-block">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=41c2eIa_beY4AaVsgEF5YnXoqnunANQFRKzo9y0_abwUT9_aEsr2wMRGKAJNa2kavGDExEez6viDNB3z_aqoujV7J7fMjDJvr_bMBXIKyCg_c_c&new=https%3A%2F%2Fwww.stylevana.com%2Fen_gb%2F" target="_blank" rel="sponsored nofollow noopener">前往選購</a></p>
+        </div>
+        <p>以上價格、免運門檻與折扣條件皆為撰寫當下頁面所示；活動價、折價碼與贈品庫存變動頻繁，下單前請以購物車與商品頁顯示的最新金額為準。</p>
+        <p style="font-size:13px;color:#888;">Stylevana 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=41c2eIa_beY4AaVsgEF5YnXoqnunANQFRKzo9y0_abwUT9_aEsr2wMRGKAJNa2kavGDExEez6viDNB3z_aqoujV7J7fMjDJvr_bMBXIKyCg_c_c&new=https%3A%2F%2Fwww.stylevana.com%2Fen_gb%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>TopPick Reviews</h4>
+                <p>Independent review &amp; buying guide site covering fashion, home, pets, travel and everything in between. Honest verdicts, real experience.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Fashion &amp; Apparel</a>
+                <a href="#">Home &amp; Living</a>
+                <a href="#">Pets &amp; Pet Care</a>
+                <a href="#">Travel &amp; Flights</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 TopPick Reviews. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+</body>
+</html>

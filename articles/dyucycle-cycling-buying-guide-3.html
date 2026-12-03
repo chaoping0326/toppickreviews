@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DYU UK Black Friday: what the crossed-out prices mean | TopPick Reviews</title>
+    <meta name="description" content="Three DYU UK models carry a higher reference price: £359 against £549, £499 against £799, £799 against £1,399. Which savings are real, where to look twice.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#262A2E;
+            --ink-soft:#4A5058;
+            --cream:#FAF7F2;
+            --cream-deep:#F1EBE1;
+            --terracotta:#C4552D;
+            --amber:#E8A33D;
+            --sage:#6F8F6C;
+            --white:#FFFFFF;
+            --muted:#8A8F96;
+            --line:#E6DED0;
+            --shadow:0 8px 24px rgba(38,42,46,0.10);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'Inter',sans-serif; background:var(--cream); color:var(--ink-soft); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Manrope',sans-serif; color:var(--ink); font-weight:700; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+        header {
+            position:sticky;
+            top:0;
+            z-index:999;
+            background:rgba(255,255,255,0.92);
+            backdrop-filter:blur(10px);
+            border-bottom:1px solid var(--line);
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:72px; }
+        .logo { font-family:'Manrope',sans-serif; font-size:23px; font-weight:700; color:var(--ink); text-decoration:none; letter-spacing:-0.5px; }
+        .logo span { color:var(--terracotta); }
+        .nav-links a { color:var(--ink-soft); text-decoration:none; margin-left:32px; font-size:15px; transition:var(--transition); }
+        .nav-links a:hover { color:var(--terracotta); }
+        .article-wrap { max-width:800px; margin:60px auto; }
+        .post-meta { color:var(--terracotta); font-size:14px; font-weight:600; margin-bottom:20px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:30px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:25px; margin:44px 0 16px; }
+        .article-body h3 { font-size:19px; margin:30px 0 12px; color:var(--ink-soft); }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--ink); }
+        .article-body a:not(.btn-dark) { color:var(--terracotta); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-dark):hover { color:var(--amber); text-decoration:underline; }
+        .tip-box {
+            background:rgba(111,143,108,0.08);
+            border-left:3px solid var(--sage);
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .tip-box strong { color:var(--sage); }
+        .warn-box {
+            background:rgba(208,90,90,0.06);
+            border-left:3px solid #D05A5A;
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .warn-box strong { color:#D05A5A; }
+        .price-table {
+            width:100%;
+            border-collapse:collapse;
+            margin:26px 0 30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:12px;
+            overflow:hidden;
+            font-size:15px;
+        }
+        .price-table th { background:var(--ink); color:#fff; text-align:left; padding:13px 16px; font-family:'Manrope',sans-serif; font-size:14px; letter-spacing:0.3px; }
+        .price-table td { padding:12px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        .price-table tr:last-child td { border-bottom:none; }
+        .price-table td:first-child { color:var(--ink); font-weight:600; }
+        .price-table td:nth-child(2) { color:var(--terracotta); font-weight:600; }
+        .pick-grid {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:30px 0 40px;
+        }
+        .pick-card {
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+            padding:24px 24px 22px;
+            transition:var(--transition);
+        }
+        .pick-card:hover { border-color:var(--terracotta); box-shadow:var(--shadow); }
+        .pick-card .pick-tag {
+            display:inline-block;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:0.6px;
+            text-transform:uppercase;
+            color:var(--sage);
+            background:rgba(111,143,108,0.10);
+            padding:4px 10px;
+            border-radius:20px;
+            margin-bottom:12px;
+        }
+        .pick-card h3 { margin:0 0 8px; font-size:18px; }
+        .pick-card .pick-price { color:var(--terracotta); font-weight:700; font-family:'Manrope',sans-serif; margin-bottom:10px; }
+        .pick-card p { font-size:15px; margin-bottom:0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:30px;
+            margin:40px 0;
+            padding:30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+        }
+        .pros h3 { color:var(--sage); margin-bottom:15px; }
+        .cons h3 { color:#D05A5A; margin-bottom:15px; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; }
+        .buy-block {
+            text-align:center;
+            padding:40px;
+            background:linear-gradient(135deg, var(--ink), #3A4048);
+            border-radius:14px;
+            margin:50px 0;
+            box-shadow:var(--shadow);
+        }
+        .buy-block h3 { color:#fff; margin-bottom:14px; font-size:24px; }
+        .buy-block p { color:#C9C5BE; margin-bottom:24px; }
+        .btn-dark {
+            display:inline-block;
+            padding:15px 40px;
+            background:var(--terracotta);
+            color:#fff;
+            text-decoration:none;
+            font-weight:600;
+            border-radius:30px;
+            transition:var(--transition);
+        }
+        .btn-dark:hover { background:var(--amber); transform:translateY(-3px); box-shadow:var(--shadow); }
+        .related-posts { margin-top:70px; }
+        .related-posts h2 { text-align:center; margin-bottom:30px; }
+        .related-posts a { color:var(--terracotta); text-decoration:none; }
+        .related-posts a:hover { color:var(--ink); }
+        footer {
+            background:var(--ink);
+            padding:60px 0 30px;
+            margin-top:80px;
+        }
+        .footer-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:40px;
+            margin-bottom:50px;
+        }
+        .footer-col h4 { color:#fff; margin-bottom:20px; font-size:18px; }
+        .footer-col p { color:#B6B3AC; font-size:14px; }
+        .footer-col a {
+            display:block;
+            color:#B6B3AC;
+            text-decoration:none;
+            margin-bottom:10px;
+            font-size:14px;
+            transition:var(--transition);
+        }
+        .footer-col a:hover { color:var(--amber); }
+        .copyright {
+            text-align:center;
+            color:#8E8B85;
+            font-size:13px;
+            padding-top:20px;
+            border-top:1px solid rgba(255,255,255,0.12);
+        }
+        @media(max-width:768px) {
+            .pros-cons, .pick-grid { grid-template-columns:1fr; }
+            .footer-grid { grid-template-columns:1fr 1fr; }
+            .article-wrap h1 { font-size:28px; }
+        }
+        @media(max-width:600px) {
+            .footer-grid { grid-template-columns:1fr; }
+            .nav-links { display:none; }
+            .price-table { font-size:14px; }
+            .price-table th, .price-table td { padding:10px 10px; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Top<span>Pick</span> Reviews</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">Buying Guides</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published: October 4, 2026 | Category: Cycling</div>
+    <h1>DYU UK Black Friday: what the crossed-out prices mean</h1>
+
+    <div class="article-body">
+        <p>Three pairs of numbers do most of the work on DYU’s UK homepage. The D3F folder is shown at £359 against £549, the C6 city bike at £499 against £799, the M20 at £799 against £1,399. The gaps are £190, £300 and £600 — all suspiciously round, and all matching the “£190 OFF” and “£600 OFF” badges that sit beside them. That is not a criticism: a round saving is easy to check, and these three check out. What the page does not make obvious is which models are not in a pair at all, and which single figure is a discount rather than a price.</p>
+        <h2>The arithmetic behind the badges</h2>
+        <p>The pattern is worth spelling out because it turns a wall of red text into three facts. £549 minus £359 is £190, which is the badge next to the D3F. £1,399 minus £799 is £600, which is the badge next to the M20. £799 minus £499 is £300, matching the reference and current price shown for the C6. In each case the “saving” is exactly the difference between the two figures printed side by side, so the reader can verify it without trusting the badge. That is a better standard than most sale pages manage, and it means the honest question is not “is the discount real?” but “do I want the bike at the lower price?”</p>
+        <h2>£190 off a £359 bike is a third of it</h2>
+        <p>The D3F is the smallest and cheapest bike in the range, and its pair implies a discount of roughly a third — the steepest proportional cut on the page. That matters because a third off a cheap bike is a smaller sum than £600 off an expensive one, and the eye goes to the bigger number. If the job is a short commute with a folding bike and a train, the D3F at £359 is the sensible purchase and the £190 saving is a genuine bonus. If the job is a twenty-kilometre round trip, the bike that does it is the M20, and the larger absolute saving is not a reason to buy the wrong machine.</p>
+        <table class="price-table">
+            <thead><tr><th>Model</th><th>Price pair</th><th>Saving</th><th>Per instalment</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>D3F 14 Inch Mini Folding</td><td>£359 against £549</td><td>£190</td><td>About £120</td></tr>
+            <tr>
+            <td>C6 26 Inch City</td><td>£499 against £799</td><td>£300</td><td>About £166</td></tr>
+            <tr>
+            <td>M20 All-Terrain</td><td>£799 against £1,399</td><td>£600</td><td>About £266</td></tr>
+            <tr>
+            <td>T1 20 Inch Foldable</td><td>£659, no reference shown</td><td>Not stated</td><td>Not stated</td></tr>
+            <tr>
+            <td>C6 26 Inch City, 2023</td><td>£300, no reference shown</td><td>Not stated</td><td>Not stated</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=286bpiZ91Di1DUNL_bh9_b8UGJwvm8NvkhK6j38Vk4BGf0DGHd_bzof7Nmkb6aBg4nelhFYP_avtJvw5Fead4FAvKEQztFPS25sggTJS4w_c_c&new=https%3A%2F%2Fuk.dyucycle.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Dyucycle</a>.</p>
+        <h2>Two listings are outside the pairs</h2>
+        <p>The 20-inch T1 is shown at £659 with no crossed-out figure, and the C6 from 2023 is listed at £300 with none either. That is useful information rather than a gap: the two models the shop has chosen not to discount are the folding 20-inch and the previous-year city bike, and both are already the value options in their slots. A 2023 C6 at £300 against the current C6 at £499 is a £199 difference for a model year, which is the sort of decision that has nothing to do with Black Friday and everything to do with how long you plan to keep the bike. Read the model year in the product title; the two C6 listings look identical in a grid.</p>
+        <h2>The £190 that appears as a discount and a price</h2>
+        <p>One figure on the page refuses to sit still: £190. It appears as the D3F’s listed price in one place, as the “£190 OFF” badge in another, and as the exact difference between £549 and £359 in a third. All three can be true only if the badge and the price are being used interchangeably somewhere in the template, which is precisely the kind of ambiguity worth resolving before checkout. The practical move is to put the bike in the basket and look at the total, then compare that total with the £549 reference. A page that states its savings this plainly should not be able to confuse a price with a discount.</p>
+        <h2>Delivery in three to five days, and why the date matters</h2>
+        <p>Free shipping is promised on e-bikes with delivery inside three to five days, which is specific enough to plan around. It also raises a question that a discount page never asks: when will the bike actually be ridden? A folder bought in late November in the UK may sit in a hallway until March, and a bike bought to beat a deadline is a bike bought without a test ride. If the saving is the reason for the timing, that is a legitimate reason; if the timing comes from the badge, wait, because the same three pairs will reappear in the next sale with the same round numbers.</p>
+        <h2>Four checks that take ten minutes</h2>
+        <ul>
+            <li>Verify each saving yourself: the badge should equal the difference between the two printed figures.</li>
+            <li>Check the model year on both C6 listings before comparing £300 with £499.</li>
+            <li>Put the chosen bike in the basket and read the total, rather than the badge, for the D3F.</li>
+            <li>Decide whether a bike delivered in three to five days will be ridden this month or stored until spring.</li>
+        </ul>
+        <blockquote><p>A round discount is easy to check and hard to argue with — which is why the model year matters more than the badge.</p></blockquote>
+        <h2>What to ask support before paying</h2>
+        <p>Two questions are worth a message before any of these bikes is ordered. The first is which battery and which motor the discounted variant carries, because a price pair often belongs to one configuration and the page shows the same model under several listings. The second is what a replacement battery costs and whether it will be available in two or three years, since that is the item that decides whether a cheap e-bike stays cheap. The homepage answers neither; it offers celebrity quotes, a “Shop the look” section and a blog. The blog is the better read, and support is the better conversation.</p>
+        <div class="buy-block">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=286bpiZ91Di1DUNL_bh9_b8UGJwvm8NvkhK6j38Vk4BGf0DGHd_bzof7Nmkb6aBg4nelhFYP_avtJvw5Fead4FAvKEQztFPS25sggTJS4w_c_c&new=https%3A%2F%2Fuk.dyucycle.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop DYU UK</a></p>
+        </div>
+        <p>The page can be summarised in one line: three models carry verifiable savings of £190, £300 and £600, two models carry none, and one figure is doing two jobs. Buy the D3F at £359 if the bike folds onto a train, the C6 at £499 — or £300 for the 2023 model — if it stays on tarmac, and the M20 at £799 only if the route needs it. The badges are accurate. The decision is still about the journey, not the arithmetic.</p>
+        <p style="font-size:13px;color:#888;">Dyucycle 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=286bpiZ91Di1DUNL_bh9_b8UGJwvm8NvkhK6j38Vk4BGf0DGHd_bzof7Nmkb6aBg4nelhFYP_avtJvw5Fead4FAvKEQztFPS25sggTJS4w_c_c&new=https%3A%2F%2Fuk.dyucycle.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>TopPick Reviews</h4>
+                <p>Independent review &amp; buying guide site covering fashion, home, pets, travel and everything in between. Honest verdicts, real experience.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Fashion &amp; Apparel</a>
+                <a href="#">Home &amp; Living</a>
+                <a href="#">Pets &amp; Pet Care</a>
+                <a href="#">Travel &amp; Flights</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 TopPick Reviews. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+</body>
+</html>

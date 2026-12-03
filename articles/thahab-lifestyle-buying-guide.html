@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thahab: reading a luxury marketplace by price | TopPick Reviews</title>
+    <meta name="description" content="From a $486 Self-Portrait piece to a $37,430 Hermès item: how the Thahab price ladder works, what the $200 shipping line changes and where it gets slow.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#262A2E;
+            --ink-soft:#4A5058;
+            --cream:#FAF7F2;
+            --cream-deep:#F1EBE1;
+            --terracotta:#C4552D;
+            --amber:#E8A33D;
+            --sage:#6F8F6C;
+            --white:#FFFFFF;
+            --muted:#8A8F96;
+            --line:#E6DED0;
+            --shadow:0 8px 24px rgba(38,42,46,0.10);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'Inter',sans-serif; background:var(--cream); color:var(--ink-soft); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Manrope',sans-serif; color:var(--ink); font-weight:700; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+        header {
+            position:sticky;
+            top:0;
+            z-index:999;
+            background:rgba(255,255,255,0.92);
+            backdrop-filter:blur(10px);
+            border-bottom:1px solid var(--line);
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:72px; }
+        .logo { font-family:'Manrope',sans-serif; font-size:23px; font-weight:700; color:var(--ink); text-decoration:none; letter-spacing:-0.5px; }
+        .logo span { color:var(--terracotta); }
+        .nav-links a { color:var(--ink-soft); text-decoration:none; margin-left:32px; font-size:15px; transition:var(--transition); }
+        .nav-links a:hover { color:var(--terracotta); }
+        .article-wrap { max-width:800px; margin:60px auto; }
+        .post-meta { color:var(--terracotta); font-size:14px; font-weight:600; margin-bottom:20px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:30px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:25px; margin:44px 0 16px; }
+        .article-body h3 { font-size:19px; margin:30px 0 12px; color:var(--ink-soft); }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--ink); }
+        .article-body a:not(.btn-dark) { color:var(--terracotta); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-dark):hover { color:var(--amber); text-decoration:underline; }
+        .tip-box {
+            background:rgba(111,143,108,0.08);
+            border-left:3px solid var(--sage);
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .tip-box strong { color:var(--sage); }
+        .warn-box {
+            background:rgba(208,90,90,0.06);
+            border-left:3px solid #D05A5A;
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .warn-box strong { color:#D05A5A; }
+        .price-table {
+            width:100%;
+            border-collapse:collapse;
+            margin:26px 0 30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:12px;
+            overflow:hidden;
+            font-size:15px;
+        }
+        .price-table th { background:var(--ink); color:#fff; text-align:left; padding:13px 16px; font-family:'Manrope',sans-serif; font-size:14px; letter-spacing:0.3px; }
+        .price-table td { padding:12px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        .price-table tr:last-child td { border-bottom:none; }
+        .price-table td:first-child { color:var(--ink); font-weight:600; }
+        .price-table td:nth-child(2) { color:var(--terracotta); font-weight:600; }
+        .pick-grid {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:30px 0 40px;
+        }
+        .pick-card {
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+            padding:24px 24px 22px;
+            transition:var(--transition);
+        }
+        .pick-card:hover { border-color:var(--terracotta); box-shadow:var(--shadow); }
+        .pick-card .pick-tag {
+            display:inline-block;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:0.6px;
+            text-transform:uppercase;
+            color:var(--sage);
+            background:rgba(111,143,108,0.10);
+            padding:4px 10px;
+            border-radius:20px;
+            margin-bottom:12px;
+        }
+        .pick-card h3 { margin:0 0 8px; font-size:18px; }
+        .pick-card .pick-price { color:var(--terracotta); font-weight:700; font-family:'Manrope',sans-serif; margin-bottom:10px; }
+        .pick-card p { font-size:15px; margin-bottom:0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:30px;
+            margin:40px 0;
+            padding:30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+        }
+        .pros h3 { color:var(--sage); margin-bottom:15px; }
+        .cons h3 { color:#D05A5A; margin-bottom:15px; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; }
+        .buy-block {
+            text-align:center;
+            padding:40px;
+            background:linear-gradient(135deg, var(--ink), #3A4048);
+            border-radius:14px;
+            margin:50px 0;
+            box-shadow:var(--shadow);
+        }
+        .buy-block h3 { color:#fff; margin-bottom:14px; font-size:24px; }
+        .buy-block p { color:#C9C5BE; margin-bottom:24px; }
+        .btn-dark {
+            display:inline-block;
+            padding:15px 40px;
+            background:var(--terracotta);
+            color:#fff;
+            text-decoration:none;
+            font-weight:600;
+            border-radius:30px;
+            transition:var(--transition);
+        }
+        .btn-dark:hover { background:var(--amber); transform:translateY(-3px); box-shadow:var(--shadow); }
+        .related-posts { margin-top:70px; }
+        .related-posts h2 { text-align:center; margin-bottom:30px; }
+        .related-posts a { color:var(--terracotta); text-decoration:none; }
+        .related-posts a:hover { color:var(--ink); }
+        footer {
+            background:var(--ink);
+            padding:60px 0 30px;
+            margin-top:80px;
+        }
+        .footer-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:40px;
+            margin-bottom:50px;
+        }
+        .footer-col h4 { color:#fff; margin-bottom:20px; font-size:18px; }
+        .footer-col p { color:#B6B3AC; font-size:14px; }
+        .footer-col a {
+            display:block;
+            color:#B6B3AC;
+            text-decoration:none;
+            margin-bottom:10px;
+            font-size:14px;
+            transition:var(--transition);
+        }
+        .footer-col a:hover { color:var(--amber); }
+        .copyright {
+            text-align:center;
+            color:#8E8B85;
+            font-size:13px;
+            padding-top:20px;
+            border-top:1px solid rgba(255,255,255,0.12);
+        }
+        @media(max-width:768px) {
+            .pros-cons, .pick-grid { grid-template-columns:1fr; }
+            .footer-grid { grid-template-columns:1fr 1fr; }
+            .article-wrap h1 { font-size:28px; }
+        }
+        @media(max-width:600px) {
+            .footer-grid { grid-template-columns:1fr; }
+            .nav-links { display:none; }
+            .price-table { font-size:14px; }
+            .price-table th, .price-table td { padding:10px 10px; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Top<span>Pick</span> Reviews</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">Buying Guides</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published: January 11, 2026 | Category: Lifestyle</div>
+    <h1>Thahab: reading a luxury marketplace by price</h1>
+
+    <div class="article-body">
+        <p>The first number on a multi-brand luxury site is never the product; it is the range. On Thahab the range runs from a $486 Self-Portrait piece and a $738 Chloé one to a $37,430 Hermès item, and everything in between - Max Mara at $874, Alaïa at $942, Jimmy Choo at $1,088, Missoni at $1,180, Miu Miu at $1,673, Loewe at $1,999, Balenciaga at $2,091, Ferragamo at $2,631, Prada at $2,856, Saint Laurent at $3,464, Loro Piana at $4,790 - sits on the same page with the same checkout. That spread is the useful part of the site, and it is also the trap: a marketplace that sells both a $486 dress and a $37,430 bag is not making a single promise about what you are buying.</p>
+        <h2>The price ladder is the first filter</h2>
+        <table class="price-table">
+            <thead><tr><th>Brand</th><th>Price seen</th><th>Where it sits</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Self-Portrait</td><td>$486</td><td>entry point of the ladder</td></tr>
+            <tr>
+            <td>Chloé</td><td>$738</td><td>entry point of the ladder</td></tr>
+            <tr>
+            <td>Max Mara</td><td>$874</td><td>entry point of the ladder</td></tr>
+            <tr>
+            <td>Alaïa</td><td>$942</td><td>entry point of the ladder</td></tr>
+            <tr>
+            <td>Jimmy Choo</td><td>$1,088</td><td>lower middle</td></tr>
+            <tr>
+            <td>Missoni</td><td>$1,180</td><td>lower middle</td></tr>
+            <tr>
+            <td>Miu Miu</td><td>$1,673</td><td>middle</td></tr>
+            <tr>
+            <td>Loewe</td><td>$1,999</td><td>middle</td></tr>
+            <tr>
+            <td>Balenciaga</td><td>$2,091</td><td>middle</td></tr>
+            <tr>
+            <td>Ferragamo</td><td>$2,631</td><td>upper middle</td></tr>
+            <tr>
+            <td>Prada</td><td>$2,856</td><td>upper middle</td></tr>
+            <tr>
+            <td>Saint Laurent</td><td>$3,464</td><td>upper middle</td></tr>
+            <tr>
+            <td>Loro Piana</td><td>$4,790</td><td>top of the ladder</td></tr>
+            <tr>
+            <td>Hermès</td><td>$37,430</td><td>outlier, one item above the rest</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=4fc6nqh8cZcaPaGmTNLfzdiuV82HzFm2D2y9jAo5MEQ0YA6lVlS6j_aICRm7P3SzteIIkyeLAua8BxDgoxByNI9MPS1_a66bvfuHM0JA_c_c&new=https%3A%2F%2Fus.thahab.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Thahab</a>.</p>
+        <h2>What the ladder is good for</h2>
+        <p>A ladder like this is a comparison tool before it is a shopping tool. If the budget is around $1,000, the brands in that band are Self-Portrait, Chloé, Max Mara, Alaïa, Jimmy Choo and Missoni, and the decision inside the band is about style rather than price. If the budget is $2,500 to $3,000, Prada, Ferragamo and Saint Laurent are the comparison set. The Hermès figure is not part of that logic at all: a single item at $37,430 is a different kind of purchase, and treating it as the top of a ladder makes everything below it look reasonable. Read it as an outlier, not as a ceiling.</p>
+        <p>Two habits make the ladder usable. The first is to compare within one band only: a $1,088 shoe and a $2,856 bag are not alternatives, and putting them side by side produces a decision about nothing. The second is to read the brand list as a range rather than as a ranking. Amina Muaddi sits on the same site without a price beside it, which means the ladder is a snapshot of what happens to be listed, not a map of the market. What the page offers is breadth - fifteen houses on one checkout - and breadth is worth paying for only when the alternative is four separate sites with four separate return addresses.</p>
+        <h2>The $200 line and the 7 to 11 day window</h2>
+        <p>Express shipping is free above $200, and the page tracks the distance to that threshold while you browse. Given the price ladder, almost every order clears it - which means the shipping line is not really a decision on this site. The timing is the decision. Orders are shipped within 7 to 11 days, and the page states that this estimate is not guaranteed. For a gift with a date attached, that window is the constraint: an item bought two weeks before an event may arrive just in time, or just after. Buying earlier matters more here than choosing express delivery.</p>
+        <h2>Items that ask you to inquire</h2>
+        <p>Some listings do not carry a price at all; they carry an 'Inquire about price' label instead. That is normal at the top of the luxury market and it changes the buying process completely: the price is confirmed in a conversation, availability is confirmed at the same time, and the order cannot be compared with a listing on another site. For the rest of the catalogue, the page makes a specific promise - that clients are always offered the best price available at the time of the order - which is a statement about timing rather than about matching a competitor, and should be read that way.</p>
+        <h2>Currency, country and the gift card</h2>
+        <p>The site runs a country and currency switcher with a long list of destinations, and the checkout currency follows the shop you pick, so the figure you see depends on where you say you are. That is worth setting before you compare prices, not after. For the purchase that has no size and no taste to get wrong, there is a gift card, which is the only item on the site that cannot disappoint anyone. Members get early access to drops and offers; the birthday field on the sign-up form is optional, and skipping it costs nothing.</p>
+        <h2>Five checks before you commit</h2>
+        <ul>
+            <li>Set the country and currency first, so the price you compare is the price you pay.</li>
+            <li>Place the item on the ladder before deciding: the same budget buys different brands.</li>
+            <li>Check whether the listing has a price or an inquiry label, because the process differs.</li>
+            <li>Count the days: 7 to 11 days is an estimate, not a promise, and it is not guaranteed.</li>
+            <li>Keep the confirmation of what was ordered, since a marketplace order is not a boutique receipt.</li>
+        </ul>
+        <blockquote><p>On a marketplace, the price tells you which conversation you are having - a comparison or a request.</p></blockquote>
+        <h2>A sequence that works</h2>
+        <p>Start with the band, not the brand: fix the budget, list the three or four houses that sit in it, and compare those. Then set the country and currency, so the figure is real. Then check whether the piece you want is priced or priced on request. Then count the 7 to 11 days against the date you need it. And only then decide. The reverse order - falling for one item and working backwards into a budget - is how a $738 purchase turns into a $2,856 one, because the ladder is designed to make each step up look small.</p>
+        <div class="buy-block">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=4fc6nqh8cZcaPaGmTNLfzdiuV82HzFm2D2y9jAo5MEQ0YA6lVlS6j_aICRm7P3SzteIIkyeLAua8BxDgoxByNI9MPS1_a66bvfuHM0JA_c_c&new=https%3A%2F%2Fus.thahab.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Thahab</a></p>
+        </div>
+        <p>Prices, the free-shipping threshold and the shipping estimate are as shown on the site; stock, prices and delivery windows change, so the figures displayed when the order is placed are the ones that apply.</p>
+        <p style="font-size:13px;color:#888;">Thahab 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=4fc6nqh8cZcaPaGmTNLfzdiuV82HzFm2D2y9jAo5MEQ0YA6lVlS6j_aICRm7P3SzteIIkyeLAua8BxDgoxByNI9MPS1_a66bvfuHM0JA_c_c&new=https%3A%2F%2Fus.thahab.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>TopPick Reviews</h4>
+                <p>Independent review &amp; buying guide site covering fashion, home, pets, travel and everything in between. Honest verdicts, real experience.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Fashion &amp; Apparel</a>
+                <a href="#">Home &amp; Living</a>
+                <a href="#">Pets &amp; Pet Care</a>
+                <a href="#">Travel &amp; Flights</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 TopPick Reviews. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+</body>
+</html>

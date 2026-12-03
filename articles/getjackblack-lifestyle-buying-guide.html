@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jack Black Skincare: Three Products, Two Sizes, One Order | TopPick Reviews</title>
+    <meta name="description" content="How to buy Jack Black without a ten-step routine: the three products that cover the week, what sizes and prices mean, when the refill actually saves money.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#262A2E;
+            --ink-soft:#4A5058;
+            --cream:#FAF7F2;
+            --cream-deep:#F1EBE1;
+            --terracotta:#C4552D;
+            --amber:#E8A33D;
+            --sage:#6F8F6C;
+            --white:#FFFFFF;
+            --muted:#8A8F96;
+            --line:#E6DED0;
+            --shadow:0 8px 24px rgba(38,42,46,0.10);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'Inter',sans-serif; background:var(--cream); color:var(--ink-soft); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Manrope',sans-serif; color:var(--ink); font-weight:700; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+        header {
+            position:sticky;
+            top:0;
+            z-index:999;
+            background:rgba(255,255,255,0.92);
+            backdrop-filter:blur(10px);
+            border-bottom:1px solid var(--line);
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:72px; }
+        .logo { font-family:'Manrope',sans-serif; font-size:23px; font-weight:700; color:var(--ink); text-decoration:none; letter-spacing:-0.5px; }
+        .logo span { color:var(--terracotta); }
+        .nav-links a { color:var(--ink-soft); text-decoration:none; margin-left:32px; font-size:15px; transition:var(--transition); }
+        .nav-links a:hover { color:var(--terracotta); }
+        .article-wrap { max-width:800px; margin:60px auto; }
+        .post-meta { color:var(--terracotta); font-size:14px; font-weight:600; margin-bottom:20px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:30px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:25px; margin:44px 0 16px; }
+        .article-body h3 { font-size:19px; margin:30px 0 12px; color:var(--ink-soft); }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--ink); }
+        .article-body a:not(.btn-dark) { color:var(--terracotta); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-dark):hover { color:var(--amber); text-decoration:underline; }
+        .tip-box {
+            background:rgba(111,143,108,0.08);
+            border-left:3px solid var(--sage);
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .tip-box strong { color:var(--sage); }
+        .warn-box {
+            background:rgba(208,90,90,0.06);
+            border-left:3px solid #D05A5A;
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .warn-box strong { color:#D05A5A; }
+        .price-table {
+            width:100%;
+            border-collapse:collapse;
+            margin:26px 0 30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:12px;
+            overflow:hidden;
+            font-size:15px;
+        }
+        .price-table th { background:var(--ink); color:#fff; text-align:left; padding:13px 16px; font-family:'Manrope',sans-serif; font-size:14px; letter-spacing:0.3px; }
+        .price-table td { padding:12px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        .price-table tr:last-child td { border-bottom:none; }
+        .price-table td:first-child { color:var(--ink); font-weight:600; }
+        .price-table td:nth-child(2) { color:var(--terracotta); font-weight:600; }
+        .pick-grid {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:30px 0 40px;
+        }
+        .pick-card {
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+            padding:24px 24px 22px;
+            transition:var(--transition);
+        }
+        .pick-card:hover { border-color:var(--terracotta); box-shadow:var(--shadow); }
+        .pick-card .pick-tag {
+            display:inline-block;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:0.6px;
+            text-transform:uppercase;
+            color:var(--sage);
+            background:rgba(111,143,108,0.10);
+            padding:4px 10px;
+            border-radius:20px;
+            margin-bottom:12px;
+        }
+        .pick-card h3 { margin:0 0 8px; font-size:18px; }
+        .pick-card .pick-price { color:var(--terracotta); font-weight:700; font-family:'Manrope',sans-serif; margin-bottom:10px; }
+        .pick-card p { font-size:15px; margin-bottom:0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:30px;
+            margin:40px 0;
+            padding:30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+        }
+        .pros h3 { color:var(--sage); margin-bottom:15px; }
+        .cons h3 { color:#D05A5A; margin-bottom:15px; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; }
+        .buy-block {
+            text-align:center;
+            padding:40px;
+            background:linear-gradient(135deg, var(--ink), #3A4048);
+            border-radius:14px;
+            margin:50px 0;
+            box-shadow:var(--shadow);
+        }
+        .buy-block h3 { color:#fff; margin-bottom:14px; font-size:24px; }
+        .buy-block p { color:#C9C5BE; margin-bottom:24px; }
+        .btn-dark {
+            display:inline-block;
+            padding:15px 40px;
+            background:var(--terracotta);
+            color:#fff;
+            text-decoration:none;
+            font-weight:600;
+            border-radius:30px;
+            transition:var(--transition);
+        }
+        .btn-dark:hover { background:var(--amber); transform:translateY(-3px); box-shadow:var(--shadow); }
+        .related-posts { margin-top:70px; }
+        .related-posts h2 { text-align:center; margin-bottom:30px; }
+        .related-posts a { color:var(--terracotta); text-decoration:none; }
+        .related-posts a:hover { color:var(--ink); }
+        footer {
+            background:var(--ink);
+            padding:60px 0 30px;
+            margin-top:80px;
+        }
+        .footer-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:40px;
+            margin-bottom:50px;
+        }
+        .footer-col h4 { color:#fff; margin-bottom:20px; font-size:18px; }
+        .footer-col p { color:#B6B3AC; font-size:14px; }
+        .footer-col a {
+            display:block;
+            color:#B6B3AC;
+            text-decoration:none;
+            margin-bottom:10px;
+            font-size:14px;
+            transition:var(--transition);
+        }
+        .footer-col a:hover { color:var(--amber); }
+        .copyright {
+            text-align:center;
+            color:#8E8B85;
+            font-size:13px;
+            padding-top:20px;
+            border-top:1px solid rgba(255,255,255,0.12);
+        }
+        @media(max-width:768px) {
+            .pros-cons, .pick-grid { grid-template-columns:1fr; }
+            .footer-grid { grid-template-columns:1fr 1fr; }
+            .article-wrap h1 { font-size:28px; }
+        }
+        @media(max-width:600px) {
+            .footer-grid { grid-template-columns:1fr; }
+            .nav-links { display:none; }
+            .price-table { font-size:14px; }
+            .price-table th, .price-table td { padding:10px 10px; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Top<span>Pick</span> Reviews</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">Buying Guides</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published: July 28, 2026 | Category: Lifestyle</div>
+    <h1>Jack Black Skincare: Three Products, Two Sizes, One Order</h1>
+
+    <div class="article-body">
+        <p>Most skincare advice for men fails at the same point: it describes a routine nobody performs. Six products, four steps, a serum you use twice and forget. Jack Black's own site makes the opposite argument, and it is the argument worth taking seriously — cleanse, scrub, moisturise, and buy the sizes that match how often you actually shower. Three products cover the week. Everything else on the site is a supplement to that, not a requirement.</p>
+        <p>The catalogue is organised into four shelves: <strong>face</strong>, <strong>shave</strong>, <strong>body</strong> and <strong>hair</strong>. That is a useful map because it tells you where the overlap is. Most men need the face shelf and one body product. Everything in the shave and hair shelves is for a habit you either have or do not, and buying into a habit you do not have is how a bathroom shelf fills up with half-used tubes.</p>
+        <h2>The three-product core</h2>
+        <p>Start with the <strong>Pure Clean Daily Facial Cleanser</strong> with aloe and sage leaf, listed from $13 for the small tube up to $20 for the larger size. It is a daily cleanser, which means it is the product you will replace most often and the one where the big size pays for itself. The <strong>Face Buff Energizing Scrub</strong> with vitamin C and mint runs from $20 to $30 and is a two-or-three-times-a-week product, so a small tube lasts a long time. The third is the <strong>Double-Duty Face Moisturizer SPF 20</strong> with blue algae extract and sea parsley at $50, and it is the one product in the core you should not substitute, because it replaces the sunscreen step most men skip.</p>
+        <table class="price-table">
+            <thead><tr><th>Product</th><th>Job</th><th>Price on the site</th><th>Buy it when</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Pure Clean Daily Facial Cleanser</td><td>Daily wash, aloe and sage leaf</td><td>From $13 to $20 by size</td><td>Always: this is the base</td></tr>
+            <tr>
+            <td>Face Buff Energizing Scrub</td><td>Vitamin C and mint exfoliant</td><td>From $20 to $30 by size</td><td>Skin feels rough or dull</td></tr>
+            <tr>
+            <td>Double-Duty Face Moisturizer SPF 20</td><td>Moisturiser plus sun protection</td><td>$50</td><td>You skip SPF on normal days</td></tr>
+            <tr>
+            <td>Turbo Wash Energizing Cleanser</td><td>Hair and body in one bottle</td><td>From $12 to $52 by size</td><td>You want one bottle in the shower</td></tr>
+            <tr>
+            <td>Holiday gift sets</td><td>Bundled products in a box</td><td>Set pricing</td><td>You are buying for someone else</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=6671JlFaEjiIdTmLXxNtjej1DBVGGnqR4ZlmKaMKSwHiOb15zUvhoUm9CwfLxqUYY4RGltWHBmZSW2VSWqwB9nPHUNAr_bubxwaluhg_c_c&new=https%3A%2F%2Fwww.getjackblack.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Getjackblack</a>.</p>
+        <p>The fourth product, <strong>Turbo Wash Energizing Cleanser</strong> with rosemary, eucalyptus and juniper berry, is where the sizing gets interesting. It runs from a 3 oz tube to a 33 oz bottle, and the price spans $12 to $52. Per ounce the big bottle is the better buy, but only if you actually use it on both hair and body. If you already have a shampoo you like, the big bottle is a commitment to a product you are using for half its stated job.</p>
+        <h2>The free shipping line is the real basket size</h2>
+        <p>Shipping is free on orders of <strong>$50 or more</strong>, and the core three land just above it. That is not a coincidence, it is the design of the price ladder: cleanser plus moisturiser is already over the line, so the scrub is effectively the item you add when you want to reach the threshold without wasting money. If your basket is at $45, add the small scrub rather than a second moisturiser.</p>
+        <ul>
+            <li>Skip a ten-piece kit if you have never finished a three-piece one.</li>
+            <li>Skip the shave shelf unless you shave with a blade and a brush.</li>
+            <li>Skip the biggest bottle of anything you have not used before.</li>
+            <li>Skip the auto-refill until you know how long a bottle lasts you.</li>
+            <li>Skip counting on a specific number of free samples; the page quotes more than one figure.</li>
+        </ul>
+        <p>That last point is worth spelling out. The banner advertises two free samples with every order, while the benefits section invites you to choose three. Both may be true at different times, but a promotional number that appears twice in different forms is not something to build a purchase around. Treat samples as a bonus and the product as the reason.</p>
+        <blockquote><p>A cleanser you do not enjoy using is a cleanser you will not use, and no formula survives that.</p></blockquote>
+        <h2>When the refill actually saves money</h2>
+        <p>The subscribe-and-save programme gives 10% off the first order and 7% off every recurring one. That is a real discount, but the maths only works on products you replace on a predictable cycle, which in this range means the cleanser and the body wash. Subscribing to a scrub you use twice a week produces a cupboard of scrubs. Subscribe to the two things you finish, and buy the rest at full price when you need them.</p>
+        <h2>The SPF question</h2>
+        <p>The sun care shelf exists as its own collection, which raises a fair question: why buy a moisturiser with SPF 20 instead of a dedicated sunscreen. The answer is behavioural, not chemical. A separate sunscreen is a step that gets skipped on cloudy days and in winter, while an SPF moisturiser is a step you were already taking. If you burn easily or spend the day outdoors, buy the dedicated SPF as well; if you are honest with yourself about what you will actually apply, the combined product is the one that will still be in use in March.</p>
+        <h2>Buying it as a gift</h2>
+        <p>The holiday gift sets and the gift guide exist for exactly the person who will not build a routine themselves. A set gives them the three core products in one box with no decisions to make, which is the correct gift logic for this category. There is also a promotion running on orders over $75 that adds a travel bag and samples with a code, and that threshold is high enough that you should only reach it if the basket was already close.</p>
+        <p>One more thing about the brand's own language: the site repeats <strong>simple, masculine, effective</strong> and <strong>nothing complicated</strong>. Whatever you think of the phrasing, it is an accurate description of the range. There is no ten-step system here, and the products are designed to be used by someone who wants to be out of the bathroom in four minutes. Shop accordingly.</p>
+        <div class="buy-block">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=6671JlFaEjiIdTmLXxNtjej1DBVGGnqR4ZlmKaMKSwHiOb15zUvhoUm9CwfLxqUYY4RGltWHBmZSW2VSWqwB9nPHUNAr_bubxwaluhg_c_c&new=https%3A%2F%2Fwww.getjackblack.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Jack Black</a></p>
+        </div>
+        <p>The buying rule is short: one cleanser, one scrub, one moisturiser with SPF, sized to how often you use them, and the body wash only if you want one bottle instead of two. Everything else can wait until you have finished the first three.</p>
+        <p style="font-size:13px;color:#888;">Getjackblack 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=6671JlFaEjiIdTmLXxNtjej1DBVGGnqR4ZlmKaMKSwHiOb15zUvhoUm9CwfLxqUYY4RGltWHBmZSW2VSWqwB9nPHUNAr_bubxwaluhg_c_c&new=https%3A%2F%2Fwww.getjackblack.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>TopPick Reviews</h4>
+                <p>Independent review &amp; buying guide site covering fashion, home, pets, travel and everything in between. Honest verdicts, real experience.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Fashion &amp; Apparel</a>
+                <a href="#">Home &amp; Living</a>
+                <a href="#">Pets &amp; Pet Care</a>
+                <a href="#">Travel &amp; Flights</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 TopPick Reviews. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+</body>
+</html>

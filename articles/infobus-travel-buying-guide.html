@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>INFOBUS: как выбрать автобус или поезд и не переплатить | TopPick Reviews</title>
+    <meta name="description" content="Практический разбор покупки билета на INFOBUS: как сравнивать автобус и поезд, зачем читать отзывы о перевозчиках и что проверить до оплаты.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#262A2E;
+            --ink-soft:#4A5058;
+            --cream:#FAF7F2;
+            --cream-deep:#F1EBE1;
+            --terracotta:#C4552D;
+            --amber:#E8A33D;
+            --sage:#6F8F6C;
+            --white:#FFFFFF;
+            --muted:#8A8F96;
+            --line:#E6DED0;
+            --shadow:0 8px 24px rgba(38,42,46,0.10);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'Inter',sans-serif; background:var(--cream); color:var(--ink-soft); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Manrope',sans-serif; color:var(--ink); font-weight:700; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+        header {
+            position:sticky;
+            top:0;
+            z-index:999;
+            background:rgba(255,255,255,0.92);
+            backdrop-filter:blur(10px);
+            border-bottom:1px solid var(--line);
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:72px; }
+        .logo { font-family:'Manrope',sans-serif; font-size:23px; font-weight:700; color:var(--ink); text-decoration:none; letter-spacing:-0.5px; }
+        .logo span { color:var(--terracotta); }
+        .nav-links a { color:var(--ink-soft); text-decoration:none; margin-left:32px; font-size:15px; transition:var(--transition); }
+        .nav-links a:hover { color:var(--terracotta); }
+        .article-wrap { max-width:800px; margin:60px auto; }
+        .post-meta { color:var(--terracotta); font-size:14px; font-weight:600; margin-bottom:20px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:30px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:25px; margin:44px 0 16px; }
+        .article-body h3 { font-size:19px; margin:30px 0 12px; color:var(--ink-soft); }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--ink); }
+        .article-body a:not(.btn-dark) { color:var(--terracotta); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-dark):hover { color:var(--amber); text-decoration:underline; }
+        .tip-box {
+            background:rgba(111,143,108,0.08);
+            border-left:3px solid var(--sage);
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .tip-box strong { color:var(--sage); }
+        .warn-box {
+            background:rgba(208,90,90,0.06);
+            border-left:3px solid #D05A5A;
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .warn-box strong { color:#D05A5A; }
+        .price-table {
+            width:100%;
+            border-collapse:collapse;
+            margin:26px 0 30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:12px;
+            overflow:hidden;
+            font-size:15px;
+        }
+        .price-table th { background:var(--ink); color:#fff; text-align:left; padding:13px 16px; font-family:'Manrope',sans-serif; font-size:14px; letter-spacing:0.3px; }
+        .price-table td { padding:12px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        .price-table tr:last-child td { border-bottom:none; }
+        .price-table td:first-child { color:var(--ink); font-weight:600; }
+        .price-table td:nth-child(2) { color:var(--terracotta); font-weight:600; }
+        .pick-grid {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:30px 0 40px;
+        }
+        .pick-card {
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+            padding:24px 24px 22px;
+            transition:var(--transition);
+        }
+        .pick-card:hover { border-color:var(--terracotta); box-shadow:var(--shadow); }
+        .pick-card .pick-tag {
+            display:inline-block;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:0.6px;
+            text-transform:uppercase;
+            color:var(--sage);
+            background:rgba(111,143,108,0.10);
+            padding:4px 10px;
+            border-radius:20px;
+            margin-bottom:12px;
+        }
+        .pick-card h3 { margin:0 0 8px; font-size:18px; }
+        .pick-card .pick-price { color:var(--terracotta); font-weight:700; font-family:'Manrope',sans-serif; margin-bottom:10px; }
+        .pick-card p { font-size:15px; margin-bottom:0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:30px;
+            margin:40px 0;
+            padding:30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+        }
+        .pros h3 { color:var(--sage); margin-bottom:15px; }
+        .cons h3 { color:#D05A5A; margin-bottom:15px; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; }
+        .buy-block {
+            text-align:center;
+            padding:40px;
+            background:linear-gradient(135deg, var(--ink), #3A4048);
+            border-radius:14px;
+            margin:50px 0;
+            box-shadow:var(--shadow);
+        }
+        .buy-block h3 { color:#fff; margin-bottom:14px; font-size:24px; }
+        .buy-block p { color:#C9C5BE; margin-bottom:24px; }
+        .btn-dark {
+            display:inline-block;
+            padding:15px 40px;
+            background:var(--terracotta);
+            color:#fff;
+            text-decoration:none;
+            font-weight:600;
+            border-radius:30px;
+            transition:var(--transition);
+        }
+        .btn-dark:hover { background:var(--amber); transform:translateY(-3px); box-shadow:var(--shadow); }
+        .related-posts { margin-top:70px; }
+        .related-posts h2 { text-align:center; margin-bottom:30px; }
+        .related-posts a { color:var(--terracotta); text-decoration:none; }
+        .related-posts a:hover { color:var(--ink); }
+        footer {
+            background:var(--ink);
+            padding:60px 0 30px;
+            margin-top:80px;
+        }
+        .footer-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:40px;
+            margin-bottom:50px;
+        }
+        .footer-col h4 { color:#fff; margin-bottom:20px; font-size:18px; }
+        .footer-col p { color:#B6B3AC; font-size:14px; }
+        .footer-col a {
+            display:block;
+            color:#B6B3AC;
+            text-decoration:none;
+            margin-bottom:10px;
+            font-size:14px;
+            transition:var(--transition);
+        }
+        .footer-col a:hover { color:var(--amber); }
+        .copyright {
+            text-align:center;
+            color:#8E8B85;
+            font-size:13px;
+            padding-top:20px;
+            border-top:1px solid rgba(255,255,255,0.12);
+        }
+        @media(max-width:768px) {
+            .pros-cons, .pick-grid { grid-template-columns:1fr; }
+            .footer-grid { grid-template-columns:1fr 1fr; }
+            .article-wrap h1 { font-size:28px; }
+        }
+        @media(max-width:600px) {
+            .footer-grid { grid-template-columns:1fr; }
+            .nav-links { display:none; }
+            .price-table { font-size:14px; }
+            .price-table th, .price-table td { padding:10px 10px; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Top<span>Pick</span> Reviews</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">Buying Guides</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published: June 30, 2026 | Category: Travel</div>
+    <h1>INFOBUS: как выбрать автобус или поезд и не переплатить</h1>
+
+    <div class="article-body">
+        <p>Билет на автобус покупают за минуту, а едут по нему шесть часов, и всё, что случится в эти шесть часов, решается в момент выбора рейса. INFOBUS продаёт билеты на автобус и поезд, и его главная страница собрана вокруг покупки: как купить билет, преимущества сервиса, мобильное приложение, отзывы пассажиров о перевозчиках. Читать её стоит не как витрину, а как чек-лист: направление, вид транспорта, время, перевозчик, точка отправления.</p>
+        <h2>Сначала вид транспорта, потом дата</h2>
+        <p>Один и тот же маршрут может быть автобусным и железнодорожным, и это не взаимозаменяемые варианты. Автобус идёт по дороге и зависит от трафика, погоды и очереди на границе. Поезд идёт по расписанию и почти не зависит от пробок, но точек отправления у него меньше. Поэтому порядок такой: сначала поймите, откуда вы физически можете уехать, затем выберите вид транспорта, и только потом смотрите время.</p>
+        <p>Обратная последовательность — сначала дата, потом всё остальное — обычно заканчивается покупкой дешёвого рейса из точки, до которой ещё нужно добраться. Дорогу до автовокзала почти никогда не считают в сравнении, а она часто съедает всю разницу в цене билета.</p>
+        <h2>Порядок покупки, который экономит время</h2>
+        <p>Форма поиска спрашивает дату и направление, но решений в ней больше, чем полей. Билет покупается в один клик, а переносится и возвращается по правилам перевозчика, поэтому проверять условия нужно до оплаты, а не после. Порядок ниже — это порядок проверок, а не порядок полей в форме.</p>
+        <ul>
+            <li>Сверьте время в пути, а не время отправления: рейс на два часа позже может приехать раньше, если у него нет пересадки.</li>
+            <li>Найдите точный адрес отправления и посмотрите, как до него добраться утром — автовокзалы часто стоят на окраине.</li>
+            <li>Прочитайте, что входит в багаж, и сколько стоит место сверх нормы: доплата на месте обычно дороже, чем при покупке.</li>
+            <li>Уточните условия возврата и обмена до оплаты: они зависят от перевозчика, а не от сервиса.</li>
+            <li>Проверьте, нужен ли документ при посадке и в каком виде показывать билет — на экране телефона или распечатанным.</li>
+        </ul>
+        <h2>Как читать результаты поиска</h2>
+        <p>Список рейсов на длинном направлении выглядит однообразно: одинаковые города, одинаковые даты, разные цены. Различаются они тремя вещами, которые стоит смотреть по очереди. Время в пути — первое: рейс с пересадкой может стоить дешевле, но прибавить два часа. Точка отправления — второе: два рейса из одного города могут уходить с разных концов города. Перевозчик — третье, и именно его чаще всего не смотрят.</p>
+        <p>Есть и четвёртая переменная, которую замечают уже в дороге: количество остановок. Рейс с пятью остановками на трассе идёт не медленнее, но каждая остановка — это шанс опоздать на десять минут. Если вы едете на встречу или на самолёт, выбирайте вариант с меньшим числом остановок, даже если он стоит немного дороже.</p>
+        <h2>Перевозчик важнее расписания</h2>
+        <p>На одном и том же маршруте в одно и то же время едут разные перевозчики, и разница между ними не в цене билета, а в том, как проходит поездка: состояние салона, остановки в дороге, поведение водителя при задержке. Расписание вы получите в любом случае, а вот качество рейса — нет.</p>
+        <p>Именно для этого на сайте есть раздел с отзывами пассажиров о перевозчиках. Читать его стоит не по средней оценке, а по повторяющимся жалобам: если у компании в трёх отзывах подряд упоминают опоздание на границе, это уже не случайность. И наоборот, редкие восторженные отзывы без деталей говорят меньше, чем один спокойный отзыв с описанием маршрута.</p>
+        <h2>Что проверить перед оплатой</h2>
+        <table class="price-table">
+            <thead><tr><th>Пункт</th><th>Почему это важно</th><th>Как проверить</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Точка отправления</td><td>Автовокзал и остановка у метро — разные вещи, и ошибка стоит пропущенного рейса</td><td>Сверьте адрес в карточке рейса с картой, а не с названием города</td></tr>
+            <tr>
+            <td>Время в пути</td><td>Отправление и прибытие считаются по разным часовым поясам на международных рейсах</td><td>Смотрите на длительность рейса, а не только на часы отправления</td></tr>
+            <tr>
+            <td>Пересадки</td><td>Одна пересадка добавляет риск опоздания на второй рейс</td><td>Ищите прямые варианты и отдельно смотрите рейсы с пересадкой</td></tr>
+            <tr>
+            <td>Багаж</td><td>Норма и доплата за место различаются у перевозчиков</td><td>Читайте условия тарифа до оплаты, а не на посадке</td></tr>
+            <tr>
+            <td>Возврат</td><td>Правила принадлежат перевозчику, а не сайту</td><td>Откройте условия тарифа и сохраните их до поездки</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=00c3ri0vKnjHpdqTexYxEcKyRmI4AJd4Ffnb5AMz_bwn7iAI6iVrQ1Clka7K1XL3hLvNETwaSLzwaeJ_bz34zDvy4GF767U9dgSNlZlQ_c_c&new=https%3A%2F%2Finfobus.by%2F" target="_blank" rel="sponsored nofollow noopener">Shop Infobus</a>.</p>
+        <h2>Приложение и веб-версия</h2>
+        <p>Мобильное приложение INFOBUS.BY вынесено на главную отдельным блоком, и это подсказка о том, для кого сделан сервис. Приложение удобно тем, кто ездит по одному и тому же маршруту регулярно: билет и история поездок остаются под рукой, а покупка повторного рейса занимает меньше времени, чем поиск с нуля.</p>
+        <p>Для разовой поездки в незнакомое место веб-версия полезнее: на большом экране проще сравнить несколько рейсов, прочитать отзывы и разобраться в условиях тарифа. На телефоне люди чаще выбирают первый подходящий вариант — а на длинном маршруте первый вариант редко лучший.</p>
+        <h2>«Дешевле» — это не всегда другой рейс</h2>
+        <p>На сайте есть раздел о том, как путешествовать дешевле, и логика экономии здесь обычная для транспорта: гибкая дата, раннее бронирование, отказ от пятничного вечера и воскресного возвращения. Но у билета на автобус есть особенность, которой нет у авиабилета: цена почти не зависит от того, насколько заранее вы купили место, зато сильно зависит от времени суток и дня недели.</p>
+        <p>Поэтому сравнение стоит строить вокруг двух вопросов. Первый: могу ли я сдвинуть поездку на день вперёд или назад. Второй: готов ли я ехать ночью, чтобы не платить за лишнюю ночь в городе. Если оба ответа «нет», дешёвый вариант, скорее всего, окажется дороже по сумме расходов — просто эта разница не видна в строке с ценой билета.</p>
+        <h2>Если планы изменились</h2>
+        <p>Самая частая ошибка при покупке — считать билет возвратным по умолчанию. Условия возврата и обмена зависят от тарифа перевозчика, поэтому перед оплатой откройте их и сохраните: скриншот или письмо с подтверждением пригодится, если рейс перенесут. И держите в запасе запас времени на пересадку — не полчаса, а хотя бы час, если едете с пересадкой или пересекаете границу.</p>
+        <p>Обратный билет стоит покупать сразу, если дата возвращения уже известна: на многих направлениях утренние рейсы разбирают раньше, а вечерние остаются свободными до последнего дня. Но если дата плавающая, покупайте только туда. Билет «туда и обратно» на неизвестную дату — это не экономия, а ещё одна задача, которую придётся решать через обмен.</p>
+        <blockquote><p>Вы выбираете не билет, а шесть часов своей жизни. Относитесь к выбору соответственно.</p></blockquote>
+        <h2>Коротко</h2>
+        <p>Определите точку отправления, сравните автобус и поезд по времени в пути, прочитайте отзывы о перевозчике и только потом платите. Условия багажа и возврата проверяйте до покупки: они принадлежат перевозчику, а не сервису. Цены и наличие мест указаны в карточке рейса, поэтому финальную сумму сверяйте на странице перед оплатой.</p>
+        <div class="buy-block">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=00c3ri0vKnjHpdqTexYxEcKyRmI4AJd4Ffnb5AMz_bwn7iAI6iVrQ1Clka7K1XL3hLvNETwaSLzwaeJ_bz34zDvy4GF767U9dgSNlZlQ_c_c&new=https%3A%2F%2Finfobus.by%2F" target="_blank" rel="sponsored nofollow noopener">Перейти в INFOBUS</a></p>
+        </div>
+        <p>Названия разделов, функции и условия, упомянутые выше, взяты со страниц сервиса. Расписания, тарифы и правила перевозчиков меняются, поэтому проверяйте актуальные данные в карточке рейса перед покупкой.</p>
+        <p style="font-size:13px;color:#888;">Infobus 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=00c3ri0vKnjHpdqTexYxEcKyRmI4AJd4Ffnb5AMz_bwn7iAI6iVrQ1Clka7K1XL3hLvNETwaSLzwaeJ_bz34zDvy4GF767U9dgSNlZlQ_c_c&new=https%3A%2F%2Finfobus.by%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>TopPick Reviews</h4>
+                <p>Independent review &amp; buying guide site covering fashion, home, pets, travel and everything in between. Honest verdicts, real experience.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Fashion &amp; Apparel</a>
+                <a href="#">Home &amp; Living</a>
+                <a href="#">Pets &amp; Pet Care</a>
+                <a href="#">Travel &amp; Flights</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 TopPick Reviews. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+</body>
+</html>

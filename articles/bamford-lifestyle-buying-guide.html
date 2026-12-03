@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bamford: cashmere, merino and what the care costs | TopPick Reviews</title>
+    <meta name="description" content="Buying Bamford by material rather than by look: cashmere against home-grown merino, the care page that comes with the price, candle sizes and a flat 40% sale.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#262A2E;
+            --ink-soft:#4A5058;
+            --cream:#FAF7F2;
+            --cream-deep:#F1EBE1;
+            --terracotta:#C4552D;
+            --amber:#E8A33D;
+            --sage:#6F8F6C;
+            --white:#FFFFFF;
+            --muted:#8A8F96;
+            --line:#E6DED0;
+            --shadow:0 8px 24px rgba(38,42,46,0.10);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'Inter',sans-serif; background:var(--cream); color:var(--ink-soft); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Manrope',sans-serif; color:var(--ink); font-weight:700; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+        header {
+            position:sticky;
+            top:0;
+            z-index:999;
+            background:rgba(255,255,255,0.92);
+            backdrop-filter:blur(10px);
+            border-bottom:1px solid var(--line);
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:72px; }
+        .logo { font-family:'Manrope',sans-serif; font-size:23px; font-weight:700; color:var(--ink); text-decoration:none; letter-spacing:-0.5px; }
+        .logo span { color:var(--terracotta); }
+        .nav-links a { color:var(--ink-soft); text-decoration:none; margin-left:32px; font-size:15px; transition:var(--transition); }
+        .nav-links a:hover { color:var(--terracotta); }
+        .article-wrap { max-width:800px; margin:60px auto; }
+        .post-meta { color:var(--terracotta); font-size:14px; font-weight:600; margin-bottom:20px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:30px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:25px; margin:44px 0 16px; }
+        .article-body h3 { font-size:19px; margin:30px 0 12px; color:var(--ink-soft); }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--ink); }
+        .article-body a:not(.btn-dark) { color:var(--terracotta); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-dark):hover { color:var(--amber); text-decoration:underline; }
+        .tip-box {
+            background:rgba(111,143,108,0.08);
+            border-left:3px solid var(--sage);
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .tip-box strong { color:var(--sage); }
+        .warn-box {
+            background:rgba(208,90,90,0.06);
+            border-left:3px solid #D05A5A;
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .warn-box strong { color:#D05A5A; }
+        .price-table {
+            width:100%;
+            border-collapse:collapse;
+            margin:26px 0 30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:12px;
+            overflow:hidden;
+            font-size:15px;
+        }
+        .price-table th { background:var(--ink); color:#fff; text-align:left; padding:13px 16px; font-family:'Manrope',sans-serif; font-size:14px; letter-spacing:0.3px; }
+        .price-table td { padding:12px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        .price-table tr:last-child td { border-bottom:none; }
+        .price-table td:first-child { color:var(--ink); font-weight:600; }
+        .price-table td:nth-child(2) { color:var(--terracotta); font-weight:600; }
+        .pick-grid {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:30px 0 40px;
+        }
+        .pick-card {
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+            padding:24px 24px 22px;
+            transition:var(--transition);
+        }
+        .pick-card:hover { border-color:var(--terracotta); box-shadow:var(--shadow); }
+        .pick-card .pick-tag {
+            display:inline-block;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:0.6px;
+            text-transform:uppercase;
+            color:var(--sage);
+            background:rgba(111,143,108,0.10);
+            padding:4px 10px;
+            border-radius:20px;
+            margin-bottom:12px;
+        }
+        .pick-card h3 { margin:0 0 8px; font-size:18px; }
+        .pick-card .pick-price { color:var(--terracotta); font-weight:700; font-family:'Manrope',sans-serif; margin-bottom:10px; }
+        .pick-card p { font-size:15px; margin-bottom:0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:30px;
+            margin:40px 0;
+            padding:30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+        }
+        .pros h3 { color:var(--sage); margin-bottom:15px; }
+        .cons h3 { color:#D05A5A; margin-bottom:15px; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; }
+        .buy-block {
+            text-align:center;
+            padding:40px;
+            background:linear-gradient(135deg, var(--ink), #3A4048);
+            border-radius:14px;
+            margin:50px 0;
+            box-shadow:var(--shadow);
+        }
+        .buy-block h3 { color:#fff; margin-bottom:14px; font-size:24px; }
+        .buy-block p { color:#C9C5BE; margin-bottom:24px; }
+        .btn-dark {
+            display:inline-block;
+            padding:15px 40px;
+            background:var(--terracotta);
+            color:#fff;
+            text-decoration:none;
+            font-weight:600;
+            border-radius:30px;
+            transition:var(--transition);
+        }
+        .btn-dark:hover { background:var(--amber); transform:translateY(-3px); box-shadow:var(--shadow); }
+        .related-posts { margin-top:70px; }
+        .related-posts h2 { text-align:center; margin-bottom:30px; }
+        .related-posts a { color:var(--terracotta); text-decoration:none; }
+        .related-posts a:hover { color:var(--ink); }
+        footer {
+            background:var(--ink);
+            padding:60px 0 30px;
+            margin-top:80px;
+        }
+        .footer-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:40px;
+            margin-bottom:50px;
+        }
+        .footer-col h4 { color:#fff; margin-bottom:20px; font-size:18px; }
+        .footer-col p { color:#B6B3AC; font-size:14px; }
+        .footer-col a {
+            display:block;
+            color:#B6B3AC;
+            text-decoration:none;
+            margin-bottom:10px;
+            font-size:14px;
+            transition:var(--transition);
+        }
+        .footer-col a:hover { color:var(--amber); }
+        .copyright {
+            text-align:center;
+            color:#8E8B85;
+            font-size:13px;
+            padding-top:20px;
+            border-top:1px solid rgba(255,255,255,0.12);
+        }
+        @media(max-width:768px) {
+            .pros-cons, .pick-grid { grid-template-columns:1fr; }
+            .footer-grid { grid-template-columns:1fr 1fr; }
+            .article-wrap h1 { font-size:28px; }
+        }
+        @media(max-width:600px) {
+            .footer-grid { grid-template-columns:1fr; }
+            .nav-links { display:none; }
+            .price-table { font-size:14px; }
+            .price-table th, .price-table td { padding:10px 10px; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Top<span>Pick</span> Reviews</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">Buying Guides</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published: November 25, 2026 | Category: Lifestyle</div>
+    <h1>Bamford: cashmere, merino and what the care costs</h1>
+
+    <div class="article-body">
+        <p>Bamford is easy to browse and hard to cost, because it sells three things with three running costs: cashmere knitwear, knitwear in the merino the estate grows itself, and a body-care and home-fragrance range where the bottle rather than the fibre is the product. Each fails for its own reason. Cashmere pills if you treat it like cotton, a candle bought in the wrong size quietly burns money, and a 200 ml body cream is only good value if you finish it. Read the range by material and upkeep and the choice is clearer than the styling makes it look.</p>
+        <h2>Cashmere, merino and cotton are three different bills</h2>
+        <p>The ticket covers the fibre and the making. It does not cover the ten years afterwards, and that is where the materials separate. <strong>Cashmere</strong> is the softest and the most demanding: cool water, no wringing, flat drying, and a comb for the pills that appear under the arms after a month of wear. Merino asks for the same cool wash but forgives more and costs less to replace when a wash goes wrong. Cotton survives a hot cycle and a tumbler, and that convenience is exactly what you give up as you move up the fibre ladder.</p>
+        <table class="price-table">
+            <thead><tr><th>What you buy</th><th>What you pay for</th><th>What it asks of you</th><th>Buy it if</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Cashmere knitwear</td><td>Softness, warmth for the weight, the longest life of the three</td><td>Cool hand wash, flat drying, folding rather than hanging, de-pilling</td><td>You will do the care and want one knit for a decade</td></tr>
+            <tr>
+            <td>Home-grown merino</td><td>Bamford's own clip, mid-weight warmth, easier handling</td><td>The same cool wash, with more tolerance for an occasional mistake</td><td>You want the fibre without the full cashmere ritual</td></tr>
+            <tr>
+            <td>Cotton</td><td>Everyday robustness, hot washing, no special treatment</td><td>Nothing beyond a normal cycle — and visible wear sooner</td><td>The piece will be worn hard, washed weekly and replaced</td></tr>
+            <tr>
+            <td>Body care</td><td>Formula and scent, in bottles from 30 ml to 200 ml</td><td>Finishing the bottle before it turns</td><td>You will use it daily, not on special occasions</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=4effhGO0FR_amRe24crozvRX3p3mq6owLIIc1_aiRQcCrbI1eu9V4qPnIFUqUpoEPLMFCcXlOKR_aJdGxrBJQqT15j6FKSIU9wn7YONeA_c_c&new=https%3A%2F%2Fwww.bamford.com" target="_blank" rel="sponsored nofollow noopener">Shop Bamford</a>.</p>
+        <h2>The cashmere care page is part of the price</h2>
+        <p>Bamford files a page called Making Your Cashmere Last under sustainability rather than under product care, which tells you how the brand thinks about it. The advice is not exotic: cool water and a wool detergent, no wringing, no tumbler, dry flat and reshape while damp, fold rather than hang so the shoulders do not grow, comb the pills instead of pulling them off. What no page can tell you is whether you will do it. Wearing a knit two or three times between washes, airing it overnight and combing it four times a season is the honest figure. If that reads as a chore you will skip, buy merino — not because it is cheaper, but because neglect costs it less.</p>
+        <h2>Merino is the cheaper experiment</h2>
+        <p>The home-grown merino collection is the sensible first purchase, and not only on price. It answers the two questions a first knitwear buyer has: whether the shoulder line works on you, and whether you are the sort of person who hand-washes. Wear it weekly through a winter, wash it the way the label asks, and you will know whether cashmere is a pleasure or a promise you are about to break. Note the size that works and check it against the measurements on the cashmere product page before ordering.</p>
+        <h2>Sizes and refills: the body-care arithmetic</h2>
+        <p>Body care is priced by the millilitre, so the small bottles look alarming beside the big ones: 30 ml of face oil and 30 ml of serum cost more than the 200 ml geranium body cream or the 100 ml exfoliator. The comparison worth making is <strong>per month of use</strong>, not per bottle. A 30 ml oil used twice a day is gone in a season, while a 200 ml cream used on the whole body after every shower goes faster than the size suggests. Buy small where you are experimenting and large only in what you already finish. The geranium refill pouches, new to the US site, make the repeat purchase cheaper: buy the bottle once, then refill.</p>
+        <h2>Candles: which size costs least per evening</h2>
+        <p>Home fragrance comes in three formats, and the format decides the running cost more than the shelf price does. The 300 g double-wick candles — rosemary, lily of the valley, incense — are the big-room option: two wicks give a wider melt pool and a faster scent, and they spend wax faster, so the cost per evening lands closer to the 220 g geranium candle than the price gap implies. If you light a candle most nights, the larger size wins, since you are not paying for the glass each time. If it is a Sunday habit, take the smaller one. The 250 ml rosemary and willow diffuser is the no-attention option, and the incense sticks the cheapest way to test that note.</p>
+        <h2>A flat 40%: shop the list, not the label</h2>
+        <p>The Black Friday line is "up to 40% off selected favourites", and the sale rail is more honest than that phrasing usually is: every discounted item is cut by exactly 40%. That is genuinely useful, because the percentage then tells you nothing about which item is the better buy. Rank the rail by what you would pay full price for, and by what you will use before it goes off.</p>
+        <table class="price-table">
+            <thead><tr><th>Item</th><th>Full price</th><th>Sale price</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Nourishing Sleep Mask, 50 ml</td><td>$105</td><td>$63</td></tr>
+            <tr>
+            <td>Stem Cell Serum, 30 ml</td><td>$115</td><td>$69</td></tr>
+            <tr>
+            <td>Double-wick candles, 300 g</td><td>$115</td><td>$69</td></tr>
+            <tr>
+            <td>Nurturing Face Oil, 30 ml</td><td>$85</td><td>$51</td></tr>
+            <tr>
+            <td>Edition 1 Moisturiser</td><td>$80</td><td>$48</td></tr>
+            <tr>
+            <td>Geranium Body Cream, 200 ml / Refining Exfoliator, 100 ml</td><td>$70</td><td>$42</td></tr>
+            <tr>
+            <td>BGD Sport All-Over Wash</td><td>$50</td><td>$30</td></tr>
+            </tbody>
+        </table>
+        <h2>Gifting: hampers, the advent calendar and the founding scent</h2>
+        <p>Gifting is where Bamford's structure does the work for you. The hampers arrive in white wicker and are already a complete present; the wellness advent calendar is the December item, and the site is explicit that it needs ordering in time for the first of the month; the gift edits split into her, stocking fillers, the home and wellness. Scent is the risk in any gift, so default to geranium: it is the founding fragrance, and it is the one you can top up later with a refill pouch without asking the recipient to like a second scent.</p>
+        <h2>Check these before you pay</h2>
+        <ul>
+            <li>Choose the material first: cashmere only if you will hand-wash it, merino if you will not.</li>
+            <li>Read Making Your Cashmere Last before the first wear, not after the first mistake.</li>
+            <li>Buy small where you are experimenting, large where you already finish the bottle.</li>
+            <li>Match the candle to the habit: 300 g for most nights, 220 g for Sundays.</li>
+            <li>Treat the 40% as flat and rank the rail by what you would pay full price for.</li>
+            <li>Refill the geranium wash, and order the advent calendar well before December.</li>
+        </ul>
+        <blockquote><p>A knit does not become expensive because of the fibre; it becomes expensive when the care never happens.</p></blockquote>
+        <h2>The short version</h2>
+        <p>Buy the merino first to learn your size and your habits, then move to cashmere once you know you will wash it properly. In body care, buy small where you are experimenting and refill where you already know. In home fragrance, buy the size that matches how often you light it. The sale changes none of that: it is a flat 40% on selected lines, so it rewards a list you had already made rather than the one the banner wrote for you.</p>
+        <div class="buy-block">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=4effhGO0FR_amRe24crozvRX3p3mq6owLIIc1_aiRQcCrbI1eu9V4qPnIFUqUpoEPLMFCcXlOKR_aJdGxrBJQqT15j6FKSIU9wn7YONeA_c_c&new=https%3A%2F%2Fwww.bamford.com" target="_blank" rel="sponsored nofollow noopener">Shop Bamford</a></p>
+        </div>
+        <p>Prices move with the season and the sale, so the figure on the product page is the one that counts; check it before you add anything to the bag.</p>
+        <p style="font-size:13px;color:#888;">Bamford 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=4effhGO0FR_amRe24crozvRX3p3mq6owLIIc1_aiRQcCrbI1eu9V4qPnIFUqUpoEPLMFCcXlOKR_aJdGxrBJQqT15j6FKSIU9wn7YONeA_c_c&new=https%3A%2F%2Fwww.bamford.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>TopPick Reviews</h4>
+                <p>Independent review &amp; buying guide site covering fashion, home, pets, travel and everything in between. Honest verdicts, real experience.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Fashion &amp; Apparel</a>
+                <a href="#">Home &amp; Living</a>
+                <a href="#">Pets &amp; Pet Care</a>
+                <a href="#">Travel &amp; Flights</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 TopPick Reviews. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+</body>
+</html>

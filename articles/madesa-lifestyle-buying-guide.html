@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Madesa: escolher o armário de cozinha pela largura | TopPick Reviews</title>
+    <meta name="description" content="Compacta de 180 cm, completa de 270 cm ou canto de 405 cm: como medir a cozinha, comparar modelos Madesa e usar o desconto no PIX sem errar na compra.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#262A2E;
+            --ink-soft:#4A5058;
+            --cream:#FAF7F2;
+            --cream-deep:#F1EBE1;
+            --terracotta:#C4552D;
+            --amber:#E8A33D;
+            --sage:#6F8F6C;
+            --white:#FFFFFF;
+            --muted:#8A8F96;
+            --line:#E6DED0;
+            --shadow:0 8px 24px rgba(38,42,46,0.10);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'Inter',sans-serif; background:var(--cream); color:var(--ink-soft); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Manrope',sans-serif; color:var(--ink); font-weight:700; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+        header {
+            position:sticky;
+            top:0;
+            z-index:999;
+            background:rgba(255,255,255,0.92);
+            backdrop-filter:blur(10px);
+            border-bottom:1px solid var(--line);
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:72px; }
+        .logo { font-family:'Manrope',sans-serif; font-size:23px; font-weight:700; color:var(--ink); text-decoration:none; letter-spacing:-0.5px; }
+        .logo span { color:var(--terracotta); }
+        .nav-links a { color:var(--ink-soft); text-decoration:none; margin-left:32px; font-size:15px; transition:var(--transition); }
+        .nav-links a:hover { color:var(--terracotta); }
+        .article-wrap { max-width:800px; margin:60px auto; }
+        .post-meta { color:var(--terracotta); font-size:14px; font-weight:600; margin-bottom:20px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:30px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:25px; margin:44px 0 16px; }
+        .article-body h3 { font-size:19px; margin:30px 0 12px; color:var(--ink-soft); }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--ink); }
+        .article-body a:not(.btn-dark) { color:var(--terracotta); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-dark):hover { color:var(--amber); text-decoration:underline; }
+        .tip-box {
+            background:rgba(111,143,108,0.08);
+            border-left:3px solid var(--sage);
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .tip-box strong { color:var(--sage); }
+        .warn-box {
+            background:rgba(208,90,90,0.06);
+            border-left:3px solid #D05A5A;
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .warn-box strong { color:#D05A5A; }
+        .price-table {
+            width:100%;
+            border-collapse:collapse;
+            margin:26px 0 30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:12px;
+            overflow:hidden;
+            font-size:15px;
+        }
+        .price-table th { background:var(--ink); color:#fff; text-align:left; padding:13px 16px; font-family:'Manrope',sans-serif; font-size:14px; letter-spacing:0.3px; }
+        .price-table td { padding:12px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        .price-table tr:last-child td { border-bottom:none; }
+        .price-table td:first-child { color:var(--ink); font-weight:600; }
+        .price-table td:nth-child(2) { color:var(--terracotta); font-weight:600; }
+        .pick-grid {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:30px 0 40px;
+        }
+        .pick-card {
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+            padding:24px 24px 22px;
+            transition:var(--transition);
+        }
+        .pick-card:hover { border-color:var(--terracotta); box-shadow:var(--shadow); }
+        .pick-card .pick-tag {
+            display:inline-block;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:0.6px;
+            text-transform:uppercase;
+            color:var(--sage);
+            background:rgba(111,143,108,0.10);
+            padding:4px 10px;
+            border-radius:20px;
+            margin-bottom:12px;
+        }
+        .pick-card h3 { margin:0 0 8px; font-size:18px; }
+        .pick-card .pick-price { color:var(--terracotta); font-weight:700; font-family:'Manrope',sans-serif; margin-bottom:10px; }
+        .pick-card p { font-size:15px; margin-bottom:0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:30px;
+            margin:40px 0;
+            padding:30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+        }
+        .pros h3 { color:var(--sage); margin-bottom:15px; }
+        .cons h3 { color:#D05A5A; margin-bottom:15px; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; }
+        .buy-block {
+            text-align:center;
+            padding:40px;
+            background:linear-gradient(135deg, var(--ink), #3A4048);
+            border-radius:14px;
+            margin:50px 0;
+            box-shadow:var(--shadow);
+        }
+        .buy-block h3 { color:#fff; margin-bottom:14px; font-size:24px; }
+        .buy-block p { color:#C9C5BE; margin-bottom:24px; }
+        .btn-dark {
+            display:inline-block;
+            padding:15px 40px;
+            background:var(--terracotta);
+            color:#fff;
+            text-decoration:none;
+            font-weight:600;
+            border-radius:30px;
+            transition:var(--transition);
+        }
+        .btn-dark:hover { background:var(--amber); transform:translateY(-3px); box-shadow:var(--shadow); }
+        .related-posts { margin-top:70px; }
+        .related-posts h2 { text-align:center; margin-bottom:30px; }
+        .related-posts a { color:var(--terracotta); text-decoration:none; }
+        .related-posts a:hover { color:var(--ink); }
+        footer {
+            background:var(--ink);
+            padding:60px 0 30px;
+            margin-top:80px;
+        }
+        .footer-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:40px;
+            margin-bottom:50px;
+        }
+        .footer-col h4 { color:#fff; margin-bottom:20px; font-size:18px; }
+        .footer-col p { color:#B6B3AC; font-size:14px; }
+        .footer-col a {
+            display:block;
+            color:#B6B3AC;
+            text-decoration:none;
+            margin-bottom:10px;
+            font-size:14px;
+            transition:var(--transition);
+        }
+        .footer-col a:hover { color:var(--amber); }
+        .copyright {
+            text-align:center;
+            color:#8E8B85;
+            font-size:13px;
+            padding-top:20px;
+            border-top:1px solid rgba(255,255,255,0.12);
+        }
+        @media(max-width:768px) {
+            .pros-cons, .pick-grid { grid-template-columns:1fr; }
+            .footer-grid { grid-template-columns:1fr 1fr; }
+            .article-wrap h1 { font-size:28px; }
+        }
+        @media(max-width:600px) {
+            .footer-grid { grid-template-columns:1fr; }
+            .nav-links { display:none; }
+            .price-table { font-size:14px; }
+            .price-table th, .price-table td { padding:10px 10px; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Top<span>Pick</span> Reviews</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">Buying Guides</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published: April 17, 2026 | Category: Lifestyle</div>
+    <h1>Madesa: escolher o armário de cozinha pela largura</h1>
+
+    <div class="article-body">
+        <p>A largura da parede decide mais do que o estilo. Na Madesa, a mesma linha de cozinha aparece em 180, 200, 270, 280 e 300 centímetros, além do modelo de canto com 405 centímetros, e cada medida muda o preço, a quantidade de portas e o que cabe dentro. Quem escolhe pela foto escolhe duas vezes. Quem mede a parede escolhe uma.</p>
+        <h2>Meça três coisas antes de abrir o site</h2>
+        <p>A primeira é a parede livre, do rodapé ao teto e de quina a quina. A segunda é a profundidade disponível: um armário de cozinha precisa de espaço para a porta abrir e para a pessoa circular. A terceira é o caminho até a cozinha, porque um conjunto de 300 centímetros chega desmontado, mas as caixas são grandes e a escada pode ser o limite real. Anote as três medidas, subtraia 5 centímetros de folga e só então compare os modelos.</p>
+        <table class="price-table">
+            <thead><tr><th>Modelo</th><th>Largura</th><th>Para quem</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Compacta 180 cm</td><td>180 cm</td><td>Cozinha pequena ou apartamento</td></tr>
+            <tr>
+            <td>Compacta 200 cm</td><td>200 cm</td><td>Cozinha média com geladeira ao lado</td></tr>
+            <tr>
+            <td>Completa 270 cm</td><td>270 cm</td><td>Cozinha padrão de família</td></tr>
+            <tr>
+            <td>Compacta 280 cm</td><td>280 cm</td><td>Quem quer mais bancada sem canto</td></tr>
+            <tr>
+            <td>Completa 300 cm</td><td>300 cm</td><td>Cozinha ampla, modelo suspenso</td></tr>
+            <tr>
+            <td>Completa de canto 405 cm</td><td>405 cm</td><td>Cozinha em L, dois lados ocupados</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=8149ezybfQesBttMO_bBP8AfKjao87DW4QmENeA5o8TUhKPPsO09SajD_bHuw324FHjok8yaYYyISbCzszhnLnjH5_bki45mMf7_atupqg_c_c&new=https%3A%2F%2Floja.madesa.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Madesa</a>.</p>
+        <h2>Compacta, completa e de canto: o que muda</h2>
+        <p>A linha <strong>Compacta</strong> concentra tudo em uma parede, com menos módulos e preço menor. A linha <strong>Completa</strong> acrescenta armários superiores e mais áreas de apoio, e é a que aparece em 270 e 300 centímetros. O modelo <strong>de canto</strong> resolve o formato em L, que é o mais comum nas cozinhas brasileiras: a peça de 405 centímetros ocupa duas paredes e aproveita o encontro entre elas, onde um armário reto deixaria um vão morto. Se a sua cozinha tem duas paredes, o modelo de canto não é um luxo, é o formato correto.</p>
+        <h2>Preço, PIX e o desconto que muda a conta</h2>
+        <p>Os valores da página vão de cerca de <strong>R$ 880</strong> a <strong>R$ 6.759,99</strong>, conforme a largura e a linha, e o site destaca <strong>12 por cento de desconto à vista no PIX</strong>. Esse desconto é a diferença entre dois modelos próximos: um conjunto de 270 centímetros com 12 por cento à vista pode custar menos que um de 280 parcelado. Antes de decidir, simule os dois no carrinho e compare o total com o desconto aplicado, não o preço da vitrine. Há ainda cupom de <strong>8 por cento na primeira compra</strong> para quem se cadastra.</p>
+        <h2>O projeto gratuito e a cozinha planejada</h2>
+        <p>A Madesa oferece <strong>projeto gratuito</strong> e entrega da cozinha planejada, o que é útil justamente para quem tem uma parede irregular ou um canto difícil. Vale usar esse serviço antes de comprar o conjunto pronto: enviar as medidas e receber a proposta evita descobrir depois que o armário de 300 centímetros não fecha por causa de um encanamento. Se o projeto indicar uma medida fora das linhas padrão, a conversa muda de compra de prateleira para planejamento.</p>
+        <p>Checklist rápido antes de fechar o pedido:</p>
+        <ul>
+            <li>Confirme a largura, a profundidade e a altura do pé-direito no local.</li>
+            <li>Verifique se o modelo é de parede única ou de canto, conforme o formato da cozinha.</li>
+            <li>Some o frete da sua região ao preço, porque ele varia por CEP.</li>
+            <li>Simule o pagamento no PIX para ver o desconto de 12 por cento aplicado.</li>
+            <li>Cheque se a promoção está ativa: a página marca ofertas encerradas.</li>
+            <li>Reserve espaço para a geladeira e o fogão, que não fazem parte do conjunto.</li>
+        </ul>
+        <h2>Guarda-roupa: a mesma lógica de medida</h2>
+        <p>A loja também vende quarto, e a regra é idêntica: o <strong>Guarda-Roupa Modulado de 160 cm com 4 portas</strong> resolve quarto pequeno, enquanto o <strong>Guarda-Roupa Casal de 6 portas</strong> exige uma parede maior e um vão de abertura compatível. Muita gente mede a largura e esquece a altura do ambiente e a posição da janela; um armário alto demais para o pé-direito não entra, e um que cobre a janela escurece o quarto. Meça a parede, a altura e a distância até a cama antes de escolher o modelo.</p>
+        <h2>Frete, prazo e região</h2>
+        <p>O site informa que as melhores condições de frete dependem da região, e essa é a variável que mais muda o total em móveis grandes. Um conjunto de cozinha pesa e ocupa volume, então o frete pode representar uma parte relevante do orçamento, sobretudo fora do Sudeste. Antes de comparar dois modelos, calcule o CEP e veja o valor final com entrega. Se a diferença entre 270 e 300 centímetros for pequena no preço do móvel, ela pode desaparecer no frete ou, ao contrário, dobrar de importância.</p>
+        <blockquote><p>A largura da parede é o dado mais barato de obter e o mais caro de ignorar.</p></blockquote>
+        <h2>O que evitar</h2>
+        <p>Evite comprar o conjunto maior achando que sobra espaço: uma cozinha de 300 centímetros em uma parede de 290 não encaixa, e a devolução de móvel grande é trabalhosa. Evite também escolher o acabamento pela foto sem conferir a cor do piso e da bancada, porque o contraste muda a leitura do ambiente. E evite fechar a compra sem checar se a promoção da Black Friday ainda está ativa: a própria página sinaliza quando a oferta terminou.</p>
+        <p>A sequência que funciona é simples: medir a parede e o caminho, escolher entre compacta, completa e canto, comparar o total com frete e desconto no PIX, e usar o projeto gratuito quando a cozinha tiver canto ou tubulação no meio. Só depois olhe o acabamento. O preço da página é o ponto de partida, não o valor final.</p>
+        <div class="buy-block">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=8149ezybfQesBttMO_bBP8AfKjao87DW4QmENeA5o8TUhKPPsO09SajD_bHuw324FHjok8yaYYyISbCzszhnLnjH5_bki45mMf7_atupqg_c_c&new=https%3A%2F%2Floja.madesa.com%2F" target="_blank" rel="sponsored nofollow noopener">Ver loja Madesa</a></p>
+        </div>
+        <p>Os modelos de cozinha vão de 180 a 405 centímetros, e o guarda-roupa segue a mesma lógica de parede. Meça, simule o PIX, confira o frete da sua região e confirme se a oferta ainda vale antes de pagar.</p>
+        <p style="font-size:13px;color:#888;">Madesa 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=8149ezybfQesBttMO_bBP8AfKjao87DW4QmENeA5o8TUhKPPsO09SajD_bHuw324FHjok8yaYYyISbCzszhnLnjH5_bki45mMf7_atupqg_c_c&new=https%3A%2F%2Floja.madesa.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>TopPick Reviews</h4>
+                <p>Independent review &amp; buying guide site covering fashion, home, pets, travel and everything in between. Honest verdicts, real experience.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Fashion &amp; Apparel</a>
+                <a href="#">Home &amp; Living</a>
+                <a href="#">Pets &amp; Pet Care</a>
+                <a href="#">Travel &amp; Flights</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 TopPick Reviews. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+</body>
+</html>

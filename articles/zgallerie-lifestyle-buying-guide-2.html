@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Z Gallerie: pick the anchor piece before the preview ends | TopPick Reviews</title>
+    <meta name="description" content="How to buy a Z Gallerie room in the right order: sectional first, dining table second, decor last, with the prices the Black Friday preview is showing.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#262A2E;
+            --ink-soft:#4A5058;
+            --cream:#FAF7F2;
+            --cream-deep:#F1EBE1;
+            --terracotta:#C4552D;
+            --amber:#E8A33D;
+            --sage:#6F8F6C;
+            --white:#FFFFFF;
+            --muted:#8A8F96;
+            --line:#E6DED0;
+            --shadow:0 8px 24px rgba(38,42,46,0.10);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'Inter',sans-serif; background:var(--cream); color:var(--ink-soft); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Manrope',sans-serif; color:var(--ink); font-weight:700; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+        header {
+            position:sticky;
+            top:0;
+            z-index:999;
+            background:rgba(255,255,255,0.92);
+            backdrop-filter:blur(10px);
+            border-bottom:1px solid var(--line);
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:72px; }
+        .logo { font-family:'Manrope',sans-serif; font-size:23px; font-weight:700; color:var(--ink); text-decoration:none; letter-spacing:-0.5px; }
+        .logo span { color:var(--terracotta); }
+        .nav-links a { color:var(--ink-soft); text-decoration:none; margin-left:32px; font-size:15px; transition:var(--transition); }
+        .nav-links a:hover { color:var(--terracotta); }
+        .article-wrap { max-width:800px; margin:60px auto; }
+        .post-meta { color:var(--terracotta); font-size:14px; font-weight:600; margin-bottom:20px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:30px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:25px; margin:44px 0 16px; }
+        .article-body h3 { font-size:19px; margin:30px 0 12px; color:var(--ink-soft); }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--ink); }
+        .article-body a:not(.btn-dark) { color:var(--terracotta); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-dark):hover { color:var(--amber); text-decoration:underline; }
+        .tip-box {
+            background:rgba(111,143,108,0.08);
+            border-left:3px solid var(--sage);
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .tip-box strong { color:var(--sage); }
+        .warn-box {
+            background:rgba(208,90,90,0.06);
+            border-left:3px solid #D05A5A;
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .warn-box strong { color:#D05A5A; }
+        .price-table {
+            width:100%;
+            border-collapse:collapse;
+            margin:26px 0 30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:12px;
+            overflow:hidden;
+            font-size:15px;
+        }
+        .price-table th { background:var(--ink); color:#fff; text-align:left; padding:13px 16px; font-family:'Manrope',sans-serif; font-size:14px; letter-spacing:0.3px; }
+        .price-table td { padding:12px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        .price-table tr:last-child td { border-bottom:none; }
+        .price-table td:first-child { color:var(--ink); font-weight:600; }
+        .price-table td:nth-child(2) { color:var(--terracotta); font-weight:600; }
+        .pick-grid {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:30px 0 40px;
+        }
+        .pick-card {
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+            padding:24px 24px 22px;
+            transition:var(--transition);
+        }
+        .pick-card:hover { border-color:var(--terracotta); box-shadow:var(--shadow); }
+        .pick-card .pick-tag {
+            display:inline-block;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:0.6px;
+            text-transform:uppercase;
+            color:var(--sage);
+            background:rgba(111,143,108,0.10);
+            padding:4px 10px;
+            border-radius:20px;
+            margin-bottom:12px;
+        }
+        .pick-card h3 { margin:0 0 8px; font-size:18px; }
+        .pick-card .pick-price { color:var(--terracotta); font-weight:700; font-family:'Manrope',sans-serif; margin-bottom:10px; }
+        .pick-card p { font-size:15px; margin-bottom:0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:30px;
+            margin:40px 0;
+            padding:30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+        }
+        .pros h3 { color:var(--sage); margin-bottom:15px; }
+        .cons h3 { color:#D05A5A; margin-bottom:15px; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; }
+        .buy-block {
+            text-align:center;
+            padding:40px;
+            background:linear-gradient(135deg, var(--ink), #3A4048);
+            border-radius:14px;
+            margin:50px 0;
+            box-shadow:var(--shadow);
+        }
+        .buy-block h3 { color:#fff; margin-bottom:14px; font-size:24px; }
+        .buy-block p { color:#C9C5BE; margin-bottom:24px; }
+        .btn-dark {
+            display:inline-block;
+            padding:15px 40px;
+            background:var(--terracotta);
+            color:#fff;
+            text-decoration:none;
+            font-weight:600;
+            border-radius:30px;
+            transition:var(--transition);
+        }
+        .btn-dark:hover { background:var(--amber); transform:translateY(-3px); box-shadow:var(--shadow); }
+        .related-posts { margin-top:70px; }
+        .related-posts h2 { text-align:center; margin-bottom:30px; }
+        .related-posts a { color:var(--terracotta); text-decoration:none; }
+        .related-posts a:hover { color:var(--ink); }
+        footer {
+            background:var(--ink);
+            padding:60px 0 30px;
+            margin-top:80px;
+        }
+        .footer-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:40px;
+            margin-bottom:50px;
+        }
+        .footer-col h4 { color:#fff; margin-bottom:20px; font-size:18px; }
+        .footer-col p { color:#B6B3AC; font-size:14px; }
+        .footer-col a {
+            display:block;
+            color:#B6B3AC;
+            text-decoration:none;
+            margin-bottom:10px;
+            font-size:14px;
+            transition:var(--transition);
+        }
+        .footer-col a:hover { color:var(--amber); }
+        .copyright {
+            text-align:center;
+            color:#8E8B85;
+            font-size:13px;
+            padding-top:20px;
+            border-top:1px solid rgba(255,255,255,0.12);
+        }
+        @media(max-width:768px) {
+            .pros-cons, .pick-grid { grid-template-columns:1fr; }
+            .footer-grid { grid-template-columns:1fr 1fr; }
+            .article-wrap h1 { font-size:28px; }
+        }
+        @media(max-width:600px) {
+            .footer-grid { grid-template-columns:1fr; }
+            .nav-links { display:none; }
+            .price-table { font-size:14px; }
+            .price-table th, .price-table td { padding:10px 10px; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Top<span>Pick</span> Reviews</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">Buying Guides</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published: May 25, 2026 | Category: Lifestyle</div>
+    <h1>Z Gallerie: pick the anchor piece before the preview ends</h1>
+
+    <div class="article-body">
+        <p>A living room is not bought in the order it is photographed. The preview page shows a styled corner — velvet chair, gold-leaf vase, framed foil art — but the piece that decides whether any of the rest fits is the largest one, and it is usually the last thing people choose. Z Gallerie's preview makes that mistake easy because everything is discounted at once. The method below buys in the opposite direction: the anchor first at full attention, the secondary pieces second, and the decor last, when the room's dimensions are already known.</p>
+        <h2>The anchor: one sectional, and only one</h2>
+        <p>Two sectionals dominate the high end of this page and they are priced a few hundred dollars apart: the Irene 3-Piece Black Chenille Sectional at $3,313.99, marked down from $3,899.00, and the Curvia 2-Piece Dark Chocolate Velvet Grand Sectional at $2,899.00. The cheaper one is the two-piece grand sectional, and it is worth understanding why before you assume the bigger price is the better sofa. Chenille is a woven, matte, forgiving fabric that hides daily wear; velvet is a pile fabric that catches light and shows every handprint and crush mark. In a room with children or a dog, that difference decides more than the $415 price gap does. In a room that is styled and rarely sat in, the velvet is the better-looking object.</p>
+        <h2>The measurements that actually decide the purchase</h2>
+        <table class="price-table">
+            <thead><tr><th>Piece</th><th>Price</th><th>Question it answers</th><th>When</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Irene Chenille Sectional, 3-piece</td><td>$3,313.99</td><td>Does the room take a three-piece footprint?</td><td>First</td></tr>
+            <tr>
+            <td>Curvia Velvet Grand Sectional, 2-piece</td><td>$2,899.00</td><td>Same seating, one fewer section?</td><td>Or this one</td></tr>
+            <tr>
+            <td>Stria Oval Reeded Oak Table, 82"</td><td>$1,758.99</td><td>Is there 82 inches of clear wall?</td><td>Second</td></tr>
+            <tr>
+            <td>Nara Boucle Chair, set of 2</td><td>$508.99</td><td>Two chairs or four?</td><td>With table</td></tr>
+            <tr>
+            <td>Aurea Soft Gold Coffee Table, set of 3</td><td>$3,197.00</td><td>Can the set spread to 57 inches?</td><td>After sofa</td></tr>
+            <tr>
+            <td>Romy Velvet Accent Chair</td><td>$999.00</td><td>Is a corner short one seat?</td><td>Last</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=76bcLwsciMfhfyQa0PxBPL546hLTofumcVN2wFORnquuyKQzN2Gfqd24x_aoweTMByMVG2aYld6NX_acJ2TNZBvEftjaGfB0IerSBnzg_c_c&new=https%3A%2F%2Fzgallerie.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Zgallerie</a>.</p>
+        <p>Read the third column before the second. A sectional that does not fit through the stairwell, or a table that leaves 40 centimetres to walk past, is not a pricing problem you can solve later.</p>
+        <h2>The 82-inch table and the chair maths</h2>
+        <p>The dining side of the page is unusually clear. The Stria Oval Reeded White Oak Dining Table is 82 inches long and $1,758.99; the Nara Ivory Boucle Dining Chair comes as a set of two at $508.99. An 82-inch oval seats six comfortably and eight tightly, which means two chair sets take you to four seats for $1,017.98 and three sets take you to six for $1,526.97. That is the number to compare against the table, not the chair price on its own. Reeded oak is a textured finish, so it reads warmer than flat white oak and hides ring marks better; boucle is a looped fabric that pills where arms rub, which matters if the chairs are used daily rather than twice a year.</p>
+        <h2>Coffee tables, accent chairs and the nesting question</h2>
+        <p>The Aurea Soft Gold Coffee Table Set of 3 is listed at $3,197.00, and at that price the set has to earn its place. Three nesting tables spanning 32 to 57 inches solve a problem single tables do not: pull one out when guests arrive, tuck it back afterwards. If your sofa is the $2,899 Curvia, the coffee table set costs more than the seating, which is a ratio worth noticing. The Romy Charcoal Velvet Accent Chair at $999.00 is the cheaper way to add a seat and the easier piece to move between rooms, and charcoal velvet hides more than dark chocolate does.</p>
+        <h2>Decor under $100 is where the room gets finished</h2>
+        <p>The decor shelf prices are low enough that they are where an order quietly doubles. A Neve spotted faux fur pillow at $40.99, down from $49.00, an Encina embroidered velvet pillow at $74.99, a Rouche etched resin floor vase and bowl at $58.99 — none of these is a decision on its own, and six of them is $400. The pieces that deserve the higher spend are the ones that are hard to replace: the Accolade gold leaf resin floor vase at 48.75 inches and $403.99, and the Sand Storm framed gold foil wall art at 32 by 47 inches and $278.99. Both are sized to fill a wall, and both are what makes a room look deliberate rather than assembled.</p>
+        <ul>
+            <li>Measure the doorway, the stairwell and the turn at the top before ordering a sectional, not just the wall it will sit against.</li>
+            <li>Decide chenille versus velvet by who uses the room, not by which sofa is marked down further.</li>
+            <li>Buy the dining chairs as a set count — two sets is four seats, three sets is six — and compare that total to the table.</li>
+            <li>Keep the textile order to two pillows you have a place for, because faux fur and embroidery are the easiest things to overbuy.</li>
+            <li>Use the clearance section for decor and the preview pricing for furniture.</li>
+        </ul>
+        <h2>The two offers worth timing your order around</h2>
+        <p>The Black Friday preview is showing furniture with a struck-through original price, which is the cleanest kind of discount to judge: the Irene sectional is $3,313.99 instead of $3,899.00, and the pillow and wall art carry similar markdowns. Separately, buying three or more holiday gifts earns an extra 10% off, and that offer is worth planning around if your decor order is really a gift order. The rewards programme — 15% off on joining, $20 in rewards and 10% back on every order — only pays if you order twice, so join before the first order, not after it.</p>
+        <blockquote><p>Buy the piece the room is built around first; everything else is a decision you can still change.</p></blockquote>
+        <h2>What to skip in the preview</h2>
+        <p>Skip the second accent chair, and skip the coffee table set if the sofa is already at the top of your budget. Skip any decor item you cannot name a surface for, and skip the clearance rack until the anchor is chosen, since up to 60% off a lamp you did not need is still a lamp you did not need.</p>
+        <div class="buy-block">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=76bcLwsciMfhfyQa0PxBPL546hLTofumcVN2wFORnquuyKQzN2Gfqd24x_aoweTMByMVG2aYld6NX_acJ2TNZBvEftjaGfB0IerSBnzg_c_c&new=https%3A%2F%2Fzgallerie.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Z Gallerie</a></p>
+        </div>
+        <p>Preview pricing and clearance levels change during the event, so confirm the current figure on the product page before you order, and check the delivery window on large furniture before you commit a room to a date.</p>
+        <p style="font-size:13px;color:#888;">Zgallerie 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=76bcLwsciMfhfyQa0PxBPL546hLTofumcVN2wFORnquuyKQzN2Gfqd24x_aoweTMByMVG2aYld6NX_acJ2TNZBvEftjaGfB0IerSBnzg_c_c&new=https%3A%2F%2Fzgallerie.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>TopPick Reviews</h4>
+                <p>Independent review &amp; buying guide site covering fashion, home, pets, travel and everything in between. Honest verdicts, real experience.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Fashion &amp; Apparel</a>
+                <a href="#">Home &amp; Living</a>
+                <a href="#">Pets &amp; Pet Care</a>
+                <a href="#">Travel &amp; Flights</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 TopPick Reviews. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+</body>
+</html>

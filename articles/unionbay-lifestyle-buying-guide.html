@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unionbay: Six Pieces That Actually Work Together | TopPick Reviews</title>
+    <meta name="description" content="Unionbay's denim, cargo and knitwear run from $48 to $69. Which six pieces cover a week, which cargo pant to pick, and what the free-shipping code is worth.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#262A2E;
+            --ink-soft:#4A5058;
+            --cream:#FAF7F2;
+            --cream-deep:#F1EBE1;
+            --terracotta:#C4552D;
+            --amber:#E8A33D;
+            --sage:#6F8F6C;
+            --white:#FFFFFF;
+            --muted:#8A8F96;
+            --line:#E6DED0;
+            --shadow:0 8px 24px rgba(38,42,46,0.10);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'Inter',sans-serif; background:var(--cream); color:var(--ink-soft); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Manrope',sans-serif; color:var(--ink); font-weight:700; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+        header {
+            position:sticky;
+            top:0;
+            z-index:999;
+            background:rgba(255,255,255,0.92);
+            backdrop-filter:blur(10px);
+            border-bottom:1px solid var(--line);
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:72px; }
+        .logo { font-family:'Manrope',sans-serif; font-size:23px; font-weight:700; color:var(--ink); text-decoration:none; letter-spacing:-0.5px; }
+        .logo span { color:var(--terracotta); }
+        .nav-links a { color:var(--ink-soft); text-decoration:none; margin-left:32px; font-size:15px; transition:var(--transition); }
+        .nav-links a:hover { color:var(--terracotta); }
+        .article-wrap { max-width:800px; margin:60px auto; }
+        .post-meta { color:var(--terracotta); font-size:14px; font-weight:600; margin-bottom:20px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:30px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:25px; margin:44px 0 16px; }
+        .article-body h3 { font-size:19px; margin:30px 0 12px; color:var(--ink-soft); }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--ink); }
+        .article-body a:not(.btn-dark) { color:var(--terracotta); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-dark):hover { color:var(--amber); text-decoration:underline; }
+        .tip-box {
+            background:rgba(111,143,108,0.08);
+            border-left:3px solid var(--sage);
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .tip-box strong { color:var(--sage); }
+        .warn-box {
+            background:rgba(208,90,90,0.06);
+            border-left:3px solid #D05A5A;
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .warn-box strong { color:#D05A5A; }
+        .price-table {
+            width:100%;
+            border-collapse:collapse;
+            margin:26px 0 30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:12px;
+            overflow:hidden;
+            font-size:15px;
+        }
+        .price-table th { background:var(--ink); color:#fff; text-align:left; padding:13px 16px; font-family:'Manrope',sans-serif; font-size:14px; letter-spacing:0.3px; }
+        .price-table td { padding:12px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        .price-table tr:last-child td { border-bottom:none; }
+        .price-table td:first-child { color:var(--ink); font-weight:600; }
+        .price-table td:nth-child(2) { color:var(--terracotta); font-weight:600; }
+        .pick-grid {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:30px 0 40px;
+        }
+        .pick-card {
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+            padding:24px 24px 22px;
+            transition:var(--transition);
+        }
+        .pick-card:hover { border-color:var(--terracotta); box-shadow:var(--shadow); }
+        .pick-card .pick-tag {
+            display:inline-block;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:0.6px;
+            text-transform:uppercase;
+            color:var(--sage);
+            background:rgba(111,143,108,0.10);
+            padding:4px 10px;
+            border-radius:20px;
+            margin-bottom:12px;
+        }
+        .pick-card h3 { margin:0 0 8px; font-size:18px; }
+        .pick-card .pick-price { color:var(--terracotta); font-weight:700; font-family:'Manrope',sans-serif; margin-bottom:10px; }
+        .pick-card p { font-size:15px; margin-bottom:0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:30px;
+            margin:40px 0;
+            padding:30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+        }
+        .pros h3 { color:var(--sage); margin-bottom:15px; }
+        .cons h3 { color:#D05A5A; margin-bottom:15px; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; }
+        .buy-block {
+            text-align:center;
+            padding:40px;
+            background:linear-gradient(135deg, var(--ink), #3A4048);
+            border-radius:14px;
+            margin:50px 0;
+            box-shadow:var(--shadow);
+        }
+        .buy-block h3 { color:#fff; margin-bottom:14px; font-size:24px; }
+        .buy-block p { color:#C9C5BE; margin-bottom:24px; }
+        .btn-dark {
+            display:inline-block;
+            padding:15px 40px;
+            background:var(--terracotta);
+            color:#fff;
+            text-decoration:none;
+            font-weight:600;
+            border-radius:30px;
+            transition:var(--transition);
+        }
+        .btn-dark:hover { background:var(--amber); transform:translateY(-3px); box-shadow:var(--shadow); }
+        .related-posts { margin-top:70px; }
+        .related-posts h2 { text-align:center; margin-bottom:30px; }
+        .related-posts a { color:var(--terracotta); text-decoration:none; }
+        .related-posts a:hover { color:var(--ink); }
+        footer {
+            background:var(--ink);
+            padding:60px 0 30px;
+            margin-top:80px;
+        }
+        .footer-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:40px;
+            margin-bottom:50px;
+        }
+        .footer-col h4 { color:#fff; margin-bottom:20px; font-size:18px; }
+        .footer-col p { color:#B6B3AC; font-size:14px; }
+        .footer-col a {
+            display:block;
+            color:#B6B3AC;
+            text-decoration:none;
+            margin-bottom:10px;
+            font-size:14px;
+            transition:var(--transition);
+        }
+        .footer-col a:hover { color:var(--amber); }
+        .copyright {
+            text-align:center;
+            color:#8E8B85;
+            font-size:13px;
+            padding-top:20px;
+            border-top:1px solid rgba(255,255,255,0.12);
+        }
+        @media(max-width:768px) {
+            .pros-cons, .pick-grid { grid-template-columns:1fr; }
+            .footer-grid { grid-template-columns:1fr 1fr; }
+            .article-wrap h1 { font-size:28px; }
+        }
+        @media(max-width:600px) {
+            .footer-grid { grid-template-columns:1fr; }
+            .nav-links { display:none; }
+            .price-table { font-size:14px; }
+            .price-table th, .price-table td { padding:10px 10px; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Top<span>Pick</span> Reviews</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">Buying Guides</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published: January 3, 2026 | Category: Lifestyle</div>
+    <h1>Unionbay: Six Pieces That Actually Work Together</h1>
+
+    <div class="article-body">
+        <p>Unionbay's page is organised as a gift guide — ideas for her, ideas for him, a wall of customer photos — but the range underneath is a small, coherent wardrobe: denim, cargo, knitwear and two pairs of shoes, priced between $48 and $69. That narrowness is the useful part. You can build a week of outfits from six of these pieces without buying anything that only works once, and the money you save by not buying the seventh piece is worth more than the shipping code. Prices sit in a narrow band, so almost every decision here is about fit and pairing rather than about budget.</p>
+        <h2>Start With the Bottoms, Not the Jacket</h2>
+        <p>The instinct is to buy the Jovi Denim Bomber Jacket at $68 first because it is the most photographed thing on the page. Resist it for one order. The bottoms set the register of everything else: the Cruz Wide Leg Utility Camo Pant at $64 and the Haidee Wide Leg Stretch Corduroy Pant at $60 are both wide, both statement, and both want a fitted top; the Miller Stretch Waist Cargo Pants at $58 and the Mccoy Pull-On Stretch Camo Cargo Pant at $56 are relaxed and forgiving and will take a bulky knit. Pick the silhouette you will actually wear on a Tuesday, then build up. A bottom you love gets worn weekly and pays for itself; a bottom bought for one outfit is a $60 mistake with a photo attached.</p>
+        <h2>The Six-Piece Core</h2>
+        <table class="price-table">
+            <thead><tr><th>Piece</th><th>Price</th><th>Job in a small wardrobe</th><th>Buy it when</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Jovi Denim Bomber Jacket</td><td>$68.00</td><td>The outer layer that finishes an outfit</td><td>You own plain tops already</td></tr>
+            <tr>
+            <td>Basie Boatneck Top</td><td>$54.00</td><td>The fitted top that wide bottoms need</td><td>You bought the wide-leg pants</td></tr>
+            <tr>
+            <td>Donovan Rugby Long Sleeve Shirt</td><td>$48.00</td><td>The shirt that works over a tee</td><td>You want one layer with pattern</td></tr>
+            <tr>
+            <td>Belleville Stripe Short Sleeve Sweater</td><td>$50.00</td><td>The warm-weather knit</td><td>Your summers are long</td></tr>
+            <tr>
+            <td>Haidee Wide Leg Stretch Corduroy Pant</td><td>$60.00</td><td>The soft alternative to denim</td><td>You want one non-jean bottom</td></tr>
+            <tr>
+            <td>Cruz Wide Leg Utility Camo Pant</td><td>$64.00</td><td>The statement bottom</td><td>You will wear it weekly, not monthly</td></tr>
+            <tr>
+            <td>Miller Stretch Waist Cargo Pants</td><td>$58.00</td><td>The everyday bottom</td><td>Comfort beats silhouette for you</td></tr>
+            <tr>
+            <td>Mccoy Pull-On Stretch Camo Cargo Pant</td><td>$56.00</td><td>The easy camo option</td><td>You want the print without the structure</td></tr>
+            <tr>
+            <td>Survivor Cargo Pants for Men</td><td>$58.00</td><td>The men's utility bottom</td><td>You need pockets that hold things</td></tr>
+            <tr>
+            <td>Dax Colorblock Sherpa Vest</td><td>$60.00</td><td>Mid-layer for cold rooms</td><td>You already have a jacket</td></tr>
+            <tr>
+            <td>Frost Quarter-Zip Microfleece</td><td>$48.00</td><td>The cheapest useful layer</td><td>You want one purchase under $50</td></tr>
+            <tr>
+            <td>Mack Marled Henley Hoodie</td><td>$56.00</td><td>The hoodie that is not a hoodie</td><td>Your office allows knitwear only</td></tr>
+            <tr>
+            <td>Snoh Cozy Loafer</td><td>$69.00</td><td>The slip-on that lifts a casual outfit</td><td>You have no smart-casual shoe</td></tr>
+            <tr>
+            <td>Rosia Sneakerina Slip-On Flat</td><td>$60.00</td><td>The everyday shoe</td><td>You walk more than you sit</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=21adfAPWzkywq6ru_b4RcBtDmWzcHQRqamVUJ6gNcbXZvNLABiw4LwfNqKh7UR0hSiIilHAPSh8Zj6zUUYgWfyQriQvBF8kSgRuHQoQ_c_c&new=https%3A%2F%2Fwww.unionbay.com" target="_blank" rel="sponsored nofollow noopener">Shop Unionbay</a>.</p>
+        <h2>Four Cargo Pants, One Decision</h2>
+        <p>This is where the range punishes indecision. There are four utility bottoms in the same family: the Cruz Wide Leg Utility Camo at $64, the Mccoy Pull-On Stretch Camo Cargo at $56, the Miller Stretch Waist Cargo at $58 and the Survivor Cargo for men at $58. Buy one. They occupy the same slot in an outfit, and the second pair will be the one that stays folded. The real question is structure: the Cruz is the tailored wide leg, the Mccoy is the pull-on, the Miller is the stretch waist, and the Survivor is the men's cut. Decide whether you want a waistband you can ignore or a leg that holds a line, and the choice is made for you. Neither answer is wrong; owning both is.</p>
+        <h2>What the Free-Shipping Code Is Worth</h2>
+        <p>The site advertises free shipping sitewide with the code HOLIDAYSHIP26. Treat that as a reason to consolidate rather than a reason to add. If you are buying two pieces anyway, one order is obviously right; the code is worth nothing if it tempts you into a third piece you would not have bought at full price. The page also shows marked-down figures in the $30 to $49 band against selected styles, so the price you see on a product page may already be reduced — check whether the code stacks on a reduced item before you count the saving twice. A single $48 quarter-zip is not worth a code that only pays out on a basket you were not going to build.</p>
+        <h2>Five Ways to Overbuy Here</h2>
+        <ul>
+            <li>Two pairs of cargo pants in the same silhouette, because they looked different in the photos.</li>
+            <li>A statement jacket before you own a top that fits under it.</li>
+            <li>Both shoes. The loafer and the sneakerina do different jobs, but not on the same day.</li>
+            <li>A second knit when a base layer and the denim jacket already cover the same weather.</li>
+            <li>A gift-guide bundle bought for yourself, which is how a $50 budget becomes $150.</li>
+        </ul>
+        <h2>How the Prices Behave</h2>
+        <p>The range is tightly banded: knits and shirts at $48 to $56, bottoms at $56 to $64, outerwear and shoes at the top. That means there is no cheap entry point and no luxury tier — a $48 quarter-zip and a $69 loafer are both mid-range purchases, and neither is a splurge. The practical consequence is that you should buy on fit rather than on discount, because a $6 difference between two cargo pants is not a saving, it is noise. The only price fact worth acting on is the shipping code, which converts a two-piece order into a better deal than two separate ones. Compare the marked-down figures carefully as well: a $41 listing next to a $68 jacket is a discount on that jacket, not a new price for the whole range.</p>
+        <blockquote><p>Six pieces that all work together beat twelve that each need a partner.</p></blockquote>
+        <h2>The Order to Place</h2>
+        <p>If you are starting from nothing, buy one bottom, one fitted top and one layer — for example the Miller cargo at $58, the Basie boatneck at $54 and the Frost quarter-zip at $48 — and stop. That is $160 and it covers most weekdays. Add the denim bomber at $68 second, once you know the bottoms suit you. Add shoes third, and only if you do not already own a plain loafer or a low sneaker. Everything else on the page is a variation on a slot you have already filled, and the customer-photo feed is a good place to check how a piece sits on a real body before you spend $64 on it. If you shop the gift guides for yourself, keep the same order: one bottom, one top, one layer, and let the accessories wait for a second order.</p>
+        <div class="buy-block">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=21adfAPWzkywq6ru_b4RcBtDmWzcHQRqamVUJ6gNcbXZvNLABiw4LwfNqKh7UR0hSiIilHAPSh8Zj6zUUYgWfyQriQvBF8kSgRuHQoQ_c_c&new=https%3A%2F%2Fwww.unionbay.com" target="_blank" rel="sponsored nofollow noopener">Shop Unionbay</a></p>
+        </div>
+        <p>Prices and the shipping code are shown on the site and change with the season, so confirm the current figure before you check out.</p>
+        <p style="font-size:13px;color:#888;">Unionbay 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=21adfAPWzkywq6ru_b4RcBtDmWzcHQRqamVUJ6gNcbXZvNLABiw4LwfNqKh7UR0hSiIilHAPSh8Zj6zUUYgWfyQriQvBF8kSgRuHQoQ_c_c&new=https%3A%2F%2Fwww.unionbay.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>TopPick Reviews</h4>
+                <p>Independent review &amp; buying guide site covering fashion, home, pets, travel and everything in between. Honest verdicts, real experience.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Fashion &amp; Apparel</a>
+                <a href="#">Home &amp; Living</a>
+                <a href="#">Pets &amp; Pet Care</a>
+                <a href="#">Travel &amp; Flights</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 TopPick Reviews. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+</body>
+</html>

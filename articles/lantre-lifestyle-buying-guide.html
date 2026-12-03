@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lantre: jak kupować Apple – nowe, odnowione i w leasingu | TopPick Reviews</title>
+    <meta name="description" content="Przewodnik po ofercie Lantre: nowe Maci i iPhone'y, sprzęt odnowiony, leasing, serwis i doradztwo. Co wybrać, a czego nie kupować w ciemno.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#262A2E;
+            --ink-soft:#4A5058;
+            --cream:#FAF7F2;
+            --cream-deep:#F1EBE1;
+            --terracotta:#C4552D;
+            --amber:#E8A33D;
+            --sage:#6F8F6C;
+            --white:#FFFFFF;
+            --muted:#8A8F96;
+            --line:#E6DED0;
+            --shadow:0 8px 24px rgba(38,42,46,0.10);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'Inter',sans-serif; background:var(--cream); color:var(--ink-soft); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Manrope',sans-serif; color:var(--ink); font-weight:700; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+        header {
+            position:sticky;
+            top:0;
+            z-index:999;
+            background:rgba(255,255,255,0.92);
+            backdrop-filter:blur(10px);
+            border-bottom:1px solid var(--line);
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:72px; }
+        .logo { font-family:'Manrope',sans-serif; font-size:23px; font-weight:700; color:var(--ink); text-decoration:none; letter-spacing:-0.5px; }
+        .logo span { color:var(--terracotta); }
+        .nav-links a { color:var(--ink-soft); text-decoration:none; margin-left:32px; font-size:15px; transition:var(--transition); }
+        .nav-links a:hover { color:var(--terracotta); }
+        .article-wrap { max-width:800px; margin:60px auto; }
+        .post-meta { color:var(--terracotta); font-size:14px; font-weight:600; margin-bottom:20px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:30px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:25px; margin:44px 0 16px; }
+        .article-body h3 { font-size:19px; margin:30px 0 12px; color:var(--ink-soft); }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--ink); }
+        .article-body a:not(.btn-dark) { color:var(--terracotta); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-dark):hover { color:var(--amber); text-decoration:underline; }
+        .tip-box {
+            background:rgba(111,143,108,0.08);
+            border-left:3px solid var(--sage);
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .tip-box strong { color:var(--sage); }
+        .warn-box {
+            background:rgba(208,90,90,0.06);
+            border-left:3px solid #D05A5A;
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .warn-box strong { color:#D05A5A; }
+        .price-table {
+            width:100%;
+            border-collapse:collapse;
+            margin:26px 0 30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:12px;
+            overflow:hidden;
+            font-size:15px;
+        }
+        .price-table th { background:var(--ink); color:#fff; text-align:left; padding:13px 16px; font-family:'Manrope',sans-serif; font-size:14px; letter-spacing:0.3px; }
+        .price-table td { padding:12px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        .price-table tr:last-child td { border-bottom:none; }
+        .price-table td:first-child { color:var(--ink); font-weight:600; }
+        .price-table td:nth-child(2) { color:var(--terracotta); font-weight:600; }
+        .pick-grid {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:30px 0 40px;
+        }
+        .pick-card {
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+            padding:24px 24px 22px;
+            transition:var(--transition);
+        }
+        .pick-card:hover { border-color:var(--terracotta); box-shadow:var(--shadow); }
+        .pick-card .pick-tag {
+            display:inline-block;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:0.6px;
+            text-transform:uppercase;
+            color:var(--sage);
+            background:rgba(111,143,108,0.10);
+            padding:4px 10px;
+            border-radius:20px;
+            margin-bottom:12px;
+        }
+        .pick-card h3 { margin:0 0 8px; font-size:18px; }
+        .pick-card .pick-price { color:var(--terracotta); font-weight:700; font-family:'Manrope',sans-serif; margin-bottom:10px; }
+        .pick-card p { font-size:15px; margin-bottom:0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:30px;
+            margin:40px 0;
+            padding:30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+        }
+        .pros h3 { color:var(--sage); margin-bottom:15px; }
+        .cons h3 { color:#D05A5A; margin-bottom:15px; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; }
+        .buy-block {
+            text-align:center;
+            padding:40px;
+            background:linear-gradient(135deg, var(--ink), #3A4048);
+            border-radius:14px;
+            margin:50px 0;
+            box-shadow:var(--shadow);
+        }
+        .buy-block h3 { color:#fff; margin-bottom:14px; font-size:24px; }
+        .buy-block p { color:#C9C5BE; margin-bottom:24px; }
+        .btn-dark {
+            display:inline-block;
+            padding:15px 40px;
+            background:var(--terracotta);
+            color:#fff;
+            text-decoration:none;
+            font-weight:600;
+            border-radius:30px;
+            transition:var(--transition);
+        }
+        .btn-dark:hover { background:var(--amber); transform:translateY(-3px); box-shadow:var(--shadow); }
+        .related-posts { margin-top:70px; }
+        .related-posts h2 { text-align:center; margin-bottom:30px; }
+        .related-posts a { color:var(--terracotta); text-decoration:none; }
+        .related-posts a:hover { color:var(--ink); }
+        footer {
+            background:var(--ink);
+            padding:60px 0 30px;
+            margin-top:80px;
+        }
+        .footer-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:40px;
+            margin-bottom:50px;
+        }
+        .footer-col h4 { color:#fff; margin-bottom:20px; font-size:18px; }
+        .footer-col p { color:#B6B3AC; font-size:14px; }
+        .footer-col a {
+            display:block;
+            color:#B6B3AC;
+            text-decoration:none;
+            margin-bottom:10px;
+            font-size:14px;
+            transition:var(--transition);
+        }
+        .footer-col a:hover { color:var(--amber); }
+        .copyright {
+            text-align:center;
+            color:#8E8B85;
+            font-size:13px;
+            padding-top:20px;
+            border-top:1px solid rgba(255,255,255,0.12);
+        }
+        @media(max-width:768px) {
+            .pros-cons, .pick-grid { grid-template-columns:1fr; }
+            .footer-grid { grid-template-columns:1fr 1fr; }
+            .article-wrap h1 { font-size:28px; }
+        }
+        @media(max-width:600px) {
+            .footer-grid { grid-template-columns:1fr; }
+            .nav-links { display:none; }
+            .price-table { font-size:14px; }
+            .price-table th, .price-table td { padding:10px 10px; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Top<span>Pick</span> Reviews</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">Buying Guides</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published: October 23, 2025 | Category: IT Hardware</div>
+    <h1>Lantre: jak kupować Apple – nowe, odnowione i w leasingu</h1>
+
+    <div class="article-body">
+        <p>Decyzja o zakupie Apple rzadko dotyczy tego, czy dany model jest dobry – dotyczy tego, którą wersję i w jakiej formie płatności wybrać. Lantre to sklep z Apple w Polsce: ma status Apple Technical Partner i własny serwis, więc najciekawsze pytania zaczynają się tam, gdzie kończy się karta produktu.</p>
+        <h2>Nowy sprzęt czy odnowiony</h2>
+        <p>W ofercie obok nowych urządzeń funkcjonuje sekcja <strong>Odnowiony Apple</strong>, która jest najsensowniejszym wejściem dla dwóch grup: tych, którzy potrzebują drugiego komputera do prostych zadań, oraz tych, którzy chcą iPhone'a bez płacenia za najnowszy model. Odnowiony sprzęt kupuje się jednak inaczej niż nowy – przede wszystkim sprawdza się, czy w danej konfiguracji jest wszystko, czego potrzebujesz, bo uzupełnienie pamięci czy dysku po zakupie jest niemożliwe. Nowy sprzęt ma sens wtedy, gdy planujesz jedno urządzenie na cztery lata i chcesz najdłuższe wsparcie systemowe.</p>
+        <h2>Premiery: co jest teraz nowe</h2>
+        <p>W dziale nowości Lantre pokazuje <strong>MacBook Pro M6</strong> oraz wersję <strong>MacBook Pro z ekranem PROLED XDR</strong>, <strong>iMac M6</strong>, <strong>iPad mini 8</strong>, a także <strong>iPhone 18 Pro</strong> i <strong>iPhone Duo</strong>. Dla kupującego wnioski są dwa. Po pierwsze, seria Pro jest teraz w dwóch wariantach ekranu, więc różnica w cenie nie wynika wyłącznie z pamięci – wynika z panelu. Po drugie, premiera nowego iPhone'a oznacza, że poprzednia generacja jest najczęściej najlepszym stosunkiem ceny do możliwości, jeśli nie potrzebujesz konkretnej nowej funkcji.</p>
+        <p>Najważniejsza rada praktyczna: nie kupuj najdroższej konfiguracji na start. Wybierz model, który odpowiada Twoim codziennym zadaniom, a różnicę w cenie przeznacz na większy dysk – to jedyny element, którego nie da się później dodać.</p>
+        <p>Jest też pytanie, które wraca co kilka lat: kiedy wymienić komputer. Odpowiedź nie zależy od rocznika modelu, tylko od dwóch rzeczy – czy najnowszy system i programy, których używasz, wciąż działają na Twoim sprzęcie, oraz czy bateria wytrzymuje dzień pracy. Dopóki oba warunki są spełnione, wymiana jest wygodą, nie potrzebą. Odnowiony Apple przestaje w tym momencie być kompromisem i staje się rozsądną drugą maszyną.</p>
+        <h2>MacBook czy iPad: decyzja, która wraca</h2>
+        <p>To pytanie pojawia się przy każdym zakupie i odpowiedź jest prostsza, niż się wydaje. iPad mini 8 jest urządzeniem do czytania, notowania i podróży – sprawdza się tam, gdzie komputer jest za ciężki. MacBook Pro lub iMac jest narzędziem do pracy z plikami, arkuszami i wieloma oknami naraz. Jeżeli wahasz się między nimi, zadaj sobie pytanie, czy pracujesz na klawiaturze przez większość dnia. Jeśli tak, iPad będzie dodatkiem, a nie zamiennikiem, i lepiej kupić tańszego Maca niż droższego iPada.</p>
+        <h2>Konfiguracja od ręki, czyli czas jako argument</h2>
+        <p>Lantre podkreśla, że <strong>spersonalizowane konfiguracje</strong> są dostępne od ręki, a nie po miesiącu oczekiwania. To realna różnica przy zakupie komputera do pracy: jeśli wybierasz nietypowy zestaw pamięci i dysku, czas dostawy bywa ważniejszy niż kilka procent ceny. Warto więc najpierw sprawdzić, czy interesująca Cię konfiguracja jest dostępna od razu, a dopiero potem porównywać ceny u innych sprzedawców – porównanie modelu bez sprawdzenia terminu jest porównaniem niepełnym.</p>
+        <table class="price-table">
+            <thead><tr><th>Kategoria</th><th>Co wybrać</th><th>Na co uważać</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>MacBook Pro</td><td>Wersja M6 lub PROLED XDR</td><td>Panel i pamięć – nie tylko procesor</td></tr>
+            <tr>
+            <td>iMac M6</td><td>Komputer do domu i biura</td><td>Jeden ekran w cenie, bez rozbudowy</td></tr>
+            <tr>
+            <td>iPad mini 8</td><td>Czytanie, notatki, podróże</td><td>Pamięć wybierz od razu, później nie zmienisz</td></tr>
+            <tr>
+            <td>iPhone 18 Pro</td><td>Najdłuższe wsparcie</td><td>Sprawdź, czy poprzednia generacja nie wystarczy</td></tr>
+            <tr>
+            <td>Odnowiony Apple</td><td>Drugi komputer, budżet</td><td>Konfiguracja musi być docelowa</td></tr>
+            <tr>
+            <td>Leasing</td><td>Firma lub jednoosobowa działalność</td><td>Warunki i czas trwania umowy</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/b8feag_bSTXtSxvIO7aQxK315HwW9NnstazNEBxzTKpUmMmko1WljlYhcHMW9EVNeS_bbzBtuOQ_agQm6g71EvU_b_aRj_a1oTypzSZ7_ba1kSH_bg_c_c?url=https%3A%2F%2Flantre.pl%2F" target="_blank" rel="sponsored nofollow noopener">Shop Lantre</a>.</p>
+        <h2>Leasing na Maca i iPhone'a</h2>
+        <p>Dwie sekcje na stronie głównej dotyczą leasingu – <strong>Mac w leasingu</strong> i <strong>iPhone w leasingu</strong> – i to jest oferta, którą warto przeczytać, nawet jeśli planujesz zakup za gotówkę. Leasing rozkłada koszt na raty i bywa korzystniejszy podatkowo dla firm oraz jednoosobowych działalności, ale wiąże na czas określony. Przed podpisaniem umowy porównaj trzy rzeczy: długość, wysokość pierwszej wpłaty i to, co dzieje się z urządzeniem po zakończeniu – czy przechodzi na Twoją własność, czy wraca do finansującego. Ceny i warunki podane są na stronach produktów oraz w sekcji leasingu.</p>
+        <p>Leasing ma sens przede wszystkim tam, gdzie sprzęt zarabia na siebie: komputer do pracy, telefon do kontaktu z klientem, zestaw dla nowego pracownika. W zakupie prywatnym, dla osoby używającej komputera głównie wieczorem, rata przez dwa lata bywa droższa niż jednorazowy zakup starszego modelu. Nie ma tu jednej odpowiedzi – jest tylko pytanie, czy urządzenie ma być kosztem prowadzenia działalności, czy przedmiotem do codziennego użytku.</p>
+        <h2>Serwis i wsparcie, czyli to, czego nie widać w cenie</h2>
+        <p>Status <strong>Apple Technical Partner</strong> i własny <strong>serwis</strong> to argument, który ujawnia się dopiero przy awarii, ale przy zakupie komputera do pracy jest wart więcej niż rabat. Eksperci są dostępni od poniedziałku do piątku w godzinach 9:00–19:00, co oznacza, że pytanie o konfigurację da się zadać przed zakupem, a nie po nim. Jeśli wahasz się między dwoma modelami, zadzwoń i opisz zadania, a nie specyfikację – doradca odpowie na pytanie, którego nie ma w opisie produktu.</p>
+        <h2>Black Deals, hot deals i outlet</h2>
+        <p>Trzy miejsca na stronie służą do szukania okazji: <strong>Black Deals</strong>, sekcja <strong>Lantre Hot Deals</strong> oraz <strong>Premium Selection</strong>, czyli outlet Apple. Kolejność ma znaczenie – najpierw sprawdź, czy model, który wybrałeś, jest w promocji, a dopiero potem przeglądaj outlet, bo outlet kusi sprzętem, którego nie planowałeś kupować. Okazja jest okazją tylko wtedy, gdy dotyczy urządzenia, które i tak byś wybrał.</p>
+        <ul>
+            <li>Wybierz model pod zadania, a nie pod maksymalną specyfikację.</li>
+            <li>Pamięć i dysk ustal od razu – później nie da się ich dodać.</li>
+            <li>Sprawdź, czy konfiguracja jest dostępna od ręki, zanim porównasz ceny.</li>
+            <li>Porównaj nowy sprzęt z sekcją Odnowiony Apple, jeśli to drugie urządzenie.</li>
+            <li>Przeczytaj warunki leasingu, zwłaszcza to, co dzieje się po ostatniej racie.</li>
+            <li>Zadzwoń do doradcy przed zakupem, nie po – eksperci pracują w dni robocze.</li>
+        </ul>
+        <blockquote><p>Kupujesz nie model, tylko konkretną konfigurację – a tę wybiera się raz i na cały okres używania.</p></blockquote>
+        <h2>Czego nie kupować w ciemno</h2>
+        <p>Nie kupuj najdroższego wariantu tylko dlatego, że jest najnowszy. Nie kupuj odnowionego sprzętu w konfiguracji, która ledwo wystarcza na dziś. I nie podpisuj leasingu bez sprawdzenia, czy urządzenie przejdzie na Twoją własność – to pytanie zadaje się przed podpisaniem, nie po.</p>
+        <div class="buy-block">
+            <p><a href="https://app.partnermatic.com/track/b8feag_bSTXtSxvIO7aQxK315HwW9NnstazNEBxzTKpUmMmko1WljlYhcHMW9EVNeS_bbzBtuOQ_agQm6g71EvU_b_aRj_a1oTypzSZ7_ba1kSH_bg_c_c?url=https%3A%2F%2Flantre.pl%2F" target="_blank" rel="sponsored nofollow noopener">Zobacz ofertę Lantre</a></p>
+        </div>
+        <p>Zacznij od zadań, potem wybierz konfigurację, a na końcu formę płatności. Lantre daje do tego narzędzia, których nie ma w zwykłym sklepie: doradztwo przed zakupem, serwis na miejscu i leasing, jeśli liczysz koszt inaczej niż jednorazowo.</p>
+        <p style="font-size:13px;color:#888;">Lantre 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/b8feag_bSTXtSxvIO7aQxK315HwW9NnstazNEBxzTKpUmMmko1WljlYhcHMW9EVNeS_bbzBtuOQ_agQm6g71EvU_b_aRj_a1oTypzSZ7_ba1kSH_bg_c_c?url=https%3A%2F%2Flantre.pl%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>TopPick Reviews</h4>
+                <p>Independent review &amp; buying guide site covering fashion, home, pets, travel and everything in between. Honest verdicts, real experience.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Fashion &amp; Apparel</a>
+                <a href="#">Home &amp; Living</a>
+                <a href="#">Pets &amp; Pet Care</a>
+                <a href="#">Travel &amp; Flights</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 TopPick Reviews. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+</body>
+</html>
