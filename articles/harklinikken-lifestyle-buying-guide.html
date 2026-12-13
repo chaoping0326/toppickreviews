@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hårklinikken: How to Start Without Buying the Whole Shelf | TopPick Reviews</title>
+    <meta name="description" content="Hair care explained: the personalised Extract, the drug-free Hair Supplement, which shampoo to add and how the subscription discount changes the maths.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#262A2E;
+            --ink-soft:#4A5058;
+            --cream:#FAF7F2;
+            --cream-deep:#F1EBE1;
+            --terracotta:#C4552D;
+            --amber:#E8A33D;
+            --sage:#6F8F6C;
+            --white:#FFFFFF;
+            --muted:#8A8F96;
+            --line:#E6DED0;
+            --shadow:0 8px 24px rgba(38,42,46,0.10);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'Inter',sans-serif; background:var(--cream); color:var(--ink-soft); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Manrope',sans-serif; color:var(--ink); font-weight:700; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+        header {
+            position:sticky;
+            top:0;
+            z-index:999;
+            background:rgba(255,255,255,0.92);
+            backdrop-filter:blur(10px);
+            border-bottom:1px solid var(--line);
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:72px; }
+        .logo { font-family:'Manrope',sans-serif; font-size:23px; font-weight:700; color:var(--ink); text-decoration:none; letter-spacing:-0.5px; }
+        .logo span { color:var(--terracotta); }
+        .nav-links a { color:var(--ink-soft); text-decoration:none; margin-left:32px; font-size:15px; transition:var(--transition); }
+        .nav-links a:hover { color:var(--terracotta); }
+        .article-wrap { max-width:800px; margin:60px auto; }
+        .post-meta { color:var(--terracotta); font-size:14px; font-weight:600; margin-bottom:20px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:30px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:25px; margin:44px 0 16px; }
+        .article-body h3 { font-size:19px; margin:30px 0 12px; color:var(--ink-soft); }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--ink); }
+        .article-body a:not(.btn-dark) { color:var(--terracotta); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-dark):hover { color:var(--amber); text-decoration:underline; }
+        .tip-box {
+            background:rgba(111,143,108,0.08);
+            border-left:3px solid var(--sage);
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .tip-box strong { color:var(--sage); }
+        .warn-box {
+            background:rgba(208,90,90,0.06);
+            border-left:3px solid #D05A5A;
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .warn-box strong { color:#D05A5A; }
+        .price-table {
+            width:100%;
+            border-collapse:collapse;
+            margin:26px 0 30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:12px;
+            overflow:hidden;
+            font-size:15px;
+        }
+        .price-table th { background:var(--ink); color:#fff; text-align:left; padding:13px 16px; font-family:'Manrope',sans-serif; font-size:14px; letter-spacing:0.3px; }
+        .price-table td { padding:12px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        .price-table tr:last-child td { border-bottom:none; }
+        .price-table td:first-child { color:var(--ink); font-weight:600; }
+        .price-table td:nth-child(2) { color:var(--terracotta); font-weight:600; }
+        .pick-grid {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:30px 0 40px;
+        }
+        .pick-card {
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+            padding:24px 24px 22px;
+            transition:var(--transition);
+        }
+        .pick-card:hover { border-color:var(--terracotta); box-shadow:var(--shadow); }
+        .pick-card .pick-tag {
+            display:inline-block;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:0.6px;
+            text-transform:uppercase;
+            color:var(--sage);
+            background:rgba(111,143,108,0.10);
+            padding:4px 10px;
+            border-radius:20px;
+            margin-bottom:12px;
+        }
+        .pick-card h3 { margin:0 0 8px; font-size:18px; }
+        .pick-card .pick-price { color:var(--terracotta); font-weight:700; font-family:'Manrope',sans-serif; margin-bottom:10px; }
+        .pick-card p { font-size:15px; margin-bottom:0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:30px;
+            margin:40px 0;
+            padding:30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+        }
+        .pros h3 { color:var(--sage); margin-bottom:15px; }
+        .cons h3 { color:#D05A5A; margin-bottom:15px; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; }
+        .buy-block {
+            text-align:center;
+            padding:40px;
+            background:linear-gradient(135deg, var(--ink), #3A4048);
+            border-radius:14px;
+            margin:50px 0;
+            box-shadow:var(--shadow);
+        }
+        .buy-block h3 { color:#fff; margin-bottom:14px; font-size:24px; }
+        .buy-block p { color:#C9C5BE; margin-bottom:24px; }
+        .btn-dark {
+            display:inline-block;
+            padding:15px 40px;
+            background:var(--terracotta);
+            color:#fff;
+            text-decoration:none;
+            font-weight:600;
+            border-radius:30px;
+            transition:var(--transition);
+        }
+        .btn-dark:hover { background:var(--amber); transform:translateY(-3px); box-shadow:var(--shadow); }
+        .related-posts { margin-top:70px; }
+        .related-posts h2 { text-align:center; margin-bottom:30px; }
+        .related-posts a { color:var(--terracotta); text-decoration:none; }
+        .related-posts a:hover { color:var(--ink); }
+        footer {
+            background:var(--ink);
+            padding:60px 0 30px;
+            margin-top:80px;
+        }
+        .footer-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:40px;
+            margin-bottom:50px;
+        }
+        .footer-col h4 { color:#fff; margin-bottom:20px; font-size:18px; }
+        .footer-col p { color:#B6B3AC; font-size:14px; }
+        .footer-col a {
+            display:block;
+            color:#B6B3AC;
+            text-decoration:none;
+            margin-bottom:10px;
+            font-size:14px;
+            transition:var(--transition);
+        }
+        .footer-col a:hover { color:var(--amber); }
+        .copyright {
+            text-align:center;
+            color:#8E8B85;
+            font-size:13px;
+            padding-top:20px;
+            border-top:1px solid rgba(255,255,255,0.12);
+        }
+        @media(max-width:768px) {
+            .pros-cons, .pick-grid { grid-template-columns:1fr; }
+            .footer-grid { grid-template-columns:1fr 1fr; }
+            .article-wrap h1 { font-size:28px; }
+        }
+        @media(max-width:600px) {
+            .footer-grid { grid-template-columns:1fr; }
+            .nav-links { display:none; }
+            .price-table { font-size:14px; }
+            .price-table th, .price-table td { padding:10px 10px; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Top<span>Pick</span> Reviews</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">Buying Guides</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published: October 11, 2026 | Category: Hair Care</div>
+    <h1>Hårklinikken: How to Start Without Buying the Whole Shelf</h1>
+
+    <div class="article-body">
+        <p>Thinning hair is the one beauty concern where buying more products usually makes the problem harder to read. Add a serum, a shampoo, a supplement and a mask at the same time and you have no idea which one is working. Hårklinikken builds its whole range around a single premise, that strong hair starts with the scalp, and the range is structured so that one product carries the work while the rest support it. That structure is the key to buying here sensibly.</p>
+        <h2>The assessment comes before the cart</h2>
+        <p>The shop's own entry point is a hair assessment, and the reason is written into the product: the Extract is formulated by the brand's hair specialists to meet an individual's requirements, bottle by bottle. The site quotes its founder and lead researcher saying that no two scalps or heads of hair are the same, so each Extract is continually adapted to your biology. Take that literally. A personalised product only makes sense if the personalisation happens first, which means the assessment, or a consultation at one of the clinics in Los Angeles and New York, is step one rather than an optional extra.</p>
+        <h2>Extract is the core. Everything else supports it.</h2>
+        <p>The range divides cleanly into the thing that does the work and the things that make the work possible. The Hair Gain Extract is the core; the HXC-4 Extract Serum is the newer, science-forward addition; shampoos, conditioners, masks and styling exist to keep the scalp in a condition where the Extract can do its job. If you only buy one thing, buy the core and a shampoo that suits your scalp. If you buy five things at once, you will not be able to tell which one changed anything.</p>
+        <h2>What the shampoo is actually for</h2>
+        <p>A scalp-first routine lives or dies on cleansing. The shampoos are grouped into a hair cleansing collection rather than split by hair type alone, because the target is the scalp: residue, oil and build-up left behind change how anything applied afterwards behaves. Pair the shampoo with a conditioner or mask from the hydration collection if your hair is dry or long, and keep styling to the minimum while you are assessing results. Adding a mask and a styling product in week one muddies the picture.</p>
+        <h2>The supplement, and how to read its claims</h2>
+        <table class="price-table">
+            <thead><tr><th>What the shop states</th><th>What it means when you buy</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Over 10 years in the making</td><td>a long development cycle, not a seasonal launch</td></tr>
+            <tr>
+            <td>Drug-free</td><td>no prescription ingredient in the formula</td></tr>
+            <tr>
+            <td>Clinically proven ingredients</td><td>individual ingredients have evidence, not the finished product alone</td></tr>
+            <tr>
+            <td>Responsible biotin formulation</td><td>biotin dosed with an eye on interactions and testing</td></tr>
+            <tr>
+            <td>Supports hormone balance and gut health</td><td>positioned as an internal trigger story, not a scalp-only fix</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=3044uwZ3EHcCR1YssuKqrzUhDTIhJzQDHBNIhgr_bJJAYGwNVBGsbx_bduxaZtYedlLec_anoGhsz_a_a3hMapNUfmMtVkl8YF51SurvOhQ_c_c&new=https%3A%2F%2Fwww.harklinikken.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Harklinikken</a>.</p>
+        <p>The supplement is the part of the range that people buy first and understand last. It is designed to support hair health, strength and density from within, which is a different claim from the topical Extract, and the two are meant to run together rather than as alternatives. If you are already taking a multivitamin with biotin, check the total before adding another source rather than stacking blindly.</p>
+        <h2>What the testing actually showed</h2>
+        <p>The site reports a 120-day third-party consumer study of 36 people using the Hair Gain Extract and Stabilizing Scalp Shampoo: 97 per cent agreed their hairline looked fuller and their hair appeared healthier, 100 per cent perceived an improvement in hair health and an increase in scalp coverage, and 94 per cent agreed their hair felt thicker and was growing faster. Thirty-six people over four months is a small study, and it is self-reported, so treat those numbers as encouraging rather than conclusive. What they do tell you is the timeline: this is a four-month decision, not a four-week one.</p>
+        <h2>The order that makes the most sense</h2>
+        <ul>
+            <li>Do the hair assessment or book a consultation before choosing a regimen.</li>
+            <li>Start with the Extract plus one shampoo suited to your scalp, nothing else.</li>
+            <li>Add the supplement if you want an internal component, and audit any existing biotin first.</li>
+            <li>Photograph your hairline and part in the same light on day one, because memory is unreliable.</li>
+            <li>Give it the length of the study, around 120 days, before judging results.</li>
+        </ul>
+        <p>That order is deliberately slow. The most common expensive mistake here is buying a full regimen plus gift sets in month one, running out of the core product in month three, and concluding nothing worked when the routine was never consistent enough to show anything.</p>
+        <h2>Subscription versus one-off</h2>
+        <p>The shop advertises 15 per cent off when you subscribe on the hair growth collection. For a product you are meant to use daily for months, a subscription is the difference between finishing the trial and abandoning it halfway, and the discount is really a discount on consistency. Subscribe to the core product you have already tested, and buy the supporting items one-off until you know your routine.</p>
+        <h2>What to skip</h2>
+        <p>Skip the gift sets unless you are buying for someone who already uses the range; a regimen chosen for someone else's scalp is a guess. Skip a second serum while the first is unopened. Skip styling products in the first month. And skip judging anything by week three, when shedding cycles and seasonal variation can still dominate what you see in the mirror.</p>
+        <h2>The honest summary</h2>
+        <blockquote><p>No two scalps or heads of hair are the same.</p></blockquote>
+        <p>The founder's line is also the buying instruction. Personalisation is the product here, so the sensible order is assessment, then core, then support, then patience. Everything else in the catalogue is an addition to that sequence rather than a shortcut past it.</p>
+        <div class="buy-block">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=3044uwZ3EHcCR1YssuKqrzUhDTIhJzQDHBNIhgr_bJJAYGwNVBGsbx_bduxaZtYedlLec_anoGhsz_a_a3hMapNUfmMtVkl8YF51SurvOhQ_c_c&new=https%3A%2F%2Fwww.harklinikken.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Hårklinikken</a></p>
+        </div>
+        <p>Start with the assessment, buy the Extract and one shampoo, and put the rest of the shelf on a list for month four. By then you will know whether the routine is working, and you will be spending on evidence instead of hope.</p>
+        <p style="font-size:13px;color:#888;">Harklinikken 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=3044uwZ3EHcCR1YssuKqrzUhDTIhJzQDHBNIhgr_bJJAYGwNVBGsbx_bduxaZtYedlLec_anoGhsz_a_a3hMapNUfmMtVkl8YF51SurvOhQ_c_c&new=https%3A%2F%2Fwww.harklinikken.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>TopPick Reviews</h4>
+                <p>Independent review &amp; buying guide site covering fashion, home, pets, travel and everything in between. Honest verdicts, real experience.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Fashion &amp; Apparel</a>
+                <a href="#">Home &amp; Living</a>
+                <a href="#">Pets &amp; Pet Care</a>
+                <a href="#">Travel &amp; Flights</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 TopPick Reviews. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+</body>
+</html>

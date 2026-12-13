@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Geeetech Filament und 3D-Drucker: der praktische Einkaufsführer | TopPick Reviews</title>
+    <meta name="description" content="Welches Filament für welchen Druck? PLA, Silk, Matte, PETG und TPU im Vergleich, dazu Bundles, der M1S Mini-Drucker und ein Blick auf den Preis pro Rolle.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#262A2E;
+            --ink-soft:#4A5058;
+            --cream:#FAF7F2;
+            --cream-deep:#F1EBE1;
+            --terracotta:#C4552D;
+            --amber:#E8A33D;
+            --sage:#6F8F6C;
+            --white:#FFFFFF;
+            --muted:#8A8F96;
+            --line:#E6DED0;
+            --shadow:0 8px 24px rgba(38,42,46,0.10);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'Inter',sans-serif; background:var(--cream); color:var(--ink-soft); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Manrope',sans-serif; color:var(--ink); font-weight:700; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+        header {
+            position:sticky;
+            top:0;
+            z-index:999;
+            background:rgba(255,255,255,0.92);
+            backdrop-filter:blur(10px);
+            border-bottom:1px solid var(--line);
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:72px; }
+        .logo { font-family:'Manrope',sans-serif; font-size:23px; font-weight:700; color:var(--ink); text-decoration:none; letter-spacing:-0.5px; }
+        .logo span { color:var(--terracotta); }
+        .nav-links a { color:var(--ink-soft); text-decoration:none; margin-left:32px; font-size:15px; transition:var(--transition); }
+        .nav-links a:hover { color:var(--terracotta); }
+        .article-wrap { max-width:800px; margin:60px auto; }
+        .post-meta { color:var(--terracotta); font-size:14px; font-weight:600; margin-bottom:20px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:30px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:25px; margin:44px 0 16px; }
+        .article-body h3 { font-size:19px; margin:30px 0 12px; color:var(--ink-soft); }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--ink); }
+        .article-body a:not(.btn-dark) { color:var(--terracotta); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-dark):hover { color:var(--amber); text-decoration:underline; }
+        .tip-box {
+            background:rgba(111,143,108,0.08);
+            border-left:3px solid var(--sage);
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .tip-box strong { color:var(--sage); }
+        .warn-box {
+            background:rgba(208,90,90,0.06);
+            border-left:3px solid #D05A5A;
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .warn-box strong { color:#D05A5A; }
+        .price-table {
+            width:100%;
+            border-collapse:collapse;
+            margin:26px 0 30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:12px;
+            overflow:hidden;
+            font-size:15px;
+        }
+        .price-table th { background:var(--ink); color:#fff; text-align:left; padding:13px 16px; font-family:'Manrope',sans-serif; font-size:14px; letter-spacing:0.3px; }
+        .price-table td { padding:12px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        .price-table tr:last-child td { border-bottom:none; }
+        .price-table td:first-child { color:var(--ink); font-weight:600; }
+        .price-table td:nth-child(2) { color:var(--terracotta); font-weight:600; }
+        .pick-grid {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:30px 0 40px;
+        }
+        .pick-card {
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+            padding:24px 24px 22px;
+            transition:var(--transition);
+        }
+        .pick-card:hover { border-color:var(--terracotta); box-shadow:var(--shadow); }
+        .pick-card .pick-tag {
+            display:inline-block;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:0.6px;
+            text-transform:uppercase;
+            color:var(--sage);
+            background:rgba(111,143,108,0.10);
+            padding:4px 10px;
+            border-radius:20px;
+            margin-bottom:12px;
+        }
+        .pick-card h3 { margin:0 0 8px; font-size:18px; }
+        .pick-card .pick-price { color:var(--terracotta); font-weight:700; font-family:'Manrope',sans-serif; margin-bottom:10px; }
+        .pick-card p { font-size:15px; margin-bottom:0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:30px;
+            margin:40px 0;
+            padding:30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+        }
+        .pros h3 { color:var(--sage); margin-bottom:15px; }
+        .cons h3 { color:#D05A5A; margin-bottom:15px; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; }
+        .buy-block {
+            text-align:center;
+            padding:40px;
+            background:linear-gradient(135deg, var(--ink), #3A4048);
+            border-radius:14px;
+            margin:50px 0;
+            box-shadow:var(--shadow);
+        }
+        .buy-block h3 { color:#fff; margin-bottom:14px; font-size:24px; }
+        .buy-block p { color:#C9C5BE; margin-bottom:24px; }
+        .btn-dark {
+            display:inline-block;
+            padding:15px 40px;
+            background:var(--terracotta);
+            color:#fff;
+            text-decoration:none;
+            font-weight:600;
+            border-radius:30px;
+            transition:var(--transition);
+        }
+        .btn-dark:hover { background:var(--amber); transform:translateY(-3px); box-shadow:var(--shadow); }
+        .related-posts { margin-top:70px; }
+        .related-posts h2 { text-align:center; margin-bottom:30px; }
+        .related-posts a { color:var(--terracotta); text-decoration:none; }
+        .related-posts a:hover { color:var(--ink); }
+        footer {
+            background:var(--ink);
+            padding:60px 0 30px;
+            margin-top:80px;
+        }
+        .footer-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:40px;
+            margin-bottom:50px;
+        }
+        .footer-col h4 { color:#fff; margin-bottom:20px; font-size:18px; }
+        .footer-col p { color:#B6B3AC; font-size:14px; }
+        .footer-col a {
+            display:block;
+            color:#B6B3AC;
+            text-decoration:none;
+            margin-bottom:10px;
+            font-size:14px;
+            transition:var(--transition);
+        }
+        .footer-col a:hover { color:var(--amber); }
+        .copyright {
+            text-align:center;
+            color:#8E8B85;
+            font-size:13px;
+            padding-top:20px;
+            border-top:1px solid rgba(255,255,255,0.12);
+        }
+        @media(max-width:768px) {
+            .pros-cons, .pick-grid { grid-template-columns:1fr; }
+            .footer-grid { grid-template-columns:1fr 1fr; }
+            .article-wrap h1 { font-size:28px; }
+        }
+        @media(max-width:600px) {
+            .footer-grid { grid-template-columns:1fr; }
+            .nav-links { display:none; }
+            .price-table { font-size:14px; }
+            .price-table th, .price-table td { padding:10px 10px; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Top<span>Pick</span> Reviews</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">Buying Guides</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published: October 7, 2026 | Category: 3D Printing</div>
+    <h1>Geeetech Filament und 3D-Drucker: der praktische Einkaufsführer</h1>
+
+    <div class="article-body">
+        <p>Ein Drucker, der sauber läuft, scheitert selten am Gerät und fast immer am Material. Wer zum ersten Mal bei Geeetech einkauft, sieht Dutzende Rollen im gleichen 1,75-mm-Format und im gleichen 1-kg-Gebinde und greift dann instinktiv zur günstigsten. Genau das ist der teuerste Einstieg. Die folgenden Abschnitte sortieren das Sortiment nach Druckaufgabe statt nach Rabattschild: was zuerst auf den Tisch kommt, was nur Ergänzung bleibt und wann sich ein Bundle wirklich rechnet.</p>
+        <h2>Zuerst das einfache PLA, nicht die Effektrolle</h2>
+        <p>Das GEEETECH PLA mit 1 kg liegt laut Shop bei 10,11 US-Dollar, im Angebot ab 9,79 US-Dollar. Diese Rolle ist dein Lehrmaterial: Temperatur, Fluss und Betthaftung lernt man am besten an einem Filament, das Fehler verzeiht, und einfarbiges PLA zeigt jede Unsauberkeit im ersten Layer sofort. Effektfilamente verdecken genau diese Fehler. Anfänger bekommen damit schöne Fotos, aber kein Gefühl für den Drucker. Kauf deshalb zwei Rollen einfaches PLA, bevor du über Farbe nachdenkst, und drucke damit einen Temperaturturm und einen Flusskalibrierungswürfel.</p>
+        <h2>Silk, Matte und Regenbogen: wann der Aufpreis sinnvoll ist</h2>
+        <p>Die Effektlinie ist breit: PLA Silk ab 8,01 US-Dollar, Silk Dual Color bei 13,49, Tri-Color bei 14,49, Rainbow bei 15,49, Matte PLA bei 12,49 US-Dollar. Der Unterschied liegt vor allem im Farbaufbau der Rolle, nicht in besserer Druckqualität. Effektfilamente gehören deshalb auf Show-Teile: Geschenke, Figuren, Deko, alles, was nach dem Druck photographiert oder verschenkt wird. Für Prototypen, Halterungen und Ersatzteile bleibt einfaches PLA günstiger und in der Verarbeitung berechenbarer. Wer eine Rolle Silk kauft, sollte außerdem wissen, dass glänzende Oberflächen Kratzer und Schichtlinien stärker zeigen als matte.</p>
+        <h2>PETG und TPU: die zweite Ausbaustufe</h2>
+        <p>Wer Funktionsteile druckt, kommt an PETG kaum vorbei: zäher als PLA, weniger spröde, und im Shop als Zehner-Bundle für 14,00 US-Dollar gelistet. TPU ist der nächste Schritt und der teuerste: das Bundle mit zehn Rollen steht bei 108,90 US-Dollar. Flexibles Material druckt langsam, verlangt einen sauberen Vorschub und verzeiht keine falsche Retraktion. Deshalb gilt: erst eine Einzelrolle TPU testen, dann über ein Bundle nachdenken. PETG wiederum lohnt sich erst, wenn dein PLA-Profil wirklich sitzt, sonst schiebst du zwei Baustellen gleichzeitig.</p>
+        <h2>Der M1S: für wen sich der Mini-Drucker lohnt</h2>
+        <p>Der M1S High-Speed Mini ist mit 229,00 US-Dollar der günstigste Weg in den Druck und ausdrücklich für Kinder und Einsteiger gedacht. Er passt auf jeden Schreibtisch und eignet sich für kleine Modelle, Lernprojekte und alles, was in einer halben Stunde fertig sein soll. Nicht ideal ist er für große Funktionsteile, für Serien und für Materialien, die ein beheiztes Gehäuse brauchen. Wer Platz hat und größer denken will, kauft besser zuerst Filament und einen größeren Drucker und lässt den Mini als Zweitgerät für kleine Aufträge stehen.</p>
+        <h2>Welche Rolle für welches Projekt</h2>
+        <table class="price-table">
+            <thead><tr><th>Projekt</th><th>Filament</th><th>Warum</th><th>Preis laut Shop</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Kalibrierung, erste Würfel</td><td>PLA</td><td>verzeiht Temperatur- und Flussfehler</td><td>ab 9,79 US-Dollar</td></tr>
+            <tr>
+            <td>Geschenke, Figuren, Deko</td><td>Silk, Dual, Tri-Color</td><td>Farbwechsel im Bauteil statt im Drucker</td><td>8,01 bis 15,49 US-Dollar</td></tr>
+            <tr>
+            <td>Halter, Clips, Funktionsteile</td><td>PETG</td><td>zäher und weniger spröde als PLA</td><td>Zehner-Bundle 14,00 US-Dollar</td></tr>
+            <tr>
+            <td>Dichtungen, flexible Griffe</td><td>TPU</td><td>elastisch, aber nur mit langsamer Geschwindigkeit</td><td>Zehner-Bundle 108,90 US-Dollar</td></tr>
+            <tr>
+            <td>Matte Oberflächen für Fotos</td><td>Matte PLA</td><td>weniger Glanz, Schichtlinien treten zurück</td><td>12,49 US-Dollar</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=b009EuCiulQmhBHAOPDT4BrV93Qodvb60TxTT_b7yzTAlXXyuE3_a6eai4vtP41F8f6RKl0HTTOK0n_bMVXsOg4JOcUhQhx2D3PiEhBpg_c_c&new=https%3A%2F%2Fwww.geeetech.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Geeetech</a>.</p>
+        <p>Die Tabelle ist bewusst nach Aufgabe sortiert, nicht nach Preis. Wer mit dem günstigsten Eintrag anfängt und dann nach Gefühl weiterkauft, landet meist bei drei Rollen, die dasselbe können. Wer nach Aufgabe kauft, hat nach zwei Bestellungen ein Sortiment, das tatsächlich abdeckt, was im Alltag gedruckt wird.</p>
+        <h2>Bundle oder Einzelrolle: die vier Prüfungen</h2>
+        <p>Bundles sind der größte Hebel und gleichzeitig die größte Fehlerquelle. Beim TPU-Bundle rechnet der Shop 108,90 US-Dollar für zehn Rollen, also 10,89 pro Rolle, und genau dieser Einzelpreis taucht in der Preisliste ebenfalls auf. Vor dem Zuschlag lohnt ein kurzer Check:</p>
+        <ul>
+            <li>Ein neues Material zuerst als Einzelrolle testen, besonders TPU und PETG.</li>
+            <li>Pro Rolle rechnen, nicht pro Bundle: 108,90 geteilt durch zehn ergibt 10,89 US-Dollar.</li>
+            <li>Prüfen, ob die Rollen eines Bundles gemischt oder einfarbig sind, sonst wird die Ersparnis zum Lagerproblem.</li>
+            <li>Effektfilament nur zusätzlich kaufen, nie als einzige Rolle im Haus.</li>
+        </ul>
+        <p>Dazu kommt die Lagerung: 1-kg-Spulen ziehen Feuchtigkeit, und feuchtes Filament knistert im Druck, wirft Bläschen und reißt an der Düse. Eine trockene Kiste mit Silikagel kostet weniger als eine verdorbene Rolle.</p>
+        <h2>Wo der Preis wirklich entsteht</h2>
+        <p>Die Startseite nennt aktuell eine Weihnachtsaktion mit Gratis-Filament und Rabatte bis 10,11 US-Dollar. Solche Fenster sind der richtige Moment für Nachschub bei Material, das du schon kennst, nicht für Experimente. Der zweite Preisfaktor ist die Rolle selbst: 1 kg reicht bei kleinen Modellen wochenlang, bei großen Stützstrukturen nur für wenige Drucke. Rechne lieber in Drucken pro Rolle als in Dollar pro Kilo, dann relativiert sich mancher Rabatt.</p>
+        <h2>Was du beim ersten Mal nicht kaufen solltest</h2>
+        <p>Kein Zehner-Bundle eines Materials, das du noch nie verdruckt hast. Kein Effektfilament als einzige Rolle. Kein TPU ohne Geduld für langsame Geschwindigkeiten. Und keinen zweiten Drucker, solange der erste nicht kalibriert ist. Geeetech listet mehr als zehn Varianten quer über PLA, Silk, Matte, PETG und TPU; die Versuchung, alles auf einmal zu bestellen, ist groß, aber Material altert und Feuchtigkeit verdirbt auch gute Rollen schneller als gedacht.</p>
+        <h2>Die Regel, die am Ende zählt</h2>
+        <blockquote><p>Ein sauberer erster Layer schlägt jede Farbkombination.</p></blockquote>
+        <p>Wenn du zwischen einer weiteren Effektrolle und einer Stunde Feintuning am Profil wählst, nimm das Profil. Geeetech liefert für den Einstieg genug Auswahl bei PLA und Silk; der Unterschied zwischen einem guten und einem mittelmäßigen Druck entsteht fast nie beim Händler, sondern am Slicer.</p>
+        <h2>Bestellcheck in fünf Punkten</h2>
+        <p>Prüfe vor dem Absenden: Durchmesser 1,75 mm, Gewicht 1 kg pro Rolle, Preis pro Rolle statt pro Bundle, aktuelle Aktion auf der Startseite und die Frage, ob dein Hotend das Material überhaupt sauber fördert. Wer diese fünf Punkte abhakt, bestellt selten doppelt und hat nach der ersten Lieferung ein Sortiment, mit dem sich arbeiten lässt.</p>
+        <div class="buy-block">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=b009EuCiulQmhBHAOPDT4BrV93Qodvb60TxTT_b7yzTAlXXyuE3_a6eai4vtP41F8f6RKl0HTTOK0n_bMVXsOg4JOcUhQhx2D3PiEhBpg_c_c&new=https%3A%2F%2Fwww.geeetech.com%2F" target="_blank" rel="sponsored nofollow noopener">Zum Geeetech-Shop</a></p>
+        </div>
+        <p>Für den Anfang reichen zwei Rollen PLA, eine Rolle Silk für Geschenke und später eine PETG-Rolle für Funktionsteile. Alles darüber ist Ausbau, und Ausbau lohnt erst, wenn die ersten Teile wirklich maßhaltig aus dem Drucker kommen.</p>
+        <p style="font-size:13px;color:#888;">Geeetech 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=b009EuCiulQmhBHAOPDT4BrV93Qodvb60TxTT_b7yzTAlXXyuE3_a6eai4vtP41F8f6RKl0HTTOK0n_bMVXsOg4JOcUhQhx2D3PiEhBpg_c_c&new=https%3A%2F%2Fwww.geeetech.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>TopPick Reviews</h4>
+                <p>Independent review &amp; buying guide site covering fashion, home, pets, travel and everything in between. Honest verdicts, real experience.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Fashion &amp; Apparel</a>
+                <a href="#">Home &amp; Living</a>
+                <a href="#">Pets &amp; Pet Care</a>
+                <a href="#">Travel &amp; Flights</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 TopPick Reviews. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+</body>
+</html>

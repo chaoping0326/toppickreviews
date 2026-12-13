@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diptyque holiday gifting: a ladder from $55 to $1,100 | TopPick Reviews</title>
+    <meta name="description" content="Diptyque's holiday edit runs from a $55 Sapin room spray to a $1,100 Baies candle. How to pick by budget, and which pieces need a classic candle already.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#262A2E;
+            --ink-soft:#4A5058;
+            --cream:#FAF7F2;
+            --cream-deep:#F1EBE1;
+            --terracotta:#C4552D;
+            --amber:#E8A33D;
+            --sage:#6F8F6C;
+            --white:#FFFFFF;
+            --muted:#8A8F96;
+            --line:#E6DED0;
+            --shadow:0 8px 24px rgba(38,42,46,0.10);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'Inter',sans-serif; background:var(--cream); color:var(--ink-soft); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Manrope',sans-serif; color:var(--ink); font-weight:700; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+        header {
+            position:sticky;
+            top:0;
+            z-index:999;
+            background:rgba(255,255,255,0.92);
+            backdrop-filter:blur(10px);
+            border-bottom:1px solid var(--line);
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:72px; }
+        .logo { font-family:'Manrope',sans-serif; font-size:23px; font-weight:700; color:var(--ink); text-decoration:none; letter-spacing:-0.5px; }
+        .logo span { color:var(--terracotta); }
+        .nav-links a { color:var(--ink-soft); text-decoration:none; margin-left:32px; font-size:15px; transition:var(--transition); }
+        .nav-links a:hover { color:var(--terracotta); }
+        .article-wrap { max-width:800px; margin:60px auto; }
+        .post-meta { color:var(--terracotta); font-size:14px; font-weight:600; margin-bottom:20px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:30px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:25px; margin:44px 0 16px; }
+        .article-body h3 { font-size:19px; margin:30px 0 12px; color:var(--ink-soft); }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--ink); }
+        .article-body a:not(.btn-dark) { color:var(--terracotta); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-dark):hover { color:var(--amber); text-decoration:underline; }
+        .tip-box {
+            background:rgba(111,143,108,0.08);
+            border-left:3px solid var(--sage);
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .tip-box strong { color:var(--sage); }
+        .warn-box {
+            background:rgba(208,90,90,0.06);
+            border-left:3px solid #D05A5A;
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .warn-box strong { color:#D05A5A; }
+        .price-table {
+            width:100%;
+            border-collapse:collapse;
+            margin:26px 0 30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:12px;
+            overflow:hidden;
+            font-size:15px;
+        }
+        .price-table th { background:var(--ink); color:#fff; text-align:left; padding:13px 16px; font-family:'Manrope',sans-serif; font-size:14px; letter-spacing:0.3px; }
+        .price-table td { padding:12px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        .price-table tr:last-child td { border-bottom:none; }
+        .price-table td:first-child { color:var(--ink); font-weight:600; }
+        .price-table td:nth-child(2) { color:var(--terracotta); font-weight:600; }
+        .pick-grid {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:30px 0 40px;
+        }
+        .pick-card {
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+            padding:24px 24px 22px;
+            transition:var(--transition);
+        }
+        .pick-card:hover { border-color:var(--terracotta); box-shadow:var(--shadow); }
+        .pick-card .pick-tag {
+            display:inline-block;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:0.6px;
+            text-transform:uppercase;
+            color:var(--sage);
+            background:rgba(111,143,108,0.10);
+            padding:4px 10px;
+            border-radius:20px;
+            margin-bottom:12px;
+        }
+        .pick-card h3 { margin:0 0 8px; font-size:18px; }
+        .pick-card .pick-price { color:var(--terracotta); font-weight:700; font-family:'Manrope',sans-serif; margin-bottom:10px; }
+        .pick-card p { font-size:15px; margin-bottom:0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:30px;
+            margin:40px 0;
+            padding:30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+        }
+        .pros h3 { color:var(--sage); margin-bottom:15px; }
+        .cons h3 { color:#D05A5A; margin-bottom:15px; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; }
+        .buy-block {
+            text-align:center;
+            padding:40px;
+            background:linear-gradient(135deg, var(--ink), #3A4048);
+            border-radius:14px;
+            margin:50px 0;
+            box-shadow:var(--shadow);
+        }
+        .buy-block h3 { color:#fff; margin-bottom:14px; font-size:24px; }
+        .buy-block p { color:#C9C5BE; margin-bottom:24px; }
+        .btn-dark {
+            display:inline-block;
+            padding:15px 40px;
+            background:var(--terracotta);
+            color:#fff;
+            text-decoration:none;
+            font-weight:600;
+            border-radius:30px;
+            transition:var(--transition);
+        }
+        .btn-dark:hover { background:var(--amber); transform:translateY(-3px); box-shadow:var(--shadow); }
+        .related-posts { margin-top:70px; }
+        .related-posts h2 { text-align:center; margin-bottom:30px; }
+        .related-posts a { color:var(--terracotta); text-decoration:none; }
+        .related-posts a:hover { color:var(--ink); }
+        footer {
+            background:var(--ink);
+            padding:60px 0 30px;
+            margin-top:80px;
+        }
+        .footer-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:40px;
+            margin-bottom:50px;
+        }
+        .footer-col h4 { color:#fff; margin-bottom:20px; font-size:18px; }
+        .footer-col p { color:#B6B3AC; font-size:14px; }
+        .footer-col a {
+            display:block;
+            color:#B6B3AC;
+            text-decoration:none;
+            margin-bottom:10px;
+            font-size:14px;
+            transition:var(--transition);
+        }
+        .footer-col a:hover { color:var(--amber); }
+        .copyright {
+            text-align:center;
+            color:#8E8B85;
+            font-size:13px;
+            padding-top:20px;
+            border-top:1px solid rgba(255,255,255,0.12);
+        }
+        @media(max-width:768px) {
+            .pros-cons, .pick-grid { grid-template-columns:1fr; }
+            .footer-grid { grid-template-columns:1fr 1fr; }
+            .article-wrap h1 { font-size:28px; }
+        }
+        @media(max-width:600px) {
+            .footer-grid { grid-template-columns:1fr; }
+            .nav-links { display:none; }
+            .price-table { font-size:14px; }
+            .price-table th, .price-table td { padding:10px 10px; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Top<span>Pick</span> Reviews</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">Buying Guides</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published: August 24, 2026 | Category: Home Fragrance</div>
+    <h1>Diptyque holiday gifting: a ladder from $55 to $1,100</h1>
+
+    <div class="article-body">
+        <p>Holiday shopping at a fragrance house goes wrong when the gift is chosen by price and not by the room it will sit in. Diptyque's festive edit is unusually easy to read in that respect, because almost everything on it belongs to the Sapin (Pine Tree) story and the prices climb in small, honest steps: $55, $72, $94, $115, $120, $125, $170, $260, and one outlier at $1,100. Nine price points, one scent family, and a set of accessories that only work if the recipient already owns a candle.</p>
+        <h2>The $55 choice: flame or no flame</h2>
+        <p>Two Sapin pieces sit at $55: the small candle and the room spray. They are the entry to the whole collection and they cost the same, so the decision is entirely about how the person lives. A candle is a ritual — it needs a surface, a match and a moment — and the small size is the sensible way to try a scent before committing to the classic size at $94. A room spray is instant and needs nothing: a hallway, a car, a hotel room, a flat where nobody remembers to blow a candle out. If you do not know which person you are buying for, the spray is the safer gift.</p>
+        <h2>Two accessories that assume you own the candle</h2>
+        <p>The Holiday Carousel at $115 and the Holiday Lantern at $125 both carry the same qualifier on the page: <em>for classic candle</em>. That phrase is the most useful line in the whole edit, because it means neither is a standalone gift. Give someone the carousel without the $94 Sapin classic candle underneath and you have handed them a beautiful object they cannot use. Bought together, the candle and the carousel come to $209 for a centrepiece that only appears in December. The lantern and the candle come to $219. Both are second purchases, not first ones.</p>
+        <table class="price-table">
+            <thead><tr><th>Piece</th><th>Price</th><th>Good for</th><th>Caution</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Sapin small candle</td><td>$55</td><td>Trying the scent, small rooms</td><td>Short burn, needs a surface</td></tr>
+            <tr>
+            <td>Sapin room spray</td><td>$55</td><td>Hallways, cars, no-flame homes</td><td>No ritual, no glow</td></tr>
+            <tr>
+            <td>Sapin classic candle</td><td>$94</td><td>The centrepiece the accessories need</td><td>Buy it first, not last</td></tr>
+            <tr>
+            <td>Holiday Carousel</td><td>$115</td><td>A table that already has the candle</td><td>Requires the classic candle</td></tr>
+            <tr>
+            <td>Holiday Lantern</td><td>$125</td><td>Winter evenings, a shelf</td><td>Requires the classic candle</td></tr>
+            <tr>
+            <td>Set of 5 eaux de parfum</td><td>$170</td><td>A fragrance wardrobe in one box</td><td>Samples, not full bottles</td></tr>
+            <tr>
+            <td>Holiday eau de parfum</td><td>$260</td><td>A signature scent, one person</td><td>Buy only if the note suits them</td></tr>
+            <tr>
+            <td>Baies giant candle</td><td>$1,100</td><td>A statement, a large room</td><td>Not a first Diptyque purchase</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=da08_bRiLgqDq4rCrQgytla_bn7C2IQ_byGCKeV8kZ63PkLczzMbFSqKZ2Xt1613oMOrbe2XApVjsPchbRKJUolqo9TrZc7gSyaGXDeXw_c_c&new=https%3A%2F%2Fams.diptyqueparis.com%2Fen-ca%2F" target="_blank" rel="sponsored nofollow noopener">Shop Diptyqueparis</a>.</p>
+        <h2>Three holiday eaux de parfum, one price</h2>
+        <p>The Orphéon, Do Son and Eau Rose holiday editions all sit at $260, which removes price as a tie-breaker and leaves the scent as the only decision. That is the point at which a gift becomes a guess, so it is worth being honest: a $260 bottle chosen for someone whose taste you are inferring is the riskiest item on the page, and the $170 set of five eaux de parfum exists precisely so you do not have to guess. If the recipient already wears one of the three, the holiday edition is a defensible upgrade. If not, the set is the intelligent purchase and the bottle is the one you buy after they have chosen.</p>
+        <p>The same logic applies to the candle sets. The Holiday Edition set of five miniature candles is $120 and the surprise set of three miniature candles is $72. Five minis for $120 works out at $24 each, three for $72 at $24 each — the same rate, so the choice is variety, not value. And neither box contains a classic candle, which matters if the recipient is also being given the carousel or the lantern. The sets are for discovery; the single candle is for the room.</p>
+        <h2>What a $1,100 candle is for</h2>
+        <p>The Baies giant candle at $1,100 is the piece that starts arguments, and the page does not pretend otherwise: it is the largest figure in the edit by a factor of four. It is not a gift for someone who has never owned a Diptyque candle, and it is not a gift for a room with a low ceiling. It is a statement for a large space, a hallway, a dining table at a wedding, or the person who already owns everything smaller. The giant size is the only piece here about scale rather than scent — and scale is visible before you buy, unlike a note.</p>
+        <h2>Five checks before you order</h2>
+        <ul>
+            <li>Match the gift to the room: a spray for a hallway, a candle for a table, a giant size only for a large space.</li>
+            <li>Buy the classic candle before the carousel or the lantern, or the gift does not work on Christmas morning.</li>
+            <li>Use the sets for discovery and the bottles for people whose scent you already know.</li>
+            <li>Watch the delivery deadline on the page: complimentary 3-day delivery with code FREESHIP requires ordering by Nov. 20 at 10 AM EST to arrive before Thanksgiving.</li>
+            <li>Check that free UPS ground shipping on all orders applies to your address before you pay for speed you do not need.</li>
+        </ul>
+        <blockquote><p>The expensive mistake in a fragrance gift is not the bottle; it is the carousel that arrives without a candle.</p></blockquote>
+        <h2>Shipping, deadlines and the return page</h2>
+        <p>Two shipping lines sit side by side on the page, and they are worth reading twice. One promises complimentary 3-day delivery on orders placed by Nov. 20 at 10 AM EST with the code FREESHIP, which is a dated promise aimed at the Thanksgiving table. The other states free UPS ground shipping on all orders, with no code at all. Read together, the code is about speed, not about waiving a charge: if the gift is not needed before Thanksgiving, ground is the simpler route. The page also links a “Return an item” page under customer service; for a gift bought on someone else's behalf, that page matters more than the delivery date.</p>
+        <div class="buy-block">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=da08_bRiLgqDq4rCrQgytla_bn7C2IQ_byGCKeV8kZ63PkLczzMbFSqKZ2Xt1613oMOrbe2XApVjsPchbRKJUolqo9TrZc7gSyaGXDeXw_c_c&new=https%3A%2F%2Fams.diptyqueparis.com%2Fen-ca%2F" target="_blank" rel="sponsored nofollow noopener">Shop Diptyque holiday</a></p>
+        </div>
+        <p>The edit sorts itself into three baskets. Under $100: a Sapin small candle or room spray at $55, or the wax oval at $72, plus a set of three miniature candles at $72. Around $200: the classic candle at $94 with the carousel at $115. Above that: the $260 holiday eau de parfum for someone who already wears the scent, and the giant candle only for a room that deserves it. Pick the basket by the room and the deadline, and the nine price points collapse into one obvious answer.</p>
+        <p style="font-size:13px;color:#888;">Diptyqueparis 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=da08_bRiLgqDq4rCrQgytla_bn7C2IQ_byGCKeV8kZ63PkLczzMbFSqKZ2Xt1613oMOrbe2XApVjsPchbRKJUolqo9TrZc7gSyaGXDeXw_c_c&new=https%3A%2F%2Fams.diptyqueparis.com%2Fen-ca%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>TopPick Reviews</h4>
+                <p>Independent review &amp; buying guide site covering fashion, home, pets, travel and everything in between. Honest verdicts, real experience.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Fashion &amp; Apparel</a>
+                <a href="#">Home &amp; Living</a>
+                <a href="#">Pets &amp; Pet Care</a>
+                <a href="#">Travel &amp; Flights</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 TopPick Reviews. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+</body>
+</html>

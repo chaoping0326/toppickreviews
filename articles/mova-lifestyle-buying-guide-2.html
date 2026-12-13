@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MOVA Canada: Choosing the Right Cleaner by Task | TopPick Reviews</title>
+    <meta name="description" content="How to shop MOVA's Canadian store: what Ultra and Complete mean, which dock matters, and how to match a mower or pool robot to your property.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#262A2E;
+            --ink-soft:#4A5058;
+            --cream:#FAF7F2;
+            --cream-deep:#F1EBE1;
+            --terracotta:#C4552D;
+            --amber:#E8A33D;
+            --sage:#6F8F6C;
+            --white:#FFFFFF;
+            --muted:#8A8F96;
+            --line:#E6DED0;
+            --shadow:0 8px 24px rgba(38,42,46,0.10);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'Inter',sans-serif; background:var(--cream); color:var(--ink-soft); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Manrope',sans-serif; color:var(--ink); font-weight:700; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+        header {
+            position:sticky;
+            top:0;
+            z-index:999;
+            background:rgba(255,255,255,0.92);
+            backdrop-filter:blur(10px);
+            border-bottom:1px solid var(--line);
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:72px; }
+        .logo { font-family:'Manrope',sans-serif; font-size:23px; font-weight:700; color:var(--ink); text-decoration:none; letter-spacing:-0.5px; }
+        .logo span { color:var(--terracotta); }
+        .nav-links a { color:var(--ink-soft); text-decoration:none; margin-left:32px; font-size:15px; transition:var(--transition); }
+        .nav-links a:hover { color:var(--terracotta); }
+        .article-wrap { max-width:800px; margin:60px auto; }
+        .post-meta { color:var(--terracotta); font-size:14px; font-weight:600; margin-bottom:20px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:30px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:25px; margin:44px 0 16px; }
+        .article-body h3 { font-size:19px; margin:30px 0 12px; color:var(--ink-soft); }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--ink); }
+        .article-body a:not(.btn-dark) { color:var(--terracotta); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-dark):hover { color:var(--amber); text-decoration:underline; }
+        .tip-box {
+            background:rgba(111,143,108,0.08);
+            border-left:3px solid var(--sage);
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .tip-box strong { color:var(--sage); }
+        .warn-box {
+            background:rgba(208,90,90,0.06);
+            border-left:3px solid #D05A5A;
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .warn-box strong { color:#D05A5A; }
+        .price-table {
+            width:100%;
+            border-collapse:collapse;
+            margin:26px 0 30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:12px;
+            overflow:hidden;
+            font-size:15px;
+        }
+        .price-table th { background:var(--ink); color:#fff; text-align:left; padding:13px 16px; font-family:'Manrope',sans-serif; font-size:14px; letter-spacing:0.3px; }
+        .price-table td { padding:12px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        .price-table tr:last-child td { border-bottom:none; }
+        .price-table td:first-child { color:var(--ink); font-weight:600; }
+        .price-table td:nth-child(2) { color:var(--terracotta); font-weight:600; }
+        .pick-grid {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:30px 0 40px;
+        }
+        .pick-card {
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+            padding:24px 24px 22px;
+            transition:var(--transition);
+        }
+        .pick-card:hover { border-color:var(--terracotta); box-shadow:var(--shadow); }
+        .pick-card .pick-tag {
+            display:inline-block;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:0.6px;
+            text-transform:uppercase;
+            color:var(--sage);
+            background:rgba(111,143,108,0.10);
+            padding:4px 10px;
+            border-radius:20px;
+            margin-bottom:12px;
+        }
+        .pick-card h3 { margin:0 0 8px; font-size:18px; }
+        .pick-card .pick-price { color:var(--terracotta); font-weight:700; font-family:'Manrope',sans-serif; margin-bottom:10px; }
+        .pick-card p { font-size:15px; margin-bottom:0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:30px;
+            margin:40px 0;
+            padding:30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+        }
+        .pros h3 { color:var(--sage); margin-bottom:15px; }
+        .cons h3 { color:#D05A5A; margin-bottom:15px; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; }
+        .buy-block {
+            text-align:center;
+            padding:40px;
+            background:linear-gradient(135deg, var(--ink), #3A4048);
+            border-radius:14px;
+            margin:50px 0;
+            box-shadow:var(--shadow);
+        }
+        .buy-block h3 { color:#fff; margin-bottom:14px; font-size:24px; }
+        .buy-block p { color:#C9C5BE; margin-bottom:24px; }
+        .btn-dark {
+            display:inline-block;
+            padding:15px 40px;
+            background:var(--terracotta);
+            color:#fff;
+            text-decoration:none;
+            font-weight:600;
+            border-radius:30px;
+            transition:var(--transition);
+        }
+        .btn-dark:hover { background:var(--amber); transform:translateY(-3px); box-shadow:var(--shadow); }
+        .related-posts { margin-top:70px; }
+        .related-posts h2 { text-align:center; margin-bottom:30px; }
+        .related-posts a { color:var(--terracotta); text-decoration:none; }
+        .related-posts a:hover { color:var(--ink); }
+        footer {
+            background:var(--ink);
+            padding:60px 0 30px;
+            margin-top:80px;
+        }
+        .footer-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:40px;
+            margin-bottom:50px;
+        }
+        .footer-col h4 { color:#fff; margin-bottom:20px; font-size:18px; }
+        .footer-col p { color:#B6B3AC; font-size:14px; }
+        .footer-col a {
+            display:block;
+            color:#B6B3AC;
+            text-decoration:none;
+            margin-bottom:10px;
+            font-size:14px;
+            transition:var(--transition);
+        }
+        .footer-col a:hover { color:var(--amber); }
+        .copyright {
+            text-align:center;
+            color:#8E8B85;
+            font-size:13px;
+            padding-top:20px;
+            border-top:1px solid rgba(255,255,255,0.12);
+        }
+        @media(max-width:768px) {
+            .pros-cons, .pick-grid { grid-template-columns:1fr; }
+            .footer-grid { grid-template-columns:1fr 1fr; }
+            .article-wrap h1 { font-size:28px; }
+        }
+        @media(max-width:600px) {
+            .footer-grid { grid-template-columns:1fr; }
+            .nav-links { display:none; }
+            .price-table { font-size:14px; }
+            .price-table th, .price-table td { padding:10px 10px; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Top<span>Pick</span> Reviews</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">Buying Guides</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published: September 9, 2026 | Category: Lifestyle</div>
+    <h1>MOVA Canada: Choosing the Right Cleaner by Task</h1>
+
+    <div class="article-body">
+        <p>MOVA's Canadian storefront puts a robot vacuum, a robot mower, a pool cleaner, a window cleaner and a hair dryer in one catalogue, which feels arbitrary until you notice the logic: each is an appliance that takes over a recurring chore. The names do not help: V50, V70, Z60, Z70, P50, Lidax, Diver and Mobius are model codes, and Ultra and Complete describe specific features rather than upgrades. Reading the suffixes is most of the work.</p>
+        <h2>Start with the room, not the spec sheet</h2>
+        <p>The single most useful question is which floor you are buying for. The <strong>V50 Ultra Complete</strong> is positioned on the page as the best value for busy homes and pet owners, which marks it as the general-purpose model rather than the specialist. The <strong>V70 Ultra Complete</strong> is the newer flagship, and the page credits it with MaxiReachX technology for reaching into corners that other robots miss. If your home is mostly hard floor with a couple of rugs, the difference between these two matters less than the dock; if you have pets and long hair, it matters a lot.</p>
+        <p>The <strong>P50 Pro Ultra</strong> is described on the page simply as precision and power in every pass, which is the least specific tagline of the group and the reason to read its product page before comparing it with the V models. The <strong>Z60</strong> and <strong>Z70 Ultra Roller Complete</strong> are the roller-mop models, and the page spells out the function on the Z70: auto-empty and mop self-cleaning. That combination is the reason to pay more.</p>
+        <h2>Decoding Ultra, Complete and Roller</h2>
+        <p>Complete is the word that does most of the work on this site, and it means the dock is included: the robot empties itself and, on the roller models, washes its own mop. A robot without that dock is cheaper and requires you to do the emptying, which is the chore most people buy a robot to avoid. Ultra generally marks the newer generation of a given body, with the sensor and navigation updates that come with it. Roller refers specifically to the mop mechanism, a roller that is scrubbed and rinsed rather than a flat pad that is dragged.</p>
+        <p>The practical consequence: between a Complete model and a non-Complete one at a similar price, take the Complete one. The dock is the part of the system you interact with every day, and it is the part that decides whether the robot is a convenience or another appliance to maintain. The exception is a small flat where the dock would take up more space than the cleaning is worth; in that case a simpler model and a broom cupboard are the honest answer.</p>
+        <h2>Lawn: match the mower to the plot</h2>
+        <p>The Lidax line scales by lawn size rather than by features. The <strong>Lidax Ultra 1000</strong> is the entry point, and the page describes it as powered by 360-degree 3D LiDAR intelligence and designed for every lawn. The <strong>LiDAX Ultra 2000</strong> is listed against a half-acre plot, and the <strong>Lidax Ultra 3000 AWD</strong> is the all-wheel-drive version for ground that is not flat. Buying the smallest mower for a large lawn is the common mistake: the machine will finish, but it will run most of the day and the battery ages faster than it should.</p>
+        <p>There is also a <strong>MOBIUS 60</strong> in the vacuum range and a smart garden tool category built around 60V cordless tools, which is where the store stops being about robots and starts being about the shed. If you are already buying a mower, the other tools that share the 60V battery platform are the sensible add-on.</p>
+        <h2>Water and windows: the categories people forget</h2>
+        <p>The <strong>Diver A10</strong> is the robotic pool cleaner, and it carries the most aggressive offer on the site: a free 3-micron filter and a $100 gift card with purchase. That bundling is worth reading carefully: a pool robot's running cost is filters, and a spare fine filter is a more useful gift than a discount. The window cleaning robot is the other forgotten category, and the one where expectations need calibrating: it handles glass, not frames, and it supplements rather than replaces cleaning windows by hand.</p>
+        <table class="price-table">
+            <thead><tr><th>Category</th><th>Models on the page</th><th>The job it takes over</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Robot vacuum</td><td>V50, V70, P50 Pro, Z60, Z70, Mobius 60</td><td>Daily floor cleaning and, on roller models, mopping</td></tr>
+            <tr>
+            <td>Robotic lawn mower</td><td>Lidax Ultra 1000, 2000, 3000 AWD</td><td>Cutting by area, from small gardens to half an acre</td></tr>
+            <tr>
+            <td>Robotic pool cleaner</td><td>Diver A10</td><td>Pool floor and walls, with filter care built in</td></tr>
+            <tr>
+            <td>Window cleaning robot</td><td>Own collection</td><td>Glass surfaces, not frames</td></tr>
+            <tr>
+            <td>Smart garden tool</td><td>60V cordless range</td><td>Yard tools that share one battery platform</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=c7d87CNQeQ9G7VGejE8dcRg4HKNX6l2xh7RxDRq9al0yz_aSE2htJLWLO8JxmDRhwg_b20nmNi0bk7gUiJKn0Sr5x5RkskYkYkbLKfWQ_c_c&new=https%3A%2F%2Fca.mova.tech" target="_blank" rel="sponsored nofollow noopener">Shop Mova</a>.</p>
+        <h2>Warranty, returns and delivery</h2>
+        <p>The service terms are the strongest argument for buying here rather than importing: up to three years of warranty, free and fast shipping, delivery in two to seven business days, and 30-day hassle-free returns. For a robot vacuum or mower, warranty length matters more than the spec sheet: the failure modes are mechanical and show up in year two. Taxes, discounts and shipping are calculated at checkout, and the site offers $15 off, worth taking before you build a basket.</p>
+        <h2>What to skip</h2>
+        <p>Three purchases to postpone. A second robot for a second floor sounds efficient and rarely is; carrying one machine upstairs is cheaper than maintaining two docks. The hair dryer shares nothing with the cleaning system, so buying it alongside a vacuum saves nothing but a shipping event. And the accessories collection is where baskets quietly grow: spare brushes and filters are cheap individually and only worth buying once you know what your model wears out.</p>
+        <ul>
+            <li>Buy by room and floor type first, model code second.</li>
+            <li>Prefer a Complete model at a similar price: the dock is the part you live with.</li>
+            <li>Match the Lidax to your lawn area, not to the discount.</li>
+            <li>If you buy the Diver A10, check what the filter bundle actually includes.</li>
+            <li>Take the $15 offer before checkout, not after.</li>
+        </ul>
+        <blockquote><p>On a store where every product name ends in Ultra, the only specification that predicts satisfaction is the one nobody advertises: how much maintenance you still do yourself.</p></blockquote>
+        <div class="buy-block">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=c7d87CNQeQ9G7VGejE8dcRg4HKNX6l2xh7RxDRq9al0yz_aSE2htJLWLO8JxmDRhwg_b20nmNi0bk7gUiJKn0Sr5x5RkskYkYkbLKfWQ_c_c&new=https%3A%2F%2Fca.mova.tech" target="_blank" rel="sponsored nofollow noopener">Shop MOVA</a></p>
+        </div>
+        <p>The order that works: pick the chore you resent most, match the model to the size of the space, and insist on the dock if the chore is floors. Then use the warranty and return window as the safety net they are meant to be, rather than as a reason to skip the measuring. Prices and bundles are on each product page, and the final figure appears at checkout.</p>
+        <p style="font-size:13px;color:#888;">Mova 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=c7d87CNQeQ9G7VGejE8dcRg4HKNX6l2xh7RxDRq9al0yz_aSE2htJLWLO8JxmDRhwg_b20nmNi0bk7gUiJKn0Sr5x5RkskYkYkbLKfWQ_c_c&new=https%3A%2F%2Fca.mova.tech" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>TopPick Reviews</h4>
+                <p>Independent review &amp; buying guide site covering fashion, home, pets, travel and everything in between. Honest verdicts, real experience.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Fashion &amp; Apparel</a>
+                <a href="#">Home &amp; Living</a>
+                <a href="#">Pets &amp; Pet Care</a>
+                <a href="#">Travel &amp; Flights</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 TopPick Reviews. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+</body>
+</html>

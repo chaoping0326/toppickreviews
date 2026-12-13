@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liberty London: how to shop the store in three layers | TopPick Reviews</title>
+    <meta name="description" content="Liberty is three shops in one: its own prints, its textiles and a beauty hall. What to buy in each layer, and where the £285 calendar fits.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#262A2E;
+            --ink-soft:#4A5058;
+            --cream:#FAF7F2;
+            --cream-deep:#F1EBE1;
+            --terracotta:#C4552D;
+            --amber:#E8A33D;
+            --sage:#6F8F6C;
+            --white:#FFFFFF;
+            --muted:#8A8F96;
+            --line:#E6DED0;
+            --shadow:0 8px 24px rgba(38,42,46,0.10);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'Inter',sans-serif; background:var(--cream); color:var(--ink-soft); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Manrope',sans-serif; color:var(--ink); font-weight:700; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+        header {
+            position:sticky;
+            top:0;
+            z-index:999;
+            background:rgba(255,255,255,0.92);
+            backdrop-filter:blur(10px);
+            border-bottom:1px solid var(--line);
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:72px; }
+        .logo { font-family:'Manrope',sans-serif; font-size:23px; font-weight:700; color:var(--ink); text-decoration:none; letter-spacing:-0.5px; }
+        .logo span { color:var(--terracotta); }
+        .nav-links a { color:var(--ink-soft); text-decoration:none; margin-left:32px; font-size:15px; transition:var(--transition); }
+        .nav-links a:hover { color:var(--terracotta); }
+        .article-wrap { max-width:800px; margin:60px auto; }
+        .post-meta { color:var(--terracotta); font-size:14px; font-weight:600; margin-bottom:20px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:30px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:25px; margin:44px 0 16px; }
+        .article-body h3 { font-size:19px; margin:30px 0 12px; color:var(--ink-soft); }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--ink); }
+        .article-body a:not(.btn-dark) { color:var(--terracotta); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-dark):hover { color:var(--amber); text-decoration:underline; }
+        .tip-box {
+            background:rgba(111,143,108,0.08);
+            border-left:3px solid var(--sage);
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .tip-box strong { color:var(--sage); }
+        .warn-box {
+            background:rgba(208,90,90,0.06);
+            border-left:3px solid #D05A5A;
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .warn-box strong { color:#D05A5A; }
+        .price-table {
+            width:100%;
+            border-collapse:collapse;
+            margin:26px 0 30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:12px;
+            overflow:hidden;
+            font-size:15px;
+        }
+        .price-table th { background:var(--ink); color:#fff; text-align:left; padding:13px 16px; font-family:'Manrope',sans-serif; font-size:14px; letter-spacing:0.3px; }
+        .price-table td { padding:12px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        .price-table tr:last-child td { border-bottom:none; }
+        .price-table td:first-child { color:var(--ink); font-weight:600; }
+        .price-table td:nth-child(2) { color:var(--terracotta); font-weight:600; }
+        .pick-grid {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:30px 0 40px;
+        }
+        .pick-card {
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+            padding:24px 24px 22px;
+            transition:var(--transition);
+        }
+        .pick-card:hover { border-color:var(--terracotta); box-shadow:var(--shadow); }
+        .pick-card .pick-tag {
+            display:inline-block;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:0.6px;
+            text-transform:uppercase;
+            color:var(--sage);
+            background:rgba(111,143,108,0.10);
+            padding:4px 10px;
+            border-radius:20px;
+            margin-bottom:12px;
+        }
+        .pick-card h3 { margin:0 0 8px; font-size:18px; }
+        .pick-card .pick-price { color:var(--terracotta); font-weight:700; font-family:'Manrope',sans-serif; margin-bottom:10px; }
+        .pick-card p { font-size:15px; margin-bottom:0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:30px;
+            margin:40px 0;
+            padding:30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+        }
+        .pros h3 { color:var(--sage); margin-bottom:15px; }
+        .cons h3 { color:#D05A5A; margin-bottom:15px; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; }
+        .buy-block {
+            text-align:center;
+            padding:40px;
+            background:linear-gradient(135deg, var(--ink), #3A4048);
+            border-radius:14px;
+            margin:50px 0;
+            box-shadow:var(--shadow);
+        }
+        .buy-block h3 { color:#fff; margin-bottom:14px; font-size:24px; }
+        .buy-block p { color:#C9C5BE; margin-bottom:24px; }
+        .btn-dark {
+            display:inline-block;
+            padding:15px 40px;
+            background:var(--terracotta);
+            color:#fff;
+            text-decoration:none;
+            font-weight:600;
+            border-radius:30px;
+            transition:var(--transition);
+        }
+        .btn-dark:hover { background:var(--amber); transform:translateY(-3px); box-shadow:var(--shadow); }
+        .related-posts { margin-top:70px; }
+        .related-posts h2 { text-align:center; margin-bottom:30px; }
+        .related-posts a { color:var(--terracotta); text-decoration:none; }
+        .related-posts a:hover { color:var(--ink); }
+        footer {
+            background:var(--ink);
+            padding:60px 0 30px;
+            margin-top:80px;
+        }
+        .footer-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:40px;
+            margin-bottom:50px;
+        }
+        .footer-col h4 { color:#fff; margin-bottom:20px; font-size:18px; }
+        .footer-col p { color:#B6B3AC; font-size:14px; }
+        .footer-col a {
+            display:block;
+            color:#B6B3AC;
+            text-decoration:none;
+            margin-bottom:10px;
+            font-size:14px;
+            transition:var(--transition);
+        }
+        .footer-col a:hover { color:var(--amber); }
+        .copyright {
+            text-align:center;
+            color:#8E8B85;
+            font-size:13px;
+            padding-top:20px;
+            border-top:1px solid rgba(255,255,255,0.12);
+        }
+        @media(max-width:768px) {
+            .pros-cons, .pick-grid { grid-template-columns:1fr; }
+            .footer-grid { grid-template-columns:1fr 1fr; }
+            .article-wrap h1 { font-size:28px; }
+        }
+        @media(max-width:600px) {
+            .footer-grid { grid-template-columns:1fr; }
+            .nav-links { display:none; }
+            .price-table { font-size:14px; }
+            .price-table th, .price-table td { padding:10px 10px; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Top<span>Pick</span> Reviews</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">Buying Guides</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published: November 8, 2026 | Category: Fashion</div>
+    <h1>Liberty London: how to shop the store in three layers</h1>
+
+    <div class="article-body">
+        <p>Most department stores sell you a building. Liberty sells you a print. The Tana Lawn™ cotton that appears on pyjamas, on dressing gowns and on fabric by the metre is the same design language that turns up on a velvet cushion and on a scarf ring, and once you notice that, the site stops looking like a thousand unrelated products and starts looking like three shops stacked on top of each other.</p>
+        <h2>Layer one: prints and the fabric library</h2>
+        <p>The fabric side is the part of Liberty that other shops cannot copy, because the patterns are owned rather than licensed. You can buy it three ways: as fabric by the metre, where the site lets you order swatches before committing; as home textiles, where a print becomes a cushion; and as clothing, where a Tana Lawn™ pyjama set at £225.00 is the cheapest way to own a print that also exists on a £550.00 tote bag. If you like a print, start with the smallest object that carries it and live with it for a month.</p>
+        <h2>Layer two: home, where the prices are honest</h2>
+        <p>The home bestsellers are the most straightforward purchases on the site, because a cushion or a candle does one job visibly. A velvet fringed cushion at £135.00, a 200g scented candle at £59.00, a cotton sateen duvet cover set at £395.00: these are not cheap, and they are not pretending to be. The test is whether you would still want the object if the print were plain. If the answer is yes, it is furniture. If the answer is no, you are buying a label.</p>
+        <table class="price-table">
+            <thead><tr><th>Item</th><th>Price on the page</th><th>Buy it if</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Merry Reverie Scented Candle, 200g</td><td>£59.00</td><td>You want the scent without committing to a large object</td></tr>
+            <tr>
+            <td>Persian Garden Rectangular Velvet Cushion</td><td>£110.00</td><td>The print suits a room you already have</td></tr>
+            <tr>
+            <td>Melbury Velvet Fringed Cushion</td><td>£135.00</td><td>One accent cushion, not a set of four</td></tr>
+            <tr>
+            <td>Hera Cotton Sateen King Duvet Cover Set</td><td>£395.00</td><td>You are replacing bedding, not decorating</td></tr>
+            <tr>
+            <td>The Liberty Stage Tana Lawn™ Cotton Pyjama Set</td><td>£225.00</td><td>The print is the point and you sleep in it weekly</td></tr>
+            <tr>
+            <td>Archive Garden Spot Metallics Crepe de Chine</td><td>£80.00</td><td>You sew, and want a small length of a print</td></tr>
+            <tr>
+            <td>Iphis Carline Rose Zipped Marlborough Tote Bag</td><td>£550.00</td><td>You will carry it daily for years</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=3fa4R3OPXmb6xA5f73WOHzUJH9CpXATHIMHHKRlrXTJ7_byVsPmBOp_aGpqDm5go5NtZx28CCiVFNgiNCaGhWLvfeDpwdwQFAt3OMDPw_c_c&new=https%3A%2F%2Fwww.libertylondon.com%2Fus%2Fhome" target="_blank" rel="sponsored nofollow noopener">Shop Libertylondon</a>.</p>
+        <h2>Layer three: the beauty hall and the gift thresholds</h2>
+        <p>Beauty at Liberty is mostly other people’s brands, which changes how you should shop it. The brands set their own prices, so the store competes on gifting rather than on discount: the site runs a free beauty gift when you spend over £125 on Guerlain products. That is a threshold, not a saving, and the difference matters. If you were going to spend £125 on that brand anyway, the gift is free. If you were going to spend £60, the extra £65 is the most expensive free gift you will ever accept. Buy the product you came for and let the threshold pass you by.</p>
+        <h2>The £285 calendar, and the arithmetic behind it</h2>
+        <p>The Beauty Advent Calendar is the single most promoted object on the site, and the store describes it as worth over <strong>£1,300</strong> for <strong>£285</strong>. That claim is the store’s own valuation of the contents at full retail, and it is worth reading as exactly that: a valuation, not a saving you can bank. The honest question is whether you would buy even a third of the contents at full price. If the answer is no, £285 is a large amount spent to receive a lot of small things you did not choose. If the answer is yes, it is one of the few calendars where the contents are the point.</p>
+        <h2>Delivery and returns change the maths</h2>
+        <p>Standard UK delivery is free, and returns run for 30 days, which makes a single cushion or a pair of pyjamas a low-risk order. International delivery is free to selected territories, and the store also advertises free returns worldwide, but the list of territories is the part to check before you fill a basket: a free delivery promise that does not cover your address is simply a delivery charge. For fabric, order swatches first, because colour on a screen is a rendering.</p>
+        <h2>What to skip</h2>
+        <p>Skip the Christmas ornaments unless you already own a tree you decorate in a scheme, because a £29.95 velvet taxi is a lovely object that needs somewhere to live eleven months a year. Skip the second cushion in the same print: two identical cushions read as a set, and a set reads as a catalogue page. Skip the designer collaboration pieces if you have never worn the house’s own cut. And skip anything bought only because a gift threshold was within reach.</p>
+        <h2>Six checks before you pay</h2>
+        <ul>
+            <li>Identify which of the three layers you are shopping, and stay in it.</li>
+            <li>For fabric, order a swatch before you order a length.</li>
+            <li>For home, ask whether you would want the object with a plain surface.</li>
+            <li>For beauty, check the gift threshold against what you already intended to spend.</li>
+            <li>For the calendar, price the contents you would actually use, not the stated worth.</li>
+            <li>Confirm that your delivery territory is covered before you build the basket.</li>
+        </ul>
+        <blockquote><p>A print you love is worth £225 on a pyjama set. The same print on a £550 bag is a different purchase wearing the same clothes.</p></blockquote>
+        <h2>The order that works</h2>
+        <p>Start with one small object in a print you have seen in person or in a swatch: a candle, a cushion, a scarf ring. Add a textile only when you know the print survives daily life in your room. Then consider the clothing, where Tana Lawn™ cotton does the work and the price is justified by wear rather than by label. Leave the calendar and the gift thresholds until December, when they are genuinely useful, and buy them for people who asked rather than for people you are trying to impress.</p>
+        <div class="buy-block">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=3fa4R3OPXmb6xA5f73WOHzUJH9CpXATHIMHHKRlrXTJ7_byVsPmBOp_aGpqDm5go5NtZx28CCiVFNgiNCaGhWLvfeDpwdwQFAt3OMDPw_c_c&new=https%3A%2F%2Fwww.libertylondon.com%2Fus%2Fhome" target="_blank" rel="sponsored nofollow noopener">Shop Liberty London</a></p>
+        </div>
+        <p>Liberty is at its best when you buy the print rather than the brand: a length of fabric, a single cushion, a pyjama set you will actually sleep in. The store is expensive in a way that is at least legible, and the free UK delivery and 30-day returns mean a first order carries little risk. Start small, check the swatch, and let the second purchase be the one that costs real money.</p>
+        <p style="font-size:13px;color:#888;">Libertylondon 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=3fa4R3OPXmb6xA5f73WOHzUJH9CpXATHIMHHKRlrXTJ7_byVsPmBOp_aGpqDm5go5NtZx28CCiVFNgiNCaGhWLvfeDpwdwQFAt3OMDPw_c_c&new=https%3A%2F%2Fwww.libertylondon.com%2Fus%2Fhome" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>TopPick Reviews</h4>
+                <p>Independent review &amp; buying guide site covering fashion, home, pets, travel and everything in between. Honest verdicts, real experience.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Fashion &amp; Apparel</a>
+                <a href="#">Home &amp; Living</a>
+                <a href="#">Pets &amp; Pet Care</a>
+                <a href="#">Travel &amp; Flights</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 TopPick Reviews. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+</body>
+</html>

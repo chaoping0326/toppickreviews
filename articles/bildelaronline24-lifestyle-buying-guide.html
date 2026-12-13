@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bildelaronline24: så väljer du rätt del till bilen | TopPick Reviews</title>
+    <meta name="description" content="Så handlar du reservdelar på Bildelaronline24.se: sök på registreringsnummer, välj rätt skick, jämför bromsdelar och däck – och undvik de dyra fällorna.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#262A2E;
+            --ink-soft:#4A5058;
+            --cream:#FAF7F2;
+            --cream-deep:#F1EBE1;
+            --terracotta:#C4552D;
+            --amber:#E8A33D;
+            --sage:#6F8F6C;
+            --white:#FFFFFF;
+            --muted:#8A8F96;
+            --line:#E6DED0;
+            --shadow:0 8px 24px rgba(38,42,46,0.10);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'Inter',sans-serif; background:var(--cream); color:var(--ink-soft); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Manrope',sans-serif; color:var(--ink); font-weight:700; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+        header {
+            position:sticky;
+            top:0;
+            z-index:999;
+            background:rgba(255,255,255,0.92);
+            backdrop-filter:blur(10px);
+            border-bottom:1px solid var(--line);
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:72px; }
+        .logo { font-family:'Manrope',sans-serif; font-size:23px; font-weight:700; color:var(--ink); text-decoration:none; letter-spacing:-0.5px; }
+        .logo span { color:var(--terracotta); }
+        .nav-links a { color:var(--ink-soft); text-decoration:none; margin-left:32px; font-size:15px; transition:var(--transition); }
+        .nav-links a:hover { color:var(--terracotta); }
+        .article-wrap { max-width:800px; margin:60px auto; }
+        .post-meta { color:var(--terracotta); font-size:14px; font-weight:600; margin-bottom:20px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:30px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:25px; margin:44px 0 16px; }
+        .article-body h3 { font-size:19px; margin:30px 0 12px; color:var(--ink-soft); }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--ink); }
+        .article-body a:not(.btn-dark) { color:var(--terracotta); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-dark):hover { color:var(--amber); text-decoration:underline; }
+        .tip-box {
+            background:rgba(111,143,108,0.08);
+            border-left:3px solid var(--sage);
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .tip-box strong { color:var(--sage); }
+        .warn-box {
+            background:rgba(208,90,90,0.06);
+            border-left:3px solid #D05A5A;
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .warn-box strong { color:#D05A5A; }
+        .price-table {
+            width:100%;
+            border-collapse:collapse;
+            margin:26px 0 30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:12px;
+            overflow:hidden;
+            font-size:15px;
+        }
+        .price-table th { background:var(--ink); color:#fff; text-align:left; padding:13px 16px; font-family:'Manrope',sans-serif; font-size:14px; letter-spacing:0.3px; }
+        .price-table td { padding:12px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        .price-table tr:last-child td { border-bottom:none; }
+        .price-table td:first-child { color:var(--ink); font-weight:600; }
+        .price-table td:nth-child(2) { color:var(--terracotta); font-weight:600; }
+        .pick-grid {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:30px 0 40px;
+        }
+        .pick-card {
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+            padding:24px 24px 22px;
+            transition:var(--transition);
+        }
+        .pick-card:hover { border-color:var(--terracotta); box-shadow:var(--shadow); }
+        .pick-card .pick-tag {
+            display:inline-block;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:0.6px;
+            text-transform:uppercase;
+            color:var(--sage);
+            background:rgba(111,143,108,0.10);
+            padding:4px 10px;
+            border-radius:20px;
+            margin-bottom:12px;
+        }
+        .pick-card h3 { margin:0 0 8px; font-size:18px; }
+        .pick-card .pick-price { color:var(--terracotta); font-weight:700; font-family:'Manrope',sans-serif; margin-bottom:10px; }
+        .pick-card p { font-size:15px; margin-bottom:0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:30px;
+            margin:40px 0;
+            padding:30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+        }
+        .pros h3 { color:var(--sage); margin-bottom:15px; }
+        .cons h3 { color:#D05A5A; margin-bottom:15px; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; }
+        .buy-block {
+            text-align:center;
+            padding:40px;
+            background:linear-gradient(135deg, var(--ink), #3A4048);
+            border-radius:14px;
+            margin:50px 0;
+            box-shadow:var(--shadow);
+        }
+        .buy-block h3 { color:#fff; margin-bottom:14px; font-size:24px; }
+        .buy-block p { color:#C9C5BE; margin-bottom:24px; }
+        .btn-dark {
+            display:inline-block;
+            padding:15px 40px;
+            background:var(--terracotta);
+            color:#fff;
+            text-decoration:none;
+            font-weight:600;
+            border-radius:30px;
+            transition:var(--transition);
+        }
+        .btn-dark:hover { background:var(--amber); transform:translateY(-3px); box-shadow:var(--shadow); }
+        .related-posts { margin-top:70px; }
+        .related-posts h2 { text-align:center; margin-bottom:30px; }
+        .related-posts a { color:var(--terracotta); text-decoration:none; }
+        .related-posts a:hover { color:var(--ink); }
+        footer {
+            background:var(--ink);
+            padding:60px 0 30px;
+            margin-top:80px;
+        }
+        .footer-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:40px;
+            margin-bottom:50px;
+        }
+        .footer-col h4 { color:#fff; margin-bottom:20px; font-size:18px; }
+        .footer-col p { color:#B6B3AC; font-size:14px; }
+        .footer-col a {
+            display:block;
+            color:#B6B3AC;
+            text-decoration:none;
+            margin-bottom:10px;
+            font-size:14px;
+            transition:var(--transition);
+        }
+        .footer-col a:hover { color:var(--amber); }
+        .copyright {
+            text-align:center;
+            color:#8E8B85;
+            font-size:13px;
+            padding-top:20px;
+            border-top:1px solid rgba(255,255,255,0.12);
+        }
+        @media(max-width:768px) {
+            .pros-cons, .pick-grid { grid-template-columns:1fr; }
+            .footer-grid { grid-template-columns:1fr 1fr; }
+            .article-wrap h1 { font-size:28px; }
+        }
+        @media(max-width:600px) {
+            .footer-grid { grid-template-columns:1fr; }
+            .nav-links { display:none; }
+            .price-table { font-size:14px; }
+            .price-table th, .price-table td { padding:10px 10px; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Top<span>Pick</span> Reviews</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">Buying Guides</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published: September 25, 2026 | Category: Auto Parts</div>
+    <h1>Bildelaronline24: så väljer du rätt del till bilen</h1>
+
+    <div class="article-body">
+        <p>Bildelaronline24.se är byggd kring ett enda antagande: du vet vilken bil du har och du vill inte bläddra i onödan. Sökfältet högst upp tar registreringsnummer, och katalogen kan också filtreras på märke, modell och motor. Bakom sökningen ligger ett sortiment som sajten själv anger till över 5 000 000 reservdelar. Det gör butiken bred, men det gör också att den som börjar i kategoriträdet i stället för hos sitt eget fordon oftast hamnar i fel del. Börja därför alltid med bilen och låt kategorierna komma efteråt.</p>
+        <h2>Så hittar du rätt del</h2>
+        <p>Välj märke, modell och motor, eller sök på registreringsnummer, innan du tittar på pris. Först när fordonet är valt blir kategorierna meningsfulla: bromsskivor, bromsbelägg, stötdämpare, hjullager, kamremssats, filter, avgassystem och hjulupphängning visas då bara i de utföranden som faktiskt passar. Sajten har också ett däckcenter där du väljer efter säsong, bilmärke och storlek, samt egna avdelningar för biltillbehör, bilvårdsprodukter, verktyg och utrustning samt motorolja. Hittar du inte bilen i katalogen finns en kundtjänst som hjälper dig att hitta rätt, och det går snabbare än att gissa bland närliggande modeller.</p>
+        <h2>Tre delar att börja med</h2>
+        <table class="price-table">
+            <thead><tr><th>Del</th><th>Varför just den</th><th>Pris på sidan</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>BOSCH bromsbelägg BP041</td><td>Den slitdel som byts oftast och där kvaliteten märks direkt.</td><td>183,38 kr</td></tr>
+            <tr>
+            <td>BREMBO bromsskiva 09.B436.51</td><td>Framaxel, 295x28 mm, hålad och ventilerad invändigt.</td><td>777,58 kr</td></tr>
+            <tr>
+            <td>MANNOL motorolja 5W-30, 5 liter</td><td>Delsyntet som täcker många vanliga tillverkarspecifikationer.</td><td>393,88 kr</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=142bvT4JfPLLyrmmrSLErXf_a_a81Yi_bgdBmuiogc4_a6uIjTk3mUncmMztrd8RL0qg1POZybO2Mcx8gZJ8SNIAs5USmOefQXg8f3CtxQ_c_c&new=https%3A%2F%2Fwww.bildelaronline24.se%2F" target="_blank" rel="sponsored nofollow noopener">Shop Bildelaronline24</a>.</p>
+        <p>Ta bromsarna först om pedalen redan känns svag, oljan först om du servar själv, och skivor och belägg tillsammans om hjulet ändå ska av. Alla priser på sidan anges inklusive 25 procents moms men exklusive leveranskostnad, så jämför slutsumman i kassan och inte bara artikelpriset. En billig del som tillkommer med frakt och stomavgift kan bli dyrare än en dyrare del med fri frakt.</p>
+        <h2>Däck eller delar – två olika köp</h2>
+        <p>Däcken är en egen butik inuti butiken. Du väljer sommardäck, vinterdäck eller helårsdäck och filtrerar sedan på bilmärke och storlek. Den ordningen är rätt, eftersom storleken styr utbudet långt mer än märket gör. För reservdelar gäller motsatsen: där är det artikeln som styr, och tillverkaren avgör ofta hur länge delen håller. BREMBO och ATE på bromssidan, SKF på lager och kamrem, SACHS och TRW på fjädring och dämpning, BOSCH och HELLA på el och belysning, MANNOL och febi bilstein på service. Välj tillverkare efter hur länge du tänker behålla bilen, inte efter vad som råkar ligga först i listan.</p>
+        <h2>Artikelnummer och OEM-koder</h2>
+        <p>Varje artikel visas med tillverkarens objektnummer, och för många delar även med den rekommenderade originalkoden. Det är den uppgiften du ska jämföra med, inte produktnamnet. Bromsbelägg från BOSCH kan heta samma sak i flera utföranden men ha olika artikelnummer beroende på bromssystem, och ett hjullager kan skilja sig på antal fälghål och flänsdiameter mellan två bilar som ser likadana ut. Skriv av numret från den gamla delen eller slå upp det i bilens dokumentation och sök på det direkt i butiken. Sajten har också listor över populära modeller och mest köpta originalkoder om du vill se vad andra köpt till samma bil.</p>
+        <h2>Bromsar, fjädring och kamrem</h2>
+        <p>Det är inom de tre områdena som prisskillnaderna är störst och där ett felköp kostar mest. En kamremssats med vattenpump och packningar ligger betydligt högre i pris än en enkel sats, men bytet är dyrare än delen och en komplett sats sparar en andra nedmontering. Stötdämpare byts parvis per axel, så räkna två delar även när bara den ena läcker. Bromsskivor finns i flera nivåer, från enkel ventilerad till slitsad och hålad, och den dyrare skivan ger ingen nytta om belägget inte matchar den. Kontrollera därför alltid mått, position och antal hål innan du lägger delarna i varukorgen.</p>
+        <h2>Vad du bör kontrollera före köp</h2>
+        <ul>
+            <li>Att delen är listad för din exakta motor och inte bara för modellen.</li>
+            <li>Att skicket står som helt nytt om du inte medvetet köper en återtillverkad del.</li>
+            <li>Att priset är inklusive moms men exklusive frakt – frakten tillkommer i kassan.</li>
+            <li>Att det finns en returväg om delen inte passar, innan du monterar den.</li>
+        </ul>
+        <p>Skicket är den uppgift som oftast förbises. Ett bromsok kan listas som återtillverkat och då anges priset exklusive en stomavgift, vilket gör att slutsumman blir märkbart högre än artikelpriset. En ny del, som SKF VKBA 7479 hjullagersats med inbyggd ABS-sensor för 1 050,28 kr, har ingen sådan efterräkning och är därför det enklare köpet om du vill kunna räkna ut totalsumman i förväg. Läs också igenom de tekniska uppgifterna, eftersom mått och gängor skiljer sig mellan årsmodeller som ser identiska ut.</p>
+        <blockquote><p>Börja med bilen, inte med kategorin – resten av butiken är byggd för att följa det valet.</p></blockquote>
+        <h2>Vad du inte ska köpa</h2>
+        <p>Köp inte bromsbelägg utan att kontrollera om bilen har slitvarnare, och blanda inte skivor och belägg från två olika bromssystem om du inte vet att de passar ihop. Köp inte en kamremssats enbart på pris när bilen ska behållas länge. Köp inte motorolja i storpack om oljan inte uppfyller tillverkarens krav, även om viskositeten står rätt på etiketten. Och köp inte verktyg du bara behöver en gång – låna eller hyr först, särskilt specialverktyg som bara används vid ett enda byte.</p>
+        <h2>Leverans och retur</h2>
+        <p>Sajten lyfter fram expressfrakt och snabb leverans över hela Sverige, med PostNord som angivet leveranssätt. Tänk också på att alla priser anges inklusive moms men exklusive leveranskostnad, vilket är värt att komma ihåg på tunga delar som bromsskivor och stötdämpare. Beställ därför delar som hör ihop i samma order, så att du inte står med halva bromsbytet när helgen kommer. Retur och ångerrätt regleras av butikens villkor, men en del som redan är monterad är svårare att lämna tillbaka, så kontrollera artikelnummer mot den gamla delen innan du börjar skruva.</p>
+        <h2>Kortversionen</h2>
+        <p>Sök på registreringsnummer, välj del, kontrollera skick, moms och frakt, och räkna klart totalsumman innan du betalar. Däck köper du efter säsong och storlek, reservdelar efter fordon och tillverkare. Priser och lager förändras hela tiden, så bekräfta den aktuella listningen på sidan innan du beställer, särskilt på delar där stomavgift eller frakt påverkar slutpriset.</p>
+        <div class="buy-block">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=142bvT4JfPLLyrmmrSLErXf_a_a81Yi_bgdBmuiogc4_a6uIjTk3mUncmMztrd8RL0qg1POZybO2Mcx8gZJ8SNIAs5USmOefQXg8f3CtxQ_c_c&new=https%3A%2F%2Fwww.bildelaronline24.se%2F" target="_blank" rel="sponsored nofollow noopener">Handla på Bildelaronline24</a></p>
+        </div>
+        <p>Bilen först, delen sedan, och slutsumman sist – då blir ett köp av reservdelar på nätet ungefär så enkelt som det är tänkt att vara. Kontrollera alltid den aktuella listningen för pris, skick och leveranstid innan du slutför ordern.</p>
+        <p style="font-size:13px;color:#888;">Bildelaronline24 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=142bvT4JfPLLyrmmrSLErXf_a_a81Yi_bgdBmuiogc4_a6uIjTk3mUncmMztrd8RL0qg1POZybO2Mcx8gZJ8SNIAs5USmOefQXg8f3CtxQ_c_c&new=https%3A%2F%2Fwww.bildelaronline24.se%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>TopPick Reviews</h4>
+                <p>Independent review &amp; buying guide site covering fashion, home, pets, travel and everything in between. Honest verdicts, real experience.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Fashion &amp; Apparel</a>
+                <a href="#">Home &amp; Living</a>
+                <a href="#">Pets &amp; Pet Care</a>
+                <a href="#">Travel &amp; Flights</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 TopPick Reviews. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+</body>
+</html>

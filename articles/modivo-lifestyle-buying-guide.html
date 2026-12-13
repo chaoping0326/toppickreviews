@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modivo: come scegliere le scarpe senza perdersi | TopPick Reviews</title>
+    <meta name="description" content="Guida pratica a modivo.it: come leggere il catalogo, quali marchi coprono quali ruoli, dove stanno gli sconti e cosa controllare prima di ordinare un paio.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#262A2E;
+            --ink-soft:#4A5058;
+            --cream:#FAF7F2;
+            --cream-deep:#F1EBE1;
+            --terracotta:#C4552D;
+            --amber:#E8A33D;
+            --sage:#6F8F6C;
+            --white:#FFFFFF;
+            --muted:#8A8F96;
+            --line:#E6DED0;
+            --shadow:0 8px 24px rgba(38,42,46,0.10);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'Inter',sans-serif; background:var(--cream); color:var(--ink-soft); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Manrope',sans-serif; color:var(--ink); font-weight:700; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+        header {
+            position:sticky;
+            top:0;
+            z-index:999;
+            background:rgba(255,255,255,0.92);
+            backdrop-filter:blur(10px);
+            border-bottom:1px solid var(--line);
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:72px; }
+        .logo { font-family:'Manrope',sans-serif; font-size:23px; font-weight:700; color:var(--ink); text-decoration:none; letter-spacing:-0.5px; }
+        .logo span { color:var(--terracotta); }
+        .nav-links a { color:var(--ink-soft); text-decoration:none; margin-left:32px; font-size:15px; transition:var(--transition); }
+        .nav-links a:hover { color:var(--terracotta); }
+        .article-wrap { max-width:800px; margin:60px auto; }
+        .post-meta { color:var(--terracotta); font-size:14px; font-weight:600; margin-bottom:20px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:30px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:25px; margin:44px 0 16px; }
+        .article-body h3 { font-size:19px; margin:30px 0 12px; color:var(--ink-soft); }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--ink); }
+        .article-body a:not(.btn-dark) { color:var(--terracotta); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-dark):hover { color:var(--amber); text-decoration:underline; }
+        .tip-box {
+            background:rgba(111,143,108,0.08);
+            border-left:3px solid var(--sage);
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .tip-box strong { color:var(--sage); }
+        .warn-box {
+            background:rgba(208,90,90,0.06);
+            border-left:3px solid #D05A5A;
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .warn-box strong { color:#D05A5A; }
+        .price-table {
+            width:100%;
+            border-collapse:collapse;
+            margin:26px 0 30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:12px;
+            overflow:hidden;
+            font-size:15px;
+        }
+        .price-table th { background:var(--ink); color:#fff; text-align:left; padding:13px 16px; font-family:'Manrope',sans-serif; font-size:14px; letter-spacing:0.3px; }
+        .price-table td { padding:12px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        .price-table tr:last-child td { border-bottom:none; }
+        .price-table td:first-child { color:var(--ink); font-weight:600; }
+        .price-table td:nth-child(2) { color:var(--terracotta); font-weight:600; }
+        .pick-grid {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:30px 0 40px;
+        }
+        .pick-card {
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+            padding:24px 24px 22px;
+            transition:var(--transition);
+        }
+        .pick-card:hover { border-color:var(--terracotta); box-shadow:var(--shadow); }
+        .pick-card .pick-tag {
+            display:inline-block;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:0.6px;
+            text-transform:uppercase;
+            color:var(--sage);
+            background:rgba(111,143,108,0.10);
+            padding:4px 10px;
+            border-radius:20px;
+            margin-bottom:12px;
+        }
+        .pick-card h3 { margin:0 0 8px; font-size:18px; }
+        .pick-card .pick-price { color:var(--terracotta); font-weight:700; font-family:'Manrope',sans-serif; margin-bottom:10px; }
+        .pick-card p { font-size:15px; margin-bottom:0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:30px;
+            margin:40px 0;
+            padding:30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+        }
+        .pros h3 { color:var(--sage); margin-bottom:15px; }
+        .cons h3 { color:#D05A5A; margin-bottom:15px; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; }
+        .buy-block {
+            text-align:center;
+            padding:40px;
+            background:linear-gradient(135deg, var(--ink), #3A4048);
+            border-radius:14px;
+            margin:50px 0;
+            box-shadow:var(--shadow);
+        }
+        .buy-block h3 { color:#fff; margin-bottom:14px; font-size:24px; }
+        .buy-block p { color:#C9C5BE; margin-bottom:24px; }
+        .btn-dark {
+            display:inline-block;
+            padding:15px 40px;
+            background:var(--terracotta);
+            color:#fff;
+            text-decoration:none;
+            font-weight:600;
+            border-radius:30px;
+            transition:var(--transition);
+        }
+        .btn-dark:hover { background:var(--amber); transform:translateY(-3px); box-shadow:var(--shadow); }
+        .related-posts { margin-top:70px; }
+        .related-posts h2 { text-align:center; margin-bottom:30px; }
+        .related-posts a { color:var(--terracotta); text-decoration:none; }
+        .related-posts a:hover { color:var(--ink); }
+        footer {
+            background:var(--ink);
+            padding:60px 0 30px;
+            margin-top:80px;
+        }
+        .footer-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:40px;
+            margin-bottom:50px;
+        }
+        .footer-col h4 { color:#fff; margin-bottom:20px; font-size:18px; }
+        .footer-col p { color:#B6B3AC; font-size:14px; }
+        .footer-col a {
+            display:block;
+            color:#B6B3AC;
+            text-decoration:none;
+            margin-bottom:10px;
+            font-size:14px;
+            transition:var(--transition);
+        }
+        .footer-col a:hover { color:var(--amber); }
+        .copyright {
+            text-align:center;
+            color:#8E8B85;
+            font-size:13px;
+            padding-top:20px;
+            border-top:1px solid rgba(255,255,255,0.12);
+        }
+        @media(max-width:768px) {
+            .pros-cons, .pick-grid { grid-template-columns:1fr; }
+            .footer-grid { grid-template-columns:1fr 1fr; }
+            .article-wrap h1 { font-size:28px; }
+        }
+        @media(max-width:600px) {
+            .footer-grid { grid-template-columns:1fr; }
+            .nav-links { display:none; }
+            .price-table { font-size:14px; }
+            .price-table th, .price-table td { padding:10px 10px; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Top<span>Pick</span> Reviews</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">Buying Guides</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published: September 17, 2026 | Category: Fashion</div>
+    <h1>Modivo: come scegliere le scarpe senza perdersi</h1>
+
+    <div class="article-body">
+        <p>La prima cosa che si nota aprendo modivo.it non è una scarpa: è la parete dei marchi. Reebok, New Balance, adidas, DC Shoes, Hunter, Nine West, Liu Jo, Karl Lagerfeld, Polo Ralph Lauren, Tommy Hilfiger, Boss, Guess, Kappa, G-Star, Rinascimento. Da lì si capisce subito che non è un negozio monomarca ma un grande magazzino online, e che il paio giusto va cercato per ruolo e per marchio, non scorrendo una lista infinita di modelli. Questa guida serve a restringere il campo prima di aprire il filtro.</p>
+        <h2>Com'è organizzato il catalogo</h2>
+        <p>La navigazione principale si divide in quattro ingressi: DONNA, UOMO, BAMBINO e BORSE. Il fatto che le borse abbiano un ingresso autonomo, invece di essere una sottocategoria dell'abbigliamento, dice molto su come è costruito il sito: la borsa è trattata come un reparto a sé, con un'assortimento che vale la pena guardare separatamente dalle scarpe. Sotto la navigazione scorre il carosello dei marchi, con la formula <em>Esplora l'offerta dei migliori marchi</em>: è il punto di partenza più rapido per capire se il brand che hai in testa è presente, prima ancora di cercarlo.</p>
+        <p>Il secondo livello è quello delle campagne. In home compaiono tre messaggi diversi: <strong>Nuova eleganza fino al -30%</strong>, <strong>Migliaia di prodotti scontati</strong> e una campagna di iscrizione chiamata <em>GUEST LIST</em>, con l'invito a entrare nella lista. Sono tre porte d'ingresso allo stesso magazzino, ognuna già filtrata: conviene aprire quella che corrisponde al tuo obiettivo.</p>
+        <h2>Le sneaker: tre livelli, non trenta</h2>
+        <p>Il modo più rapido per orientarsi tra le sneaker è dividere i marchi per funzione invece di scorrere i modelli. Al primo livello stanno i marchi sportivi veri, Reebok, adidas e New Balance: sono quelli su cui ha senso cercare una scarpa da camminare tutto il giorno, perché il catalogo è profondo e le taglie tendono a essere complete. Al secondo livello sta la fascia street e skate, con DC Shoes, Kappa e G-Star: qui il modello conta più del brand, e la scarpa si compra per la forma, non per il logo.</p>
+        <p>Il terzo livello è quello elegante e casual curato, dove troviamo Nine West, Liu Jo, Karl Lagerfeld, Polo Ralph Lauren, Tommy Hilfiger e Boss. È la fascia in cui si concentrano le occasioni sbagliate: si compra una sneaker bianca «da abbinare a tutto» e si scopre che il marchio la costruisce su una forma stretta, pensata per un piede diverso dal proprio.</p>
+        <h2>Stivali e stagione: dove Hunter cambia le regole</h2>
+        <p>Hunter è il nome che nel carosello dei marchi segnala immediatamente una cosa: gli stivali. Se l'obiettivo è un paio da maltempo, partire da quel marchio è più sensato che filtrare per categoria, perché il resto dell'assortimento invernale è molto più eterogeneo. Con gli stivali alti vale una regola pratica: il numero si sceglie sul piede nudo, non su quello con il calzetto grosso. Se invece cerchi un'alternativa più elegante allo stivale tecnico, Nine West e Liu Jo coprono quella richiesta nello stesso catalogo.</p>
+        <h2>Le borse: perché conviene guardarle dopo</h2>
+        <p>Il reparto BORSE è ampio e tentatore, ma l'ordine giusto è scarpe prima, borsa dopo. Il motivo è banale: la borsa si sceglie sul colore e sul materiale delle scarpe che porti davvero, non su quelle che immagini di portare. La sezione <em>Migliaia di prodotti scontati</em> include anche le borse, quindi è facile finire con due acquisti scontati che non si parlano tra loro. Un paio di sneaker sportive e una borsa strutturata funzionano; due pezzi dello stesso registro rischiano di annullarsi.</p>
+        <table class="price-table">
+            <thead><tr><th>Marchio</th><th>Ruolo nel guardaroba</th><th>Quando comprarlo</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Reebok, adidas, New Balance</td><td>Sneaker da tutti i giorni</td><td>Quando ti serve un paio da camminare, non da esibire</td></tr>
+            <tr>
+            <td>DC Shoes, Kappa, G-Star</td><td>Street e skate</td><td>Quando la forma del modello conta più del marchio</td></tr>
+            <tr>
+            <td>Nine West, Liu Jo</td><td>Elegante e cerimonia</td><td>Quando hai già il resto dell'outfit e manca solo la scarpa</td></tr>
+            <tr>
+            <td>Hunter</td><td>Stivali da maltempo</td><td>A inizio stagione, prima che le taglie si assottiglino</td></tr>
+            <tr>
+            <td>Karl Lagerfeld, Boss, Polo Ralph Lauren</td><td>Casual curato</td><td>Quando vuoi un paio riconoscibile ma non tecnico</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=dc63zdBPtPHQUCb4oFgnop1ivhrVfrp5RDYZdAAjrFlkvaeVaX5_bTkgrapLpP_b8KXsdMsuqhMpCzgUucUNX05HgEsxikYs_aN94gLxA_c_c&new=https%3A%2F%2Fmodivo.it%2F" target="_blank" rel="sponsored nofollow noopener">Shop Modivo</a>.</p>
+        <h2>Gli sconti: come leggerli senza farsi ingannare</h2>
+        <p>Le due campagne più visibili in home sono quella fino al -30% e quella dei prodotti scontati. Sono selezioni diverse, e la stessa scarpa può stare in una campagna e non nell'altra: se un modello ti interessa, aprirlo dalla scheda marchio e confrontarlo con la selezione scontata è il modo più sicuro per capire quale prezzo si applica. I prezzi validi sono sempre quelli indicati sulla scheda del prodotto, perché cambiano con la campagna e con la taglia disponibile; nessuna guida può dirti in anticipo quanto costerà un paio la settimana prossima.</p>
+        <h2>Taglia e resa: cosa controllare prima di pagare</h2>
+        <p>La vestibilità cambia da marchio a marchio, e nello stesso marchio cambia tra una linea sportiva e una linea elegante. Prima di confermare, tre controlli: la misura dichiarata nella scheda, il tipo di calzata (se il modello è descritto come stretto o comodo) e il colore reale, che nelle foto di catalogo è quasi sempre più freddo o più chiaro. Se esiti tra due numeri, prendi il più grande solo se la scarpa è chiusa e invernale.</p>
+        <h2>Cosa evitare</h2>
+        <p>Tre errori ricorrenti. Il primo è comprare due paia dello stesso registro nella stessa sessione, per esempio due sneaker bianche di marchi diversi: sembrano diverse in foto e identiche ai piedi. Il secondo è comprare la scarpa di tendenza del marchio sbagliato, cioè un modello elegante da un brand sportivo o una sneaker tecnica da un marchio di cerimonia: il prezzo è simile, la costruzione no. Il terzo è dimenticare il reparto BAMBINO, che sullo stesso sito copre le taglie dei bambini e permette di abbinare genitore e figlio senza cambiare negozio.</p>
+        <ul>
+            <li>Parti dal ruolo della scarpa, non dal marchio: camminare, lavorare, uscire la sera, maltempo.</li>
+            <li>Apri la selezione scontata e la scheda marchio per lo stesso modello, e confronta.</li>
+            <li>Controlla la calzata dichiarata prima di scegliere tra due numeri.</li>
+            <li>Compra le scarpe prima della borsa, non il contrario.</li>
+            <li>Se cerchi stivali, guarda Hunter per primi e da lì confronta il resto.</li>
+        </ul>
+        <blockquote><p>Su un catalogo così ampio la domanda giusta non è quale scarpa comprare, ma quale ruolo nel guardaroba ti manca: da lì il marchio si sceglie in due minuti.</p></blockquote>
+        <div class="buy-block">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=dc63zdBPtPHQUCb4oFgnop1ivhrVfrp5RDYZdAAjrFlkvaeVaX5_bTkgrapLpP_b8KXsdMsuqhMpCzgUucUNX05HgEsxikYs_aN94gLxA_c_c&new=https%3A%2F%2Fmodivo.it%2F" target="_blank" rel="sponsored nofollow noopener">Scopri Modivo</a></p>
+        </div>
+        <p>Modivo funziona bene se lo tratti come un magazzino organizzato e non come una vetrina: quattro ingressi, un carosello di marchi, due campagne sconti e un reparto borse separato. Decidi prima il ruolo della scarpa, poi il marchio, poi la taglia. Il resto, dal prezzo alla disponibilità, si legge sulla scheda del prodotto nel momento in cui apri il carrello.</p>
+        <p style="font-size:13px;color:#888;">Modivo 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=dc63zdBPtPHQUCb4oFgnop1ivhrVfrp5RDYZdAAjrFlkvaeVaX5_bTkgrapLpP_b8KXsdMsuqhMpCzgUucUNX05HgEsxikYs_aN94gLxA_c_c&new=https%3A%2F%2Fmodivo.it%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>TopPick Reviews</h4>
+                <p>Independent review &amp; buying guide site covering fashion, home, pets, travel and everything in between. Honest verdicts, real experience.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Fashion &amp; Apparel</a>
+                <a href="#">Home &amp; Living</a>
+                <a href="#">Pets &amp; Pet Care</a>
+                <a href="#">Travel &amp; Flights</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 TopPick Reviews. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+</body>
+</html>

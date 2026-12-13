@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoDoc Portugal: Comprar peças pela matrícula, sem devolver a dobrar | TopPick Reviews</title>
+    <meta name="description" content="Guia prático para comprar no catálogo AUTODOC em Portugal: pesquisa pela matrícula, preços com IVA, prazos de entrega e a devolução alargada.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#262A2E;
+            --ink-soft:#4A5058;
+            --cream:#FAF7F2;
+            --cream-deep:#F1EBE1;
+            --terracotta:#C4552D;
+            --amber:#E8A33D;
+            --sage:#6F8F6C;
+            --white:#FFFFFF;
+            --muted:#8A8F96;
+            --line:#E6DED0;
+            --shadow:0 8px 24px rgba(38,42,46,0.10);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'Inter',sans-serif; background:var(--cream); color:var(--ink-soft); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Manrope',sans-serif; color:var(--ink); font-weight:700; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+        header {
+            position:sticky;
+            top:0;
+            z-index:999;
+            background:rgba(255,255,255,0.92);
+            backdrop-filter:blur(10px);
+            border-bottom:1px solid var(--line);
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:72px; }
+        .logo { font-family:'Manrope',sans-serif; font-size:23px; font-weight:700; color:var(--ink); text-decoration:none; letter-spacing:-0.5px; }
+        .logo span { color:var(--terracotta); }
+        .nav-links a { color:var(--ink-soft); text-decoration:none; margin-left:32px; font-size:15px; transition:var(--transition); }
+        .nav-links a:hover { color:var(--terracotta); }
+        .article-wrap { max-width:800px; margin:60px auto; }
+        .post-meta { color:var(--terracotta); font-size:14px; font-weight:600; margin-bottom:20px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:30px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:25px; margin:44px 0 16px; }
+        .article-body h3 { font-size:19px; margin:30px 0 12px; color:var(--ink-soft); }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--ink); }
+        .article-body a:not(.btn-dark) { color:var(--terracotta); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-dark):hover { color:var(--amber); text-decoration:underline; }
+        .tip-box {
+            background:rgba(111,143,108,0.08);
+            border-left:3px solid var(--sage);
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .tip-box strong { color:var(--sage); }
+        .warn-box {
+            background:rgba(208,90,90,0.06);
+            border-left:3px solid #D05A5A;
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .warn-box strong { color:#D05A5A; }
+        .price-table {
+            width:100%;
+            border-collapse:collapse;
+            margin:26px 0 30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:12px;
+            overflow:hidden;
+            font-size:15px;
+        }
+        .price-table th { background:var(--ink); color:#fff; text-align:left; padding:13px 16px; font-family:'Manrope',sans-serif; font-size:14px; letter-spacing:0.3px; }
+        .price-table td { padding:12px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        .price-table tr:last-child td { border-bottom:none; }
+        .price-table td:first-child { color:var(--ink); font-weight:600; }
+        .price-table td:nth-child(2) { color:var(--terracotta); font-weight:600; }
+        .pick-grid {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:30px 0 40px;
+        }
+        .pick-card {
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+            padding:24px 24px 22px;
+            transition:var(--transition);
+        }
+        .pick-card:hover { border-color:var(--terracotta); box-shadow:var(--shadow); }
+        .pick-card .pick-tag {
+            display:inline-block;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:0.6px;
+            text-transform:uppercase;
+            color:var(--sage);
+            background:rgba(111,143,108,0.10);
+            padding:4px 10px;
+            border-radius:20px;
+            margin-bottom:12px;
+        }
+        .pick-card h3 { margin:0 0 8px; font-size:18px; }
+        .pick-card .pick-price { color:var(--terracotta); font-weight:700; font-family:'Manrope',sans-serif; margin-bottom:10px; }
+        .pick-card p { font-size:15px; margin-bottom:0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:30px;
+            margin:40px 0;
+            padding:30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+        }
+        .pros h3 { color:var(--sage); margin-bottom:15px; }
+        .cons h3 { color:#D05A5A; margin-bottom:15px; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; }
+        .buy-block {
+            text-align:center;
+            padding:40px;
+            background:linear-gradient(135deg, var(--ink), #3A4048);
+            border-radius:14px;
+            margin:50px 0;
+            box-shadow:var(--shadow);
+        }
+        .buy-block h3 { color:#fff; margin-bottom:14px; font-size:24px; }
+        .buy-block p { color:#C9C5BE; margin-bottom:24px; }
+        .btn-dark {
+            display:inline-block;
+            padding:15px 40px;
+            background:var(--terracotta);
+            color:#fff;
+            text-decoration:none;
+            font-weight:600;
+            border-radius:30px;
+            transition:var(--transition);
+        }
+        .btn-dark:hover { background:var(--amber); transform:translateY(-3px); box-shadow:var(--shadow); }
+        .related-posts { margin-top:70px; }
+        .related-posts h2 { text-align:center; margin-bottom:30px; }
+        .related-posts a { color:var(--terracotta); text-decoration:none; }
+        .related-posts a:hover { color:var(--ink); }
+        footer {
+            background:var(--ink);
+            padding:60px 0 30px;
+            margin-top:80px;
+        }
+        .footer-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:40px;
+            margin-bottom:50px;
+        }
+        .footer-col h4 { color:#fff; margin-bottom:20px; font-size:18px; }
+        .footer-col p { color:#B6B3AC; font-size:14px; }
+        .footer-col a {
+            display:block;
+            color:#B6B3AC;
+            text-decoration:none;
+            margin-bottom:10px;
+            font-size:14px;
+            transition:var(--transition);
+        }
+        .footer-col a:hover { color:var(--amber); }
+        .copyright {
+            text-align:center;
+            color:#8E8B85;
+            font-size:13px;
+            padding-top:20px;
+            border-top:1px solid rgba(255,255,255,0.12);
+        }
+        @media(max-width:768px) {
+            .pros-cons, .pick-grid { grid-template-columns:1fr; }
+            .footer-grid { grid-template-columns:1fr 1fr; }
+            .article-wrap h1 { font-size:28px; }
+        }
+        @media(max-width:600px) {
+            .footer-grid { grid-template-columns:1fr; }
+            .nav-links { display:none; }
+            .price-table { font-size:14px; }
+            .price-table th, .price-table td { padding:10px 10px; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Top<span>Pick</span> Reviews</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">Buying Guides</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published: September 27, 2026 | Category: Auto Parts</div>
+    <h1>AutoDoc Portugal: Comprar peças pela matrícula, sem devolver a dobrar</h1>
+
+    <div class="article-body">
+        <p>Há um momento em qualquer carro usado em que a oficina liga a dizer um valor e é preciso decidir, em dois minutos, entre aceitar e ir procurar as peças sozinho. É aí que a pesquisa pela matrícula deixa de ser um detalhe de site e passa a ser a diferença entre uma encomenda certa e duas tentativas erradas. A AUTODOC construiu o catálogo português exatamente em torno desse momento: introduza a matrícula, o sistema cruza a configuração do veículo e devolve apenas peças compatíveis. O resto do trabalho é escolher bem dentro dessa lista, e é sobre isso que vale a pena pensar antes de clicar.</p>
+        <h2>A Matrícula Resolve Metade do Problema</h2>
+        <p>A base de dados cobre 85 mil configurações de modelos, 176 marcas de automóveis, 23 de camiões e 154 de motociclos, e é por isso que a pesquisa pela matrícula funciona melhor do que a navegação por marca e modelo: duas versões do mesmo ano podem usar materiais diferentes de pastilhas ou discos, e a matrícula distingue-as. O que a matrícula não resolve é a escolha entre qualidade e preço dentro da mesma aplicação. Aí entram os 2.700 fabricantes do catálogo, onde convivem nomes como ATE, Bosch, Continental, Hella, Meyle, Sachs e TRW com as marcas próprias RIDEX, RIDEX PLUS e RIDEX REMAN. Para um carro que faz muitos quilómetros, a peça de marca é o seguro mais barato; para um carro antigo de cidade, uma marca própria cumpre a função desde que a especificação coincida.</p>
+        <h2>O Que Vale a Pena Comprar Online</h2>
+        <p>Nem todas as peças são boas candidatas a encomenda. Consumíveis e componentes com referência fechada — filtros de óleo, ar e habitáculo, pastilhas, discos, escovas, velas, amortecedores, kits de distribuição, óleo de motor — são os que correm menos risco, porque a compatibilidade é verificada por número e não por medida. Já peças de carroçaria, vidros e tudo o que dependa de cor ou de acabamento exigem confirmação do código exato, porque a foto mostra a forma e não o tom. A regra prática é simples: se a peça se identifica por referência, compre online; se se identifica por aspeto, confirme primeiro. O catálogo está organizado em 38 categorias e centenas de subcategorias, o que ajuda a perceber onde está cada coisa, mas não substitui a leitura da ficha técnica.</p>
+        <table class="price-table">
+            <thead><tr><th>Grupo de peças</th><th>Porque funciona bem online</th><th>O que confirmar</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Filtros e óleos</td><td>Referência fechada e preço competitivo</td><td>Norma do óleo e intervalo de substituição</td></tr>
+            <tr>
+            <td>Travões (pastilhas e discos)</td><td>Dimensões verificadas pela matrícula</td><td>Diâmetro do disco e tipo de sensor de desgaste</td></tr>
+            <tr>
+            <td>Amortecedores e suspensão</td><td>Aplicação bem definida por versão</td><td>Se o conjunto inclui topo e rolamento</td></tr>
+            <tr>
+            <td>Distribuição e correias</td><td>Kits completos com tensores</td><td>Se o kit inclui bomba de água</td></tr>
+            <tr>
+            <td>Carroçaria e ótica</td><td>Bom para referências exatas</td><td>Código da peça e lado de montagem</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=316ekG8lZY2oNbQqdLGXW0ps1wB1sex5SC2aB9XQ9jKaA9cNEpgOZF28m13V9aIwvvVzw59J6ESaQLKtqyqTANGWk_bWEGPGW_bHwZxw_c_c&new=https%3A%2F%2Fwww.auto-doc.pt%2F" target="_blank" rel="sponsored nofollow noopener">Shop Auto Doc</a>.</p>
+        <h2>Preços, IVA e o Custo Escondido dos Portes</h2>
+        <p>Os preços do site são apresentados com 23% de IVA incluído e com os portes de entrega não incluídos, o que é transparente mas obriga a uma conta que muita gente esquece: uma encomenda de uma peça pequena pode perder todo o ganho no custo de envio. A solução é agrupar. Filtros, escovas e um par de pastilhas no mesmo pedido diluem os portes; uma única vela comprada isoladamente raramente compensa. Vale a pena comparar com o preço de balcão já com IVA e com deslocação, porque a vantagem real da compra online em Portugal está na variedade de marcas disponíveis para o mesmo encaixe, não apenas uns euros de diferença.</p>
+        <h2>A Devolução Alargada É o Verdadeiro Argumento</h2>
+        <p>Além do prazo legal de 14 dias, o site oferece a opção Encomenda Segura, que alarga o período de devolução até 200 dias. Para quem nunca comprou peças online, é isto que muda o cálculo de risco: pode encomendar duas qualidades da mesma peça, comparar com a que sai do carro e devolver a que não servir, sem ficar com stock inútil na garagem. O prazo é longo, mas não é infinito, e a peça tem de voltar em condições de ser revendida — por isso guarde a embalagem e não monte nada antes de comparar visualmente com a peça antiga. Em caso de dúvida sobre compatibilidade, o apoio ao cliente funciona em várias línguas e inclui mecânicos, o que é útil quando o número de referência não bate certo.</p>
+        <h2>Manutenção Guiada e a App</h2>
+        <p>O catálogo vem acompanhado de mais de 25 mil guias e tutoriais, incluindo cerca de 20 mil guias em PDF e perto de 4 mil vídeos, e a app AUTODOC CLUB permite planear a manutenção e trocar impressões com outros proprietários. Para quem faz a manutenção em casa, os guias são a parte mais subestimada: um tutorial de substituição de pastilhas poupa mais dinheiro do que qualquer desconto, porque evita o erro que obriga a comprar duas vezes. Para quem entrega o carro na oficina, a utilidade é diferente — serve para confirmar o orçamento e perceber se o valor cobrado corresponde à peça indicada.</p>
+        <ul>
+            <li>Introduza a matrícula e confirme a motorização antes de escolher a peça.</li>
+            <li>Compare a referência da peça antiga com a da ficha do produto.</li>
+            <li>Agrupe filtros, escovas e consumíveis na mesma encomenda para diluir os portes.</li>
+            <li>Guarde a embalagem até ter a certeza de que a peça assenta.</li>
+            <li>Se hesitar entre duas qualidades, compre as duas e use a devolução alargada.</li>
+        </ul>
+        <blockquote><p>A peça certa comprada duas vezes é sempre mais cara do que a peça certa comprada uma.</p></blockquote>
+        <h2>Como Decidir em Cinco Minutos</h2>
+        <p>Se o carro está na oficina e precisa da peça esta semana, comece pela matrícula, escolha uma marca de referência para o componente crítico e aceite pagar portes sozinho — o tempo vale mais do que a poupança. Se está a planear a manutenção do próximo mês, faça o contrário: junte tudo o que é consumível, aproveite as campanhas sazonais e deixe as peças de desgaste mais caro para quando houver margem para comparar duas opções. Em ambos os casos, confirme a referência antes de pagar; é o único passo que nenhum desconto compensa.</p>
+        <div class="buy-block">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=316ekG8lZY2oNbQqdLGXW0ps1wB1sex5SC2aB9XQ9jKaA9cNEpgOZF28m13V9aIwvvVzw59J6ESaQLKtqyqTANGWk_bWEGPGW_bHwZxw_c_c&new=https%3A%2F%2Fwww.auto-doc.pt%2F" target="_blank" rel="sponsored nofollow noopener">Ver catálogo AUTODOC</a></p>
+        </div>
+        <p>As referências, os preços com IVA e a disponibilidade de cada peça estão na ficha do produto, e as condições de envio e devolução constam das páginas de serviço do site; confirme a listagem atual antes de finalizar a encomenda.</p>
+        <p style="font-size:13px;color:#888;">Auto Doc 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=316ekG8lZY2oNbQqdLGXW0ps1wB1sex5SC2aB9XQ9jKaA9cNEpgOZF28m13V9aIwvvVzw59J6ESaQLKtqyqTANGWk_bWEGPGW_bHwZxw_c_c&new=https%3A%2F%2Fwww.auto-doc.pt%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>TopPick Reviews</h4>
+                <p>Independent review &amp; buying guide site covering fashion, home, pets, travel and everything in between. Honest verdicts, real experience.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Fashion &amp; Apparel</a>
+                <a href="#">Home &amp; Living</a>
+                <a href="#">Pets &amp; Pet Care</a>
+                <a href="#">Travel &amp; Flights</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 TopPick Reviews. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elegant Showers: measure first, then choose the enclosure | TopPick Reviews</title>
+    <meta name="description" content="Corner enclosures, wet room screens, trays and mirror cabinets from a UK bathroom retailer that also sells furniture, plus free mainland delivery and warranty.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#262A2E;
+            --ink-soft:#4A5058;
+            --cream:#FAF7F2;
+            --cream-deep:#F1EBE1;
+            --terracotta:#C4552D;
+            --amber:#E8A33D;
+            --sage:#6F8F6C;
+            --white:#FFFFFF;
+            --muted:#8A8F96;
+            --line:#E6DED0;
+            --shadow:0 8px 24px rgba(38,42,46,0.10);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'Inter',sans-serif; background:var(--cream); color:var(--ink-soft); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Manrope',sans-serif; color:var(--ink); font-weight:700; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+        header {
+            position:sticky;
+            top:0;
+            z-index:999;
+            background:rgba(255,255,255,0.92);
+            backdrop-filter:blur(10px);
+            border-bottom:1px solid var(--line);
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:72px; }
+        .logo { font-family:'Manrope',sans-serif; font-size:23px; font-weight:700; color:var(--ink); text-decoration:none; letter-spacing:-0.5px; }
+        .logo span { color:var(--terracotta); }
+        .nav-links a { color:var(--ink-soft); text-decoration:none; margin-left:32px; font-size:15px; transition:var(--transition); }
+        .nav-links a:hover { color:var(--terracotta); }
+        .article-wrap { max-width:800px; margin:60px auto; }
+        .post-meta { color:var(--terracotta); font-size:14px; font-weight:600; margin-bottom:20px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:30px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:25px; margin:44px 0 16px; }
+        .article-body h3 { font-size:19px; margin:30px 0 12px; color:var(--ink-soft); }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--ink); }
+        .article-body a:not(.btn-dark) { color:var(--terracotta); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-dark):hover { color:var(--amber); text-decoration:underline; }
+        .tip-box {
+            background:rgba(111,143,108,0.08);
+            border-left:3px solid var(--sage);
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .tip-box strong { color:var(--sage); }
+        .warn-box {
+            background:rgba(208,90,90,0.06);
+            border-left:3px solid #D05A5A;
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .warn-box strong { color:#D05A5A; }
+        .price-table {
+            width:100%;
+            border-collapse:collapse;
+            margin:26px 0 30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:12px;
+            overflow:hidden;
+            font-size:15px;
+        }
+        .price-table th { background:var(--ink); color:#fff; text-align:left; padding:13px 16px; font-family:'Manrope',sans-serif; font-size:14px; letter-spacing:0.3px; }
+        .price-table td { padding:12px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        .price-table tr:last-child td { border-bottom:none; }
+        .price-table td:first-child { color:var(--ink); font-weight:600; }
+        .price-table td:nth-child(2) { color:var(--terracotta); font-weight:600; }
+        .pick-grid {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:30px 0 40px;
+        }
+        .pick-card {
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+            padding:24px 24px 22px;
+            transition:var(--transition);
+        }
+        .pick-card:hover { border-color:var(--terracotta); box-shadow:var(--shadow); }
+        .pick-card .pick-tag {
+            display:inline-block;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:0.6px;
+            text-transform:uppercase;
+            color:var(--sage);
+            background:rgba(111,143,108,0.10);
+            padding:4px 10px;
+            border-radius:20px;
+            margin-bottom:12px;
+        }
+        .pick-card h3 { margin:0 0 8px; font-size:18px; }
+        .pick-card .pick-price { color:var(--terracotta); font-weight:700; font-family:'Manrope',sans-serif; margin-bottom:10px; }
+        .pick-card p { font-size:15px; margin-bottom:0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:30px;
+            margin:40px 0;
+            padding:30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+        }
+        .pros h3 { color:var(--sage); margin-bottom:15px; }
+        .cons h3 { color:#D05A5A; margin-bottom:15px; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; }
+        .buy-block {
+            text-align:center;
+            padding:40px;
+            background:linear-gradient(135deg, var(--ink), #3A4048);
+            border-radius:14px;
+            margin:50px 0;
+            box-shadow:var(--shadow);
+        }
+        .buy-block h3 { color:#fff; margin-bottom:14px; font-size:24px; }
+        .buy-block p { color:#C9C5BE; margin-bottom:24px; }
+        .btn-dark {
+            display:inline-block;
+            padding:15px 40px;
+            background:var(--terracotta);
+            color:#fff;
+            text-decoration:none;
+            font-weight:600;
+            border-radius:30px;
+            transition:var(--transition);
+        }
+        .btn-dark:hover { background:var(--amber); transform:translateY(-3px); box-shadow:var(--shadow); }
+        .related-posts { margin-top:70px; }
+        .related-posts h2 { text-align:center; margin-bottom:30px; }
+        .related-posts a { color:var(--terracotta); text-decoration:none; }
+        .related-posts a:hover { color:var(--ink); }
+        footer {
+            background:var(--ink);
+            padding:60px 0 30px;
+            margin-top:80px;
+        }
+        .footer-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:40px;
+            margin-bottom:50px;
+        }
+        .footer-col h4 { color:#fff; margin-bottom:20px; font-size:18px; }
+        .footer-col p { color:#B6B3AC; font-size:14px; }
+        .footer-col a {
+            display:block;
+            color:#B6B3AC;
+            text-decoration:none;
+            margin-bottom:10px;
+            font-size:14px;
+            transition:var(--transition);
+        }
+        .footer-col a:hover { color:var(--amber); }
+        .copyright {
+            text-align:center;
+            color:#8E8B85;
+            font-size:13px;
+            padding-top:20px;
+            border-top:1px solid rgba(255,255,255,0.12);
+        }
+        @media(max-width:768px) {
+            .pros-cons, .pick-grid { grid-template-columns:1fr; }
+            .footer-grid { grid-template-columns:1fr 1fr; }
+            .article-wrap h1 { font-size:28px; }
+        }
+        @media(max-width:600px) {
+            .footer-grid { grid-template-columns:1fr; }
+            .nav-links { display:none; }
+            .price-table { font-size:14px; }
+            .price-table th, .price-table td { padding:10px 10px; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Top<span>Pick</span> Reviews</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">Buying Guides</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published: October 1, 2026 | Category: Bathroom</div>
+    <h1>Elegant Showers: measure first, then choose the enclosure</h1>
+
+    <div class="article-body">
+        <p>A bathroom retailer whose homepage features a U-shaped corduroy sofa is either confused or unusually honest about how people renovate, and Elegant Showers is the second. The same page carries shower enclosures, mirror cabinets, towel radiators, toilet units, bedroom furniture and dining tables. That breadth is useful if you are doing a whole flat and irritating if you only want a screen, so the first job is to ignore about half the menu and work out what the room can actually take.</p>
+        <h2>The opening decides the enclosure, not the other way round</h2>
+        <p>Enclosure sizes are the least forgiving purchase on the site, and the range is wide enough to make that worse: the enclosure section alone runs to <strong>18 categories</strong>, with a further <strong>11</strong> for trays and <strong>16</strong> for mirrors. A corner sliding door needs the tray to match it and the wall to be square, and the review that matters most on the page is from a customer whose opening was an awkward size and who found a corner sliding door in <strong>900x700mm</strong> here when other retailers did not stock it. Measure the width at three heights, measure the depth, and check the skirting and the radiator before you fall for a picture. A screen that is 20mm out does not go back in the box quietly.</p>
+        <h2>Four product types, four different rooms</h2>
+        <table class="price-table">
+            <thead><tr><th>Type</th><th>Best for</th><th>What to check</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Sliding corner enclosure</td><td>Small bathrooms, awkward openings</td><td>Tray size, wall squareness, door swing clearance</td></tr>
+            <tr>
+            <td>Wet room screen</td><td>Walk-in showers, level access</td><td>Tray or former depth, waterproofing, drainage fall</td></tr>
+            <tr>
+            <td>Bath screen</td><td>Shower over bath</td><td>Bath rim width, hinge position, seal quality</td></tr>
+            <tr>
+            <td>Shower tray</td><td>Any enclosure</td><td>Waste position before tiling, not after</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=0ec0U6JTr3iSt_amDzLaRsJoe7_bMNwShJQgGtj1nCA2l6gr9nPuEUhc7i_bZ3Ao0UVLac46JgjTEk8ZVaFbI6kAu0UCAh6MV5KZME0Dg_c_c&new=http%3A%2F%2Fwww.elegantshowers.co.uk" target="_blank" rel="sponsored nofollow noopener">Shop Elegantshowers</a>.</p>
+        <h2>The tray and the waste are the part people regret</h2>
+        <p>The page's own reviews contain the most useful warning on the site: one customer received a tray with the waste in the wrong place and had it returned and refunded, which is a good outcome and an avoidable detour. The waste position has to be decided before the floor is built up, because everything downstream depends on it. Order the tray and the enclosure together so the two are known to fit, and confirm the waste exit direction against your soil pipe rather than against the photograph.</p>
+        <h2>What the reviews really say about the screens</h2>
+        <p>The Trustpilot block on the homepage is unusually specific, and the pattern is consistent: price and delivery are praised repeatedly, the screen quality is called out as better than expected, and installation is described as easier than feared. Delivery drivers get named, which almost never happens on a bathroom retailer's homepage. The criticism is narrower and worth reading twice. Two reviewers mention thin or hard-to-follow assembly instructions, and one mentions the screw fittings being the weak point of an otherwise good product. That is not a reason to avoid the enclosure; it is a reason to budget an afternoon rather than a morning, and to keep the fittings in one bag as you unpack.</p>
+        <h2>Delivery, warranty and the money-back line</h2>
+        <p>Four promises run across the top of the page: <strong>free delivery</strong>, <strong>product warranty</strong>, <strong>dedicated service</strong> and a <strong>money-back guarantee</strong>. The delivery line is the one to read carefully, because it covers <strong>UK mainland</strong> and nothing else is implied. If you are on an island, in a highland postcode or in Northern Ireland, confirm the cost before you order rather than after. The warranty and the returns policy are separate documents and both are linked in the footer, which is where the detail on what counts as a fault actually lives.</p>
+        <h2>Where the furniture discount belongs</h2>
+        <p>The <strong>HOME10</strong> code takes <strong>10% off home furniture</strong>, and it is worth treating as a completely separate decision from the bathroom. Bedroom furniture, wardrobes, TV units and dressing tables are all in scope, and a clearance sale runs alongside. If you are mid-renovation, the order that saves money is bathroom first, because a delayed tray stops the tiling and a delayed wardrobe does not. Using the code on a sofa you were going to buy anyway is sensible; using it as a reason to add a sofa is not.</p>
+        <h2>What not to buy</h2>
+        <ul>
+            <li>Do not order an enclosure before the tray size and waste position are fixed.</li>
+            <li>Do not assume free delivery covers islands, highlands or Northern Ireland.</li>
+            <li>Do not buy a bath screen without measuring the bath rim, including any curve.</li>
+            <li>Do not pair a heavy screen with a lightweight partition wall without checking the fixings.</li>
+            <li>Do not use the furniture code to justify a purchase you had not planned.</li>
+        </ul>
+        <blockquote><p>The enclosure is the visible purchase and the tray is the one that decides whether the job finishes on time. Measure the opening, then the waste, then the screen.</p></blockquote>
+        <h2>An order of work that holds up</h2>
+        <p>Measure the room, choose the tray, confirm the waste, then choose the enclosure that fits the tray, then add the screen or cabinet. Book the delivery for a day when someone can inspect the glass on arrival, because a chipped edge is a delivery claim and not a warranty claim. Keep the instructions and the spare fittings together; the reviewers who complained about the paperwork were the ones who needed it most. And treat the furniture catalogue as a second, unrelated purchase.</p>
+        <div class="buy-block">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=0ec0U6JTr3iSt_amDzLaRsJoe7_bMNwShJQgGtj1nCA2l6gr9nPuEUhc7i_bZ3Ao0UVLac46JgjTEk8ZVaFbI6kAu0UCAh6MV5KZME0Dg_c_c&new=http%3A%2F%2Fwww.elegantshowers.co.uk" target="_blank" rel="sponsored nofollow noopener">Shop Elegant Showers</a></p>
+        </div>
+        <p>Elegant Showers works best as a bathroom shop with a furniture sideline, not the reverse. Enclosure, tray, screen, then the extras; free mainland delivery and a warranty behind it. Stock, prices and the furniture code change with the sales calendar, so confirm the current terms before you order.</p>
+        <p style="font-size:13px;color:#888;">Elegantshowers 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=0ec0U6JTr3iSt_amDzLaRsJoe7_bMNwShJQgGtj1nCA2l6gr9nPuEUhc7i_bZ3Ao0UVLac46JgjTEk8ZVaFbI6kAu0UCAh6MV5KZME0Dg_c_c&new=http%3A%2F%2Fwww.elegantshowers.co.uk" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>TopPick Reviews</h4>
+                <p>Independent review &amp; buying guide site covering fashion, home, pets, travel and everything in between. Honest verdicts, real experience.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Fashion &amp; Apparel</a>
+                <a href="#">Home &amp; Living</a>
+                <a href="#">Pets &amp; Pet Care</a>
+                <a href="#">Travel &amp; Flights</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 TopPick Reviews. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+</body>
+</html>

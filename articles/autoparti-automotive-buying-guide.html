@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Autoparti.it: ricambi per l'auto italiana, gomme comprese | TopPick Reviews</title>
+    <meta name="description" content="Come comprare ricambi su Autoparti.it senza errori: ricerca per marca, centro pneumatici per stagione e misura, consegna express e resi spiegati.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#262A2E;
+            --ink-soft:#4A5058;
+            --cream:#FAF7F2;
+            --cream-deep:#F1EBE1;
+            --terracotta:#C4552D;
+            --amber:#E8A33D;
+            --sage:#6F8F6C;
+            --white:#FFFFFF;
+            --muted:#8A8F96;
+            --line:#E6DED0;
+            --shadow:0 8px 24px rgba(38,42,46,0.10);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'Inter',sans-serif; background:var(--cream); color:var(--ink-soft); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Manrope',sans-serif; color:var(--ink); font-weight:700; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+        header {
+            position:sticky;
+            top:0;
+            z-index:999;
+            background:rgba(255,255,255,0.92);
+            backdrop-filter:blur(10px);
+            border-bottom:1px solid var(--line);
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:72px; }
+        .logo { font-family:'Manrope',sans-serif; font-size:23px; font-weight:700; color:var(--ink); text-decoration:none; letter-spacing:-0.5px; }
+        .logo span { color:var(--terracotta); }
+        .nav-links a { color:var(--ink-soft); text-decoration:none; margin-left:32px; font-size:15px; transition:var(--transition); }
+        .nav-links a:hover { color:var(--terracotta); }
+        .article-wrap { max-width:800px; margin:60px auto; }
+        .post-meta { color:var(--terracotta); font-size:14px; font-weight:600; margin-bottom:20px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:30px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:25px; margin:44px 0 16px; }
+        .article-body h3 { font-size:19px; margin:30px 0 12px; color:var(--ink-soft); }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--ink); }
+        .article-body a:not(.btn-dark) { color:var(--terracotta); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-dark):hover { color:var(--amber); text-decoration:underline; }
+        .tip-box {
+            background:rgba(111,143,108,0.08);
+            border-left:3px solid var(--sage);
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .tip-box strong { color:var(--sage); }
+        .warn-box {
+            background:rgba(208,90,90,0.06);
+            border-left:3px solid #D05A5A;
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .warn-box strong { color:#D05A5A; }
+        .price-table {
+            width:100%;
+            border-collapse:collapse;
+            margin:26px 0 30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:12px;
+            overflow:hidden;
+            font-size:15px;
+        }
+        .price-table th { background:var(--ink); color:#fff; text-align:left; padding:13px 16px; font-family:'Manrope',sans-serif; font-size:14px; letter-spacing:0.3px; }
+        .price-table td { padding:12px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        .price-table tr:last-child td { border-bottom:none; }
+        .price-table td:first-child { color:var(--ink); font-weight:600; }
+        .price-table td:nth-child(2) { color:var(--terracotta); font-weight:600; }
+        .pick-grid {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:30px 0 40px;
+        }
+        .pick-card {
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+            padding:24px 24px 22px;
+            transition:var(--transition);
+        }
+        .pick-card:hover { border-color:var(--terracotta); box-shadow:var(--shadow); }
+        .pick-card .pick-tag {
+            display:inline-block;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:0.6px;
+            text-transform:uppercase;
+            color:var(--sage);
+            background:rgba(111,143,108,0.10);
+            padding:4px 10px;
+            border-radius:20px;
+            margin-bottom:12px;
+        }
+        .pick-card h3 { margin:0 0 8px; font-size:18px; }
+        .pick-card .pick-price { color:var(--terracotta); font-weight:700; font-family:'Manrope',sans-serif; margin-bottom:10px; }
+        .pick-card p { font-size:15px; margin-bottom:0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:30px;
+            margin:40px 0;
+            padding:30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+        }
+        .pros h3 { color:var(--sage); margin-bottom:15px; }
+        .cons h3 { color:#D05A5A; margin-bottom:15px; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; }
+        .buy-block {
+            text-align:center;
+            padding:40px;
+            background:linear-gradient(135deg, var(--ink), #3A4048);
+            border-radius:14px;
+            margin:50px 0;
+            box-shadow:var(--shadow);
+        }
+        .buy-block h3 { color:#fff; margin-bottom:14px; font-size:24px; }
+        .buy-block p { color:#C9C5BE; margin-bottom:24px; }
+        .btn-dark {
+            display:inline-block;
+            padding:15px 40px;
+            background:var(--terracotta);
+            color:#fff;
+            text-decoration:none;
+            font-weight:600;
+            border-radius:30px;
+            transition:var(--transition);
+        }
+        .btn-dark:hover { background:var(--amber); transform:translateY(-3px); box-shadow:var(--shadow); }
+        .related-posts { margin-top:70px; }
+        .related-posts h2 { text-align:center; margin-bottom:30px; }
+        .related-posts a { color:var(--terracotta); text-decoration:none; }
+        .related-posts a:hover { color:var(--ink); }
+        footer {
+            background:var(--ink);
+            padding:60px 0 30px;
+            margin-top:80px;
+        }
+        .footer-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:40px;
+            margin-bottom:50px;
+        }
+        .footer-col h4 { color:#fff; margin-bottom:20px; font-size:18px; }
+        .footer-col p { color:#B6B3AC; font-size:14px; }
+        .footer-col a {
+            display:block;
+            color:#B6B3AC;
+            text-decoration:none;
+            margin-bottom:10px;
+            font-size:14px;
+            transition:var(--transition);
+        }
+        .footer-col a:hover { color:var(--amber); }
+        .copyright {
+            text-align:center;
+            color:#8E8B85;
+            font-size:13px;
+            padding-top:20px;
+            border-top:1px solid rgba(255,255,255,0.12);
+        }
+        @media(max-width:768px) {
+            .pros-cons, .pick-grid { grid-template-columns:1fr; }
+            .footer-grid { grid-template-columns:1fr 1fr; }
+            .article-wrap h1 { font-size:28px; }
+        }
+        @media(max-width:600px) {
+            .footer-grid { grid-template-columns:1fr; }
+            .nav-links { display:none; }
+            .price-table { font-size:14px; }
+            .price-table th, .price-table td { padding:10px 10px; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Top<span>Pick</span> Reviews</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">Buying Guides</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published: September 23, 2026 | Category: Automotive</div>
+    <h1>Autoparti.it: ricambi per l'auto italiana, gomme comprese</h1>
+
+    <div class="article-body">
+        <p>A novembre, in Italia, metà delle conversazioni in officina comincia con la stessa domanda: rimetto le invernali o tengo le quattro stagioni? Dipende da dove vivi, da quanti chilometri fai e da quanto freddo arriva davvero, ma chi decide in fretta finisce spesso per comprare due treni di gomme in tre anni. Autoparti.it affronta la questione da un lato pratico: un centro pneumatici organizzato per stagione, marca dell'auto e misura, accanto a oltre cinque milioni di ricambi per il resto della manutenzione. Il punto è usarlo nell'ordine giusto, perché anche un catalogo enorme serve a poco se si parte dal nome del pezzo invece che dall'auto.</p>
+        <h2>Parti dalla Marca, Non dal Nome del Pezzo</h2>
+        <p>La selezione per marca dell'auto è il primo passo obbligato, e sul sito copre praticamente tutto il parco circolante italiano: dai marchi di casa come FIAT, Lancia, Alfa Romeo e Abarth alle tedesche Volkswagen, BMW, Mercedes-Benz e Audi, passando per Renault, Peugeot, Citroën, Opel, Ford, CUPRA, Dacia, Toyota, Kia, Hyundai, SEAT, Škoda e Jeep. Perché partire da qui e non dalla categoria? Perché un filtro olio per una Golf non è lo stesso per tutte le Golf, mentre una ricerca per marca e modello porta direttamente alle varianti compatibili. Inserire il nome del pezzo e sperare è il modo più rapido per ricevere un articolo che sembra giusto e non lo è.</p>
+        <h2>Le Categorie Che si Comprano a Scatola Chiusa</h2>
+        <p>Alcune famiglie di ricambi si prestano alla compravendita online meglio di altre, e il sito le organizza in modo esplicito: freni, filtri, motore, ammortizzazione, trasmissione a cinghia o catena, sospensione, carrozzeria, elettricità, accensione e preriscaldamento. Filtri, pastiglie, dischi, candele e kit di distribuzione hanno riferimenti chiusi e un montaggio prevedibile, quindi il rischio di sbagliare è basso. Carrozzeria e componenti ottici richiedono invece il codice esatto, perché la foto mostra la forma ma non il colore, e un fanale sbagliato è difficile da restituire senza discussioni. Il criterio resta quello di sempre: se il pezzo si identifica con un codice, si compra online; se si identifica a occhio, si verifica prima.</p>
+        <table class="price-table">
+            <thead><tr><th>Famiglia</th><th>Quando conviene</th><th>Cosa controllare</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Freni (dischi e pastiglie)</td><td>Usura programmata, sostituzione prevedibile</td><td>Diametro del disco e sensore di usura</td></tr>
+            <tr>
+            <td>Filtri e olio motore</td><td>Manutenzione ordinaria, acquisto ricorrente</td><td>Specifica dell'olio e intervallo previsto</td></tr>
+            <tr>
+            <td>Ammortizzatori e sospensioni</td><td>Auto con molti chilometri</td><td>Se il kit comprende supporti e cuscinetti</td></tr>
+            <tr>
+            <td>Kit distribuzione</td><td>Tagliandi oltre i centomila chilometri</td><td>Presenza della pompa dell'acqua nel kit</td></tr>
+            <tr>
+            <td>Pneumatici</td><td>Cambio stagionale o usura</td><td>Stagione, misura e indice di carico</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=fc92chbjyBlV_a3OPa84qpcKRwzB5eK9Yf7_aaR6Zoem2THN5VVf_a_bYMNYNTTs6KreI8s_a4BcZU8u9BHaTG_axl_aKDHBPB6H3dJGV_aFiA_c_c&new=https%3A%2F%2Fwww.autoparti.it%2F" target="_blank" rel="sponsored nofollow noopener">Shop Autoparti</a>.</p>
+        <h2>Il Centro Pneumatici Cambia le Regole</h2>
+        <p>La parte più utile del sito per molti utenti non sono i ricambi ma le gomme, organizzate per stagione — estive, invernali e quattro stagioni — per marca dell'auto e per misura, con una sezione dedicata alle misure più richieste. Questo è il punto in cui conviene ragionare per uso e non per prezzo: in pianura, con pochi chilometri e nessun obbligo di gomme invernali, un quattro stagioni risolve l'anno senza doppio treno; in montagna o con molti viaggi sulla neve, la gomma invernale dedicata resta la scelta che frena davvero. La misura corretta è scritta sul libretto e sul fianco dello pneumatico attuale, e va confrontata con la scheda prima dell'acquisto, insieme all'indice di carico e a quello di velocità. Un errore su quest'ultimo non si nota in città ma si sente in autostrada, ed è il motivo per cui conviene ricopiare i codici dal fianco della gomma invece di fidarsi della memoria.</p>
+        <h2>Prezzi, IVA e Spedizioni</h2>
+        <p>I prezzi sono indicati con IVA al 22% inclusa e, a seconda dell'articolo, con spese di spedizione escluse oppure con spedizione gratuita: è una differenza che va letta articolo per articolo, perché su un ordine piccolo i costi di consegna possono pesare più dello sconto. Sul listino si passa da una decina di euro per un filtro a quasi 900 € per un assale completo, quindi la composizione del carrello conta. La consegna è affidata a DHL e Poste Italiane, con una modalità express dichiarata, e la copertura è sull'intera Italia: per chi vive fuori dai grandi centri conviene ordinare tutto insieme, così la spedizione viene pagata una volta sola.</p>
+        <h2>Resi e Revisione: Due Scadenze da Tenere d'Occhio</h2>
+        <p>Chi compra online ha per legge un diritto di recesso, e nella pratica la domanda che conta è un'altra: quanto tempo ho per capire se il pezzo è giusto? La risposta utile è quella di non montare nulla prima di aver confrontato visivamente il ricambio con quello smontato, e di tenere l'imballo integro finché il dubbio non è sciolto. Un secondo aspetto, tipicamente italiano, è la revisione: se la scadenza è vicina, conviene concentrare l'ordine su ciò che serve a superarla — freni, luci, gomme, scarico — invece di spalmare gli acquisti in tre spedizioni diverse, perché ogni ordine separato aggiunge costi e giorni.</p>
+        <ul>
+            <li>Seleziona marca e modello prima di cercare il nome della parte.</li>
+            <li>Confronta il codice del ricambio nuovo con quello smontato dall'auto.</li>
+            <li>Controlla se l'articolo prevede spedizione gratuita o esclusa prima di pagare.</li>
+            <li>Raggruppa i pezzi in un solo ordine per non moltiplicare le spese di consegna.</li>
+            <li>Non montare nulla finché il confronto visivo non ha dato esito positivo.</li>
+        </ul>
+        <blockquote><p>Il ricambio giusto è quello che si riconosce dal codice, non quello che assomiglia alla foto.</p></blockquote>
+        <h2>Come Decidere in Fretta</h2>
+        <p>Se l'auto è ferma in officina, la strada è una sola: marca, modello, categoria, marca del produttore affidabile per il componente critico, ordine unico con spedizione express. Se invece stai programmando la manutenzione del prossimo mese, fai l'opposto: metti nel carrello filtri, olio e pastiglie insieme, approfitta delle offerte speciali e lascia le gomme a un momento separato, quando avrai misurato l'usura reale. In entrambi i casi la verifica del codice viene prima del prezzo, perché un reso costa sempre più di un controllo fatto in anticipo.</p>
+        <div class="buy-block">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=fc92chbjyBlV_a3OPa84qpcKRwzB5eK9Yf7_aaR6Zoem2THN5VVf_a_bYMNYNTTs6KreI8s_a4BcZU8u9BHaTG_axl_aKDHBPB6H3dJGV_aFiA_c_c&new=https%3A%2F%2Fwww.autoparti.it%2F" target="_blank" rel="sponsored nofollow noopener">Vai ad Autoparti.it</a></p>
+        </div>
+        <p>Codici, disponibilità e prezzo di ogni articolo sono nella scheda prodotto, mentre le condizioni di consegna e di reso sono nelle pagine di servizio; controlla la scheda aggiornata prima di concludere l'ordine.</p>
+        <p style="font-size:13px;color:#888;">Autoparti 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=fc92chbjyBlV_a3OPa84qpcKRwzB5eK9Yf7_aaR6Zoem2THN5VVf_a_bYMNYNTTs6KreI8s_a4BcZU8u9BHaTG_axl_aKDHBPB6H3dJGV_aFiA_c_c&new=https%3A%2F%2Fwww.autoparti.it%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>TopPick Reviews</h4>
+                <p>Independent review &amp; buying guide site covering fashion, home, pets, travel and everything in between. Honest verdicts, real experience.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Fashion &amp; Apparel</a>
+                <a href="#">Home &amp; Living</a>
+                <a href="#">Pets &amp; Pet Care</a>
+                <a href="#">Travel &amp; Flights</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 TopPick Reviews. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+</body>
+</html>

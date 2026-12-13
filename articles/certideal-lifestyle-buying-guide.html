@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CertiDeal: come scegliere un iPhone ricondizionato | TopPick Reviews</title>
+    <meta name="description" content="Guida a CertiDeal: capire i gradi Premium, Eccellente e Buono, confrontare i prezzi dello stesso modello e evitare gli errori tipici sull'usato.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#262A2E;
+            --ink-soft:#4A5058;
+            --cream:#FAF7F2;
+            --cream-deep:#F1EBE1;
+            --terracotta:#C4552D;
+            --amber:#E8A33D;
+            --sage:#6F8F6C;
+            --white:#FFFFFF;
+            --muted:#8A8F96;
+            --line:#E6DED0;
+            --shadow:0 8px 24px rgba(38,42,46,0.10);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'Inter',sans-serif; background:var(--cream); color:var(--ink-soft); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Manrope',sans-serif; color:var(--ink); font-weight:700; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+        header {
+            position:sticky;
+            top:0;
+            z-index:999;
+            background:rgba(255,255,255,0.92);
+            backdrop-filter:blur(10px);
+            border-bottom:1px solid var(--line);
+        }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:72px; }
+        .logo { font-family:'Manrope',sans-serif; font-size:23px; font-weight:700; color:var(--ink); text-decoration:none; letter-spacing:-0.5px; }
+        .logo span { color:var(--terracotta); }
+        .nav-links a { color:var(--ink-soft); text-decoration:none; margin-left:32px; font-size:15px; transition:var(--transition); }
+        .nav-links a:hover { color:var(--terracotta); }
+        .article-wrap { max-width:800px; margin:60px auto; }
+        .post-meta { color:var(--terracotta); font-size:14px; font-weight:600; margin-bottom:20px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:30px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:25px; margin:44px 0 16px; }
+        .article-body h3 { font-size:19px; margin:30px 0 12px; color:var(--ink-soft); }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--ink); }
+        .article-body a:not(.btn-dark) { color:var(--terracotta); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-dark):hover { color:var(--amber); text-decoration:underline; }
+        .tip-box {
+            background:rgba(111,143,108,0.08);
+            border-left:3px solid var(--sage);
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .tip-box strong { color:var(--sage); }
+        .warn-box {
+            background:rgba(208,90,90,0.06);
+            border-left:3px solid #D05A5A;
+            padding:18px 22px;
+            border-radius:0 12px 12px 0;
+            margin:26px 0;
+        }
+        .warn-box strong { color:#D05A5A; }
+        .price-table {
+            width:100%;
+            border-collapse:collapse;
+            margin:26px 0 30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:12px;
+            overflow:hidden;
+            font-size:15px;
+        }
+        .price-table th { background:var(--ink); color:#fff; text-align:left; padding:13px 16px; font-family:'Manrope',sans-serif; font-size:14px; letter-spacing:0.3px; }
+        .price-table td { padding:12px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        .price-table tr:last-child td { border-bottom:none; }
+        .price-table td:first-child { color:var(--ink); font-weight:600; }
+        .price-table td:nth-child(2) { color:var(--terracotta); font-weight:600; }
+        .pick-grid {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:22px;
+            margin:30px 0 40px;
+        }
+        .pick-card {
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+            padding:24px 24px 22px;
+            transition:var(--transition);
+        }
+        .pick-card:hover { border-color:var(--terracotta); box-shadow:var(--shadow); }
+        .pick-card .pick-tag {
+            display:inline-block;
+            font-size:12px;
+            font-weight:600;
+            letter-spacing:0.6px;
+            text-transform:uppercase;
+            color:var(--sage);
+            background:rgba(111,143,108,0.10);
+            padding:4px 10px;
+            border-radius:20px;
+            margin-bottom:12px;
+        }
+        .pick-card h3 { margin:0 0 8px; font-size:18px; }
+        .pick-card .pick-price { color:var(--terracotta); font-weight:700; font-family:'Manrope',sans-serif; margin-bottom:10px; }
+        .pick-card p { font-size:15px; margin-bottom:0; }
+        .pros-cons {
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:30px;
+            margin:40px 0;
+            padding:30px;
+            background:var(--white);
+            border:1px solid var(--line);
+            border-radius:14px;
+        }
+        .pros h3 { color:var(--sage); margin-bottom:15px; }
+        .cons h3 { color:#D05A5A; margin-bottom:15px; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; }
+        .buy-block {
+            text-align:center;
+            padding:40px;
+            background:linear-gradient(135deg, var(--ink), #3A4048);
+            border-radius:14px;
+            margin:50px 0;
+            box-shadow:var(--shadow);
+        }
+        .buy-block h3 { color:#fff; margin-bottom:14px; font-size:24px; }
+        .buy-block p { color:#C9C5BE; margin-bottom:24px; }
+        .btn-dark {
+            display:inline-block;
+            padding:15px 40px;
+            background:var(--terracotta);
+            color:#fff;
+            text-decoration:none;
+            font-weight:600;
+            border-radius:30px;
+            transition:var(--transition);
+        }
+        .btn-dark:hover { background:var(--amber); transform:translateY(-3px); box-shadow:var(--shadow); }
+        .related-posts { margin-top:70px; }
+        .related-posts h2 { text-align:center; margin-bottom:30px; }
+        .related-posts a { color:var(--terracotta); text-decoration:none; }
+        .related-posts a:hover { color:var(--ink); }
+        footer {
+            background:var(--ink);
+            padding:60px 0 30px;
+            margin-top:80px;
+        }
+        .footer-grid {
+            display:grid;
+            grid-template-columns:2fr 1fr 1fr 1fr;
+            gap:40px;
+            margin-bottom:50px;
+        }
+        .footer-col h4 { color:#fff; margin-bottom:20px; font-size:18px; }
+        .footer-col p { color:#B6B3AC; font-size:14px; }
+        .footer-col a {
+            display:block;
+            color:#B6B3AC;
+            text-decoration:none;
+            margin-bottom:10px;
+            font-size:14px;
+            transition:var(--transition);
+        }
+        .footer-col a:hover { color:var(--amber); }
+        .copyright {
+            text-align:center;
+            color:#8E8B85;
+            font-size:13px;
+            padding-top:20px;
+            border-top:1px solid rgba(255,255,255,0.12);
+        }
+        @media(max-width:768px) {
+            .pros-cons, .pick-grid { grid-template-columns:1fr; }
+            .footer-grid { grid-template-columns:1fr 1fr; }
+            .article-wrap h1 { font-size:28px; }
+        }
+        @media(max-width:600px) {
+            .footer-grid { grid-template-columns:1fr; }
+            .nav-links { display:none; }
+            .price-table { font-size:14px; }
+            .price-table th, .price-table td { padding:10px 10px; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Top<span>Pick</span> Reviews</a>
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#guides">Buying Guides</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#privacy">Privacy Policy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Published: November 26, 2026 | Category: Refurbished Tech</div>
+    <h1>CertiDeal: come scegliere un iPhone ricondizionato</h1>
+
+    <div class="article-body">
+        <p>Su CertiDeal il modello non è la variabile che decide il prezzo: lo è il grado di condizione. Lo stesso iPhone 13 Pro da 128 GB in grafite compare nel catalogo a 330,99 euro come Buono e a 418,99 euro come Eccellente, cioè quasi novanta euro di differenza per un telefono che, a livello di scheda tecnica, è identico. Capire questa scala è tutto: chi compra guardando solo il nome del modello paga troppo, chi guarda solo il prezzo più basso rischia di ricevere un esemplare con più segni di quanto si aspettava. La scelta ragionevole sta nel mezzo, e dipende da come userai il telefono.</p>
+        <h2>Come funziona il grado di condizione</h2>
+        <p>Il catalogo divide ogni modello per grado, e il grado descrive lo stato estetico, non le funzioni: uno smartphone Buono funziona come uno Premium, cambia la quantità di segni sul telaio e sul vetro. Il grado Premium è il più vicino al nuovo, l'Eccellente mostra segni leggeri, il Buono è il più conveniente e il più onesto da comprare se il telefono vivrà in una custodia. La stessa logica si applica al MacBook Air 13 pollici del 2020 e alle altre categorie del sito. Prima di guardare il prezzo, quindi, decidi quanto ti importa dell'aspetto: è l'unica cosa che il grado misura davvero.</p>
+        <h2>Tre esempi per capire la scala</h2>
+        <table class="price-table">
+            <thead><tr><th>Esemplare</th><th>Grado</th><th>Prezzo</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>iPhone 13 Pro 128 GB grafite</td><td>Buono</td><td>330,99 €</td></tr>
+            <tr>
+            <td>iPhone 13 Pro 128 GB grafite</td><td>Eccellente</td><td>418,99 €</td></tr>
+            <tr>
+            <td>iPhone 13 Pro Max 128 GB oro</td><td>Premium</td><td>488,99 €</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=bf4c0WDRgWmL2u7jEgF6LOrFrO68tgFD2FhyI1KjzvTFYWvrDZaTiNOaE8WvVWEmCJiEthn95xCoOlLZxMLkh4k1PZIWWCqJYDcZow_c_c&new=https%3A%2F%2Fwww.certideal.it" target="_blank" rel="sponsored nofollow noopener">Shop Certideal</a>.</p>
+        <p>Le prime due righe sono lo stesso telefono, stesso colore, stessa memoria: cambia solo il grado, e la differenza è di 88 euro. La terza riga aggiunge schermo e corpo più grandi e un grado superiore, e costa 158 euro più della prima. Se il tuo dubbio è tra un 13 Pro Buono e un 13 Pro Eccellente, la domanda da farsi è una sola: userai una custodia e un vetro temperato? Se la risposta è sì, il grado Buono è la scelta più razionale del catalogo. Se il telefono resta nudo sulla scrivania, l'Eccellente si difende meglio.</p>
+        <h2>Meglio un modello vecchio premium o uno nuovo buono</h2>
+        <p>Con lo stesso budget si aprono due strade. Un iPhone 12 da 64 GB in grado Eccellente costa 241,99 euro, un iPhone 13 da 128 GB in grado Eccellente 324,99 euro, e un iPhone SE 3 del 2022 da 64 GB in grado Premium 211,99 euro. Il modello più recente con più memoria vale la spesa se tieni il telefono tre o quattro anni; il modello più vecchio in grado alto conviene se lo cambi ogni due anni o se ti serve un secondo telefono. La memoria, però, non si aggiorna: 64 GB sono pochi per chi registra video, e su un ricondizionato conviene sempre salire di taglio prima di salire di grado. Un iPhone 11 Pro da 64 GB in grado Buono costa 233,99 euro ed è la porta d'ingresso alla gamma Pro; un 13 Pro Max da 128 GB in grado Buono, a 387,99 euro, è il compromesso per chi guarda molti video e vuole comunque uno schermo grande.</p>
+        <h2>Cosa controllare prima di ordinare</h2>
+        <ul>
+            <li>Il grado esatto nella scheda del prodotto, che è indicato accanto al prezzo e non solo nel titolo.</li>
+            <li>La memoria e il colore, perché lo stesso modello convive in catalogo in decine di combinazioni diverse.</li>
+            <li>La presenza della foto reale del pezzo, che su questo sito distingue un esemplare unico dagli altri.</li>
+            <li>La disponibilità del taglio di memoria che ti serve: 64, 128 e 256 GB non esistono in tutti i gradi.</li>
+        </ul>
+        <p>Il catalogo è organizzato per modello e per famiglia, con pagine dedicate a iPhone 11, 12, 13, 14, 16 e alle versioni Pro, Pro Max, Mini e SE, oltre a una sezione HONOR per il mondo Android. Le promozioni stagionali, come quella natalizia pubblicizzata in home page, cambiano il prezzo ma non il grado: un Buono in offerta resta un Buono. Vale la pena guardare anche le recensioni pubblicate sul sito, che segnalano un servizio rapido e un prodotto conforme all'offerta, con spedizioni a volte più lente del previsto: è un'informazione utile per chi ha fretta.</p>
+        <blockquote><p>Il grado non cambia cosa fa il telefono: cambia solo quanto ti importa di come appare.</p></blockquote>
+        <h2>Cosa evitare</h2>
+        <p>Evita di comprare il grado più alto su un modello che ha già tre o quattro anni: paghi una finitura impeccabile su un telefono che tra due anni sarà comunque da sostituire. Evita la memoria minima se usi il telefono come macchina fotografica, perché 64 GB si riempiono in un'estate. Evita di scegliere il colore prima del grado, dato che il colore desiderato spesso esiste solo in una condizione, e quella condizione potrebbe essere la più cara. Ed evita di comprare due esemplari dello stesso modello per risparmiare sulla spedizione: è la strada più rapida per ritrovarti con un telefono che non ti serve.</p>
+        <h2>Foto reali e resi</h2>
+        <p>La cosa che distingue questo catalogo dagli altri rivenditori di ricondizionato è la sezione dedicata alle foto reali: ogni esemplare è un pezzo unico, fotografato, e questo riduce la sorpresa all'apertura del pacco. Sfruttala. Guarda la foto del telefono che stai per comprare, confrontala con quella dello stesso modello in grado superiore e decidi se la differenza estetica giustifica il prezzo. Controlla anche la politica di reso prima di ordinare, perché su un prodotto usato il reso è la rete di sicurezza che rende sensato l'acquisto a distanza.</p>
+        <h2>In sintesi</h2>
+        <p>Scegli prima il taglio di memoria, poi il grado in base a come tratterai il telefono, e solo alla fine il colore. Un Buono con custodia è il miglior rapporto qualità-prezzo del catalogo, un Eccellente è la scelta per chi vuole un aspetto curato, un Premium ha senso sui modelli recenti. I prezzi cambiano con le promozioni, quindi verifica la scheda aggiornata prima di ordinare.</p>
+        <div class="buy-block">
+            <p><a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=bf4c0WDRgWmL2u7jEgF6LOrFrO68tgFD2FhyI1KjzvTFYWvrDZaTiNOaE8WvVWEmCJiEthn95xCoOlLZxMLkh4k1PZIWWCqJYDcZow_c_c&new=https%3A%2F%2Fwww.certideal.it" target="_blank" rel="sponsored nofollow noopener">Vai al negozio CertiDeal</a></p>
+        </div>
+        <p>Un ricondizionato comprato bene dura quanto un nuovo, e costa molto meno: la differenza la fanno il grado scelto e la memoria. Guarda la foto reale del pezzo, leggi la scheda e conferma il prezzo attuale prima di completare l'ordine.</p>
+        <p style="font-size:13px;color:#888;">Certideal 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=bf4c0WDRgWmL2u7jEgF6LOrFrO68tgFD2FhyI1KjzvTFYWvrDZaTiNOaE8WvVWEmCJiEthn95xCoOlLZxMLkh4k1PZIWWCqJYDcZow_c_c&new=https%3A%2F%2Fwww.certideal.it" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>TopPick Reviews</h4>
+                <p>Independent review &amp; buying guide site covering fashion, home, pets, travel and everything in between. Honest verdicts, real experience.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="#">Fashion &amp; Apparel</a>
+                <a href="#">Home &amp; Living</a>
+                <a href="#">Pets &amp; Pet Care</a>
+                <a href="#">Travel &amp; Flights</a>
+            </div>
+            <div class="footer-col">
+                <h4>Pages</h4>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">All Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 TopPick Reviews. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+</body>
+</html>
